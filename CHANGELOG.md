@@ -5,6 +5,12 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+
+- **The mailbox never finished loading** ("receiving mail"). The 7.2 numbers of the two page fields
+  of the mail list are not known, so the client never saw "page 1 of 1". The server now sends 1
+  under every number those fields can have.
+
 ### Changed
 
 - The watermark in the bottom right corner now reads `Grasscutter 7.2.0 | UID: 2` in the client's

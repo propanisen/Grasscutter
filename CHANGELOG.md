@@ -5,6 +5,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-4 (2026-12-03)
+
 ### Fixed
 
 - **The mailbox never finished loading** ("receiving mail"). The 7.2 numbers of the two page fields

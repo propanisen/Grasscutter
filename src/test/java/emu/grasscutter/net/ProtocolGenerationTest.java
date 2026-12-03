@@ -19,7 +19,7 @@ import java.util.HexFormat;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Pins descriptor-based 7.2 Java generation against the protobuf runtime used by AstaPS. */
+/** Pins descriptor-based 7.2 Java generation against the protobuf runtime used by Grasscutter. */
 public final class ProtocolGenerationTest {
     @Test
     public void generatedMessagesKeepDescriptorsAndRoundTrip() throws Exception {

@@ -129,7 +129,7 @@ public final class CommandMapParsingTest {
     @Test
     public void consolePromptShowsSelectedTargetAccountAndUid() {
         var map = new CommandMap(false);
-        assertEquals("asta> ", map.getConsolePrompt());
+        assertEquals("grasscutter> ", map.getConsolePrompt());
         assertEquals("rino@10001> ", CommandMap.formatConsolePrompt("rino", 10001));
         assertEquals(
                 "another_account@987654> ",

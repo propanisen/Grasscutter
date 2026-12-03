@@ -116,17 +116,17 @@ class BundledChestRewardsTest {
                     "weapons_2_to_3_high",
                     "meat_ingredients"
                 }) {
-            assertTrue(loot.contains("astaps.loot." + pool), pool);
+            assertTrue(loot.contains("grasscutter.loot." + pool), pool);
         }
         for (int i = 1; i <= 20; i++) {
-            String pool = "astaps.loot.chest_artifact_mix_%02d".formatted(i);
+            String pool = "grasscutter.loot.chest_artifact_mix_%02d".formatted(i);
             assertTrue(loot.contains(pool), pool);
         }
         assertEquals(
                 28,
                 loot.names().stream().filter(name -> !name.contains("<")).count(),
                 "8 common pools and 20 native artifact mixtures");
-        assertTrue(cssSource.replace("\\", "").contains("astaps.loot.chest_artifact_mix_01:"));
+        assertTrue(cssSource.replace("\\", "").contains("grasscutter.loot.chest_artifact_mix_01:"));
         assertFalse(chestYaml().contains("type: genshin.currency.mora"));
         assertFalse(chestYaml().contains("type: genshin.currency.primogem"));
     }
@@ -150,14 +150,14 @@ class BundledChestRewardsTest {
                         java.util.stream.Stream.concat(
                                         selected.loot().keySet().stream(),
                                         selected.rangedLoot().keySet().stream())
-                                .anyMatch(name -> name.startsWith("astaps.loot.weapons_")),
+                                .anyMatch(name -> name.startsWith("grasscutter.loot.weapons_")),
                         grade + " / " + level + " has no weapon candidate");
                 assertTrue(
                         java.util.stream.Stream.concat(
                                         selected.loot().keySet().stream(),
                                         selected.rangedLoot().keySet().stream())
                                 .anyMatch(
-                                        name -> name.startsWith("astaps.loot.chest_artifact_mix_")),
+                                        name -> name.startsWith("grasscutter.loot.chest_artifact_mix_")),
                         grade + " / " + level + " has no native artifact candidate");
                 assertTrue(
                         selected.rangedItems().containsKey(202),
@@ -283,7 +283,7 @@ class BundledChestRewardsTest {
                         java.util.stream.Stream.concat(
                                         selection.loot().keySet().stream(),
                                         selection.rangedLoot().keySet().stream())
-                                .anyMatch(name -> name.startsWith("astaps.loot.weapons_")));
+                                .anyMatch(name -> name.startsWith("grasscutter.loot.weapons_")));
                 assertTrue(
                         java.util.stream.IntStream.of(104011, 104012, 104013)
                                 .anyMatch(id ->
@@ -378,7 +378,7 @@ class BundledChestRewardsTest {
                     java.util.stream.Stream.concat(
                                     selected.loot().keySet().stream(),
                                     selected.rangedLoot().keySet().stream())
-                            .anyMatch(name -> name.startsWith("astaps.loot.weapons_")),
+                            .anyMatch(name -> name.startsWith("grasscutter.loot.weapons_")),
                     "Chest must retain its weapon pool");
         }
         String yaml = chestYaml();

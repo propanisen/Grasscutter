@@ -24,7 +24,7 @@ final class BundledBossRewardsTest {
         assertTrue(yaml.contains("type: Gem"));
         assertTrue(yaml.contains("world_gem_four<COUNT, ...ELEMENTS>:"));
         assertTrue(yaml.contains("world_gem_one<...ELEMENTS>:"));
-        assertTrue(css.contains("astaps.loot.world_gem_one<$element[0],$element[1]>:"));
+        assertTrue(css.contains("grasscutter.loot.world_gem_one<$element[0],$element[1]>:"));
         for (int rarity = 1; rarity <= 4; rarity++) {
             String template = "world_artifact_" + rarity + "star<...SETS>:";
             assertTrue(yaml.contains(template), template);
@@ -36,7 +36,7 @@ final class BundledBossRewardsTest {
                 yaml.contains(
                         "world_artifact_5star_plume_goblet<PLUME_SUBSTATS, GOBLET_SUBSTATS>:"));
         assertTrue(yaml.contains("world_artifact_5star_goblet<SUBSTATS>:"));
-        assertTrue(css.contains("astaps.loot.world_"));
+        assertTrue(css.contains("grasscutter.loot.world_"));
         assertFalse(css.contains("boss[type=\"weekly\"]"));
         String identities = css.substring(css.indexOf("/* 身份绑定"), css.indexOf("/* 通用等级奖励"));
         assertEquals(
@@ -45,7 +45,7 @@ final class BundledBossRewardsTest {
                         .lines()
                         .filter(line -> line.startsWith("boss[type=\"world\"][tag=\""))
                         .count());
-        assertTrue(css.contains("astaps.loot.world_artifact_5star:"));
+        assertTrue(css.contains("grasscutter.loot.world_artifact_5star:"));
         assertFalse(css.contains("world_artifact_5star<"));
         assertTrue(css.contains("world_artifact_5star_plume_goblet<0,0>"));
         assertTrue(css.contains("world_artifact_5star_goblet<1>"));
@@ -281,14 +281,14 @@ final class BundledBossRewardsTest {
         assertTrue(pureMaterial.loot().isEmpty());
         assertTrue(
                 pureMaterial.rangedLoot().keySet().stream()
-                        .allMatch(name -> name.startsWith("astaps.loot.world_")));
+                        .allMatch(name -> name.startsWith("grasscutter.loot.world_")));
         assertNotNull(config.rollWorldBoss("精密发条机关", 1, new java.util.Random(71)));
 
         var dual =
                 css.resolveIds("boss", Map.of("type", "world", "tag", "maguu_kenki", "level", 45));
         assertTrue(
                 dual.rangedLoot().keySet().stream()
-                        .anyMatch(key -> key.startsWith("astaps.loot.world_")));
+                        .anyMatch(key -> key.startsWith("grasscutter.loot.world_")));
         var weekly =
                 css.resolveIds("boss", Map.of("type", "weekly", "tag", "stormterror", "level", 90));
         assertTrue(weekly.loot().isEmpty());

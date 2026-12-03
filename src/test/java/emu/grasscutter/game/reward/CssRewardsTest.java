@@ -71,7 +71,7 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest[type="normal"] {
-                            astaps.loot.books: 1;
+                            grasscutter.loot.books: 1;
                             genshin.currency.mora: 10;
                         }
                         """,
@@ -107,21 +107,21 @@ class CssRewardsTest {
                         """
                         chest {
                             genshin.currency.mora: "1000~1200";
-                            astaps.loot.currency: 1;
+                            grasscutter.loot.currency: 1;
                         }
                         chest[grade="common"] {
                             genshin.currency.mora: 500;
-                            astaps.loot.currency: 2;
+                            grasscutter.loot.currency: 2;
                         }
                         """,
                         items,
                         loot);
         var base = css.resolveIds("chest", Map.of());
         assertTrue(base.rangedItems().containsKey(202));
-        assertEquals(Map.of("astaps.loot.currency", 1), base.loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 1), base.loot());
         var common = css.resolveIds("chest", Map.of("grade", "common"));
         assertEquals(Map.of(202, 500), common.items());
-        assertEquals(Map.of("astaps.loot.currency", 2), common.loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 2), common.loot());
         assertFalse(common.rangedItems().containsKey(202));
         assertEquals(500, RewardRoller.rollIds(common, loot, new Random(7)).get(202));
     }
@@ -293,10 +293,10 @@ class CssRewardsTest {
                         chest {
                             --mora: primogem;
                             --element: mora;
-                            astaps.loot.pick<mora>: 1;
+                            grasscutter.loot.pick<mora>: 1;
                         }
-                        chest[mode="variable"] { astaps.loot.pick<$mora>: 2; }
-                        chest[mode="element"] { astaps.loot.pick<$element>: 3; }
+                        chest[mode="variable"] { grasscutter.loot.pick<$mora>: 2; }
+                        chest[mode="element"] { grasscutter.loot.pick<$element>: 3; }
                         chest[mode="element"][grade="common"] { --element: primogem; }
                         """,
                         items,
@@ -329,9 +329,9 @@ class CssRewardsTest {
         var unused = CssRewards.parse("chest { --loot: currency; }", items, loot);
         assertTrue(unused.resolveIds("chest", Map.of()).loot().isEmpty());
         var referenced =
-                CssRewards.parse("chest { --loot: currency; astaps.loot.$loot: 2; }", items, loot);
+                CssRewards.parse("chest { --loot: currency; grasscutter.loot.$loot: 2; }", items, loot);
         assertEquals(
-                Map.of("astaps.loot.currency", 2), referenced.resolveIds("chest", Map.of()).loot());
+                Map.of("grasscutter.loot.currency", 2), referenced.resolveIds("chest", Map.of()).loot());
     }
 
     @Test
@@ -348,7 +348,7 @@ class CssRewardsTest {
                         IllegalArgumentException.class,
                         () ->
                                 CssRewards.parse(
-                                        "chest { astaps.loot.pick<$missing>: 1; }", items, loot));
+                                        "chest { grasscutter.loot.pick<$missing>: 1; }", items, loot));
         assertTrue(tableError.getMessage().contains("Undeclared reward variable $missing"));
     }
 
@@ -495,15 +495,15 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest[grade="common"] {
-                            astaps.loot.currency: 1;
-                            astaps.loot.经验书: 2;
+                            grasscutter.loot.currency: 1;
+                            grasscutter.loot.经验书: 2;
                             genshin.currency.primogem: 2;
                         }
                         """,
                         items,
                         loot);
         var selected = css.resolveIds("chest", Map.of("grade", "common"));
-        assertEquals(Map.of("astaps.loot.currency", 1, "astaps.loot.经验书", 2), selected.loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 1, "grasscutter.loot.经验书", 2), selected.loot());
         assertEquals(Map.of(201, 2), selected.items());
         assertEquals(
                 Map.of(202, 100, 104003, 2, 201, 2),
@@ -515,11 +515,11 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest { astaps.loot.surprise: 3; }
+                        chest { grasscutter.loot.surprise: 3; }
                         """,
                         items,
                         loot);
-        assertEquals(Map.of("astaps.loot.surprise", 3), css.resolveIds("chest", Map.of()).loot());
+        assertEquals(Map.of("grasscutter.loot.surprise", 3), css.resolveIds("chest", Map.of()).loot());
         assertEquals(
                 Map.of(202, 90, 104003, 3),
                 RewardRoller.rollIds(css.resolveIds("chest", Map.of()), loot, new Random(1)));
@@ -531,26 +531,26 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest[grade="common"] {
-                            astaps.loot.currency: 1;
-                            astaps.loot.经验书: 1;
+                            grasscutter.loot.currency: 1;
+                            grasscutter.loot.经验书: 1;
                             genshin.currency.primogem: 2;
                         }
                         chest[grade="common"][level=6] {
-                            astaps.loot.currency: 0;
-                            astaps.loot.surprise: 2;
+                            grasscutter.loot.currency: 0;
+                            grasscutter.loot.surprise: 2;
                         }
                         """,
                         items,
                         loot);
         assertEquals(
-                Map.of("astaps.loot.currency", 1, "astaps.loot.经验书", 1),
+                Map.of("grasscutter.loot.currency", 1, "grasscutter.loot.经验书", 1),
                 css.resolveIds("chest", Map.of("grade", "common", "level", 1)).loot());
         var selected = css.resolveIds("chest", Map.of("grade", "common", "level", 6));
         assertEquals(
                 Map.of(
-                        "astaps.loot.currency", 0,
-                        "astaps.loot.经验书", 1,
-                        "astaps.loot.surprise", 2),
+                        "grasscutter.loot.currency", 0,
+                        "grasscutter.loot.经验书", 1,
+                        "grasscutter.loot.surprise", 2),
                 selected.loot());
         assertEquals(
                 Map.of(202, 60, 104003, 3, 201, 2),
@@ -562,13 +562,13 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest { astaps.loot.currency: 1; genshin.currency.primogem: 2; }
-                        chest[level=6] { astaps.loot.currency: 0; }
+                        chest { grasscutter.loot.currency: 1; genshin.currency.primogem: 2; }
+                        chest[level=6] { grasscutter.loot.currency: 0; }
                         """,
                         items,
                         loot);
         var selected = css.resolveIds("chest", Map.of("level", 6));
-        assertEquals(Map.of("astaps.loot.currency", 0), selected.loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 0), selected.loot());
         assertEquals(Map.of(201, 2), RewardRoller.rollIds(selected, loot, new Random(1)));
         assertThrows(
                 IllegalStateException.class,
@@ -580,8 +580,8 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        monster[tag="elite"] { astaps.loot.currency: 1; }
-                        chest[grade="common"] { astaps.loot.currency: 3; }
+                        monster[tag="elite"] { grasscutter.loot.currency: 1; }
+                        chest[grade="common"] { grasscutter.loot.currency: 3; }
                         """,
                         items,
                         loot);
@@ -601,8 +601,8 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest {
-                            astaps.loot.currency: 1;
-                            astaps.loot.经验书: 1;
+                            grasscutter.loot.currency: 1;
+                            grasscutter.loot.经验书: 1;
                             genshin.currency.mora: 25;
                             genshin.currency.primogem: 2;
                         }
@@ -624,16 +624,16 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest[grade="common"][scene=3] { astaps.loot.surprise: 2; }
+                        chest[grade="common"][scene=3] { grasscutter.loot.surprise: 2; }
                         chest[grade="common"] {
-                            astaps.loot.surprise: 1;
-                            astaps.loot.currency: 1;
+                            grasscutter.loot.surprise: 1;
+                            grasscutter.loot.currency: 1;
                         }
                         """,
                         items,
                         loot);
         assertEquals(
-                Map.of("astaps.loot.surprise", 2, "astaps.loot.currency", 1),
+                Map.of("grasscutter.loot.surprise", 2, "grasscutter.loot.currency", 1),
                 css.resolveIds("chest", Map.of("grade", "common", "scene", 3)).loot());
     }
 
@@ -644,7 +644,7 @@ class CssRewardsTest {
                 () ->
                         CssRewards.parse(
                                 """
-                                *[grade="common"] { astaps.loot.currency: 2; }
+                                *[grade="common"] { grasscutter.loot.currency: 2; }
                                 """,
                                 items,
                                 loot));
@@ -655,16 +655,16 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest[type="normal"][grade="common"] { astaps.loot.currency: 1; }
-                        chest[type="mora"] { astaps.loot.currency: 2; }
+                        chest[type="normal"][grade="common"] { grasscutter.loot.currency: 1; }
+                        chest[type="mora"] { grasscutter.loot.currency: 2; }
                         """,
                         items,
                         loot);
         assertEquals(
-                Map.of("astaps.loot.currency", 1),
+                Map.of("grasscutter.loot.currency", 1),
                 css.resolveIds("chest", Map.of("type", "normal", "grade", "common")).loot());
         assertEquals(
-                Map.of("astaps.loot.currency", 2),
+                Map.of("grasscutter.loot.currency", 2),
                 css.resolveIds("chest", Map.of("type", "mora", "grade", "common")).loot());
         assertTrue(css.resolveIds("chest", Map.of("grade", "common")).loot().isEmpty());
         assertTrue(
@@ -811,25 +811,25 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest {
-                            astaps.loot.currency: 1;
-                            astaps.loot.currency: 2;
+                            grasscutter.loot.currency: 1;
+                            grasscutter.loot.currency: 2;
                         }
                         """,
                         items,
                         loot);
-        assertEquals(Map.of("astaps.loot.currency", 2), css.resolveIds("chest", Map.of()).loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 2), css.resolveIds("chest", Map.of()).loot());
     }
 
     @Test
     void malformedRewardDeclarationsAreRejected() {
         for (String declaration :
                 new String[] {
-                    "astaps.loot.missing: 1;",
-                    "astaps.loot.currency: none;",
-                    "astaps.loot.currency: -1;",
+                    "grasscutter.loot.missing: 1;",
+                    "grasscutter.loot.currency: none;",
+                    "grasscutter.loot.currency: -1;",
                     "genshin.loot.currency: 1;",
                     "genshin.avatar.amber: 1;",
-                    "astaps.item.mora: 1;"
+                    "grasscutter.item.mora: 1;"
                 }) {
             assertThrows(
                     IllegalArgumentException.class,
@@ -844,8 +844,8 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest {
-                            astaps.loot.currency: "1~3";
-                            astaps.loot.经验书: "1:50,2:30";
+                            grasscutter.loot.currency: "1~3";
+                            grasscutter.loot.经验书: "1:50,2:30";
                         }
                         """,
                         items,
@@ -871,18 +871,18 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest { astaps.loot.currency: "1~3"; }
-                        chest[level=6] { astaps.loot.currency: 2; }
-                        chest[level=6][city=1] { astaps.loot.currency: "0:70,3:30"; }
+                        chest { grasscutter.loot.currency: "1~3"; }
+                        chest[level=6] { grasscutter.loot.currency: 2; }
+                        chest[level=6][city=1] { grasscutter.loot.currency: "0:70,3:30"; }
                         """,
                         items,
                         loot);
         var original = css.resolveIds("chest", Map.of());
         assertTrue(original.loot().isEmpty());
-        assertTrue(original.rangedLoot().containsKey("astaps.loot.currency"));
+        assertTrue(original.rangedLoot().containsKey("grasscutter.loot.currency"));
 
         var fixed = css.resolveIds("chest", Map.of("level", 6));
-        assertEquals(Map.of("astaps.loot.currency", 2), fixed.loot());
+        assertEquals(Map.of("grasscutter.loot.currency", 2), fixed.loot());
         assertTrue(fixed.rangedLoot().isEmpty());
         assertEquals(200, RewardRoller.rollIds(fixed, loot, new Random(2)).get(202));
 
@@ -903,12 +903,12 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest[grade="common"] { genshin.currency.primogem: 2; }
-                        chest[grade="common"][1 <= level <= 5] { astaps.loot.surprise: 1; }
-                        chest[grade="common"][6 <= level <= 10] { astaps.loot.currency: 2; }
-                        chest[grade="common"][11 <= level <= 15] { astaps.loot.surprise: 3; }
-                        chest[grade="common"][16 <= level <= 20] { astaps.loot.currency: 4; }
-                        chest[grade="common"][21 <= level <= 25] { astaps.loot.surprise: 5; }
-                        chest[grade="common"][level >= 26] { astaps.loot.currency: 6; }
+                        chest[grade="common"][1 <= level <= 5] { grasscutter.loot.surprise: 1; }
+                        chest[grade="common"][6 <= level <= 10] { grasscutter.loot.currency: 2; }
+                        chest[grade="common"][11 <= level <= 15] { grasscutter.loot.surprise: 3; }
+                        chest[grade="common"][16 <= level <= 20] { grasscutter.loot.currency: 4; }
+                        chest[grade="common"][21 <= level <= 25] { grasscutter.loot.surprise: 5; }
+                        chest[grade="common"][level >= 26] { grasscutter.loot.currency: 6; }
                         """,
                         items,
                         loot);
@@ -921,7 +921,7 @@ class CssRewardsTest {
         int[] times = {1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6};
         for (int i = 0; i < levels.length; i++) {
             assertEquals(
-                    Map.of("astaps.loot." + names[i], times[i]),
+                    Map.of("grasscutter.loot." + names[i], times[i]),
                     css.resolveIds("chest", Map.of("grade", "common", "level", levels[i])).loot(),
                     "level " + levels[i]);
         }
@@ -1083,30 +1083,30 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest[6 <= level <= 10] { astaps.loot.surprise: 2; }
-                        chest[11 <= level <= 16] { astaps.loot.currency: 3; }
-                        chest[grade="common"][16 <= level <= 20] { astaps.loot.surprise: 4; }
-                        chest[level=30] { astaps.loot.currency: 5; }
+                        chest[6 <= level <= 10] { grasscutter.loot.surprise: 2; }
+                        chest[11 <= level <= 16] { grasscutter.loot.currency: 3; }
+                        chest[grade="common"][16 <= level <= 20] { grasscutter.loot.surprise: 4; }
+                        chest[level=30] { grasscutter.loot.currency: 5; }
                         """,
                         items,
                         loot);
         assertTrue(css.resolveIds("chest", Map.of("level", 5)).loot().isEmpty());
         assertEquals(
-                Map.of("astaps.loot.surprise", 2),
+                Map.of("grasscutter.loot.surprise", 2),
                 css.resolveIds("chest", Map.of("level", 6)).loot());
         assertEquals(
-                Map.of("astaps.loot.surprise", 2),
+                Map.of("grasscutter.loot.surprise", 2),
                 css.resolveIds("chest", Map.of("level", 10)).loot());
         assertEquals(
-                Map.of("astaps.loot.currency", 3),
+                Map.of("grasscutter.loot.currency", 3),
                 css.resolveIds("chest", Map.of("level", 11)).loot());
         assertEquals(
-                Map.of("astaps.loot.currency", 3, "astaps.loot.surprise", 4),
+                Map.of("grasscutter.loot.currency", 3, "grasscutter.loot.surprise", 4),
                 css.resolveIds("chest", Map.of("grade", "common", "level", 16)).loot());
         assertTrue(
                 css.resolveIds("chest", Map.of("grade", "common", "level", 21)).loot().isEmpty());
         assertEquals(
-                Map.of("astaps.loot.currency", 5),
+                Map.of("grasscutter.loot.currency", 5),
                 css.resolveIds("chest", Map.of("level", 30)).loot());
     }
 
@@ -1117,7 +1117,7 @@ class CssRewardsTest {
                     IllegalArgumentException.class,
                     () ->
                             CssRewards.parse(
-                                    "chest[10 <= " + attr + " <= 5] { astaps.loot.currency: 1; }",
+                                    "chest[10 <= " + attr + " <= 5] { grasscutter.loot.currency: 1; }",
                                     items,
                                     loot));
         }
@@ -1203,7 +1203,7 @@ class CssRewardsTest {
                 CssRewards.parse(
                         """
                         chest {
-                            astaps.loot.currency: 1;
+                            grasscutter.loot.currency: 1;
                             genshin.currency.mora: "3~5";
                         }
                         """,
@@ -1324,7 +1324,7 @@ class CssRewardsTest {
                         """
                         chest {
                             --kind: mora;
-                            astaps.loot.reward<$kind>: 2;
+                            grasscutter.loot.reward<$kind>: 2;
                         }
                         chest[tag="bonus"] {
                             --kind: primogem;
@@ -1353,7 +1353,7 @@ class CssRewardsTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest { astaps.loot.reward<mora>: 2; }
+                        chest { grasscutter.loot.reward<mora>: 2; }
                         """,
                         items,
                         templated);

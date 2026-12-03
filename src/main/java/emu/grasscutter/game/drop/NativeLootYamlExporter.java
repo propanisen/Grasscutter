@@ -94,7 +94,7 @@ public final class NativeLootYamlExporter {
         for (int id : ordered) {
             String tableName = tableNames.get(id);
             if (tableName == null) throw new IllegalArgumentException("Unidentified loot table");
-            ResourceId.of("astaps", "loot", tableName);
+            ResourceId.of("grasscutter", "loot", tableName);
             if (!used.add(tableName))
                 throw new IllegalArgumentException("Duplicate loot name: " + tableName);
 
@@ -124,7 +124,7 @@ public final class NativeLootYamlExporter {
                     target = tableNames.get(entry.id);
                     if (target == null)
                         throw new IllegalArgumentException("Unidentified nested loot table");
-                    ResourceId.of("astaps", "loot", target);
+                    ResourceId.of("grasscutter", "loot", target);
                     target = "*" + target;
                 } else {
                     target = itemNames.apply(entry.id);

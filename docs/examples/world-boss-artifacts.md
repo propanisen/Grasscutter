@@ -54,7 +54,7 @@ are not replaced with ordinary five-slot artifact drops.
 
 Native roots come from this repository's `data/ChestDrop.json`, expanded
 through `src/test/resources/native-snapshots/DropTableExcelConfigData.json`. Referenced subtables and
-native artifact attributes come from `RinoPaw/AstaPS-Resource` at
+native artifact attributes come from `RinoPaw/Grasscutter-Resource` at
 `c0213668889ed05cbeb86660f424c3daf18bfacd`:
 
 - `Server/DropSubTableExcelConfigData.json`
@@ -94,7 +94,7 @@ The fallback is supported by two separate comparisons:
 - All 25 native levels (1 through 120) have identical artifact branch execution
   counts, root probabilities, and child count/weight shapes for Precision
   Clockwork and Pyro Regisvine. The last row continues above level 120.
-- In `AstaPS-Resource` at the commit cited above, client reward preview 15209
+- In `Grasscutter-Resource` at the commit cited above, client reward preview 15209
   contains material 113080 and is labelled `超重型巡陆艇_90级`. Its nonempty
   artifact display-item list matches Pyro Regisvine preview 15140 exactly.
   `DisplayItemExcelConfigData.json` resolves those entries to the same set IDs

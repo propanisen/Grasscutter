@@ -1,4 +1,4 @@
-# AstaPS data directory
+# Grasscutter data directory
 
 This directory contains **server-defined datasets**. It is not the game's extracted
 client resource pack and is not the owner's main gameplay configuration directory.
@@ -51,7 +51,7 @@ when switching deployments.
 ## What does not belong here
 
 - `resources/`: external 7.1 resource pack, including `Server/`,
-  `ExcelBinOutput/`, scene points, and scripts. In particular, AstaPS reads
+  `ExcelBinOutput/`, scene points, and scripts. In particular, Grasscutter reads
   `Server/DropTableExcelConfigData.json` **from the resource pack**, not
   `data/Server/`.
 - `rewards/`: operator-editable LootCSS and YAML reward rules. They own

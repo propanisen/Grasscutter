@@ -1,6 +1,6 @@
 # 7.2.0 resource patch for avatar and chapter text hashes
 
-Use this tool on a copy of the 7.2.0 resources that matches the bundled mappings. It updates the avatar names used by server lookups such as handbook and command search. It also aligns chapter hashes in the resource data for consumers of those fields. AstaPS currently sends the client a chapter ID and state, so an in-game chapter title fix still needs client-side verification.
+Use this tool on a copy of the 7.2.0 resources that matches the bundled mappings. It updates the avatar names used by server lookups such as handbook and command search. It also aligns chapter hashes in the resource data for consumers of those fields. Grasscutter currently sends the client a chapter ID and state, so an in-game chapter title fix still needs client-side verification.
 
 The mappings cover 154 avatar names, 92 hash fields across 46 chapters, and 22 Simplified Chinese TextMap entries. The checks establish which values are present in the selected resources. The target text mappings still need to be checked against the intended 7.2.0 resource build.
 
@@ -22,7 +22,7 @@ The preview reports fields that would change, values already applied, and workin
 
 Each changed file is backed up with a unique suffix and replaced atomically. The tool checks the inputs before writing and publishes new text entries before the tables that refer to them. Running it again after a partial write completes the remaining changes. A fully applied patch is a no-op.
 
-Restart the server after updating its resources. If the tables changed while the TextMap file stayed the same, move `TextMap/TextMapCache.bin` under the configured cache directory aside before restarting so AstaPS indexes the new hashes.
+Restart the server after updating its resources. If the tables changed while the TextMap file stayed the same, move `TextMap/TextMapCache.bin` under the configured cache directory aside before restarting so Grasscutter indexes the new hashes.
 
 ## Safety checks
 

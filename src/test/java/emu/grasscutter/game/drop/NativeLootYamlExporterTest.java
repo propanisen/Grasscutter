@@ -63,7 +63,7 @@ class NativeLootYamlExporterTest {
         int none = 0, big = 0, small = 0;
         var random = new Random(42);
         for (int n = 0; n < 30_000; n++) {
-            var reward = loot.rollIds("astaps.loot.mondstadt_combat", random);
+            var reward = loot.rollIds("grasscutter.loot.mondstadt_combat", random);
             assertEquals(300, reward.get(202).intValue());
             if (!reward.containsKey(104003) && !reward.containsKey(104002)) none++;
             else if (reward.containsKey(104003)) {
@@ -101,7 +101,7 @@ class NativeLootYamlExporterTest {
         var random = new Random(9);
         for (int n = 0; n < 30_000; n++) {
             int count =
-                    loot.rollIds("astaps.loot.mondstadt_combat", random).getOrDefault(104003, 0);
+                    loot.rollIds("grasscutter.loot.mondstadt_combat", random).getOrDefault(104003, 0);
             switch (count) {
                 case 0 -> zero++;
                 case 2 -> two++;
@@ -135,7 +135,7 @@ class NativeLootYamlExporterTest {
         var rng = new Random(107);
         int threes = 0;
         for (int n = 0; n < 10000; n++) {
-            int amount = loot.rollIds("astaps.loot.fractional_bonus", rng).get(104003);
+            int amount = loot.rollIds("grasscutter.loot.fractional_bonus", rng).get(104003);
             assertTrue(amount == 2 || amount == 3);
             if (amount == 3) threes++;
         }
@@ -158,7 +158,7 @@ class NativeLootYamlExporterTest {
         assertTrue(yaml.contains("{reward: null, weight: 9999}"));
         assertTrue(yaml.contains("{reward: genshin.currency.mora, weight: 1}"));
         var loot = YamlLootTables.parse(yaml, NativeLootYamlExporterTest::itemId);
-        assertTrue(loot.rollIds("astaps.loot.rare", new Random(4)).isEmpty());
+        assertTrue(loot.rollIds("grasscutter.loot.rare", new Random(4)).isEmpty());
     }
 
     @Test
@@ -187,7 +187,7 @@ class NativeLootYamlExporterTest {
         var loot =
                 YamlLootTables.parse(
                         yaml, key -> artifacts.resourceIds().getOrDefault(key, -2), artifacts);
-        assertEquals(Map.of(55311, 1), loot.rollIds("astaps.loot.artifact_chest", new Random(1)));
+        assertEquals(Map.of(55311, 1), loot.rollIds("grasscutter.loot.artifact_chest", new Random(1)));
         assertThrows(
                 IllegalArgumentException.class,
                 () ->
@@ -213,7 +213,7 @@ class NativeLootYamlExporterTest {
         assertEquals(
                 Map.of(),
                 YamlLootTables.parse(yaml, NativeLootYamlExporterTest::itemId)
-                        .rollIds("astaps.loot.empty_reward", new Random(0)));
+                        .rollIds("grasscutter.loot.empty_reward", new Random(0)));
 
         var unknown =
                 Map.of(

@@ -34,7 +34,7 @@ def httpGetBytes = { String url, asJson = false ->
         def connection = new URL(url).openConnection()
         connection.connectTimeout = 15000
         connection.readTimeout = 30000
-        connection.setRequestProperty('User-Agent', 'astaps-upgrade')
+        connection.setRequestProperty('User-Agent', 'grasscutter-upgrade')
         if (asJson) {
             // GitHub's contents API serves the raw file body only for this media type.
             connection.setRequestProperty('Accept', 'application/vnd.github.raw')

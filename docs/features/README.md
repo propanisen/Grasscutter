@@ -1,4 +1,4 @@
-This page provides a live overview of the current implementation status of AstaPS features and game systems.
+This page provides a live overview of the current implementation status of Grasscutter features and game systems.
 
 It is intended to help contributors and users quickly understand what is already supported, what is being investigated, and what remains incomplete or unverified. Each area is tracked independently so the project can reflect both broad coverage and incremental progress as work continues.
 

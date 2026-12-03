@@ -131,7 +131,9 @@ public final class Grasscutter {
         // Initialize server.
         logger.info(translate("messages.status.starting"));
         logger.info(translate("messages.status.game_version", GameConstants.VERSION));
-        logger.info(translate("messages.status.version", GameConstants.VERSION, "Asta"));
+        String shortHash =
+                BuildConfig.GIT_HASH.length() > 7 ? BuildConfig.GIT_HASH.substring(0, 7) : BuildConfig.GIT_HASH;
+        logger.info(translate("messages.status.version", GameConstants.VERSION, shortHash));
         logger.info("Commit: {} | Built: {}", BuildConfig.GIT_HASH, BuildConfig.BUILD_DATETIME);
 
         // Initialize database.

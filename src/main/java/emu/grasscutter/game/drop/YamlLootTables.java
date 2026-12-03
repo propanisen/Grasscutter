@@ -435,9 +435,9 @@ public final class YamlLootTables {
         this.pools = java.util.Collections.unmodifiableMap(new LinkedHashMap<>(pools));
     }
 
-    /** Short keys in loot.yaml are registered under astaps.loot by default. */
+    /** Short keys in loot.yaml are registered under grasscutter.loot by default. */
     public static YamlLootTables parse(String yaml, ItemResolver resolver) {
-        return parse(yaml, "astaps", resolver);
+        return parse(yaml, "grasscutter", resolver);
     }
 
     /** The owning namespace is a property of the loader, never of an individual YAML table. */
@@ -447,7 +447,7 @@ public final class YamlLootTables {
 
     public static YamlLootTables parse(
             String yaml, ItemResolver resolver, ArtifactResolver artifacts) {
-        return parse(yaml, "astaps", resolver, artifacts);
+        return parse(yaml, "grasscutter", resolver, artifacts);
     }
 
     public static YamlLootTables parse(
@@ -900,7 +900,7 @@ public final class YamlLootTables {
     }
 
     /**
-     * Structured reward output for AstaPS settlement. This evaluates a pool only; it never grants
+     * Structured reward output for Grasscutter settlement. This evaluates a pool only; it never grants
      * items or modifies chest claim state.
      */
     public List<ItemParamData> rollItems(String name, RandomGenerator random) {

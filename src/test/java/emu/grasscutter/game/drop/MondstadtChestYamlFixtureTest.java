@@ -23,8 +23,8 @@ class MondstadtChestYamlFixtureTest {
         var loot =
                 YamlLootTables.parse(
                         yaml, name -> Integer.parseInt(name.substring(name.lastIndexOf('_') + 1)));
-        var lower = sample(loot, "astaps.loot.native_52010000", 13);
-        var higher = sample(loot, "astaps.loot.native_52010100", 29);
+        var lower = sample(loot, "grasscutter.loot.native_52010000", 13);
+        var higher = sample(loot, "grasscutter.loot.native_52010100", 29);
 
         // Native roots: weapon roll 40/50%, artifact roll 52/80%,
         // fine ore roll 20/40%, base ore expected 2.1/2.6.

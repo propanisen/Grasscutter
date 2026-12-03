@@ -693,16 +693,16 @@ public class ConfigContainer {
 
     public static class JoinOptions {
         public int[] welcomeEmotes = {2007, 1002, 4010};
-        public String welcomeMessage = "Welcome to the Chiori test server";
+        public String welcomeMessage = "Welcome to Grasscutter 7.2.0!";
         public JoinOptions.Mail welcomeMail = new JoinOptions.Mail();
 
         public static class Mail {
-            public String title = "Welcome to LunaGC 6.6.0";
+            public String title = "Welcome to Grasscutter 7.2.0";
             public String content =
                     """
-                    Hi there!\r\nWelcome to LunaGC!
+                    Hi there!\r\nWelcome to Grasscutter 7.2.0. Have fun!
                     """;
-            public String sender = "Kei-Luna and pmagixc";
+            public String sender = "Grasscutter";
             public emu.grasscutter.game.mail.Mail.MailItem[] items = {};
         }
     }
@@ -713,8 +713,8 @@ public class ConfigContainer {
         public int adventureRank = 1;
         public int worldLevel = 0;
 
-        public String nickName = "LunaGC";
-        public String signature = "Welcome to LunaGC";
+        public String nickName = "Grasscutter";
+        public String signature = "Welcome to Grasscutter 7.2.0";
     }
 
     private static ConsoleAccount defaultDpsAccount() {

@@ -1,6 +1,6 @@
 # Domain handbook and discovery state (7.1)
 
-AstaPS uses separate rules for the Adventurer Handbook, world-map discovery, and first-activation rewards.
+Grasscutter uses separate rules for the Adventurer Handbook, world-map discovery, and first-activation rewards.
 
 - `DungeonEntryExcelConfigData.isShowInAdvHandbook` controls **listing** only. An absent flag means false.
 - `DungeonEntryExcelConfigData.isDefaultOpen` describes the native entry's initial availability. It is not proof that the player discovered the point, and it does not grant teleport unlocks.

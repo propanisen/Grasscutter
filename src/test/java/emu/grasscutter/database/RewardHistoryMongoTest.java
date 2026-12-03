@@ -19,13 +19,13 @@ import org.junit.jupiter.api.extension.ExtendWith;
 
 /** Uses a disposable database, never the configured player's database. */
 @Tag("integration")
-@EnabledIfEnvironmentVariable(named = "ASTAPS_REWARD_HISTORY_MONGO_TEST", matches = "1")
+@EnabledIfEnvironmentVariable(named = "GRASSCUTTER_REWARD_HISTORY_MONGO_TEST", matches = "1")
 @ExtendWith(ServerResourceFixture.class)
 class RewardHistoryMongoTest {
     @Test
     @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void claimedAchievementsAndHandbookSurviveFreshMongoClient() {
-        String name = "astaps_reward_history_test_" + UUID.randomUUID().toString().replace("-", "");
+        String name = "grasscutter_reward_history_test_" + UUID.randomUUID().toString().replace("-", "");
         String uri = "mongodb://127.0.0.1:27017/?serverSelectionTimeoutMS=3000";
         try {
             try (var client = MongoClients.create(uri)) {

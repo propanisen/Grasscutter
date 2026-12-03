@@ -171,10 +171,10 @@ commands are removed rather than kept as duplicate aliases. Other uses of
 
 ### Target-aware JLine console prompt
 
-The JLine prompt is `asta> ` when the console has no remembered target.
+The JLine prompt is `grasscutter> ` when the console has no remembered target.
 After selecting `rino@` (or `target rino@`), it displays the account name and UID,
 e.g. `rino@10001> `. Entering `@` (or `target`) clears the selection and
-restores `asta> `. The prompt uses the same target state as command execution;
+restores `grasscutter> `. The prompt uses the same target state as command execution;
 per-command inline target overrides do not change that remembered target.
 The account name is cached when selecting the target, so rendering the prompt
 never loads offline players or queries the database.

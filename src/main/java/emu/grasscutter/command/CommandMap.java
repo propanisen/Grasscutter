@@ -73,7 +73,7 @@ public final class CommandMap {
     /** Console prompt reflects the remembered default target, not a one-command @UID override. */
     public String getConsolePrompt() {
         SelectedTarget target = selectedTargets.get(CONSOLE_ID);
-        return target == null ? "asta> " : formatConsolePrompt(target.username(), target.uid());
+        return target == null ? "grasscutter> " : formatConsolePrompt(target.username(), target.uid());
     }
 
     static String formatConsolePrompt(String username, int uid) {
@@ -81,8 +81,8 @@ public final class CommandMap {
     }
 
     static CommandLine createRootCommandLine() {
-        var root = new CommandLine(CommandSpec.create().name("astaps"));
-        // @UID is AstaPS targeting syntax, never a picocli argument file.
+        var root = new CommandLine(CommandSpec.create().name("grasscutter"));
+        // @UID is Grasscutter targeting syntax, never a picocli argument file.
         root.setExpandAtFiles(false);
         return root;
     }

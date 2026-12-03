@@ -100,7 +100,7 @@ class GenshinResourceIdsTest {
         assertThrows(
                 IllegalArgumentException.class, () -> ids.resolve("genshin.avatar.id_10000021"));
         assertThrows(IllegalArgumentException.class, () -> ids.resolve("genshin.recipe.id_100014"));
-        assertThrows(IllegalArgumentException.class, () -> ids.resolve("astaps.avatar.amber"));
+        assertThrows(IllegalArgumentException.class, () -> ids.resolve("grasscutter.avatar.amber"));
         assertThrows(
                 IllegalArgumentException.class, () -> ids.resolve("genshin.monster.hilichurl"));
         assertEquals(10005, ArtifactResolver.nativeSetId("berserker"));

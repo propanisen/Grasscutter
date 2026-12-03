@@ -68,14 +68,11 @@ _build_jar.log
 _transmuter_classes/
 
 /*.sh
-!entrypoint.sh
+!start.sh
 
 GM Handbook*.txt
 handbook.html
 
-# docker
-.env
-docker_volumes/
 
 config.json
 # Local game rules (all subdirectories) are owned by the server operator.

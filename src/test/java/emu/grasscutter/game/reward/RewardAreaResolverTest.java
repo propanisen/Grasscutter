@@ -118,7 +118,7 @@ class RewardAreaResolverTest {
                 CssRewards.parse(
                         """
                         chest {
-                            astaps.loot.seals: 1;
+                            grasscutter.loot.seals: 1;
                             genshin.currency.primogem: 2;
                         }
                         chest[city=1] { genshin.currency.primogem: 0; }

@@ -10,17 +10,17 @@ import org.junit.jupiter.api.Test;
 class RewardResourceExpressionTest {
     @Test
     void templateArgumentsDistinguishLiteralsAndVariables() {
-        var literal = RewardResourceExpression.parse("astaps.loot.gem<anemo>", true);
+        var literal = RewardResourceExpression.parse("grasscutter.loot.gem<anemo>", true);
         assertFalse(literal.hasVariables());
         literal.requireDeclared(Set.of());
         assertEquals(
-                List.of("astaps.loot.gem<anemo>"), literal.expand(Map.of("anemo", List.of("geo"))));
+                List.of("grasscutter.loot.gem<anemo>"), literal.expand(Map.of("anemo", List.of("geo"))));
 
-        var variable = RewardResourceExpression.parse("astaps.loot.gem<$element>", true);
+        var variable = RewardResourceExpression.parse("grasscutter.loot.gem<$element>", true);
         assertTrue(variable.hasVariables());
         variable.requireDeclared(Set.of("element"));
         assertEquals(
-                List.of("astaps.loot.gem<anemo>"),
+                List.of("grasscutter.loot.gem<anemo>"),
                 variable.expand(Map.of("element", List.of("anemo"))));
         assertThrows(
                 IllegalArgumentException.class,
@@ -48,12 +48,12 @@ class RewardResourceExpressionTest {
     @Test
     void spreadAndIndexYieldTheSameCanonicalTemplate() {
         var spread =
-                RewardResourceExpression.parse("astaps.loot.world_gem_two<3, ...$element>", true);
+                RewardResourceExpression.parse("grasscutter.loot.world_gem_two<3, ...$element>", true);
         var indexed =
                 RewardResourceExpression.parse(
-                        "astaps.loot.world_gem_two<3, $element[0], $element[1]>", true);
+                        "grasscutter.loot.world_gem_two<3, $element[0], $element[1]>", true);
         var bindings = Map.of("element", List.of("anemo", "cryo"));
-        assertEquals(List.of("astaps.loot.world_gem_two<3,anemo,cryo>"), spread.expand(bindings));
+        assertEquals(List.of("grasscutter.loot.world_gem_two<3,anemo,cryo>"), spread.expand(bindings));
         assertEquals(spread.expand(bindings), indexed.expand(bindings));
     }
 
@@ -61,13 +61,13 @@ class RewardResourceExpressionTest {
     void rejectsParenthesesAndMalformedTemplateSyntax() {
         for (String source :
                 List.of(
-                        "astaps.loot.gem(anemo)",
-                        "astaps.loot.gem<<element>>",
+                        "grasscutter.loot.gem(anemo)",
+                        "grasscutter.loot.gem<<element>>",
                         "genshin.avatar_ascension.<element>",
-                        "astaps.loot.gem<...$element[0]>",
-                        "astaps.loot.gem<3,>",
-                        "astaps.loot.gem<$element[-1]>",
-                        "astaps.loot.gem<$element[2147483648]>")) {
+                        "grasscutter.loot.gem<...$element[0]>",
+                        "grasscutter.loot.gem<3,>",
+                        "grasscutter.loot.gem<$element[-1]>",
+                        "grasscutter.loot.gem<$element[2147483648]>")) {
             assertThrows(
                     IllegalArgumentException.class,
                     () -> RewardResourceExpression.parse(source, true),

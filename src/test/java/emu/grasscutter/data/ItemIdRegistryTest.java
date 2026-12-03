@@ -120,7 +120,7 @@ class ItemIdRegistryTest {
         assertThrows(
                 IllegalArgumentException.class, () -> names.resolve("genshin.material.id_999999"));
         assertThrows(IllegalArgumentException.class, () -> names.resolve("genshin.avatar.amber"));
-        assertThrows(IllegalArgumentException.class, () -> names.resolve("astaps.item.mora"));
+        assertThrows(IllegalArgumentException.class, () -> names.resolve("grasscutter.item.mora"));
         assertThrows(
                 IllegalArgumentException.class, () -> names.resolve("genshin.currency.primogem"));
         assertThrows(IllegalArgumentException.class, () -> names.resolve("genshin:item:mora"));

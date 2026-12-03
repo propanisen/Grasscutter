@@ -106,9 +106,9 @@ class RegionalSigilResolverTest {
         var css =
                 CssRewards.parse(
                         """
-                        chest[type="normal"][grade="common"] { astaps.loot.seals: 1; astaps.loot.currency: 1; }
+                        chest[type="normal"][grade="common"] { grasscutter.loot.seals: 1; grasscutter.loot.currency: 1; }
                         chest[type="normal"][grade="exquisite"] {
-                            astaps.loot.seals: 1;
+                            grasscutter.loot.seals: 1;
                             genshin.currency.sigil: 4;
                             genshin.currency.primogem: 5;
                         }
@@ -148,7 +148,7 @@ class RegionalSigilResolverTest {
                         loot,
                         new Random(1),
                         fontaine));
-        assertEquals(Map.of(302, 1), loot.rollIds("astaps.loot.specific", new Random(1)));
+        assertEquals(Map.of(302, 1), loot.rollIds("grasscutter.loot.specific", new Random(1)));
         // An unknown city must not silently drop the regional sigil.
         var unresolved =
                 assertThrows(
@@ -163,6 +163,6 @@ class RegionalSigilResolverTest {
         assertTrue(unresolved.getMessage().contains("regional sigil"));
         assertThrows(
                 IllegalArgumentException.class,
-                () -> loot.rollItems("astaps.loot.seals", new Random(1)));
+                () -> loot.rollItems("grasscutter.loot.seals", new Random(1)));
     }
 }

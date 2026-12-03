@@ -1,6 +1,6 @@
 # Editable rewards
 
-At first startup, AstaPS copies the packaged reward defaults into the working
+At first startup, Grasscutter copies the packaged reward defaults into the working
 directory's `rewards/` folder. This includes `loot.yaml`, `registry.tsv`,
 and every bundled `.lcss` stylesheet.
 
@@ -13,6 +13,6 @@ resource names, or loot definitions are invalid, reload reports an error and
 keeps the previously active reward configuration. No edited files are replaced.
 Restarting with invalid external rewards fails startup until corrected.
 
-Bundled files are initial defaults only. Once `rewards/` exists, AstaPS
+Bundled files are initial defaults only. Once `rewards/` exists, Grasscutter
 does not silently overwrite it when the JAR is updated. New packaged reward
 files can be copied into the external directory explicitly.

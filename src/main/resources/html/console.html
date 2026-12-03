@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>AstaPS Console</title>
+<title>Grasscutter Console</title>
 <style>
   :root {
     --bg: #f4f5f7; --panel: #ffffff; --panel-2: #f8f9fb; --text: #15171c; --muted: #6a717d;
@@ -150,7 +150,7 @@
 <section id="login">
   <div class="box">
     <div class="top">
-      <div class="brand"><div class="logo">A</div><span>AstaPS <span data-i18n="console"></span></span></div>
+      <div class="brand"><div class="logo">A</div><span>Grasscutter <span data-i18n="console"></span></span></div>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang="zh">中文</button><button type="button" data-lang="en">EN</button>
       </div>
@@ -166,7 +166,7 @@
 
 <section id="app" class="hidden">
   <header>
-    <div class="brand"><div class="logo">A</div><span>AstaPS <span data-i18n="console"></span></span></div>
+    <div class="brand"><div class="logo">A</div><span>Grasscutter <span data-i18n="console"></span></span></div>
     <span class="pill" title=""><span class="dot" id="h-dot"></span><span id="h-text">-</span></span>
     <span class="spacer"></span>
     <div class="lang" role="group" aria-label="Language">
@@ -234,7 +234,7 @@
 (() => {
   const I18N = {
     zh: {
-      title: "AstaPS 控制台", console: "控制台", loginHint: "输入服务器的控制台密码。", password: "控制台密码", login: "登录",
+      title: "Grasscutter 控制台", console: "控制台", loginHint: "输入服务器的控制台密码。", password: "控制台密码", login: "登录",
       logout: "退出登录", wrongPassword: "密码错误", lockedOut: "密码错误次数过多，请 10 分钟后再试",
       unreachable: "无法连接服务器", expired: "登录已过期，请重新登录",
       players: "在线玩家", uptime: "运行时间", health: "状态", cpu: "进程 CPU", jvmMem: "JVM 内存", sysMem: "系统内存",
@@ -252,7 +252,7 @@
       d_JVM_DEADLOCK_CHECK: "无法完成 JVM 死锁检测",
     },
     en: {
-      title: "AstaPS Console", console: "Console", loginHint: "Enter the server's console password.", password: "Console password", login: "Sign in",
+      title: "Grasscutter Console", console: "Console", loginHint: "Enter the server's console password.", password: "Console password", login: "Sign in",
       logout: "Sign out", wrongPassword: "Wrong password", lockedOut: "Too many wrong passwords. Try again in 10 minutes.",
       unreachable: "Cannot reach the server", expired: "Your session has expired. Please sign in again.",
       players: "Players online", uptime: "Uptime", health: "Health", cpu: "Process CPU", jvmMem: "JVM memory", sysMem: "System memory",
@@ -272,11 +272,11 @@
     set(key, v) { try { v == null ? localStorage.removeItem(key) : localStorage.setItem(key, v); } catch (e) {} },
   };
   const session = {
-    get() { try { return sessionStorage.getItem("astaps-console-token"); } catch (e) { return null; } },
-    set(v) { try { v ? sessionStorage.setItem("astaps-console-token", v) : sessionStorage.removeItem("astaps-console-token"); } catch (e) {} },
+    get() { try { return sessionStorage.getItem("grasscutter-console-token"); } catch (e) { return null; } },
+    set(v) { try { v ? sessionStorage.setItem("grasscutter-console-token", v) : sessionStorage.removeItem("grasscutter-console-token"); } catch (e) {} },
   };
 
-  let lang = storage.get("astaps-console-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
+  let lang = storage.get("grasscutter-console-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
   if (!I18N[lang]) lang = "en";
   let lastStatus = null;
 
@@ -296,7 +296,7 @@
   }
 
   document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
-    lang = b.dataset.lang; storage.set("astaps-console-lang", lang); applyLanguage();
+    lang = b.dataset.lang; storage.set("grasscutter-console-lang", lang); applyLanguage();
   }));
 
   let token = session.get();

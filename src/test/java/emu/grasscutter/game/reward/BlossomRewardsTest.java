@@ -56,7 +56,7 @@ class BlossomRewardsTest {
         var warnings = new java.util.ArrayList<String>();
         assertEquals(15, RewardCssParser.parse(selectors, warnings::add).size());
         assertTrue(warnings.isEmpty(), warnings.toString());
-        assertFalse(selectors.contains("astaps.loot."));
+        assertFalse(selectors.contains("grasscutter.loot."));
         return new RewardConfiguration(loot, CssRewards.parse(selectors, items, loot));
     }
 

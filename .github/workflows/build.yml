@@ -1,13 +1,9 @@
 name: Build
 
 on:
-  # Every in-repo branch is covered here, and GitHub attaches these runs to any PR opened from one,
-  # so a pull_request trigger would only build the same commit a second time.
   push:
-    branches:
-      - "**"
-      # main is covered by the release workflow, which builds the same way.
-      - "!main"
+    branches: ["**"]
+  pull_request:
   workflow_dispatch:
 
 concurrency:
@@ -16,8 +12,9 @@ concurrency:
 
 jobs:
   build:
-    name: Build
+    name: Build and test
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout
@@ -27,7 +24,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          # AstaPS uses Java 21 APIs and emits Java 21 bytecode.
+          # Grasscutter uses Java 21 APIs and emits Java 21 bytecode.
           java-version: "21"
 
       - name: Set up Gradle
@@ -36,6 +33,10 @@ jobs:
       # gradlew is committed without the execute bit.
       - name: Make gradlew executable
         run: chmod +x ./gradlew
+
+      # Tests tagged "integration" need MongoDB and the full resource pack, which CI does not have.
+      - name: Test
+        run: ./gradlew test -PskipHandbook=1 -PexcludeTags=integration -Dorg.gradle.jvmargs=-Xmx4g
 
       - name: Build jar
         run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g

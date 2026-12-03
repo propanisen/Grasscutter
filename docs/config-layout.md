@@ -4,7 +4,7 @@ Server operators own gameplay policy. The default configuration is bundled in
 the JAR but **must not overwrite operator edits**.
 
 ```text
-AstaPS/
+Grasscutter/
 ├── config.json                  # Network, database, and global game options
 ├── rewards/
 │   ├── registry.tsv             # Resource names to native item IDs
@@ -30,7 +30,7 @@ AstaPS/
 - The player database and `reward_grant_receipts` store progress, pending
   activations, and delivery evidence. They are not editable reward policy.
 
-At first startup, AstaPS copies packaged defaults into `rewards/`.
+At first startup, Grasscutter copies packaged defaults into `rewards/`.
 Subsequent startup and reload operations preserve that directory. See
 `docs/rewards/external-configuration.md` for editing and reload commands.
 

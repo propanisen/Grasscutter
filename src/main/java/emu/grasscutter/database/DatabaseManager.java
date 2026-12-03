@@ -170,7 +170,7 @@ public final class DatabaseManager {
     }
 
     public static int getNextId(Class<?> c) {
-        // Keep counters in the game database, which is where older AstaPS versions stored them.
+        // Keep counters in the game database, which is where older Grasscutter versions stored them.
         // Moving the account counter to the dispatch database would reset upgraded installations.
         return reserveNextId(getGameDatastore(), c.getSimpleName(), DEFAULT_COUNTER_START);
     }

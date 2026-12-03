@@ -90,7 +90,7 @@ class YamlLootTablesTest {
         var possible = new java.util.HashSet<String>();
         var random = new Random(91);
         for (int i = 0; i < 200; i++) {
-            var keys = tables.roll("astaps.loot.items", random);
+            var keys = tables.roll("grasscutter.loot.items", random);
             assertEquals(1, keys.size());
             assertEquals(1, keys.values().iterator().next());
             String key = keys.keySet().iterator().next();
@@ -155,7 +155,7 @@ class YamlLootTablesTest {
             int low = 0;
             var random = new Random(grade);
             for (int n = 0; n < 8_000; n++) {
-                var output = loot.rollIds("astaps.loot.boss" + grade, random);
+                var output = loot.rollIds("grasscutter.loot.boss" + grade, random);
                 assertEquals(2, output.values().stream().mapToInt(Integer::intValue).sum());
                 for (var entry : output.entrySet()) {
                     int id = entry.getKey() - 1000000;
@@ -188,7 +188,7 @@ class YamlLootTablesTest {
                 item<rarity>:
                   - {reward: genshin.currency.mora, count: "%s"}
                 boss:
-                  - {reward: astaps.loot.item<3>}
+                  - {reward: grasscutter.loot.item<3>}
                 """;
         for (String bad :
                 java.util.List.of(
@@ -213,7 +213,7 @@ class YamlLootTablesTest {
                                     - {reward: genshin.currency.mora, count: "${chance}"}
                                   variants: {21: []}
                                 boss:
-                                  - {reward: astaps.loot.invalid<21>}
+                                  - {reward: grasscutter.loot.invalid<21>}
                                 """));
     }
 
@@ -228,19 +228,19 @@ class YamlLootTablesTest {
                         award<rarity>:
                           - {reward: *choices, count: "$rarity"}
                         boss_a:
-                          - {reward: astaps.loot.award<1>}
+                          - {reward: grasscutter.loot.award<1>}
                         boss_b:
-                          - {reward: astaps.loot.award<1>}
+                          - {reward: grasscutter.loot.award<1>}
                         """);
         assertEquals(3, loot.names().size());
         assertEquals(
                 1,
-                loot.rollIds("astaps.loot.boss_a", new Random(1)).values().stream()
+                loot.rollIds("grasscutter.loot.boss_a", new Random(1)).values().stream()
                         .mapToInt(Integer::intValue)
                         .sum());
         assertEquals(
                 1,
-                loot.rollIds("astaps.loot.boss_b", new Random(2)).values().stream()
+                loot.rollIds("grasscutter.loot.boss_b", new Random(2)).values().stream()
                         .mapToInt(Integer::intValue)
                         .sum());
     }
@@ -264,7 +264,7 @@ class YamlLootTablesTest {
                         books::resolve);
         assertEquals(
                 Map.of(7201, 1, 7202, 1, 7203, 1),
-                loot.rollIds("astaps.loot.freedom", new Random(7)));
+                loot.rollIds("grasscutter.loot.freedom", new Random(7)));
         assertThrows(
                 IllegalArgumentException.class,
                 () ->
@@ -315,9 +315,9 @@ class YamlLootTablesTest {
         long originalTotal = 0, inlinedTotal = 0;
         int originalMixed = 0, inlinedMixed = 0;
         for (int i = 0; i < 20_000; i++) {
-            var original = former.rollIds("astaps.loot.boss", originalRandom);
-            var compact = inlined.rollIds("astaps.loot.boss", inlinedRandom);
-            var flat = flattened.rollIds("astaps.loot.boss", flatRandom);
+            var original = former.rollIds("grasscutter.loot.boss", originalRandom);
+            var compact = inlined.rollIds("grasscutter.loot.boss", inlinedRandom);
+            var flat = flattened.rollIds("grasscutter.loot.boss", flatRandom);
             int originalCount = original.values().stream().mapToInt(Integer::intValue).sum();
             int compactCount = compact.values().stream().mapToInt(Integer::intValue).sum();
             assertTrue(originalCount == 6 || originalCount == 9);
@@ -353,10 +353,10 @@ class YamlLootTablesTest {
         var random = new Random(82);
         boolean split = false;
         for (int i = 0; i < 100; i++) {
-            var copies = loot.rollIds("astaps.loot.copies", random);
+            var copies = loot.rollIds("grasscutter.loot.copies", random);
             assertEquals(1, copies.size());
             assertEquals(2, copies.values().iterator().next());
-            var rerolls = loot.rollIds("astaps.loot.rerolls", random);
+            var rerolls = loot.rollIds("grasscutter.loot.rerolls", random);
             assertEquals(2, rerolls.values().stream().mapToInt(Integer::intValue).sum());
             if (rerolls.size() == 2) split = true;
         }
@@ -384,7 +384,7 @@ class YamlLootTablesTest {
                         registry::resolve);
         assertEquals(
                 Map.of(8101, 1, 8102, 1, 8201, 1, 8202, 1),
-                tables.rollIds("astaps.loot.numbered", new Random(17)));
+                tables.rollIds("grasscutter.loot.numbered", new Random(17)));
         assertThrows(
                 IllegalArgumentException.class,
                 () ->
@@ -424,7 +424,7 @@ class YamlLootTablesTest {
         var counts = new java.util.HashMap<Integer, Integer>();
         var random = new Random(71);
         for (int i = 0; i < 60_000; i++) {
-            var chosen = tables.rollIds("astaps.loot.mixed", random);
+            var chosen = tables.rollIds("grasscutter.loot.mixed", random);
             assertEquals(1, chosen.values().stream().mapToInt(Integer::intValue).sum());
             int id = chosen.keySet().iterator().next();
             counts.merge(id, 1, Integer::sum);
@@ -440,10 +440,10 @@ class YamlLootTablesTest {
 
         boolean split = false;
         for (int i = 0; i < 50; i++) {
-            var grouped = tables.rollIds("astaps.loot.repeated", random);
+            var grouped = tables.rollIds("grasscutter.loot.repeated", random);
             assertEquals(1, grouped.size(), "One entry execution chooses one grade");
             assertEquals(4, grouped.values().iterator().next());
-            var rerolled = tables.rollIds("astaps.loot.rerolled", random);
+            var rerolled = tables.rollIds("grasscutter.loot.rerolled", random);
             assertEquals(16, rerolled.values().stream().mapToInt(Integer::intValue).sum());
             if (rerolled.size() == 2) split = true;
         }
@@ -477,7 +477,7 @@ class YamlLootTablesTest {
             var random = new Random(35601);
             int amount = "nines".equals(name) ? 9 : 3;
             for (int i = 0; i < 20_000; i++) {
-                var reward = pools.rollIds("astaps.loot." + name, random);
+                var reward = pools.rollIds("grasscutter.loot." + name, random);
                 assertEquals(1, reward.size(), "Every fixed-count roll uses one gem tier");
                 assertEquals(amount, reward.values().iterator().next());
                 int id = reward.keySet().iterator().next();
@@ -759,11 +759,11 @@ class YamlLootTablesTest {
                         经验书:
                           - {reward: genshin.avatar_up.heros_wit}
                         """);
-        assertEquals(java.util.List.of("astaps.loot.surprise", "astaps.loot.经验书"), tables.names());
-        assertEquals("astaps.loot.surprise", tables.resolveName("surprise"));
-        assertEquals("astaps.loot.surprise", tables.resolveName("astaps.loot.surprise"));
-        assertEquals("astaps.loot.经验书", tables.resolveName("经验书"));
-        assertEquals(Map.of(202, 300), tables.rollIds("astaps.loot.surprise", new Random(0)));
+        assertEquals(java.util.List.of("grasscutter.loot.surprise", "grasscutter.loot.经验书"), tables.names());
+        assertEquals("grasscutter.loot.surprise", tables.resolveName("surprise"));
+        assertEquals("grasscutter.loot.surprise", tables.resolveName("grasscutter.loot.surprise"));
+        assertEquals("grasscutter.loot.经验书", tables.resolveName("经验书"));
+        assertEquals(Map.of(202, 300), tables.rollIds("grasscutter.loot.surprise", new Random(0)));
         assertThrows(IllegalArgumentException.class, () -> tables.resolveName("missing"));
         assertThrows(
                 IllegalArgumentException.class, () -> tables.resolveName("genshin.currency.mora"));
@@ -771,7 +771,7 @@ class YamlLootTablesTest {
         assertDoesNotThrow(() ->
                 parse(
                         """
-                        astaps.loot.surprise:
+                        grasscutter.loot.surprise:
                           - {reward: genshin.currency.mora}
                         """));
     }
@@ -801,7 +801,7 @@ class YamlLootTablesTest {
         int one = 0, two = 0;
         var random = new Random(101);
         for (int i = 0; i < 5000; i++) {
-            var rewards = loot.rollIds("astaps.loot.chest", random);
+            var rewards = loot.rollIds("grasscutter.loot.chest", random);
             assertEquals(2, rewards.values().stream().mapToInt(Integer::intValue).sum());
             for (var entry : rewards.entrySet()) {
                 int slot = (entry.getKey() / 10) % 10;
@@ -848,12 +848,12 @@ class YamlLootTablesTest {
                         """,
                         resolver,
                         artifacts);
-        assertFalse(flat.contains("astaps.loot.slots"));
+        assertFalse(flat.contains("grasscutter.loot.slots"));
         for (var pool : java.util.List.of(nested, flat)) {
             var counts = new java.util.HashMap<Integer, Integer>();
             var random = new Random(71);
             for (int i = 0; i < 30_000; i++) {
-                var reward = pool.rollIds("astaps.loot.choice", random);
+                var reward = pool.rollIds("grasscutter.loot.choice", random);
                 assertEquals(1, reward.values().stream().mapToInt(Integer::intValue).sum());
                 int id = reward.keySet().iterator().next();
                 counts.merge(id, 1, Integer::sum);
@@ -894,7 +894,7 @@ class YamlLootTablesTest {
             var random = new Random(71);
             int received = 0;
             for (int i = 0; i < 30_000; i++) {
-                var result = tables.rollIds("astaps.loot." + name, random);
+                var result = tables.rollIds("grasscutter.loot." + name, random);
                 int total = result.values().stream().mapToInt(Integer::intValue).sum();
                 assertTrue(total == 0 || total == 1);
                 if (total > 0) received++;
@@ -954,7 +954,7 @@ class YamlLootTablesTest {
             int[][] counts = new int[3][2];
             var random = new Random(2026);
             for (int i = 0; i < 30_000; i++) {
-                var reward = table.rollIds("astaps.loot.choice", random);
+                var reward = table.rollIds("grasscutter.loot.choice", random);
                 assertEquals(1, reward.size());
                 int id = reward.keySet().iterator().next() - 65000;
                 int set = id / 100;
@@ -990,7 +990,7 @@ class YamlLootTablesTest {
                         resolver,
                         artifacts);
         for (int i = 0; i < 100; i++) {
-            var reward = loot.rollIds("astaps.loot.chest", new Random(i));
+            var reward = loot.rollIds("grasscutter.loot.chest", new Random(i));
             // The native test inventory has two slots; only their IDs can appear.
             // An explicitly selected unavailable slot fails instead of inventing an ID.
             assertTrue(reward.containsKey(60140) || reward.containsKey(60110));
@@ -1047,11 +1047,11 @@ class YamlLootTablesTest {
                         """);
         assertEquals(
                 Map.of(202, 300, 104003, 1),
-                tables.rollIds("astaps.loot.common_chest", new Random(1)));
+                tables.rollIds("grasscutter.loot.common_chest", new Random(1)));
     }
 
     @Test
-    void parsedPoolCanProduceAstapsItemParamData() {
+    void parsedPoolCanProduceGrasscutterItemParamData() {
         var tables =
                 parse(
                         """
@@ -1059,9 +1059,9 @@ class YamlLootTablesTest {
                           - {reward: genshin.currency.mora, count: 300}
                           - {reward: genshin.avatar_up.heros_wit}
                         """);
-        assertTrue(tables.contains("astaps.loot.basic"));
-        assertFalse(tables.contains("astaps.loot.unknown"));
-        var reward = tables.rollItems("astaps.loot.basic", new Random(1));
+        assertTrue(tables.contains("grasscutter.loot.basic"));
+        assertFalse(tables.contains("grasscutter.loot.unknown"));
+        var reward = tables.rollItems("grasscutter.loot.basic", new Random(1));
         assertEquals(2, reward.size());
         assertEquals(202, reward.get(0).getId());
         assertEquals(300, reward.get(0).getCount());
@@ -1080,7 +1080,7 @@ class YamlLootTablesTest {
                           - {reward: genshin.avatar_up.adventurers_experience, count: "2:80,3:20"}
                         """);
         for (int i = 0; i < 300; i++) {
-            var rewards = tables.rollIds("astaps.loot.chest", new Random(i));
+            var rewards = tables.rollIds("grasscutter.loot.chest", new Random(i));
             assertTrue(rewards.get(202) >= 2 && rewards.get(202) <= 4);
             assertTrue(rewards.getOrDefault(104003, 0) <= 1);
             assertTrue(rewards.get(104002) == 2 || rewards.get(104002) == 3);
@@ -1117,7 +1117,7 @@ class YamlLootTablesTest {
         int none = 0, big = 0, small = 0;
         Random random = new Random(42);
         for (int i = 0; i < 40_000; i++) {
-            var r = tables.rollIds("astaps.loot.chest", random);
+            var r = tables.rollIds("grasscutter.loot.chest", random);
             assertEquals(300, r.get(202).intValue());
             if (!r.containsKey(104003) && !r.containsKey(104002)) none++;
             else if (r.containsKey(104003)) {
@@ -1148,7 +1148,7 @@ class YamlLootTablesTest {
         int mixed = 0;
         Random random = new Random(7);
         for (int i = 0; i < 2000; i++) {
-            var r = tables.rollIds("astaps.loot.chest", random);
+            var r = tables.rollIds("grasscutter.loot.chest", random);
             assertEquals(2, r.values().stream().mapToInt(Integer::intValue).sum());
             if (r.containsKey(104003) && r.containsKey(104002)) mixed++;
         }
@@ -1170,7 +1170,7 @@ class YamlLootTablesTest {
         int third = 0;
         int mixed = 0;
         for (int i = 0; i < 30_000; i++) {
-            var reward = tables.rollIds("astaps.loot.chest", random);
+            var reward = tables.rollIds("grasscutter.loot.chest", random);
             int total = reward.values().stream().mapToInt(Integer::intValue).sum();
             assertTrue(total == 2 || total == 3);
             if (total == 3) third++;
@@ -1197,9 +1197,9 @@ class YamlLootTablesTest {
                           - {reward: null, weight: 1}
                           - {reward: genshin.currency.mora, weight: 1}
                         """);
-        assertEquals(Map.of(), tables.rollIds("astaps.loot.empty", new Random(0)));
+        assertEquals(Map.of(), tables.rollIds("grasscutter.loot.empty", new Random(0)));
         for (int i = 0; i < 100; i++) {
-            var rewards = tables.rollIds("astaps.loot.weighted_empty", new Random(i));
+            var rewards = tables.rollIds("grasscutter.loot.weighted_empty", new Random(i));
             assertTrue(rewards.isEmpty() || rewards.equals(Map.of(202, 1)));
         }
     }
@@ -1228,7 +1228,7 @@ class YamlLootTablesTest {
                           - {reward: genshin.currency.mora, weight: 0}
                           - {reward: genshin.avatar_up.heros_wit, weight: 1}
                         """);
-        assertEquals(Map.of(104003, 1), tables.rollIds("astaps.loot.pool", new Random(0)));
+        assertEquals(Map.of(104003, 1), tables.rollIds("grasscutter.loot.pool", new Random(0)));
     }
 
     @Test
@@ -1304,7 +1304,7 @@ class YamlLootTablesTest {
                         """);
         int awarded = 0;
         for (int i = 0; i < 2_000; i++) {
-            awarded += table.rollIds("astaps.loot.chance", random).getOrDefault(202, 0);
+            awarded += table.rollIds("grasscutter.loot.chance", random).getOrDefault(202, 0);
         }
         assertEquals(0.20, awarded / 2_000.0, 0.04);
     }
@@ -1331,7 +1331,7 @@ class YamlLootTablesTest {
         int empty = 0;
         rng = new Random(123);
         for (int i = 0; i < 5_000; i++)
-            if (nullable.rollIds("astaps.loot.pool", rng).isEmpty()) empty++;
+            if (nullable.rollIds("grasscutter.loot.pool", rng).isEmpty()) empty++;
         assertEquals(0.4, empty / 5000.0, 0.04);
     }
 
@@ -1347,7 +1347,7 @@ class YamlLootTablesTest {
                         """,
                         registry::resolve);
         assertEquals(
-                Map.of(202, 300, 104003, 1), tables.rollIds("astaps.loot.chest", new Random(1)));
+                Map.of(202, 300, 104003, 1), tables.rollIds("grasscutter.loot.chest", new Random(1)));
 
         assertThrows(
                 IllegalArgumentException.class,
@@ -1430,7 +1430,7 @@ class YamlLootTablesTest {
                           - {reward: genshin.avatar_ascension.vayuda_turquoise.sliver}
                         """,
                         inventory::resolve);
-        var rewards = tables.rollIds("astaps.loot.two_gems", new java.util.Random(7));
+        var rewards = tables.rollIds("grasscutter.loot.two_gems", new java.util.Random(7));
         assertEquals(3, rewards.get(8001));
     }
 
@@ -1446,8 +1446,8 @@ class YamlLootTablesTest {
                             if (name.equals("genshin.currency.mora")) return 202;
                             throw new IllegalArgumentException(name);
                         });
-        assertEquals("astaps.loot.boss.gem", tables.resolveName("boss.gem"));
-        assertEquals("astaps.loot.boss.gem", tables.resolveName("astaps.loot.boss.gem"));
+        assertEquals("grasscutter.loot.boss.gem", tables.resolveName("boss.gem"));
+        assertEquals("grasscutter.loot.boss.gem", tables.resolveName("grasscutter.loot.boss.gem"));
         assertEquals(3, tables.rollIds("boss.gem", new java.util.Random(7)).get(202));
     }
 

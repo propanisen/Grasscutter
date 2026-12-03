@@ -19,13 +19,13 @@ import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 import org.junit.jupiter.api.extension.ExtendWith;
 
 @Tag("integration")
-@EnabledIfEnvironmentVariable(named = "ASTAPS_SCENE_GROUP_MONGO_TEST", matches = "1")
+@EnabledIfEnvironmentVariable(named = "GRASSCUTTER_SCENE_GROUP_MONGO_TEST", matches = "1")
 @ExtendWith(ServerResourceFixture.class)
 class SceneGroupProgressMongoTest {
     @Test
     @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void completedPuzzleLoadsItsSavedSuiteAndVariablesAfterMongoReconnect() {
-        String name = "astaps_group_progress_test_" + UUID.randomUUID().toString().replace("-", "");
+        String name = "grasscutter_group_progress_test_" + UUID.randomUUID().toString().replace("-", "");
         String uri = "mongodb://127.0.0.1:27017/?serverSelectionTimeoutMS=3000";
         boolean oldScripts = Grasscutter.getConfig().server.game.enableScriptInBigWorld;
         Grasscutter.getConfig().server.game.enableScriptInBigWorld = false;

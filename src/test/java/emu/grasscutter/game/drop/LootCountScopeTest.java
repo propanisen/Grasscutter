@@ -723,7 +723,7 @@ class LootCountScopeTest {
                         root: {type: "recursive<1>"}
                         """,
                         ITEMS);
-        assertTrue(safe.contains("astaps.loot.recursive<1>"));
+        assertTrue(safe.contains("grasscutter.loot.recursive<1>"));
         assertThrows(
                 IllegalArgumentException.class,
                 () ->

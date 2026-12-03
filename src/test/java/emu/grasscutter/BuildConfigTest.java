@@ -12,7 +12,7 @@ class BuildConfigTest {
     @Test
     void revisionIsLoadedFromBundledResource() throws IOException {
         try (var stream =
-                BuildConfig.class.getResourceAsStream("/META-INF/astaps-build.properties")) {
+                BuildConfig.class.getResourceAsStream("/META-INF/grasscutter-build.properties")) {
             assertNotNull(stream, "The application classpath must include build metadata");
             var properties = new Properties();
             properties.load(stream);

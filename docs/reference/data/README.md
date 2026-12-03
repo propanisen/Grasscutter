@@ -9,7 +9,7 @@ for research or future manual integration:
 - `ShopGiftAscension.json`: a sample shop dataset.
 - `ShopStarglowMaterials66.json`: a sample shop dataset.
 
-AstaPS reads `data/Shop.json` for runtime shop configuration; it does not
+Grasscutter reads `data/Shop.json` for runtime shop configuration; it does not
 automatically merge these extra examples. If one is needed in-game, integrate
 it into the actual supported shop data rather than restoring unused files to
 the `data/` root.

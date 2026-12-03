@@ -19,7 +19,7 @@ import org.bson.Document;
  * is unreachable; the timed restart saves everyone and exits so a supervisor can bring the server
  * back.
  *
- * <p>AstaPS also has a component health check that calls {@code GameServer.start()} when the server
+ * <p>Grasscutter also has a component health check that calls {@code GameServer.start()} when the server
  * looks unhealthy. That is not ported: {@code start()} builds a fresh game-loop Timer and opens a
  * fresh dispatch connection every time it runs, so "restarting" a live server that way leaves two
  * game loops ticking the same worlds.

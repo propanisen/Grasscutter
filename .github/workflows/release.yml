@@ -1,10 +1,17 @@
 name: Release
 
+# Push a tag such as v7.2.0-1 to publish a release. The tag must point at a commit on main.
 on:
   push:
-    branches:
-      - main
+    tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to (re)build the release for
+        required: true
+
+permissions:
+  contents: write
 
 concurrency:
   group: release
@@ -12,15 +19,17 @@ concurrency:
 
 jobs:
   release:
-    name: Build and publish jar
+    name: Build and publish
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
+    timeout-minutes: 45
+    env:
+      TAG: ${{ github.event.inputs.tag || github.ref_name }}
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
 
       - name: Set up Java
         uses: actions/setup-java@v4
@@ -34,28 +43,43 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x ./gradlew
 
-      # Best effort: the handbook is fetched from a third-party host, so a release should not fail
-      # because that host is down. Without it the jar simply ships without the handbook page.
-      - name: Download handbook
-        continue-on-error: true
-        run: |
-          mkdir -p src/main/resources/html
-          curl -fsSL --retry 3 --max-time 120 \
-            https://api.grasscutter.io/static/handbook.html \
-            -o src/main/resources/html/handbook.html
+      - name: Test
+        run: ./gradlew test -PskipHandbook=1 -PexcludeTags=integration -Dorg.gradle.jvmargs=-Xmx4g
 
       - name: Build jar
-        run: ./gradlew jar -PskipHandbook=1 -PjarFilename=grasscutter -Dorg.gradle.jvmargs=-Xmx4g
+        run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
+
+      # Everything needed to run the server except the resource pack and MongoDB.
+      - name: Package
+        run: |
+          set -eux
+          name="grasscutter-${TAG#v}"
+          mkdir -p "dist/$name"
+          cp grasscutter-7.2.0.jar start.sh ServerStart.cmd LICENSE LICENSE-ClassGraph.txt README.md "dist/$name/"
+          cp -r data "dist/$name/data"
+          chmod +x "dist/$name/start.sh"
+          cp grasscutter-7.2.0.jar dist/
+          ( cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" grasscutter-7.2.0.jar > SHA256SUMS && cat SHA256SUMS )
+          echo "PACKAGE=$name" >> "$GITHUB_ENV"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: 7.2.${{ github.run_number }}
-          name: 7.2.${{ github.run_number }}
+          tag_name: ${{ env.TAG }}
+          name: Grasscutter ${{ env.TAG }}
+          generate_release_notes: true
           body: |
-            Automated build.
+            Grasscutter server for Genshin Impact **7.2.0**.
 
-            Commit: ${{ github.sha }}
-          files: grasscutter.jar
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            **Download `${{ env.PACKAGE }}.zip`**: it contains `grasscutter-7.2.0.jar`, the `data/`
+            folder, start scripts (`start.sh`, `ServerStart.cmd`) and the licences.
+            `grasscutter-7.2.0.jar` alone is attached for updating an existing install
+            (keep your `config.json`, `data/` and `resources/`).
+
+            You also need Java 21, MongoDB and the resource pack from
+            [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in `resources/`.
+            See the README for setup.
+          files: |
+            dist/${{ env.PACKAGE }}.zip
+            dist/grasscutter-7.2.0.jar
+            dist/SHA256SUMS

@@ -350,7 +350,7 @@ public final class BuildConfig {
     private BuildConfig() {}
 
     private static String readGitHash() {
-        try (var stream = BuildConfig.class.getResourceAsStream("/META-INF/astaps-build.properties")) {
+        try (var stream = BuildConfig.class.getResourceAsStream("/META-INF/grasscutter-build.properties")) {
             if (stream == null) {
                 return "GIT_NOT_FOUND";
             }
@@ -381,7 +381,7 @@ def buildMetadataTask = tasks.register('generateBuildMetadata') {
     inputs.property('gitHash', gitHash)
     outputs.dir(buildMetadataDirectory)
     doLast {
-        def target = buildMetadataDirectory.get().file('META-INF/astaps-build.properties').asFile
+        def target = buildMetadataDirectory.get().file('META-INF/grasscutter-build.properties').asFile
         target.parentFile.mkdirs()
         def metadata = "gitHash=${gitHash.get()}\n"
         if (!target.exists() || target.getText('UTF-8') != metadata) {

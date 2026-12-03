@@ -112,44 +112,44 @@ chest[type="normal"][city=9] {
 /* 品级与等级奖励：武器、矿石、印记。范围含两端。 */
 chest[type="normal"][grade="common"] {
     &[1 <= level <= 5] {
-        astaps.loot.meat_ingredients: "0:50, 1:50";
-        astaps.loot.weapons_1_star: "0:60, 1:40";
+        grasscutter.loot.meat_ingredients: "0:50, 1:50";
+        grasscutter.loot.weapons_1_star: "0:60, 1:40";
         genshin.weapon_up.enhancement_ore: "2:90, 3:10";
         genshin.weapon_up.fine_ore: "0:80, 1:20";
         genshin.currency.sigil.$element: 1;
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.meat_ingredients: "0:50, 1:50";
-        astaps.loot.weapons_1_to_2_low: "0:50, 1:50";
+        grasscutter.loot.meat_ingredients: "0:50, 1:50";
+        grasscutter.loot.weapons_1_to_2_low: "0:50, 1:50";
         genshin.weapon_up.enhancement_ore: "2:40, 3:60";
         genshin.weapon_up.fine_ore: "0:60, 1:40";
         genshin.currency.sigil.$element: 1;
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.weapons_1_to_2_high: "0:40, 1:60";
+        grasscutter.loot.weapons_1_to_2_high: "0:40, 1:60";
         genshin.weapon_up.enhancement_ore: "3:90, 4:10";
         genshin.weapon_up.fine_ore: "0:40, 1:60";
         genshin.currency.sigil.$element: 2;
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.weapons_1_to_2_high: "0:30, 1:70";
+        grasscutter.loot.weapons_1_to_2_high: "0:30, 1:70";
         genshin.weapon_up.enhancement_ore: "4:90, 5:10";
         genshin.weapon_up.fine_ore: "0:40, 1:60";
         genshin.currency.sigil.$element: 2;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.weapons_2_star: "0:20, 1:80";
+        grasscutter.loot.weapons_2_star: "0:20, 1:80";
         genshin.weapon_up.enhancement_ore: "5:90, 6:10";
         genshin.weapon_up.fine_ore: "0:40, 1:60";
         genshin.currency.sigil.$element: 3;
     }
 
     &[level >= 26] {
-        astaps.loot.weapons_2_star: "0:10, 1:90";
+        grasscutter.loot.weapons_2_star: "0:10, 1:90";
         genshin.weapon_up.fine_ore: "3:90, 4:10";
         genshin.currency.sigil.$element: 3;
     }
@@ -157,19 +157,19 @@ chest[type="normal"][grade="common"] {
 
 chest[type="normal"][grade="exquisite"] {
     &[1 <= level <= 20] {
-        astaps.loot.weapons_2_star: "0:10, 1:90";
+        grasscutter.loot.weapons_2_star: "0:10, 1:90";
         genshin.weapon_up.fine_ore: "3:90, 4:10";
         genshin.currency.sigil.$element: 3;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.weapons_2_to_3_low: 1;
+        grasscutter.loot.weapons_2_to_3_low: 1;
         genshin.weapon_up.fine_ore: "4:90, 5:10";
         genshin.currency.sigil.$element: 4;
     }
 
     &[level >= 26] {
-        astaps.loot.weapons_2_to_3_low: "1:90, 2:10";
+        grasscutter.loot.weapons_2_to_3_low: "1:90, 2:10";
         genshin.weapon_up.fine_ore: "2:90, 3:10";
         genshin.weapon_up.mystic_ore: 1;
         genshin.currency.sigil.$element: 4;
@@ -178,21 +178,21 @@ chest[type="normal"][grade="exquisite"] {
 
 chest[type="normal"][grade="precious"] {
     &[1 <= level <= 20] {
-        astaps.loot.weapons_2_to_3_low: "1:90, 2:10";
+        grasscutter.loot.weapons_2_to_3_low: "1:90, 2:10";
         genshin.weapon_up.fine_ore: "2:90, 3:10";
         genshin.weapon_up.mystic_ore: 1;
         genshin.currency.sigil.$element: 4;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.weapons_2_to_3_high: "1:80, 2:20";
+        grasscutter.loot.weapons_2_to_3_high: "1:80, 2:20";
         genshin.weapon_up.fine_ore: "3:90, 4:10";
         genshin.weapon_up.mystic_ore: 1;
         genshin.currency.sigil.$element: 5;
     }
 
     &[level >= 26] {
-        astaps.loot.weapons_2_to_3_high: "1:70, 2:30";
+        grasscutter.loot.weapons_2_to_3_high: "1:70, 2:30";
         genshin.weapon_up.mystic_ore: 3;
         genshin.currency.sigil.$element: 5;
     }
@@ -200,19 +200,19 @@ chest[type="normal"][grade="precious"] {
 
 chest[type="normal"][grade="luxurious"] {
     &[1 <= level <= 20] {
-        astaps.loot.weapons_2_to_3_high: "1:70, 2:30";
+        grasscutter.loot.weapons_2_to_3_high: "1:70, 2:30";
         genshin.weapon_up.mystic_ore: 3;
         genshin.currency.sigil.$element: 5;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.weapons_3_star: "1:60, 2:40";
+        grasscutter.loot.weapons_3_star: "1:60, 2:40";
         genshin.weapon_up.mystic_ore: "3:90, 4:10";
         genshin.currency.sigil.$element: 6;
     }
 
     &[level >= 26] {
-        astaps.loot.weapons_3_star: "1:50, 2:50";
+        grasscutter.loot.weapons_3_star: "1:50, 2:50";
         genshin.weapon_up.mystic_ore: "3:80, 4:20";
         genshin.currency.sigil.$element: 6;
     }
@@ -256,27 +256,27 @@ chest[type="normal"][grade="common"][city in (1, 2)] {
 chest[type="normal"][grade="common"][city=1][level >= 26] {
     genshin.currency.mora: "720~1080";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-    astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+    grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
 }
 
 chest[type="normal"][grade="exquisite"][city=1] {
     &[1 <= level <= 20] {
         genshin.currency.mora: "720~1080";
         genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "2:40, 3:60";
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
     }
 
     &[level >= 26] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
     }
 }
 
@@ -284,19 +284,19 @@ chest[type="normal"][grade="luxurious"][city=1] {
     &[1 <= level <= 20] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.heros_wit: 2;
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "1440~2160";
         genshin.avatar_up.heros_wit: "2:95, 3:5";
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
     }
 
     &[level >= 26] {
         genshin.currency.mora: "1440~2160";
         genshin.avatar_up.heros_wit: "2:90, 3:10";
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
     }
 }
 
@@ -305,20 +305,20 @@ chest[type="normal"][grade="precious"][city=1] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.adventurers_experience: "1:40, 2:60";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
     }
 
     &[level >= 26] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.heros_wit: 2;
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
     }
 }
 
@@ -335,27 +335,27 @@ chest[type="normal"][grade="precious"][city=1] {
 chest[type="normal"][grade="common"][city=2][level >= 26] {
     genshin.currency.mora: "720~1080";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-    astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
+    grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
 }
 
 chest[type="normal"][grade="exquisite"][city=2] {
     &[1 <= level <= 20] {
         genshin.currency.mora: "720~1080";
         genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-        astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "2:40, 3:60";
-        astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: "0:75, 1:25";
     }
 
     &[level >= 26] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
     }
 }
 
@@ -363,19 +363,19 @@ chest[type="normal"][grade="luxurious"][city=2] {
     &[1 <= level <= 20] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.heros_wit: 2;
-        astaps.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "1440~2160";
         genshin.avatar_up.heros_wit: "2:95, 3:5";
-        astaps.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
     }
 
     &[level >= 26] {
         genshin.currency.mora: "1440~2160";
         genshin.avatar_up.heros_wit: "2:90, 3:10";
-        astaps.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
     }
 }
 
@@ -384,71 +384,71 @@ chest[type="normal"][grade="precious"][city=2] {
         genshin.currency.mora: "960~1440";
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
     }
 
     &[21 <= level <= 25] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.adventurers_experience: "1:40, 2:60";
         genshin.avatar_up.heros_wit: 1;
-        astaps.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<2,prosperity,diligence,gold>: 1;
     }
 
     &[level >= 26] {
         genshin.currency.mora: "1200~1800";
         genshin.avatar_up.heros_wit: 2;
-        astaps.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
+        grasscutter.loot.regional_talent_books<3,prosperity,diligence,gold>: 1;
     }
 }
 
 chest[type="normal"][grade="common"][city=3] {
     genshin.currency.mora: "800~1000";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-    astaps.loot.regional_talent_books<3,transience,elegance,light>: "0:75, 1:25";
+    grasscutter.loot.regional_talent_books<3,transience,elegance,light>: "0:75, 1:25";
 }
 
 chest[type="normal"][grade="exquisite"][city=3] {
     genshin.currency.mora: "1100~1300";
     genshin.avatar_up.heros_wit: 1;
-    astaps.loot.regional_talent_books<3,transience,elegance,light>: "0:50, 1:50";
+    grasscutter.loot.regional_talent_books<3,transience,elegance,light>: "0:50, 1:50";
 }
 
 chest[type="normal"][grade="luxurious"][city=3] {
     genshin.currency.mora: "1700~1900";
     genshin.avatar_up.heros_wit: "2:90, 3:10";
-    astaps.loot.regional_talent_books<4,transience,elegance,light>: 1;
+    grasscutter.loot.regional_talent_books<4,transience,elegance,light>: 1;
 }
 
 chest[type="normal"][grade="precious"][city=3] {
     genshin.currency.mora: "1400~1600";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
     genshin.avatar_up.heros_wit: 1;
-    astaps.loot.regional_talent_books<3,transience,elegance,light>: "1:80, 2:20";
+    grasscutter.loot.regional_talent_books<3,transience,elegance,light>: "1:80, 2:20";
 }
 
 chest[type="normal"][grade="common"][city=4] {
     genshin.currency.mora: "800~1000";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
-    astaps.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "0:75, 1:25";
+    grasscutter.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "0:75, 1:25";
 }
 
 chest[type="normal"][grade="exquisite"][city=4] {
     genshin.currency.mora: "1100~1300";
     genshin.avatar_up.heros_wit: 1;
-    astaps.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "0:50, 1:50";
+    grasscutter.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "0:50, 1:50";
 }
 
 chest[type="normal"][grade="luxurious"][city=4] {
     genshin.currency.mora: "1700~1900";
     genshin.avatar_up.heros_wit: "2:90, 3:10";
-    astaps.loot.regional_talent_books<4,admonition,ingenuity,praxis>: 1;
+    grasscutter.loot.regional_talent_books<4,admonition,ingenuity,praxis>: 1;
 }
 
 chest[type="normal"][grade="precious"][city=4] {
     genshin.currency.mora: "1400~1600";
     genshin.avatar_up.adventurers_experience: "2:90, 3:10";
     genshin.avatar_up.heros_wit: 1;
-    astaps.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "1:80, 2:20";
+    grasscutter.loot.regional_talent_books<3,admonition,ingenuity,praxis>: "1:80, 2:20";
 }
 
 /* 未复原地区（city 5-9）：缺少历史宝箱根表。
@@ -486,7 +486,7 @@ chest[type="normal"][grade="common"][city in (5, 6, 7, 8, 9)] {
     }
 
     &[level >= 26] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
         genshin.avatar_up.adventurers_experience: "2:90, 3:10";
         genshin.currency.mora: "720~1080";
     }
@@ -494,19 +494,19 @@ chest[type="normal"][grade="common"][city in (5, 6, 7, 8, 9)] {
 
 chest[type="normal"][grade="exquisite"][city in (5, 6, 7, 8, 9)] {
     &[1 <= level <= 20] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
         genshin.avatar_up.adventurers_experience: "2:90, 3:10";
         genshin.currency.mora: "720~1080";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: "0:75, 1:25";
         genshin.avatar_up.adventurers_experience: "2:40, 3:60";
         genshin.currency.mora: "960~1440";
     }
 
     &[level >= 26] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
         genshin.currency.mora: "960~1440";
@@ -515,21 +515,21 @@ chest[type="normal"][grade="exquisite"][city in (5, 6, 7, 8, 9)] {
 
 chest[type="normal"][grade="precious"][city in (5, 6, 7, 8, 9)] {
     &[1 <= level <= 20] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
         genshin.avatar_up.adventurers_experience: "1:90, 2:10";
         genshin.avatar_up.heros_wit: 1;
         genshin.currency.mora: "960~1440";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<2,freedom,resistance,ballad>: 1;
         genshin.avatar_up.adventurers_experience: "1:40, 2:60";
         genshin.avatar_up.heros_wit: 1;
         genshin.currency.mora: "1200~1800";
     }
 
     &[level >= 26] {
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
         genshin.avatar_up.heros_wit: 2;
         genshin.currency.mora: "1200~1800";
     }
@@ -537,19 +537,19 @@ chest[type="normal"][grade="precious"][city in (5, 6, 7, 8, 9)] {
 
 chest[type="normal"][grade="luxurious"][city in (5, 6, 7, 8, 9)] {
     &[1 <= level <= 20] {
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
         genshin.avatar_up.heros_wit: 2;
         genshin.currency.mora: "1200~1800";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
         genshin.avatar_up.heros_wit: "2:95, 3:5";
         genshin.currency.mora: "1440~2160";
     }
 
     &[level >= 26] {
-        astaps.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
+        grasscutter.loot.regional_talent_books<3,freedom,resistance,ballad>: 1;
         genshin.avatar_up.heros_wit: "2:90, 3:10";
         genshin.currency.mora: "1440~2160";
     }
@@ -577,216 +577,216 @@ chest[type="normal"][grade="precious"][21 <= level <= 25][city=1] {
 
 chest[type="normal"][city=1][grade="common"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_01: "0:12, 1:13";
+        grasscutter.loot.chest_artifact_mix_01: "0:12, 1:13";
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_01: "0:1, 1:4";
+        grasscutter.loot.chest_artifact_mix_01: "0:1, 1:4";
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_01: "1:4, 2:1";
+        grasscutter.loot.chest_artifact_mix_01: "1:4, 2:1";
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_02: "1:1, 2:1";
+        grasscutter.loot.chest_artifact_mix_02: "1:1, 2:1";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_02: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_02: "1:1, 2:3";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_03: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_03: "1:1, 2:3";
     }
 }
 
 chest[type="normal"][city=1][grade="exquisite"] {
     &[1 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_03: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_03: "1:1, 2:3";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_03: 2;
+        grasscutter.loot.chest_artifact_mix_03: 2;
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_04: 2;
+        grasscutter.loot.chest_artifact_mix_04: 2;
     }
 }
 
 chest[type="normal"][city=1][grade="precious"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_04: 2;
+        grasscutter.loot.chest_artifact_mix_04: 2;
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_04: 2;
+        grasscutter.loot.chest_artifact_mix_04: 2;
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_04: 2;
+        grasscutter.loot.chest_artifact_mix_04: 2;
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_04: 2;
+        grasscutter.loot.chest_artifact_mix_04: 2;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 }
 
 chest[type="normal"][city=1][grade="luxurious"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_05: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_05: "2:3, 3:1";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_06: "2:1, 3:1";
+        grasscutter.loot.chest_artifact_mix_06: "2:1, 3:1";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_06: "2:1, 3:1";
+        grasscutter.loot.chest_artifact_mix_06: "2:1, 3:1";
     }
 }
 
 chest[type="normal"][city=2][grade="common"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_07: "0:12, 1:13";
+        grasscutter.loot.chest_artifact_mix_07: "0:12, 1:13";
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_07: "0:1, 1:4";
+        grasscutter.loot.chest_artifact_mix_07: "0:1, 1:4";
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_07: "1:4, 2:1";
+        grasscutter.loot.chest_artifact_mix_07: "1:4, 2:1";
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_08: "1:1, 2:1";
+        grasscutter.loot.chest_artifact_mix_08: "1:1, 2:1";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_08: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_08: "1:1, 2:3";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_09: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_09: "1:1, 2:3";
     }
 }
 
 chest[type="normal"][city=2][grade="exquisite"] {
     &[1 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_09: "1:1, 2:3";
+        grasscutter.loot.chest_artifact_mix_09: "1:1, 2:3";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_09: 2;
+        grasscutter.loot.chest_artifact_mix_09: 2;
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_10: 2;
+        grasscutter.loot.chest_artifact_mix_10: 2;
     }
 }
 
 chest[type="normal"][city=2][grade="precious"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_10: 2;
+        grasscutter.loot.chest_artifact_mix_10: 2;
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_10: 2;
+        grasscutter.loot.chest_artifact_mix_10: 2;
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_10: 2;
+        grasscutter.loot.chest_artifact_mix_10: 2;
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_10: 2;
+        grasscutter.loot.chest_artifact_mix_10: 2;
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 }
 
 chest[type="normal"][city=2][grade="luxurious"] {
     &[1 <= level <= 5] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 
     &[6 <= level <= 10] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 
     &[11 <= level <= 15] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 
     &[16 <= level <= 20] {
-        astaps.loot.chest_artifact_mix_11: "2:3, 3:1";
+        grasscutter.loot.chest_artifact_mix_11: "2:3, 3:1";
     }
 
     &[21 <= level <= 25] {
-        astaps.loot.chest_artifact_mix_12: "2:1, 3:1";
+        grasscutter.loot.chest_artifact_mix_12: "2:1, 3:1";
     }
 
     &[level >= 26] {
-        astaps.loot.chest_artifact_mix_12: "2:1, 3:1";
+        grasscutter.loot.chest_artifact_mix_12: "2:1, 3:1";
     }
 }
 
 chest[type="normal"][city=3][grade="common"] {
-    astaps.loot.chest_artifact_mix_13: "1:1, 2:1";
+    grasscutter.loot.chest_artifact_mix_13: "1:1, 2:1";
 }
 
 chest[type="normal"][city=3][grade="exquisite"] {
-    astaps.loot.chest_artifact_mix_14: 2;
+    grasscutter.loot.chest_artifact_mix_14: 2;
 }
 
 chest[type="normal"][city=3][grade="precious"] {
-    astaps.loot.chest_artifact_mix_15: "2:1, 3:1";
+    grasscutter.loot.chest_artifact_mix_15: "2:1, 3:1";
 }
 
 chest[type="normal"][city=3][grade="luxurious"] {
-    astaps.loot.chest_artifact_mix_16: "3:1, 4:1";
+    grasscutter.loot.chest_artifact_mix_16: "3:1, 4:1";
 }
 
 chest[type="normal"][city=4][grade="common"] {
-    astaps.loot.chest_artifact_mix_17: "1:1, 2:1";
+    grasscutter.loot.chest_artifact_mix_17: "1:1, 2:1";
 }
 
 chest[type="normal"][city=4][grade="exquisite"] {
-    astaps.loot.chest_artifact_mix_18: 2;
+    grasscutter.loot.chest_artifact_mix_18: 2;
 }
 
 chest[type="normal"][city=4][grade="precious"] {
-    astaps.loot.chest_artifact_mix_19: "2:1, 3:1";
+    grasscutter.loot.chest_artifact_mix_19: "2:1, 3:1";
 }
 
 chest[type="normal"][city=4][grade="luxurious"] {
-    astaps.loot.chest_artifact_mix_20: "3:1, 4:1";
+    grasscutter.loot.chest_artifact_mix_20: "3:1, 4:1";
 }

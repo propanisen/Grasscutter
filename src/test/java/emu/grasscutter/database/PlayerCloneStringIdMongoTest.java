@@ -17,13 +17,13 @@ import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 
 /** Opt-in mapper regression; never connects to the configured server database. */
 @Tag("integration")
-@EnabledIfEnvironmentVariable(named = "ASTAPS_CLONE_ID_MONGO_TEST", matches = "1")
+@EnabledIfEnvironmentVariable(named = "GRASSCUTTER_CLONE_ID_MONGO_TEST", matches = "1")
 class PlayerCloneStringIdMongoTest {
     @Test
     @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void clonedStringIdCanBeReadAndSavedWithoutDuplicatingTheOwner() {
         String databaseName =
-                "astaps_clone_id_test_" + UUID.randomUUID().toString().replace("-", "");
+                "grasscutter_clone_id_test_" + UUID.randomUUID().toString().replace("-", "");
         try (var client =
                 MongoClients.create("mongodb://localhost:27018/?serverSelectionTimeoutMS=3000")) {
             var database = client.getDatabase(databaseName);

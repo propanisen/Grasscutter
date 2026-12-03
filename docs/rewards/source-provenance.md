@@ -19,10 +19,10 @@ Missing evidence is not permission to infer a replacement value or classificatio
 
 | Source | Evidence | Status |
 | --- | --- | --- |
-| AstaPS `data/ChestDrop.json` | Introduced by `c6fd412d2d71b259745674fc4dcb3545168921f7`; the commit explicitly says it is a squashed Chiori import without the individual prior commits | Inherited server reference; original reward provenance unresolved |
-| AstaPS `src/test/resources/native-snapshots/DropTableExcelConfigData.json` | Same squashed import and history boundary | Inherited server reference; original reward provenance unresolved |
-| AstaPS-Resource Gadget Excel | Snapshot `c0213668889ed05cbeb86660f424c3daf18bfacd`, blob `9b32db003dcc37468a3824c8de41d14b7d69cd93`; its only recorded file change is import commit `67e2fdf5185ff6661e69505b1098d5f53374fccd` | Exact observed fields; original package identity and extraction chain not authenticated |
-| AstaPS-Resource scene Lua | Read directly from `Scripts/Scene` at the same resource snapshot; the sample shrine group was introduced by `b925f3437767d8667aa9956e0500815475a802c1` | Exact observed script fields; no blanket assertion that every script is unmodified original data |
+| Grasscutter `data/ChestDrop.json` | Introduced by `c6fd412d2d71b259745674fc4dcb3545168921f7`; the commit explicitly says it is a squashed Chiori import without the individual prior commits | Inherited server reference; original reward provenance unresolved |
+| Grasscutter `src/test/resources/native-snapshots/DropTableExcelConfigData.json` | Same squashed import and history boundary | Inherited server reference; original reward provenance unresolved |
+| Grasscutter-Resource Gadget Excel | Snapshot `c0213668889ed05cbeb86660f424c3daf18bfacd`, blob `9b32db003dcc37468a3824c8de41d14b7d69cd93`; its only recorded file change is import commit `67e2fdf5185ff6661e69505b1098d5f53374fccd` | Exact observed fields; original package identity and extraction chain not authenticated |
+| Grasscutter-Resource scene Lua | Read directly from `Scripts/Scene` at the same resource snapshot; the sample shrine group was introduced by `b925f3437767d8667aa9956e0500815475a802c1` | Exact observed script fields; no blanket assertion that every script is unmodified original data |
 | Imported exploration point JSON | Supplies community marker kinds such as `chest_puzzle` | Derived metadata, never proof of a native type or official reward |
 
 The scene scan linked explicit gadget entries to Excel rows with literal
@@ -59,7 +59,7 @@ continue independently; official reward accuracy remains unproven.
 ## Ley-line 7.1 tier parity (2026-10-24)
 
 Resource evidence (source-layout verification, not an authenticated original
-client dump): `RinoPaw/AstaPS-Resource` Git blob
+client dump): `RinoPaw/Grasscutter-Resource` Git blob
 `b46d383b535babd1be6b95e3ea031eef64d1fdfd` for
 `Server/DropTableExcelConfigData.json`; source tables
 `BlossomRefreshExcelConfigData.json` from
@@ -83,10 +83,10 @@ same nine ordered root IDs per type.
   WR9, found **20/20 matches** (including item ranges).
   This proves the configured numeric *projection*, not that the
   original client selects tier `min(worldLevel,8)`.
-  Per-roll uniformity is implemented and tested by AstaPS; original-client
+  Per-roll uniformity is implemented and tested by Grasscutter; original-client
   sampling and server authority remain separate evidence questions.
 
-The maintained AstaPS branch `rino/refactor/blossom-single-native-71`
+The maintained Grasscutter branch `rino/refactor/blossom-single-native-71`
 uses only `RewardConfiguration.current().rollBlossom` for paid rewards.
 The unused legacy numeric-ID blossom validator was deleted; the
 source DropTable is preserved as evidence rather than installed as a

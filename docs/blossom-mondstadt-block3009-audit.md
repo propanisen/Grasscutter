@@ -2,20 +2,20 @@
 
 Status: **PARTIALLY RECOVERABLE METADATA; SCRIPT RECONSTRUCTION BLOCKED**.
 
-This is a pinned **AstaPS resource** audit. None of the observations below authenticates
+This is a pinned **Grasscutter resource** audit. None of the observations below authenticates
 original Global 7.1 client EXE/metadata source semantics or original server Lua.
 Do not manufacture a complete Group Lua from an adjacent template.
 
 ## Provenance
 
-- AstaPS-Resource upstream and fork `main` at
+- Grasscutter-Resource upstream and fork `main` at
   `c0213668889ed05cbeb86660f424c3daf18bfacd`.
 - `ExcelBinOutput/BlossomGroupsExcelConfigData.json`
 - `Scripts/Scene/3/scene3_block300{1,2,3,4,7,9}.lua`
 - `Scripts/Scene/3/scene3_group<groupId>.lua` for 32 extant Mondstadt blossom Groups
 - `BinOutput/LevelDesign/Monsters/9536653822034812227.json`
 - `BinOutput/LevelDesign/Gadgets/scene3_block3009_levelgadgets.json`
-- Independently browsed AstaPS-Resource `main`, existing research branches,
+- Independently browsed Grasscutter-Resource `main`, existing research branches,
   and upstream file-path commit history for the three missing scripts.
 
 ## Registration and execution gap
@@ -76,7 +76,7 @@ original server-side Group Lua or whether these three Groups remain active.
 ## Integration decision
 
 Keep the three missing Groups in the original Excel graph as source data.
-AstaPS must not select them for executable encounters until it has a complete,
+Grasscutter must not select them for executable encounters until it has a complete,
 validated original Group execution chain. The current
 `BlossomManager.resolveCampGadget` requires an authored matching worktop.
 The current resource snapshot omits the incomplete Lua Groups; the runtime

@@ -37,7 +37,7 @@ edges in breadth-first order, skipping occupied or unusable camps. Both
 selection policies are provisional; original 7.1 server behavior is
 unverified. Missing original Group files yield no camp.
 
-The current `RinoPaw/AstaPS-Resource/main` removed incomplete blossom Scene
+The current `RinoPaw/Grasscutter-Resource/main` removed incomplete blossom Scene
 Group Lua in commit `5450d134`. Its remaining 88 executable blossom Group
 scripts have the expected event structure. The server does not attempt to
 evaluate Lua trigger completeness during camp selection.
@@ -90,7 +90,7 @@ GROUP_LOAD / GROUP_REFRESH trigger call CreateGadget. The Scene entity-created
 hook attaches the selected camp identity and equips the worktop option handler.
 There is no parallel Java-created fallback worktop. Script-owned monsters in
 inactive BlossomGroups are suppressed. Runnable native Lua resources are
-maintained in AstaPS-Resource; Java does not validate their trigger topology.
+maintained in Grasscutter-Resource; Java does not validate their trigger topology.
 
 ## Restart and receipt identity
 

@@ -1,6 +1,6 @@
 # Blossom Lua resource coverage audit (Global 7.1 resource snapshot)
 
-Snapshot: 2026-10-24. AstaPS implementation head before this audit: `b1e486de4f5ca1ec5eaf8b1fa30e57828ec30388`. Resource source: `RinoPaw/AstaPS-Resource@c0213668889ed05cbeb86660f424c3daf18bfacd`, files `ExcelBinOutput/BlossomGroupsExcelConfigData.json` and `Scripts/Scene/3/scene3_group<groupId>.lua`.
+Snapshot: 2026-10-24. Grasscutter implementation head before this audit: `b1e486de4f5ca1ec5eaf8b1fa30e57828ec30388`. Resource source: `RinoPaw/Grasscutter-Resource@c0213668889ed05cbeb86660f424c3daf18bfacd`, files `ExcelBinOutput/BlossomGroupsExcelConfigData.json` and `Scripts/Scene/3/scene3_group<groupId>.lua`.
 
 This is a **resource coverage audit**, not independent original-client verification. The resource repository's Lua files cannot be promoted to authoritative Global 7.1 game data without EXE/metadata evidence from Genshin-Reverse.
 

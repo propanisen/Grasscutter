@@ -3,21 +3,22 @@ package emu.grasscutter.game.player;
 import static emu.grasscutter.config.Configuration.GAME_INFO;
 
 import emu.grasscutter.BuildConfig;
-import emu.grasscutter.server.packet.send.PacketAntiAddictNotify;
 import java.util.Objects;
 
 /**
- * The message box shown once the player is in the world: a welcome the first time, and afterwards a
- * notice when the server has been rebuilt since the player was last in. The live announcements
- * follow once, 30 seconds later.
+ * What a player is told once in the world: a chat message from the server when the server has been
+ * rebuilt since the player was last in, and the live announcements once, 30 seconds later.
  *
- * <p>The client only renders an AntiAddictNotify once it is fully in the world; sent during the
- * login handshake it is swallowed. It used to hang off TowerAllDataReq, whose 7.1 CmdId is not
- * known, so it never went out; PostEnterSceneReq arrives after every scene entry, and this sends at
- * most once per login whichever request gets here first.
+ * <p>The update notice used to be an AntiAddictNotify message box. The client draws that box with a
+ * Chinese title and button, which the server cannot change, so it is a chat message now.
+ *
+ * <p>PostEnterSceneReq arrives after every scene entry; this runs at most once per login whichever
+ * request gets here first.
  */
 public final class EntryNotice {
     static final long BANNER_DELAY_MS = 30_000;
+    static final String UPDATE_NOTICE =
+            "The server has been updated and restarted since you were last online.";
 
     private EntryNotice() {}
 
@@ -31,10 +32,10 @@ public final class EntryNotice {
             // Keep update notices and non-modal announcements on later logins.
             player.setPendingWelcomeNotice(false);
         } else if (!Objects.equals(player.getLastSeenBuildHash(), BuildConfig.GIT_HASH)) {
-            player.sendPacket(
-                    new PacketAntiAddictNotify(
-                            1,
-                            "The server has been updated and restarted since you were last online."));
+            var server = player.getServer();
+            if (server != null && server.getChatSystem() != null) {
+                server.getChatSystem().sendPrivateMessageFromServer(player.getUid(), UPDATE_NOTICE);
+            }
         }
 
         player.setLastSeenBuildHash(BuildConfig.GIT_HASH);

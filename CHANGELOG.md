@@ -3,6 +3,18 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+
+- The in-game welcome banner still said "Welcome to AstaPS"; it now says Grasscutter 7.2.0. The
+  rename missed it because every letter carries its own colour tag.
+
+### Changed
+
+- The notice that the server was updated since your last visit is now a chat message from the
+  server. It was a message box whose title and button the client always shows in Chinese.
+
 ## v7.2.0-2 (2026-12-03)
 
 ### Fixed

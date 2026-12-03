@@ -1,0 +1,364 @@
+package emu.grasscutter.game.quest;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import com.mongodb.client.MongoClients;
+import emu.grasscutter.GameConstants;
+import emu.grasscutter.Grasscutter;
+import emu.grasscutter.ServerResourceFixture;
+import emu.grasscutter.config.Configuration;
+import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.ResourceLoader;
+import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.database.DatabaseManager;
+import emu.grasscutter.game.activity.ActivityManager;
+import emu.grasscutter.game.avatar.Avatar;
+import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.TeamManager;
+import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.game.quest.enums.QuestState;
+import emu.grasscutter.game.reward.RewardConfiguration;
+import emu.grasscutter.game.systems.InventorySystem;
+import emu.grasscutter.game.systems.TestPlayers;
+import emu.grasscutter.game.world.Scene;
+import emu.grasscutter.game.world.TestWorld;
+import emu.grasscutter.game.world.World;
+import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.server.game.GameServer;
+import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.lang.Language;
+import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.*;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
+import org.junit.jupiter.api.extension.ExtendWith;
+
+/**
+ * Plays the story from a new account without a game client.
+ *
+ * <p>A new player picks the Traveler and is born with the real resource pack. Then every waiting
+ * step is completed the way the client would complete it: its finish conditions are reported as if
+ * the player had watched the cutscene, entered the area, talked to the NPC, picked up the item, and
+ * so on. A step that needs the scene itself, such as defeating a group of monsters, is finished the
+ * way the {@code quest finish} command does it and listed as skipped. The walk stops when only
+ * steps are left that wait for other quests, for example a character's Story Quest that the walk
+ * does not play. The report in {@code build/story-walk.txt} shows how far the story got and where
+ * it stopped.
+ *
+ * <p>This checks the server's side of the quest chain: accept conditions, hand-offs between main
+ * quests and quest actions. It does not check scene scripts, monsters, trial characters (they are
+ * only handed out after a real login) or anything the client renders. Needs MongoDB (a throwaway
+ * database is created and dropped) and {@code resources/}. Run with:
+ *
+ * <pre>
+ * GRASSCUTTER_STORY_TEST=1 ./gradlew test -PskipHandbook=1 --tests '*StoryWalkTest'
+ * </pre>
+ */
+@Tag("integration")
+@EnabledIfEnvironmentVariable(named = "GRASSCUTTER_STORY_TEST", matches = "1")
+@ExtendWith(ServerResourceFixture.class)
+final class StoryWalkTest {
+    private static final int PROLOGUE = 351;
+    private static final int MAX_ROUNDS = 2000;
+
+    private static String database;
+
+    @BeforeAll
+    static void setUp() {
+        database = "grasscutter_storywalk_" + UUID.randomUUID().toString().replace("-", "");
+        Configuration.DATABASE.game.collection = database;
+        Configuration.DATABASE.server.collection = database;
+        Grasscutter.getConfig().server.game.enableScriptInBigWorld = true;
+        Grasscutter.getConfig().server.game.gameOptions.questing.enabled = true;
+        DatabaseManager.initialize();
+        ResourceLoader.loadAll();
+        // As at server start: reward rules need the item tables, so they load after resources.
+        RewardConfiguration.load();
+    }
+
+    @AfterAll
+    static void dropDatabase() {
+        if (database == null) return;
+        try (var client = MongoClients.create(Configuration.DATABASE.game.connectionUri)) {
+            client.getDatabase(database).drop();
+        }
+    }
+
+    @Test
+    void newPlayerCanWalkTheStoryFromThePrologue() throws Exception {
+        var server = TestPlayers.server();
+        var questSystem = GameServer.class.getDeclaredField("questSystem");
+        questSystem.setAccessible(true);
+        questSystem.set(server, new QuestSystem(server));
+        var inventorySystem = GameServer.class.getDeclaredField("inventorySystem");
+        inventorySystem.setAccessible(true);
+        inventorySystem.set(server, new InventorySystem(server));
+        var player = new StoryPlayer(server, 990_000_001);
+        var world = TestWorld.create(player);
+        world.transferResult = true; // Teleports are recorded; there is no client to load scenes.
+        // The test world is built without a server; give it the real scene registry so quests can
+        // load their trigger regions into scenes.
+        var scenes = World.class.getDeclaredField("scenes");
+        scenes.setAccessible(true);
+        scenes.set(world, new Int2ObjectOpenHashMap<Scene>());
+        // Born in the open world, like a new account.
+        player.setSceneId(3);
+        player.setScene(world.getSceneById(3));
+        var quests = player.getQuestManager();
+        var errors = new ArrayList<String>();
+
+        // Pick the Traveler, as SetPlayerBornDataReq does for a new account.
+        var traveler = new Avatar(GameConstants.MAIN_CHARACTER_FEMALE);
+        player.addAvatar(traveler, false);
+        player.setMainCharacterId(traveler.getAvatarId());
+        var team = player.getTeamManager().getCurrentSinglePlayerTeamInfo().getAvatars();
+        team.clear();
+        team.add(traveler.getAvatarId());
+
+        quests.onPlayerBorn();
+        drain();
+        assertNotNull(quests.getMainQuestById(PROLOGUE), "the prologue does not start");
+
+        var finishedOrder = new ArrayList<Integer>();
+        var finished = new HashSet<Integer>();
+        var stuck = new TreeMap<Integer, String>();
+        var tried = new HashSet<Integer>();
+        var skipped = new TreeMap<Integer, String>();
+        String endReason = "the walk ran out of rounds";
+        for (int round = 0; round < MAX_ROUNDS; round++) {
+            var waiting = waitingSteps(quests);
+            if (waiting.isEmpty()) {
+                endReason = "no step is waiting any more";
+                break;
+            }
+
+            var untried =
+                    waiting.stream().filter(q -> !tried.contains(q.getSubQuestId())).findFirst();
+            if (untried.isPresent()) {
+                var step = untried.get();
+                for (var cond : step.getQuestData().getFinishCond()) {
+                    try {
+                        actLikeTheClient(step, cond);
+                        quests.triggerEvent(
+                                (QuestContent) cond.getType(),
+                                Objects.requireNonNullElse(cond.getParamStr(), ""),
+                                cond.getParam());
+                    } catch (RuntimeException e) {
+                        errors.add(step.getSubQuestId() + " " + cond.getType() + ": " + e);
+                    }
+                }
+                drain();
+                if (step.getState() == QuestState.QUEST_STATE_FINISHED) {
+                    if (finished.add(step.getSubQuestId())) finishedOrder.add(step.getSubQuestId());
+                } else {
+                    tried.add(step.getSubQuestId());
+                }
+                continue;
+            }
+
+            // Nothing a player could do moves the story on. The step left needs something the
+            // walk cannot do without a scene, e.g. a fight: finish it the way the `quest finish`
+            // command does and note it, so the walk can go on. Failure branches and steps that
+            // wait for other quests are never forced.
+            var forced = waiting.stream().filter(StoryWalkTest::isPlayerStep).findFirst();
+            if (forced.isEmpty()) {
+                endReason = "only steps that wait for other quests or for a failure are left";
+                break;
+            }
+            var step = forced.get();
+            skipped.put(step.getSubQuestId(), describe(step));
+            step.finish();
+            drain();
+            if (step.getState() != QuestState.QUEST_STATE_FINISHED) {
+                endReason = step.getSubQuestId() + " cannot be finished even by command";
+                break;
+            }
+            if (finished.add(step.getSubQuestId())) finishedOrder.add(step.getSubQuestId());
+        }
+
+        for (var step : waitingSteps(quests)) stuck.put(step.getSubQuestId(), describe(step));
+
+        var report = new StringBuilder();
+        var mains = new TreeMap<Integer, GameMainQuest>(quests.getMainQuests());
+        report.append("Main quests started: ").append(mains.size()).append('\n');
+        mains.forEach((id, main) ->
+                report.append("  ")
+                        .append(id)
+                        .append(title(id))
+                        .append(": ")
+                        .append(main.isFinished() ? "finished" : main.getState())
+                        .append(childStates(main))
+                        .append('\n'));
+        report.append("Steps finished in order: ").append(finishedOrder.size()).append('\n');
+        finishedOrder.forEach(id -> report.append("  ").append(id).append('\n'));
+        report.append("Steps skipped because they need the scene: ")
+                .append(skipped.size())
+                .append('\n');
+        skipped.forEach(
+                (id, why) -> report.append("  ").append(id).append(' ').append(why).append('\n'));
+        report.append("Steps still waiting: ").append(stuck.size()).append('\n');
+        stuck.forEach(
+                (id, why) -> report.append("  ").append(id).append(' ').append(why).append('\n'));
+        report.append("Walk ended: ").append(endReason).append('\n');
+        report.append("Errors: ").append(errors.size()).append('\n');
+        errors.forEach(e -> report.append("  ").append(e).append('\n'));
+        var file = Path.of("build", "story-walk.txt").toAbsolutePath();
+        Files.createDirectories(file.getParent());
+        Files.writeString(file, report);
+        System.out.println(report);
+        System.out.println("Report written to " + file);
+
+        assertTrue(errors.isEmpty(), "reporting a player action failed, see build/story-walk.txt");
+
+        assertTrue(
+                quests.getMainQuestById(PROLOGUE).isFinished(),
+                "the prologue cannot be finished, see build/story-walk.txt");
+    }
+
+    /**
+     * A logged-in player without a client. Managers that the login normally creates are created
+     * here; packets go nowhere.
+     */
+    static final class StoryPlayer extends Player {
+        StoryPlayer(GameServer server, int uid) throws ReflectiveOperationException {
+            setUid(uid);
+            setNickname("StoryWalk");
+            setSession(new GameSession(server));
+            setSceneLoadState(SceneLoadState.LOADED);
+            setField("teamManager", new TeamManager(this));
+            server.getPlayers().put(uid, this);
+            loadBattlePassManager();
+            setField("activityManager", new ActivityManager(this));
+        }
+
+        private void setField(String name, Object value) throws ReflectiveOperationException {
+            var field = Player.class.getDeclaredField(name);
+            field.setAccessible(true);
+            field.set(this, value);
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {}
+
+        @Override
+        public boolean isOnline() {
+            return true;
+        }
+    }
+
+    /** Sets up the state that the player's action leaves behind before it is reported. */
+    private static void actLikeTheClient(GameQuest step, QuestData.QuestContentCondition cond) {
+        var player = step.getOwner();
+        int[] param = cond.getParam();
+        switch ((QuestContent) cond.getType()) {
+            // The player walked into the quest's region.
+            case QUEST_CONTENT_TRIGGER_FIRE ->
+                    step.getTriggers().put(step.getTriggerNameById(param[0]), true);
+            // The player touched the Teleport Waypoint.
+            case QUEST_CONTENT_UNLOCK_TRANS_POINT ->
+                    player.getUnlockedScenePoints(param[0]).add(param[1]);
+            // The scene script reported its part, e.g. a puzzle or fight is done.
+            case QUEST_CONTENT_LUA_NOTIFY ->
+                    player.getPlayerProgress()
+                            .addToCurrentProgress(cond.getParamStr(), Math.max(1, cond.getCount()));
+            // The player picked the item up.
+            case QUEST_CONTENT_OBTAIN_ITEM ->
+                    player.getInventory().addItem(param[0], Math.max(1, cond.getCount()));
+            // The player cleared the domain.
+            case QUEST_CONTENT_FINISH_DUNGEON ->
+                    player.getPlayerProgress().getCompletedDungeons().add(param[0]);
+            // The player waited, e.g. at a clock, until the required hour.
+            case QUEST_CONTENT_GAME_TIME_TICK -> {
+                var world = player.getWorld();
+                int fromHour = Integer.parseInt(cond.getParamStr().split(",")[0].trim());
+                long day = world.getTotalGameTimeDays() + param[0] + 1;
+                world.changeTime((day * 1440 + fromHour * 60L + 30) * 1000);
+            }
+            default -> {}
+        }
+    }
+
+    private static List<GameQuest> waitingSteps(QuestManager quests) {
+        var waiting = new ArrayList<GameQuest>();
+        for (var main : new ArrayList<>(quests.getMainQuests().values())) {
+            // Optional branches of a finished main quest are left open in the game too.
+            if (main.isFinished()) continue;
+            for (var quest : new ArrayList<>(main.getChildQuests().values())) {
+                if (quest.getState() == QuestState.QUEST_STATE_UNFINISHED
+                        && quest.getQuestData() != null
+                        && !quest.getQuestData().getFinishCond().isEmpty()) waiting.add(quest);
+            }
+        }
+        waiting.sort(
+                Comparator.comparingInt((GameQuest q) -> q.getMainQuestId())
+                        .thenComparingInt(q -> q.getQuestData().getOrder()));
+        return waiting;
+    }
+
+    /** The English title, or nothing for quests without one (prologue parts, test rows). */
+    private static String title(int mainQuestId) {
+        var data = GameData.getMainQuestDataMap().get(mainQuestId);
+        if (data == null || data.getTitleTextMapHash() == 0) return "";
+        try {
+            var text = Language.getTextMapKey(data.getTitleTextMapHash()).get("EN");
+            if (text == null || text.isBlank() || text.startsWith("[")) return "";
+            return " " + text;
+        } catch (RuntimeException e) {
+            return "";
+        }
+    }
+
+    private static String childStates(GameMainQuest main) {
+        var states = new StringJoiner(", ", " [", "]");
+        new TreeMap<>(main.getChildQuests())
+                .forEach((id, quest) -> states.add(id + "=" + quest.getState().getValue()));
+        return states.toString();
+    }
+
+    /**
+     * Whether finishing the step is up to the player. Failure branches (losing a domain) and steps
+     * that only wait for other quests are not.
+     */
+    private static boolean isPlayerStep(GameQuest step) {
+        return step.getQuestData().getFinishCond().stream()
+                .noneMatch(c ->
+                        switch ((QuestContent) c.getType()) {
+                            case QUEST_CONTENT_FAIL_DUNGEON,
+                                    QUEST_CONTENT_TEAM_DEAD,
+                                    QUEST_CONTENT_QUEST_STATE_EQUAL,
+                                    QUEST_CONTENT_QUEST_STATE_NOT_EQUAL,
+                                    QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL ->
+                                    true;
+                            default -> false;
+                        });
+    }
+
+    private static String describe(GameQuest step) {
+        var conds = new StringJoiner(", ");
+        for (var cond : step.getQuestData().getFinishCond()) {
+            var paramStr = cond.getParamStr();
+            conds.add(
+                    cond.getType()
+                            + Arrays.toString(cond.getParam())
+                            + (paramStr == null || paramStr.isEmpty()
+                                    ? ""
+                                    : " \"" + paramStr + "\""));
+        }
+        return "waits for " + conds;
+    }
+
+    /**
+     * Quest hand-offs and actions run on the quest event thread and queue more work there; wait
+     * until it has nothing left to do.
+     */
+    private static void drain() throws Exception {
+        var pool = (ThreadPoolExecutor) QuestManager.eventExecutor;
+        do {
+            pool.submit(() -> {}).get(30, TimeUnit.SECONDS);
+        } while (!pool.getQueue().isEmpty());
+    }
+}

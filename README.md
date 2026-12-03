@@ -1,19 +1,66 @@
 # Grasscutter 7.2.0
 
-A private server for Genshin Impact **7.2.0**.
+A private server for Genshin Impact **7.2.0**, made for playing the story.
 
 > This is a research and preservation project. It is not affiliated with, endorsed by, or
 > connected to HoYoverse / miHoYo in any way, and it is not for commercial use. Never use the
 > credentials of an official account with a private server.
 
-The focus is **playing the story**: quests, cutscenes and the world should work from the prologue
-on, and progress is kept across sessions. Bugs found while playing are fixed here, with a test
-for each fix where possible.
+The focus is **the story**: quests, cutscenes and the world should work from the prologue on, and
+progress is kept across sessions, so you can stop and continue where you left off. Bugs found while
+playing are fixed here, with a test for each fix where possible. See
+[Story progress](#story-progress) for how far it gets.
 
 > [!WARNING]
 > 7.2 support is still in progress and many things are missing or broken.
 > [docs/protocol-7.2-gaps.md](docs/protocol-7.2-gaps.md) lists protocol messages and fields that
 > are still missing.
+
+## Playing on Linux: GCLauncher
+
+[**GCLauncher**](https://github.com/propanisen/GCLauncher) is the launcher that goes with this
+server. It keeps a list of your servers and shows whether they are online, downloads and applies
+the client patch, and starts the game through Proton, with one **Launch** button. Point it at your
+game folder, add your server's address, and play.
+
+On Windows, use the client patch directly; see [Requirements](#requirements).
+
+## Story progress
+
+Progress is checked in two ways: by playing in the game, and by an automatic story walk on the
+server.
+
+**Played in the game.** The project has only just started. A new account gets through the start
+of the Prologue, and after logging out and back in the game continues where it stopped. If a quest
+gets stuck for you, please open an issue with the quest name and the step it shows.
+
+**Automatic story walk.**
+[`StoryWalkTest`](src/test/java/emu/grasscutter/game/quest/StoryWalkTest.java) creates a new
+player with the real resource pack and plays every quest step the way the client reports it:
+cutscene watched, area entered, NPC talked to, item picked up, and so on. It checks the server's
+side of the story, meaning that each step starts and the next quest follows. It cannot check
+fights, scene scripts or what the client shows, so a passing walk does not prove that a chapter
+plays well. The latest walk:
+
+| Part of the story | Server-side quest chain |
+| --- | --- |
+| Prologue Act I, from waking up to *First Stage Ended* | complete |
+| Prologue Act II, *Shadow Over Mondstadt* to *Reunion With the Dragon* | complete, 2 fights skipped |
+| Prologue Act III, *Hurdle* to *When the Wind Dies Down* | complete, 2 fights skipped |
+| Chapter I Act I, *Rite of Descension* to *Dust to Dust* | complete, 1 fight skipped |
+| Chapter I Act II, *An Organization Known as Wangsheng* to *Zhongli's Treat* | complete, 1 fight skipped |
+| Chapter I Act III, *The Floating Palace* to *The Fond Farewell* | complete, 3 fights skipped |
+| Interlude *Bough Keeper: Dainsleif* | complete |
+| Chapter I Act IV, *Involuntary Sacrifice* | does not start: it also waits for two character Story Quests, which the walk does not play |
+
+In total the walk finishes 543 quest steps in 68 main quests. To run it yourself, with MongoDB
+running and `resources/` in place:
+
+```sh
+GRASSCUTTER_STORY_TEST=1 ./gradlew test -PskipHandbook=1 --tests '*StoryWalkTest'
+```
+
+The report is written to `build/story-walk.txt`.
 
 ## Requirements
 
@@ -22,7 +69,7 @@ for each fix where possible.
 | Java | **Java 21** to run, **JDK 21** to build. |
 | MongoDB | Community Server, running before the server starts. |
 | Resources | The 7.2.0 resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
-| Game client | Genshin Impact 7.2.0 with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). On Linux, [GCLauncher](https://github.com/propanisen/GCLauncher) applies the patch and starts the game through Proton. |
+| Game client | Genshin Impact 7.2.0 with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). On Linux, [GCLauncher](#playing-on-linux-gclauncher) applies the patch and starts the game through Proton. |
 
 The server runs anywhere Java 21 does. These instructions use Debian/Ubuntu; it is developed and
 played on a Debian 13 container.

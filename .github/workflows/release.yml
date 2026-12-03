@@ -62,23 +62,35 @@ jobs:
           ( cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" grasscutter-7.2.0.jar > SHA256SUMS && cat SHA256SUMS )
           echo "PACKAGE=$name" >> "$GITHUB_ENV"
 
+      # The release notes are the changelog section for this tag, followed by download hints.
+      - name: Release notes
+        run: |
+          set -eu
+          awk -v tag="$TAG" '
+            /^## / { if (found) exit; if (index($0, "## " tag " ") == 1 || $0 == "## " tag) { found = 1; next } }
+            found { print }
+            END { if (!found) exit 1 }
+          ' CHANGELOG.md > notes.md || { echo "CHANGELOG.md has no section for $TAG" >&2; exit 1; }
+          cat >> notes.md <<EOF
+
+          ### Download
+
+          **\`${PACKAGE}.zip\`** contains \`grasscutter-7.2.0.jar\`, the \`data/\` folder, start scripts
+          (\`start.sh\`, \`ServerStart.cmd\`) and the licences. To update an existing install, replace only
+          \`grasscutter-7.2.0.jar\` and keep \`config.json\`, \`data/\` and \`resources/\`.
+
+          You also need Java 21, MongoDB and the resource pack from
+          [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in \`resources/\`.
+          See the [README](https://github.com/propanisen/Grasscutter#install) for setup.
+          EOF
+          cat notes.md
+
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.TAG }}
           name: Grasscutter ${{ env.TAG }}
-          generate_release_notes: true
-          body: |
-            Grasscutter server for Genshin Impact **7.2.0**.
-
-            **Download `${{ env.PACKAGE }}.zip`**: it contains `grasscutter-7.2.0.jar`, the `data/`
-            folder, start scripts (`start.sh`, `ServerStart.cmd`) and the licences.
-            `grasscutter-7.2.0.jar` alone is attached for updating an existing install
-            (keep your `config.json`, `data/` and `resources/`).
-
-            You also need Java 21, MongoDB and the resource pack from
-            [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in `resources/`.
-            See the README for setup.
+          body_path: notes.md
           files: |
             dist/${{ env.PACKAGE }}.zip
             dist/grasscutter-7.2.0.jar

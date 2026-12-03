@@ -129,11 +129,14 @@ A plain `./gradlew test` also runs the integration tests; they need MongoDB and 
 When a build fails, keep the console output from `FAILURE: Build failed with an exception` on,
 including the first `error:` or `Caused by:` line. Add `--stacktrace` for details.
 
-## Releases
+## Releases and changes
+
+What changed in each release is in [CHANGELOG.md](CHANGELOG.md) and in the
+[release notes](https://github.com/propanisen/Grasscutter/releases).
 
 Every push and pull request is built and tested by GitHub Actions. Pushing a tag such as
-`v7.2.0-2` publishes a release with the zip, the jar and `SHA256SUMS`. The number after the dash
-counts releases for the same game version.
+`v7.2.0-2` publishes a release with the zip, the jar and `SHA256SUMS`; its notes are the matching
+section of the changelog. The number after the dash counts releases for the same game version.
 
 ## Commands
 
@@ -150,13 +153,6 @@ give 202 --amount 3 @10001
 
 See the [CLI guide](docs/cli-picocli-migration.md) and the
 [command API v5 guide](docs/plugin-command-api-v5.md) for plugins.
-
-## Fixes in this project
-
-| Fix | Symptom it solves |
-| --- | --- |
-| No-args constructors for every persisted (`@Entity`) type: `QuestGroupSuite`, `BargainRecord`, `ItemGiveRecord`, `CityInfoData`, `MusicGameBeatmap` | After playing once, logging in again failed: the client showed an error and returned to the login screen, and the server logged `Loading quests for uid … failed` with `No suitable constructor found`. `MorphiaEntityScanTest` now checks every `@Entity` class. |
-| Branding and defaults | Welcome message, welcome mail, console prompt, web console and the in-game UID watermark say Grasscutter 7.2.0. |
 
 ## Licence
 

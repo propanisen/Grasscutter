@@ -27,6 +27,9 @@ final class LootTemplates {
 
     record Prepared(LootTemplates templates, Map<?, ?> tables) {}
 
+    static final String DEFAULT_NAMESPACE = "grasscutter";
+    private static final String LEGACY_PREFIX = "astaps.loot.";
+
     private final String namespace;
     private final Map<String, Definition> definitions = new LinkedHashMap<>();
     private final Map<String, List<?>> instances = new HashMap<>();
@@ -237,6 +240,11 @@ final class LootTemplates {
         }
         reference = reference.trim();
         String prefix = namespace + ".loot.";
+        // Before the rename, the default namespace was "astaps". Reward files that a server copied
+        // out of the jar on its first start still use it, so map it instead of refusing to load.
+        if (namespace.equals(DEFAULT_NAMESPACE) && reference.startsWith(LEGACY_PREFIX)) {
+            reference = prefix + reference.substring(LEGACY_PREFIX.length());
+        }
         String local =
                 reference.startsWith(prefix) ? reference.substring(prefix.length()) : reference;
         Matcher invocation = INVOCATION.matcher(local);

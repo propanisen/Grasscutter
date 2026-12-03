@@ -437,7 +437,7 @@ public final class YamlLootTables {
 
     /** Short keys in loot.yaml are registered under grasscutter.loot by default. */
     public static YamlLootTables parse(String yaml, ItemResolver resolver) {
-        return parse(yaml, "grasscutter", resolver);
+        return parse(yaml, LootTemplates.DEFAULT_NAMESPACE, resolver);
     }
 
     /** The owning namespace is a property of the loader, never of an individual YAML table. */
@@ -447,7 +447,7 @@ public final class YamlLootTables {
 
     public static YamlLootTables parse(
             String yaml, ItemResolver resolver, ArtifactResolver artifacts) {
-        return parse(yaml, "grasscutter", resolver, artifacts);
+        return parse(yaml, LootTemplates.DEFAULT_NAMESPACE, resolver, artifacts);
     }
 
     public static YamlLootTables parse(

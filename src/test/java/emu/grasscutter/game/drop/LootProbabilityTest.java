@@ -130,6 +130,15 @@ class LootProbabilityTest {
     }
 
     @Test
+    void legacyNamespaceFromBeforeTheRenameStillResolves() {
+        // Reward files copied to a server before the rename reference astaps.loot.*.
+        var tables = parse("coins: {reward: coin, count: 2}\nwide<N>:\n  - {type: coins, count: $N}");
+        assertEquals("grasscutter.loot.coins", tables.resolveName("astaps.loot.coins"));
+        assertEquals("grasscutter.loot.wide<3>", tables.resolveName("astaps.loot.wide<3>"));
+        assertThrows(IllegalArgumentException.class, () -> tables.resolveName("astaps.loot.missing"));
+    }
+
+    @Test
     void failedTemplateValidationCannotBeBypassedByRetry() {
         var tables = parse("leaf: {type: coin}\nwide<N>:\n  - {type: leaf, count: $N}");
         for (int i = 0; i < 2; i++) {

@@ -193,6 +193,32 @@ public class QuestData extends GameResource {
         return true;
     }
 
+    /** Whether the only start condition is "quest 0 is finished", left where one was lost. */
+    public boolean waitsForLostQuest() {
+        if (this.acceptCond == null || this.acceptCond.size() != 1) return false;
+        var cond = this.acceptCond.get(0);
+        return cond != null
+                && cond.getType() == QuestCond.QUEST_COND_STATE_EQUAL
+                && cond.getParam() != null
+                && cond.getParam().length > 0
+                && cond.getParam()[0] == 0;
+    }
+
+    /**
+     * Put back a start condition that was lost in the data; only replaces a lost one.
+     *
+     * @return whether the conditions were replaced
+     */
+    public boolean restoreAcceptConditions(
+            List<QuestAcceptCondition> conditions, LogicType combination) {
+        if (!waitsForLostQuest() || conditions == null || conditions.isEmpty()) return false;
+        removeFromAcceptCache();
+        this.acceptCond = List.copyOf(conditions);
+        this.acceptCondComb = combination != null ? combination : LogicType.LOGIC_NONE;
+        addToCache();
+        return true;
+    }
+
     /** Invalidate old QuestExcel condition index entries before installing BinOutput keys. */
     private void removeFromAcceptCache() {
         if (this.acceptCond == null) return;

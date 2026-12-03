@@ -1,0 +1,63 @@
+package emu.grasscutter.data;
+
+import emu.grasscutter.Grasscutter;
+import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.data.excels.quest.QuestData.QuestAcceptCondition;
+import emu.grasscutter.game.quest.enums.LogicType;
+import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.JsonUtils;
+import java.io.StringReader;
+import java.nio.charset.StandardCharsets;
+import java.util.List;
+
+/**
+ * Puts back start conditions of quest steps that were lost in the 7.x data.
+ *
+ * <p>In the 7.x data many steps in the middle of a quest start when "quest 0 is finished", the
+ * placeholder left where a prerequisite was lost; such a step never starts and its quest stops
+ * there. Ayaka's Story Quest stopped this way after "Go to the scene of the incident", and Inazuma
+ * Act II waits for it.
+ *
+ * <p>{@code /quests/restored_accept_conditions.json} holds the conditions of these steps from the
+ * game 3.7 data, where they were still intact. It lists only steps that wait for quest 0 in 7.2,
+ * that existed in the same main quest in 3.7, whose 3.7 condition names steps that still exist and,
+ * in the same main quest, come earlier, and whose condition types the server knows. A condition is
+ * replaced only while it is still the quest 0 placeholder, so newer data that fixes a step wins.
+ */
+public final class RestoredAcceptConditions {
+    static final String RESOURCE = "/quests/restored_accept_conditions.json";
+
+    private RestoredAcceptConditions() {}
+
+    /** Applies the table to the loaded quest data; returns how many steps were restored. */
+    public static int apply() {
+        List<Entry> entries;
+        try {
+            var raw = new String(FileUtils.readResource(RESOURCE), StandardCharsets.UTF_8);
+            entries = JsonUtils.loadToList(new StringReader(raw), Entry.class);
+        } catch (Exception e) {
+            Grasscutter.getLogger().error("Could not read the restored quest start conditions.", e);
+            return 0;
+        }
+        return apply(entries);
+    }
+
+    static int apply(List<Entry> entries) {
+        int restored = 0;
+        if (entries == null) return 0;
+        for (var entry : entries) {
+            QuestData quest = GameData.getQuestDataMap().get(entry.subId);
+            if (quest != null
+                    && quest.restoreAcceptConditions(entry.acceptCond, entry.acceptCondComb))
+                restored++;
+        }
+        Grasscutter.getLogger().debug("Restored the start conditions of {} quest steps.", restored);
+        return restored;
+    }
+
+    static final class Entry {
+        int subId;
+        LogicType acceptCondComb;
+        List<QuestAcceptCondition> acceptCond;
+    }
+}

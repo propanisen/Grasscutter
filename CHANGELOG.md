@@ -17,14 +17,22 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   began. The 7.2 data has 285 such steps, 69 of them in Archon Quests; in Ayaka's Story Quest this
   stopped the chapter. These conditions now fail a step only when X changes while the step runs.
 
+- **Quests stopped at steps whose start condition was lost.** In the 7.2 data, 657 steps in the
+  middle of a quest start when "quest 0" is finished, which never happens. For 188 of them the
+  server now uses the condition from the game 3.7 data, where it was still intact
+  (`RestoredAcceptConditions`). A step is only changed while it still waits for quest 0, and only
+  where the old condition fits the 7.2 quest: same main quest, the steps it names still exist and
+  come earlier. Ayaka's Story Quest *Woven Wishes* now goes on after "Go to the scene of the
+  incident", and Inazuma Act II starts after it.
+
 ### Added
 
 - **Automatic story walk.** `StoryWalkTest` creates a new player with the real resource pack and
   plays every quest step the way the client reports it, then writes how far the story got to
   `build/story-walk.txt`. It needs MongoDB and the resources, so it only runs with
-  `GRASSCUTTER_STORY_TEST=1`. It now gets through the Prologue, Chapter I, Amber's, Razor's and
-  Yoimiya's Story Quests and Inazuma Act I (about 810 steps in 97 main quests), and stops in Ayaka's
-  Story Quest, where later steps have lost their start condition in the 7.2 data.
+  `GRASSCUTTER_STORY_TEST=1`. It now gets through the Prologue, Chapter I, Amber's, Razor's,
+  Yoimiya's and Ayaka's Story Quests and Inazuma Acts I and II (about 860 steps in 101 main quests),
+  and stops in Act III where items are handed to an NPC, which it cannot do.
 - README sections on [GCLauncher](https://github.com/propanisen/GCLauncher) and on story progress.
 
 ## v7.2.0-1 (2026-12-03)

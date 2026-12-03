@@ -56,12 +56,17 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter I Act IV, *Involuntary Sacrifice* to *A Soul Set Apart* | complete |
 | Chapter II Act I (Inazuma, from AR 30), *A Path Through the Storm* to *A Flower Blooms in a Prison* | complete, 1 fight skipped |
 | Yoimiya's Story Quest, *The Firework Girl's Strange Stories* to *Together Under the Fireworks* | complete |
-| Ayaka's Story Quest, *Woven Wishes* | **stops** after "Go to the scene of the incident": the following steps have lost their start condition in the 7.2 data |
-| Chapter II Act II, *Amidst Stormy Judgment* | waits for Ayaka's Story Quest |
+| Ayaka's Story Quest, *A Private Commission* to *With You* | complete |
+| Chapter II Act II, *Amidst Stormy Judgment* | complete |
+| Chapter II Act III, *In the Name of the Resistance* | the walk stops where you hand items to an NPC, which it cannot do; play it in the game |
 
-In total the walk finishes about 810 quest steps in 97 main quests. Lost start conditions like the one
-in Ayaka's Story Quest are the main known gap: in the 7.2 data, 657 quest steps in the middle of a
-quest wait for "quest 0", which no player can finish, among them 78 in later Archon Quests.
+In total the walk finishes about 860 quest steps in 101 main quests.
+
+The main known gap is lost start conditions. In the 7.2 data, 657 quest steps in the middle of a quest
+wait for "quest 0", which no player can finish. For 188 of them, among them two in Ayaka's Story
+Quest, the server puts back the condition from the game 3.7 data
+(`src/main/resources/quests/restored_accept_conditions.json`). The rest are newer than 3.7 or were
+already unreadable there, among them 78 steps in Archon Quests from Sumeru on.
 
 To run it yourself, with MongoDB
 running and `resources/` in place:

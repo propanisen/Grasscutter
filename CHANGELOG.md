@@ -7,6 +7,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ### Fixed
 
+- **After dying, pressing OK on the revive notice did nothing** and the player stayed at 0 HP. The
+  7.2 number of the revive request was not known, so the server never saw it. It is 21369: the
+  client sends it once, right after the notice is confirmed.
 - The in-game welcome banner still said "Welcome to AstaPS"; it now says Grasscutter 7.2.0. The
   rename missed it because every letter carries its own colour tag.
 

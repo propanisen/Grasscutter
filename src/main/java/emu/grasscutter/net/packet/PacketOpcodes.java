@@ -1637,7 +1637,7 @@ public final class PacketOpcodes {
     public static final int _CustomGalleryTargetNotify = 20284; // 7.1: 5247
     public static final int HomeUpdateFishFarmingInfoRsp = 0; // 7.1 CmdId unknown (7.0: 20797)
     public static final int UpgradeRoguelikeShikigamiReq = 0; // 7.2 CmdId unknown (7.1: 38)
-    public static final int WorldPlayerReviveReq = 0; // 7.2 CmdId unknown (7.1: 5232)
+    public static final int WorldPlayerReviveReq = 21369; // 7.1: 5232; 7.2 seen after the die notice
     // public static final int APHHKODJAFE = 7692;
     // public static final int KJNLPDAOBIL = 26142;
     public static final int AnchorPointOpReq = 27029; // 7.1: 23302

@@ -5,14 +5,26 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+
+- **The story stopped after Inazuma Act I.** Act II waits for the first chapters of Ayaka's and
+  Yoimiya's Story Quests, which the game hands out for free once Act I is done. In the 7.2 data
+  their first quest waits for "quest 0", so nothing started them. When a step waits for the end of
+  such a free Story Quest chapter, the server now starts that chapter
+  (`RequiredStoryChapterSupport`). Chapters that need a Story Key are left to the player.
+- **Quest steps failed the moment they started.** A fail condition "quest X reached state Y" was
+  read as a live state, so a step failed at once when X had reached that state before the step
+  began. The 7.2 data has 285 such steps, 69 of them in Archon Quests; in Ayaka's Story Quest this
+  stopped the chapter. These conditions now fail a step only when X changes while the step runs.
+
 ### Added
 
 - **Automatic story walk.** `StoryWalkTest` creates a new player with the real resource pack and
   plays every quest step the way the client reports it, then writes how far the story got to
   `build/story-walk.txt`. It needs MongoDB and the resources, so it only runs with
-  `GRASSCUTTER_STORY_TEST=1`. The first walk gets through the Prologue and Chapter I Acts I to III
-  (543 steps in 68 main quests); Chapter I Act IV does not start because it also waits for two
-  character Story Quests.
+  `GRASSCUTTER_STORY_TEST=1`. It now gets through the Prologue, Chapter I, Amber's, Razor's and
+  Yoimiya's Story Quests and Inazuma Act I (about 810 steps in 97 main quests), and stops in Ayaka's
+  Story Quest, where later steps have lost their start condition in the 7.2 data.
 - README sections on [GCLauncher](https://github.com/propanisen/GCLauncher) and on story progress.
 
 ## v7.2.0-1 (2026-12-03)

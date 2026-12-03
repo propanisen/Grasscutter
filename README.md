@@ -37,23 +37,33 @@ gets stuck for you, please open an issue with the quest name and the step it sho
 **Automatic story walk.**
 [`StoryWalkTest`](src/test/java/emu/grasscutter/game/quest/StoryWalkTest.java) creates a new
 player with the real resource pack and plays every quest step the way the client reports it:
-cutscene watched, area entered, NPC talked to, item picked up, and so on. It checks the server's
-side of the story, meaning that each step starts and the next quest follows. It cannot check
-fights, scene scripts or what the client shows, so a passing walk does not prove that a chapter
-plays well. The latest walk:
+cutscene watched, area entered, NPC talked to, item picked up, and so on. When a quest asks for a
+higher Adventure Rank than the quest rewards gave, the walk raises it, as a player would by
+exploring. It checks the server's side of the story, meaning that each step starts and the next
+quest follows. It cannot check fights, scene scripts or what the client shows, so a passing walk
+does not prove that a chapter plays well. The latest walk:
 
 | Part of the story | Server-side quest chain |
 | --- | --- |
 | Prologue Act I, from waking up to *First Stage Ended* | complete |
 | Prologue Act II, *Shadow Over Mondstadt* to *Reunion With the Dragon* | complete, 2 fights skipped |
 | Prologue Act III, *Hurdle* to *When the Wind Dies Down* | complete, 2 fights skipped |
+| Amber's and Razor's Story Quests (from AR 8 and AR 21) | complete, 4 fights skipped |
 | Chapter I Act I, *Rite of Descension* to *Dust to Dust* | complete, 1 fight skipped |
 | Chapter I Act II, *An Organization Known as Wangsheng* to *Zhongli's Treat* | complete, 1 fight skipped |
 | Chapter I Act III, *The Floating Palace* to *The Fond Farewell* | complete, 3 fights skipped |
 | Interlude *Bough Keeper: Dainsleif* | complete |
-| Chapter I Act IV, *Involuntary Sacrifice* | does not start: it also waits for two character Story Quests, which the walk does not play |
+| Chapter I Act IV, *Involuntary Sacrifice* to *A Soul Set Apart* | complete |
+| Chapter II Act I (Inazuma, from AR 30), *A Path Through the Storm* to *A Flower Blooms in a Prison* | complete, 1 fight skipped |
+| Yoimiya's Story Quest, *The Firework Girl's Strange Stories* to *Together Under the Fireworks* | complete |
+| Ayaka's Story Quest, *Woven Wishes* | **stops** after "Go to the scene of the incident": the following steps have lost their start condition in the 7.2 data |
+| Chapter II Act II, *Amidst Stormy Judgment* | waits for Ayaka's Story Quest |
 
-In total the walk finishes 543 quest steps in 68 main quests. To run it yourself, with MongoDB
+In total the walk finishes about 810 quest steps in 97 main quests. Lost start conditions like the one
+in Ayaka's Story Quest are the main known gap: in the 7.2 data, 657 quest steps in the middle of a
+quest wait for "quest 0", which no player can finish, among them 78 in later Archon Quests.
+
+To run it yourself, with MongoDB
 running and `resources/` in place:
 
 ```sh

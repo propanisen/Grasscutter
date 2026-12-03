@@ -704,6 +704,7 @@ public class GameMainQuest {
                                 subQuestWithCond,
                                 failCond,
                                 subQuestWithCond.getFailProgressList(),
+                                true,
                                 condType,
                                 paramStr,
                                 params);
@@ -755,11 +756,33 @@ public class GameMainQuest {
             QuestContent event,
             String paramStr,
             int... params) {
+        return updateContentProgress(
+                system, quest, conditions, progress, false, event, paramStr, params);
+    }
+
+    /**
+     * @param failure Whether these are fail conditions. "Quest X reached state Y" fails a step only
+     *     when X changes to Y while the step runs. Many steps start right after the quest their
+     *     fail condition names has finished (Ayaka's Story Quest step 1200505 fails on 1200503,
+     *     which it follows); read as a live state, they failed the moment they started.
+     */
+    static boolean updateContentProgress(
+            QuestSystem system,
+            GameQuest quest,
+            List<QuestData.QuestContentCondition> conditions,
+            int[] progress,
+            boolean failure,
+            QuestContent event,
+            String paramStr,
+            int... params) {
         boolean changed = false;
         for (int i = 0; i < conditions.size(); i++) {
             var condition = conditions.get(i);
             if (condition == null) continue;
             var type = condition.getType();
+            if (failure
+                    && type == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
+                    && !isStateChangeOf(condition, event, params)) continue;
             boolean liveState =
                     type == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
                             || type == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL;
@@ -828,6 +851,18 @@ public class GameMainQuest {
         } catch (Exception e) {
             Grasscutter.getLogger().debug("An error occurred while trying to finish quest.", e);
         }
+    }
+
+    /** Whether the event reports that the quest named by the condition changed state. */
+    static boolean isStateChangeOf(
+            QuestData.QuestContentCondition condition, QuestContent event, int... params) {
+        var expected = condition.getParam();
+        return event == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
+                && expected != null
+                && expected.length > 0
+                && params != null
+                && params.length > 0
+                && params[0] == expected[0];
     }
 
     public void save() {

@@ -9,14 +9,18 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.config.Configuration;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.ResourceLoader;
+import emu.grasscutter.data.excels.ChapterData;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.database.DatabaseManager;
 import emu.grasscutter.game.activity.ActivityManager;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.TeamManager;
+import emu.grasscutter.game.quest.enums.LogicType;
+import emu.grasscutter.game.quest.enums.QuestCond;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.quest.enums.QuestState;
+import emu.grasscutter.game.quest.enums.QuestType;
 import emu.grasscutter.game.reward.RewardConfiguration;
 import emu.grasscutter.game.systems.InventorySystem;
 import emu.grasscutter.game.systems.TestPlayers;
@@ -44,10 +48,10 @@ import org.junit.jupiter.api.extension.ExtendWith;
  * step is completed the way the client would complete it: its finish conditions are reported as if
  * the player had watched the cutscene, entered the area, talked to the NPC, picked up the item, and
  * so on. A step that needs the scene itself, such as defeating a group of monsters, is finished the
- * way the {@code quest finish} command does it and listed as skipped. The walk stops when only
- * steps are left that wait for other quests, for example a character's Story Quest that the walk
- * does not play. The report in {@code build/story-walk.txt} shows how far the story got and where
- * it stopped.
+ * way the {@code quest finish} command does it and listed as skipped. When a quest asks for a
+ * higher Adventure Rank than the rewards gave, the rank is raised, as a player would by exploring.
+ * The walk stops when only steps are left that wait for other quests. The report in {@code
+ * build/story-walk.txt} shows how far the story got and where it stopped.
  *
  * <p>This checks the server's side of the quest chain: accept conditions, hand-offs between main
  * quests and quest actions. It does not check scene scripts, monsters, trial characters (they are
@@ -128,9 +132,18 @@ final class StoryWalkTest {
         var stuck = new TreeMap<Integer, String>();
         var tried = new HashSet<Integer>();
         var skipped = new TreeMap<Integer, String>();
+        var rankUps = new ArrayList<String>();
         String endReason = "the walk ran out of rounds";
         for (int round = 0; round < MAX_ROUNDS; round++) {
             var waiting = waitingSteps(quests);
+            // Some steps are started with a delay; give them time before skipping or stopping.
+            for (int wait = 0;
+                    wait < 50 && waiting.stream().allMatch(q -> tried.contains(q.getSubQuestId()));
+                    wait++) {
+                Thread.sleep(100);
+                drain();
+                waiting = waitingSteps(quests);
+            }
             if (waiting.isEmpty()) {
                 endReason = "no step is waiting any more";
                 break;
@@ -157,6 +170,23 @@ final class StoryWalkTest {
                 } else {
                     tried.add(step.getSubQuestId());
                 }
+                continue;
+            }
+
+            // A story quest may be waiting for a higher Adventure Rank. A player gets there by
+            // exploring; do the same, but only to the rank that quest asks for.
+            int rank = nextStoryRank(player);
+            if (rank > 0) {
+                rankUps.add(
+                        "AR "
+                                + player.getLevel()
+                                + " -> "
+                                + rank
+                                + " after "
+                                + finishedOrder.size()
+                                + " steps");
+                player.setLevel(rank);
+                drain();
                 continue;
             }
 
@@ -193,6 +223,9 @@ final class StoryWalkTest {
                         .append(main.isFinished() ? "finished" : main.getState())
                         .append(childStates(main))
                         .append('\n'));
+        report.append("Adventure Rank at the end: ").append(player.getLevel()).append('\n');
+        report.append("Rank raised by exploring: ").append(rankUps.size()).append('\n');
+        rankUps.forEach(r -> report.append("  ").append(r).append('\n'));
         report.append("Steps finished in order: ").append(finishedOrder.size()).append('\n');
         finishedOrder.forEach(id -> report.append("  ").append(id).append('\n'));
         report.append("Steps skipped because they need the scene: ")
@@ -297,6 +330,49 @@ final class StoryWalkTest {
                 Comparator.comparingInt((GameQuest q) -> q.getMainQuestId())
                         .thenComparingInt(q -> q.getQuestData().getOrder()));
         return waiting;
+    }
+
+    /**
+     * The lowest Adventure Rank above the player's that an Archon or Story Quest step is waiting
+     * for, where every other start condition of that step already holds; 0 if there is none.
+     */
+    private static int nextStoryRank(Player player) {
+        var quests = player.getQuestManager();
+        var system = player.getServer().getQuestSystem();
+        int best = 0;
+        for (var data : GameData.getQuestDataMap().values()) {
+            var main = GameData.getMainQuestDataMap().get(data.getMainId());
+            if (main == null
+                    || (main.getType() != null && main.getType() != QuestType.LQ)
+                    || quests.wasSubQuestStarted(data)
+                    || data.getAcceptCond() == null) continue;
+            // A chapter can also ask for a rank, e.g. AR 30 for Inazuma.
+            int needed = chapterRank(data.getMainId());
+            boolean othersHold = true;
+            for (var cond : data.getAcceptCond()) {
+                if (cond.getType() == QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER) {
+                    needed = Math.max(needed, cond.getParam()[0]);
+                } else if (!system.triggerCondition(player, data, cond, "", cond.getParam())) {
+                    othersHold = false;
+                }
+            }
+            if (othersHold
+                    && data.getAcceptCondComb() != LogicType.LOGIC_OR
+                    && needed > player.getLevel()
+                    && (best == 0 || needed < best)) best = needed;
+        }
+        return best;
+    }
+
+    /** The Adventure Rank the chapter of a main quest asks for, or 0. */
+    private static int chapterRank(int mainQuestId) {
+        for (var chapter : ChapterData.getBeginQuestChapterMap().values()) {
+            var begin = GameData.getQuestDataMap().get(chapter.getBeginQuestId());
+            if (begin != null && begin.getMainId() == mainQuestId) {
+                return chapter.getNeedPlayerLevel();
+            }
+        }
+        return 0;
     }
 
     /** The English title, or nothing for quests without one (prologue parts, test rows). */

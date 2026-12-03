@@ -32,15 +32,14 @@ public final class LuaShellTest {
     @DisplayName("branding string length byte matches its contents")
     public void lengthByteAgrees() throws Exception {
         byte[] b = shell();
-        String text = asText(b);
+        String branding = "Grasscutter 0.0.0 | UID:";
 
-        int start = text.indexOf("<color=");
+        int start = asText(b).indexOf(branding);
         assertTrue(start > 0, "no branding string in the shell");
-        int end = text.indexOf("</color>", text.indexOf('|', start)) + "</color>".length();
 
-        // Tag 20 then a single byte holding the content length plus the terminator.
-        assertEquals(20, b[start - 2] & 0xFF, "string type tag");
-        assertEquals(end - start + 1, b[start - 1] & 0xFF, "length byte");
+        // Tag 4 (short string) then a single byte holding the content length plus one.
+        assertEquals(4, b[start - 2] & 0xFF, "string type tag");
+        assertEquals(branding.length() + 1, b[start - 1] & 0xFF, "length byte");
     }
 
     @Test
@@ -51,6 +50,7 @@ public final class LuaShellTest {
         assertTrue(text.contains("UID:"), "the gsub pattern must survive");
         assertTrue(text.contains("0.0.0"), "version placeholder must be present for stamping");
         assertFalse(text.contains("_b47c23"), "the build hash placeholder must be gone");
+        assertFalse(text.contains("<color="), "the watermark keeps the client's own style");
     }
 
     @Test

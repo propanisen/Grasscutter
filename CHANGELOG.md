@@ -3,6 +3,13 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Changed
+
+- The watermark in the bottom right corner now reads `Grasscutter 7.2.0 | UID: 2` in the client's
+  own white style, instead of a pink `Grasscutter_7.2.0 | 2`.
+
 ## v7.2.0-3 (2026-12-03)
 
 ### Fixed

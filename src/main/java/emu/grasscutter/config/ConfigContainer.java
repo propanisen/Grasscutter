@@ -358,6 +358,10 @@ public class ConfigContainer {
 
         public String defaultName = "Grasscutter";
 
+        /* Paimon menu icons the client hides ("coverSwitch" in the region config). Read on every
+         * region request, so `reload config` applies it at the next login. */
+        public int[] hiddenMenuIcons = {40, 41, 42};
+
         /* Controls whether http requests should be logged in console or not */
         public ServerDebugMode logRequests = ServerDebugMode.NONE;
     }

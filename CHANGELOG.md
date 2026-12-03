@@ -12,6 +12,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ### Changed
 
+- The Paimon menu icons the client hides are now set in `config.json`
+  (`server.dispatch.hiddenMenuIcons`, default `[40, 41, 42]`) and read on every login, so
+  `reload config` applies a change without a restart.
 - The notice that the server was updated since your last visit is now a chat message from the
   server. It was a message box whose title and button the client always shows in Chinese.
 

@@ -1,9 +1,11 @@
 package emu.grasscutter.server.http.dispatch;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
+import emu.grasscutter.Grasscutter;
 import java.lang.reflect.Method;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -31,5 +33,21 @@ public final class RegionCustomConfigTest {
         JsonObject config = (JsonObject) m.invoke(null);
 
         assertEquals(GRASSCUTTER_PLAINTEXT, new Gson().toJson(config));
+    }
+
+    @Test
+    @DisplayName("hidden menu icons come from the live config")
+    public void hiddenMenuIconsFollowTheConfig() throws Exception {
+        var dispatch = Grasscutter.getConfig().server.dispatch;
+        var before = dispatch.hiddenMenuIcons;
+        try {
+            dispatch.hiddenMenuIcons = new int[] {7, 8};
+            Method m = RegionHandler.class.getDeclaredMethod("buildRegionCustomConfig");
+            m.setAccessible(true);
+            var json = new Gson().toJson((JsonObject) m.invoke(null));
+            assertTrue(json.endsWith("\"coverSwitch\":[7,8]}"), json);
+        } finally {
+            dispatch.hiddenMenuIcons = before;
+        }
     }
 }

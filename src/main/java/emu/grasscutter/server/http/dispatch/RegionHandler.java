@@ -33,8 +33,6 @@ public final class RegionHandler implements Router {
 
     private static String regionListResponse;
     private static String regionListResponseCN;
-    private static com.google.protobuf.ByteString regionConfigEncrypted;
-    private static com.google.protobuf.ByteString regionConfigEncryptedCN;
 
     public RegionHandler() {
         try { // Read and initialize region data.
@@ -125,34 +123,6 @@ public final class RegionHandler implements Router {
                             updatedQuery,
                             Utils.base64Encode(updatedQuery.toByteString().toByteArray())));
         });
-
-        // Determine config settings.
-        var hiddenIcons = new JsonArray();
-        hiddenIcons.add(40);
-        var codeSwitch = new JsonArray();
-        codeSwitch.add(4334);
-
-        // Create a config object.
-        var customConfig = new JsonObject();
-        customConfig.addProperty("sdkenv", "2");
-        customConfig.addProperty("checkdevice", "false");
-        customConfig.addProperty("loadPatch", "false");
-        customConfig.addProperty("showexception", String.valueOf(GameConstants.DEBUG));
-        customConfig.addProperty("regionConfig", "pm|fk|add");
-        customConfig.addProperty("downloadMode", "0");
-        customConfig.add("codeSwitch", codeSwitch);
-        customConfig.add("coverSwitch", hiddenIcons);
-
-        // XOR the config with the key (OS).
-        var encodedConfig = JsonUtils.encode(customConfig).getBytes();
-        Crypto.xor(encodedConfig, Crypto.DISPATCH_KEY);
-        regionConfigEncrypted = ByteString.copyFrom(encodedConfig);
-
-        // CN: modify the sdkenv and re-encrypt.
-        customConfig.addProperty("sdkenv", "0");
-        encodedConfig = JsonUtils.encode(customConfig).getBytes();
-        Crypto.xor(encodedConfig, Crypto.DISPATCH_KEY);
-        regionConfigEncryptedCN = ByteString.copyFrom(encodedConfig);
     }
 
     /** Builds the region list response for a request (address resolved per-request). */
@@ -174,8 +144,7 @@ public final class RegionHandler implements Router {
                 QueryRegionListHttpRsp.newBuilder()
                         .addAllRegionList(servers)
                         .setClientSecretKey(ByteString.copyFrom(Crypto.DISPATCH_SEED))
-                        .setClientCustomConfigEncrypted(
-                                cn ? regionConfigEncryptedCN : regionConfigEncrypted)
+                        .setClientCustomConfigEncrypted(buildClientCustomConfigEncrypted(cn))
                         .setEnableLoginPc(true)
                         .build();
         return Utils.base64Encode(updatedRegionList.toByteString().toByteArray());
@@ -443,6 +412,37 @@ public final class RegionHandler implements Router {
         }
     }
 
+    /** The Paimon menu icons to hide, from {@code server.dispatch.hiddenMenuIcons}. */
+    private static JsonArray hiddenMenuIcons() {
+        var icons = new JsonArray();
+        var configured = Grasscutter.getConfig().server.dispatch.hiddenMenuIcons;
+        if (configured != null) for (int icon : configured) icons.add(icon);
+        return icons;
+    }
+
+    /**
+     * The clientCustomConfig sent with query_region_list, XOR'd with DISPATCH_KEY. Built per
+     * request so that {@code reload config} changes the hidden menu icons without a restart.
+     */
+    private static ByteString buildClientCustomConfigEncrypted(boolean cn) {
+        var codeSwitch = new JsonArray();
+        codeSwitch.add(4334);
+
+        var customConfig = new JsonObject();
+        customConfig.addProperty("sdkenv", cn ? "0" : "2");
+        customConfig.addProperty("checkdevice", "false");
+        customConfig.addProperty("loadPatch", "false");
+        customConfig.addProperty("showexception", String.valueOf(GameConstants.DEBUG));
+        customConfig.addProperty("regionConfig", "pm|fk|add");
+        customConfig.addProperty("downloadMode", "0");
+        customConfig.add("codeSwitch", codeSwitch);
+        customConfig.add("coverSwitch", hiddenMenuIcons());
+
+        var encodedConfig = JsonUtils.encode(customConfig).getBytes();
+        Crypto.xor(encodedConfig, Crypto.DISPATCH_KEY);
+        return ByteString.copyFrom(encodedConfig);
+    }
+
     /**
      * The regionCustomConfig sent with cur_region, kept in step with the query_region_list one.
      *
@@ -452,10 +452,7 @@ public final class RegionHandler implements Router {
      * therefore has to be RSA. Two fields, two algorithms; neither substitutes for the other.
      */
     private static JsonObject buildRegionCustomConfig() {
-        var hiddenIcons = new JsonArray();
-        hiddenIcons.add(40);
-        hiddenIcons.add(41);
-        hiddenIcons.add(42);
+        var hiddenIcons = hiddenMenuIcons();
 
         var codeSwitch = new JsonArray();
         codeSwitch.add(4334);
@@ -549,7 +546,11 @@ public final class RegionHandler implements Router {
             regionInfo.setGateserverPort(baseQuery.getRegionInfo().getGateserverPort());
         }
 
-        return baseQuery.toBuilder().setRegionInfo(regionInfo).build();
+        // Rebuilt per request so that a reloaded config reaches the next login.
+        return baseQuery.toBuilder()
+                .setRegionInfo(regionInfo)
+                .setRegionCustomConfigEncrypted(buildRegionCustomConfigEncrypted())
+                .build();
     }
 
     public static void queryServerAddress(Context ctx) {

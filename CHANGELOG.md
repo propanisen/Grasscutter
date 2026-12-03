@@ -5,6 +5,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Changed
+
+- New welcome mail from propani about the server, how to report bugs and the release-notes mail.
+  Servers that keep the welcome mail in `config.json` need to change it there.
+
 ## v7.2.0-4 (2026-12-03)
 
 ### Fixed

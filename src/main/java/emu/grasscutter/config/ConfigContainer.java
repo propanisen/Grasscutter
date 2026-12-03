@@ -704,9 +704,19 @@ public class ConfigContainer {
             public String title = "Welcome to Grasscutter 7.2.0";
             public String content =
                     """
-                    Hi there!\r\nWelcome to Grasscutter 7.2.0. Have fun!
+                    Hi Traveler!
+
+                    Welcome to Grasscutter 7.2.0, a free and open-source server for Genshin Impact \
+                    7.2, made by propani. It is built for playing the story: Archon and Story Quests \
+                    get fixed one at a time.
+
+                    Found something broken? Open an issue on GitHub, a screenshot helps a lot. Every \
+                    update arrives as a mail like this one, telling you what changed.
+
+                    Have fun!
+                    propani\
                     """;
-            public String sender = "Grasscutter";
+            public String sender = "propani";
             public emu.grasscutter.game.mail.Mail.MailItem[] items = {};
         }
     }

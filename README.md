@@ -11,6 +11,23 @@ A private server for Genshin Impact **7.2.0**, built on Grasscutter.
 
 If you can fix a bug, please help me.
 
+## About this fork
+
+This is [propanisen/Grasscutter](https://github.com/propanisen/Grasscutter), a fork of
+[MeChen618/AstaPS](https://github.com/MeChen618/AstaPS) that collects bug fixes found while running
+the server. Fixes are meant to go back upstream; until they are merged, they live here.
+
+| Fix | Symptom |
+| --- | ------- |
+| No-args constructors for every persisted (`@Entity`) type: `QuestGroupSuite`, `BargainRecord`, `ItemGiveRecord`, `CityInfoData`, `MusicGameBeatmap` | After playing once, logging in again fails: the client shows an error and returns to the login screen, and the server logs `Refused uid …: Loading quests for uid … failed` with `MappingException: No suitable constructor found`. |
+
+`MorphiaEntityScanTest` now checks every `@Entity` class, so a new persisted type without a
+no-args constructor fails the build instead of locking players out.
+
+Related tools for playing on Linux: [GCLauncher](https://github.com/propanisen/GCLauncher) (launcher
+using Proton) and [propanisen/hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal)
+(client patch that works under Wine/Proton).
+
 ## Requirements
 
 |             |                                                                                                                                                                                                                                   |

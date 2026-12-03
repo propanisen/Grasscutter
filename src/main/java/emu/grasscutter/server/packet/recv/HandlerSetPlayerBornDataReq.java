@@ -91,7 +91,7 @@ public class HandlerSetPlayerBornDataReq extends PacketHandler {
         mail.mailContent.sender = welcomeMail.sender;
         mail.mailContent.content =
                 welcomeMail.content
-                        + "\n<type=\"browser\" text=\"GitHub\" href=\"https://github.com/Grasscutters/Grasscutter\"/>";
+                        + "\n<type=\"browser\" text=\"GitHub\" href=\"https://github.com/propanisen/Grasscutter\"/>";
         mail.itemList.addAll(Arrays.asList(welcomeMail.items));
         mail.importance = 1;
         player.sendMail(mail);

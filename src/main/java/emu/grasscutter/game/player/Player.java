@@ -225,6 +225,9 @@ public class Player implements PlayerHook, FieldFetch {
      */
     @Getter @Setter private String lastSeenBuildHash;
 
+    /** The release whose notes this player was last mailed; see ReleaseNews. */
+    @Getter @Setter private String lastNewsRelease;
+
     /** Whether EntryNotice has run for this login. */
     @Transient @Getter @Setter private boolean entryNoticeChecked;
 

@@ -11,10 +11,17 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   of the mail list are not known, so the client never saw "page 1 of 1". The server now sends 1
   under every number those fields can have.
 
+### Added
+
+- **Release notes in the mailbox.** The in-game announcements board does not load with 7.2
+  clients, so every player gets one mail per release with its notes from this changelog, which the
+  build puts into the jar, and a link to the release on GitHub.
+
 ### Changed
 
 - The watermark in the bottom right corner now reads `Grasscutter 7.2.0 | UID: 2` in the client's
   own white style, instead of a pink `Grasscutter_7.2.0 | 2`.
+- The welcome mail links to this repository instead of the original Grasscutter.
 
 ## v7.2.0-3 (2026-12-03)
 

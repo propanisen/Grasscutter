@@ -437,3 +437,10 @@ run {
 
 apply from: 'gradle/protocol-generation.gradle'
 apply from: 'gradle/upgrade.gradle'
+
+// CHANGELOG.md goes into the jar, where ReleaseNews mails each release's notes to players.
+processResources {
+    from(rootProject.file('CHANGELOG.md')) {
+        into 'release'
+    }
+}

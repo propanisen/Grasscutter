@@ -3,6 +3,7 @@ package emu.grasscutter.game.player;
 import static emu.grasscutter.config.Configuration.GAME_INFO;
 
 import emu.grasscutter.BuildConfig;
+import emu.grasscutter.game.mail.ReleaseNews;
 import java.util.Objects;
 
 /**
@@ -39,6 +40,9 @@ public final class EntryNotice {
         }
 
         player.setLastSeenBuildHash(BuildConfig.GIT_HASH);
+
+        // One mail per release with its notes; the announcements board does not load in 7.2.
+        ReleaseNews.sendIfNew(player);
 
         // The welcome banner goes out once per login, half a minute after the player is in.
         var server = player.getServer();

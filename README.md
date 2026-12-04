@@ -37,7 +37,8 @@ gets stuck for you, please open an issue with the quest name and the step it sho
 **Automatic story walk.**
 [`StoryWalkTest`](src/test/java/emu/grasscutter/game/quest/StoryWalkTest.java) creates a new
 player with the real resource pack and plays every quest step the way the client reports it:
-cutscene watched, area entered, NPC talked to, item picked up, and so on. When a quest asks for a
+cutscene watched, area entered, NPC talked to, item picked up or handed over, and so on. Where
+the player picks what to hand over and the story branches on it, the walk takes the first choice. When a quest asks for a
 higher Adventure Rank than the quest rewards gave, the walk raises it, as a player would by
 exploring. It checks the server's side of the story, meaning that each step starts and the next
 quest follows. It cannot check fights, scene scripts or what the client shows, so a passing walk
@@ -58,9 +59,9 @@ does not prove that a chapter plays well. The latest walk:
 | Yoimiya's Story Quest, *The Firework Girl's Strange Stories* to *Together Under the Fireworks* | complete |
 | Ayaka's Story Quest, *A Private Commission* to *With You* | complete |
 | Chapter II Act II, *Amidst Stormy Judgment* | complete |
-| Chapter II Act III, *In the Name of the Resistance* | the walk stops where you hand items to an NPC, which it cannot do; play it in the game |
+| Chapter II Act III, *In the Name of the Resistance* to *Wishes* | complete, 2 fights skipped |
 
-In total the walk finishes about 860 quest steps in 101 main quests.
+In total the walk finishes about 990 quest steps in 114 main quests.
 
 The main known gap is lost start conditions. In the 7.2 data, 657 quest steps in the middle of a quest
 wait for "quest 0", which no player can finish. For 188 of them, among them two in Ayaka's Story

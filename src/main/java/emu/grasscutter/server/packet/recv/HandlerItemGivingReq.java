@@ -1,8 +1,8 @@
 package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.giving.GivingData;
-import emu.grasscutter.data.excels.giving.GivingData.GiveMethod;
 import emu.grasscutter.data.excels.giving.GivingData.GiveType;
 import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.ItemType;
@@ -13,6 +13,7 @@ import emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketItemGivingRsp;
 import emu.grasscutter.server.packet.send.PacketItemGivingRsp.Mode;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -30,21 +31,35 @@ public final class HandlerItemGivingReq extends PacketHandler {
                     || player.getSession() != session) return;
             int givingId = req.getGivingId();
             var data = GameData.getGivingDataMap().get(givingId);
-            boolean success =
-                    givingId > 0
-                            && data != null
-                            && data.getGiveType() == GiveType.QUEST
-                            && data.getGivingMethod() == GiveMethod.GIVING_METHOD_EXACT
-                            && player.getQuestManager()
-                                    .tryCompleteExactItemGiving(
-                                            givingId,
-                                            () ->
-                                                    submitExactItems(
-                                                            player.getInventory(), data, req));
-            session.send(
-                    success
-                            ? new PacketItemGivingRsp(givingId, Mode.EXACT_SUCCESS)
-                            : new PacketItemGivingRsp());
+            var quests = player.getQuestManager();
+            var inventory = player.getInventory();
+            if (givingId <= 0 || data == null || data.getGiveType() != GiveType.QUEST) {
+                session.send(new PacketItemGivingRsp());
+                return;
+            }
+            switch (data.getGivingMethod()) {
+                case GIVING_METHOD_EXACT -> {
+                    boolean success =
+                            quests.tryCompleteExactItemGiving(
+                                    givingId, () -> submitExactItems(inventory, data, req));
+                    session.send(
+                            success
+                                    ? new PacketItemGivingRsp(givingId, Mode.EXACT_SUCCESS)
+                                    : new PacketItemGivingRsp());
+                }
+                case GIVING_METHOD_VAGUE_GROUP -> {
+                    int[] group = {0};
+                    boolean success =
+                            quests.tryCompleteGroupItemGiving(
+                                    givingId,
+                                    () -> group[0] = submitGroupItems(inventory, data, req));
+                    session.send(
+                            success
+                                    ? new PacketItemGivingRsp(givingId, group[0])
+                                    : new PacketItemGivingRsp());
+                }
+                default -> session.send(new PacketItemGivingRsp());
+            }
         });
     }
 
@@ -61,38 +76,84 @@ public final class HandlerItemGivingReq extends PacketHandler {
         }
         if (expected.isEmpty()) return false;
 
-        boolean hasItemIds = req.getItemParamListCount() > 0;
-        boolean hasGuids = req.getItemGuidCountMapCount() > 0;
-        if (!hasItemIds && !hasGuids) return false;
-        if (hasItemIds) {
-            var byId = new HashMap<Integer, Integer>();
-            for (var item : req.getItemParamListList()) {
-                if (!addQuantity(byId, item.getItemId(), item.getCount())) return false;
-            }
-            if (!expected.equals(byId)) return false;
-        }
-
         synchronized (inventory) {
-            if (hasGuids) {
-                var byGuid = new HashMap<Integer, Integer>();
-                for (var entry : req.getItemGuidCountMapMap().entrySet()) {
-                    var item = inventory.getItemByGuid(entry.getKey());
-                    int count = entry.getValue();
-                    if (item == null
-                            || item.getItemType() != ItemType.ITEM_MATERIAL
-                            || item.getCount() < count
-                            || inventory.getItemById(item.getItemId()) != item
-                            || !addQuantity(byGuid, item.getItemId(), count)) {
-                        return false;
-                    }
-                }
-                if (!expected.equals(byGuid)) return false;
-            }
-
+            if (!expected.equals(requestedItems(inventory, req))) return false;
             return data.isRemoveItem()
                     ? inventory.payItems(costs, 1, ActionReason.ItemGiving)
                     : inventory.canPayItems(costs, 1);
         }
+    }
+
+    /**
+     * Takes the items of a hand-in where the player picks what to give: as many items as the giving
+     * asks for ({@code givingGroupCount}), all from one of its groups.
+     *
+     * @return The group the items belong to, or 0 when they do not fit or cannot be paid.
+     */
+    public static int submitGroupItems(Inventory inventory, GivingData data, ItemGivingReq req) {
+        var groupIds = data.getGivingGroupIds();
+        if (groupIds == null) return 0;
+        synchronized (inventory) {
+            var given = requestedItems(inventory, req);
+            if (given == null) return 0;
+            long total = given.values().stream().mapToLong(Integer::longValue).sum();
+            if (total != Math.max(1, data.getGivingGroupCount())) return 0;
+
+            int groupId = 0;
+            for (var id : groupIds) {
+                var group = GameData.getGivingGroupDataMap().get((int) id);
+                if (group != null
+                        && group.getItemIds() != null
+                        && group.getItemIds().containsAll(given.keySet())) {
+                    groupId = id;
+                    break;
+                }
+            }
+            if (groupId == 0) return 0;
+
+            var costs = new ArrayList<ItemParamData>();
+            given.forEach((itemId, count) -> costs.add(new ItemParamData(itemId, count)));
+            boolean paid =
+                    data.isRemoveItem()
+                            ? inventory.payItems(costs, 1, ActionReason.ItemGiving)
+                            : inventory.canPayItems(costs, 1);
+            return paid ? groupId : 0;
+        }
+    }
+
+    /**
+     * The items of the request by item id. The client may name them by id, by inventory guid, or
+     * both; with both, they must agree. Null when the request is empty or names items the player
+     * does not have.
+     */
+    private static Map<Integer, Integer> requestedItems(Inventory inventory, ItemGivingReq req) {
+        boolean hasItemIds = req.getItemParamListCount() > 0;
+        boolean hasGuids = req.getItemGuidCountMapCount() > 0;
+        if (!hasItemIds && !hasGuids) return null;
+
+        Map<Integer, Integer> byId = null;
+        if (hasItemIds) {
+            byId = new HashMap<>();
+            for (var item : req.getItemParamListList()) {
+                if (!addQuantity(byId, item.getItemId(), item.getCount())) return null;
+            }
+        }
+        if (!hasGuids) return byId;
+
+        var byGuid = new HashMap<Integer, Integer>();
+        for (var entry : req.getItemGuidCountMapMap().entrySet()) {
+            var item = inventory.getItemByGuid(entry.getKey());
+            int count = entry.getValue();
+            if (item == null
+                    || item.getItemType() != ItemType.ITEM_MATERIAL
+                    || item.getCount() < count
+                    || inventory.getItemById(item.getItemId()) != item
+                    || !addQuantity(byGuid, item.getItemId(), count)) {
+                return null;
+            }
+        }
+        if (byId != null && !byId.equals(byGuid)) return null;
+        return byGuid;
     }
 
     private static boolean addQuantity(Map<Integer, Integer> quantities, int itemId, int count) {

@@ -5,6 +5,13 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+
+- **Handing items to an NPC where you pick what to give did nothing**, e.g. the gift in
+  *In the Name of the Resistance* (Chapter II Act III). The server only knew hand-ins of fixed
+  items; 255 hand-ins in the game let the player pick one item of a group, and the story goes on
+  depending on the pick. The automatic story walk now gets through all of Chapter II Act III.
+
 ## v7.2.0-6 (2026-12-04)
 
 ### Added

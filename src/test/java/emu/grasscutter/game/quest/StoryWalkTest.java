@@ -10,6 +10,7 @@ import emu.grasscutter.config.Configuration;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.ResourceLoader;
 import emu.grasscutter.data.excels.ChapterData;
+import emu.grasscutter.data.excels.giving.GivingData;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.database.DatabaseManager;
 import emu.grasscutter.game.activity.ActivityManager;
@@ -28,8 +29,11 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq;
+import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.packet.recv.HandlerItemGivingReq;
 import emu.grasscutter.utils.lang.Language;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.nio.file.Files;
@@ -133,6 +137,8 @@ final class StoryWalkTest {
         var tried = new HashSet<Integer>();
         var skipped = new TreeMap<Integer, String>();
         var rankUps = new ArrayList<String>();
+        var handIns = new ArrayList<String>();
+        var triedGivings = new HashSet<Integer>();
         String endReason = "the walk ran out of rounds";
         for (int round = 0; round < MAX_ROUNDS; round++) {
             var waiting = waitingSteps(quests);
@@ -170,6 +176,41 @@ final class StoryWalkTest {
                 } else {
                     tried.add(step.getSubQuestId());
                 }
+                continue;
+            }
+
+            // A quest may wait for the player to hand something over and pick what, e.g. one of
+            // two dishes; the next step depends on the pick. Hand over the first choice through
+            // the server's own check, as a player picking the first answer.
+            var giving = nextGroupGiving(player, triedGivings);
+            if (giving != null) {
+                triedGivings.add(giving.getId());
+                int groupId = giving.getGivingGroupIds().get(0);
+                int itemId = GameData.getGivingGroupDataMap().get(groupId).getItemIds().get(0);
+                int count = Math.max(1, giving.getGivingGroupCount());
+                player.getInventory().addItem(itemId, count);
+                var request =
+                        ItemGivingReq.newBuilder()
+                                .setGivingId(giving.getId())
+                                .addItemParamList(
+                                        ItemParam.newBuilder().setItemId(itemId).setCount(count))
+                                .build();
+                boolean given =
+                        quests.tryCompleteGroupItemGiving(
+                                giving.getId(),
+                                () ->
+                                        HandlerItemGivingReq.submitGroupItems(
+                                                player.getInventory(), giving, request));
+                drain();
+                handIns.add(
+                        giving.getId()
+                                + ": "
+                                + count
+                                + " x "
+                                + itemId
+                                + " of group "
+                                + groupId
+                                + (given ? "" : ", refused"));
                 continue;
             }
 
@@ -226,6 +267,8 @@ final class StoryWalkTest {
         report.append("Adventure Rank at the end: ").append(player.getLevel()).append('\n');
         report.append("Rank raised by exploring: ").append(rankUps.size()).append('\n');
         rankUps.forEach(r -> report.append("  ").append(r).append('\n'));
+        report.append("Items handed over: ").append(handIns.size()).append('\n');
+        handIns.forEach(h -> report.append("  ").append(h).append('\n'));
         report.append("Steps finished in order: ").append(finishedOrder.size()).append('\n');
         finishedOrder.forEach(id -> report.append("  ").append(id).append('\n'));
         report.append("Steps skipped because they need the scene: ")
@@ -313,6 +356,24 @@ final class StoryWalkTest {
             }
             default -> {}
         }
+    }
+
+    /** An active hand-in where the player picks from groups, not yet tried by the walk. */
+    private static GivingData nextGroupGiving(Player player, Set<Integer> tried) {
+        for (var record : player.getPlayerProgress().getItemGivings().values()) {
+            var data = GameData.getGivingDataMap().get(record.getGivingId());
+            if (record.isFinished()
+                    || tried.contains(record.getGivingId())
+                    || data == null
+                    || data.getGivingMethod() != GivingData.GiveMethod.GIVING_METHOD_VAGUE_GROUP
+                    || data.getGivingGroupIds() == null
+                    || data.getGivingGroupIds().isEmpty()) continue;
+            var group = GameData.getGivingGroupDataMap().get((int) data.getGivingGroupIds().get(0));
+            if (group == null || group.getItemIds() == null || group.getItemIds().isEmpty())
+                continue;
+            return data;
+        }
+        return null;
     }
 
     private static List<GameQuest> waitingSteps(QuestManager quests) {

@@ -21,6 +21,7 @@ import java.util.*;
 import java.util.concurrent.*;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
+import java.util.function.IntSupplier;
 import java.util.stream.Collectors;
 import javax.annotation.Nonnull;
 import lombok.*;
@@ -168,6 +169,25 @@ public final class QuestManager extends BasePlayerManager {
             removeGivingItemAction(givingId);
         }
         triggerEvent(QuestCond.QUEST_COND_ITEM_GIVING_FINISHED, "", givingId, 0);
+        return true;
+    }
+
+    /**
+     * Completes a hand-in where the player picks what to give from one of several groups, e.g. one
+     * of two dishes. The giving must have been activated by its quest. {@code submitItems} checks
+     * and takes the items and returns the group they belong to, or 0 when they do not fit. The
+     * group is passed on, because quests branch on it.
+     */
+    public synchronized boolean tryCompleteGroupItemGiving(int givingId, IntSupplier submitItems) {
+        var givings = player.getPlayerProgress().getItemGivings();
+        var record = givings == null ? null : givings.get(givingId);
+        if (record == null || record.isFinished()) return false;
+        int groupId = submitItems.getAsInt();
+        if (groupId <= 0) return false;
+
+        removeGivingItemAction(givingId);
+        triggerEvent(QuestContent.QUEST_CONTENT_FINISH_ITEM_GIVING, "", givingId, groupId);
+        triggerEvent(QuestCond.QUEST_COND_ITEM_GIVING_FINISHED, "", givingId, groupId);
         return true;
     }
 

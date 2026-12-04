@@ -21,6 +21,16 @@ public final class PacketItemGivingRsp extends BasePacket {
         this.setData(packet);
     }
 
+    /** A group hand-in succeeded with items of {@code groupId}. */
+    public PacketItemGivingRsp(int givingId, int groupId) {
+        super(PacketOpcodes.ItemGivingRsp);
+        this.setData(
+                ItemGivingRsp.newBuilder()
+                        .setRetcode(0)
+                        .setGivingId(givingId)
+                        .setGivingGroupId(groupId));
+    }
+
     public enum Mode {
         GROUP_SUCCESS,
         EXACT_SUCCESS,

@@ -5,6 +5,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-6 (2026-12-04)
+
 ### Added
 
 - **Character birthday letters.** On a character's birthday every player gets their letter with

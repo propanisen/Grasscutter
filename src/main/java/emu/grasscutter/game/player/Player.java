@@ -232,6 +232,10 @@ public class Player implements PlayerHook, FieldFetch {
     @Transient @Getter @Setter private boolean entryNoticeChecked;
 
     @Getter @Setter private int lastBirthdayMailYear;
+
+    /** The game day whose character birthday letters this player got; see BirthdayLetters. */
+    @Getter @Setter private String lastBirthdayLettersDay;
+
     private Set<Integer> forcedFinishedQuests;
 
     /** SotS goddess GroupSuiteNotify debounce (groupId) — not persisted. */
@@ -1727,6 +1731,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.resetConsumedBlossomsForNewDay();
 
         BirthdayMailSystem.checkAndSend(this, currentDate);
+        BirthdayLetters.sendToday(this, currentDate);
 
         this.setLastDailyReset(currentTime);
         if (this.scene != null && this.scene.getBlossomManager() != null) {

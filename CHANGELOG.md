@@ -5,6 +5,15 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Added
+
+- **Character birthday letters.** On a character's birthday every player gets their letter with
+  a small gift: the original letters of the characters up to 3.4, and a short letter from Paimon
+  for every character released after that, up to 7.2. They are in `data/BirthdayLetters.json`;
+  `birthdayMail.characterLetters` in `config.json` turns them off.
+- **A welcome gift.** The welcome mail now comes with 1,000,000 Primogems and 10,000,000 Mora.
+  Servers that keep the welcome mail in `config.json` need to add the items there.
+
 ## v7.2.0-5 (2026-12-04)
 
 ### Changed

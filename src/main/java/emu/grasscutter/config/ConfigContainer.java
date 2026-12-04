@@ -629,6 +629,8 @@ public class ConfigContainer {
             public boolean enabled = true;
             /* How many days the birthday mail stays claimable before it expires. */
             public int expireDays = 7;
+            /* Should characters send their birthday letters (data/BirthdayLetters.json)? */
+            public boolean characterLetters = true;
             /* The items attached to the birthday mail. Defaults to Mora and Primogems. */
             public GiftItem[] gifts =
                     new GiftItem[] {
@@ -713,11 +715,16 @@ public class ConfigContainer {
                     Found something broken? Open an issue on GitHub, a screenshot helps a lot. Every \
                     update arrives as a mail like this one, telling you what changed.
 
+                    A small gift to start with is attached: 1,000,000 Primogems and 10,000,000 Mora.
+
                     Have fun!
                     propani\
                     """;
             public String sender = "propani";
-            public emu.grasscutter.game.mail.Mail.MailItem[] items = {};
+            public emu.grasscutter.game.mail.Mail.MailItem[] items = {
+                new emu.grasscutter.game.mail.Mail.MailItem(201, 1_000_000), // Primogem
+                new emu.grasscutter.game.mail.Mail.MailItem(202, 10_000_000) // Mora
+            };
         }
     }
 

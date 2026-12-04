@@ -5,6 +5,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-7 (2026-12-04)
+
 ### Fixed
 
 - **Handing items to an NPC where you pick what to give did nothing**, e.g. the gift in

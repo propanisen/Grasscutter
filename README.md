@@ -60,6 +60,10 @@ does not prove that a chapter plays well. The latest walk:
 | Ayaka's Story Quest, *A Private Commission* to *With You* | complete |
 | Chapter II Act II, *Amidst Stormy Judgment* | complete |
 | Chapter II Act III, *In the Name of the Resistance* to *Wishes* | complete, 2 fights skipped |
+| Chapter II Act IV (Liyue), *Jade Chamber Rising* to *Where the Heart Finds Rest* | complete |
+| Interlude Chapter Act II, *In the Depths, an Unexpected Reunion* to *The Black Serpent Knights' Glory* | complete |
+| Interlude Chapter Act III, *The Unexpected Guest* | does not start: it needs four other quests, among them *A Teapot to Call Home* and *Wherefore Did the Spiritstone Descend?*, whose start conditions are lost |
+| Chapter III (Sumeru) | does not start: the start condition of its first step is lost |
 
 In total the walk finishes about 990 quest steps in 114 main quests.
 

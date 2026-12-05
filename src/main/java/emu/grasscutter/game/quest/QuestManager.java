@@ -406,6 +406,39 @@ public final class QuestManager extends BasePlayerManager {
     }
 
     /**
+     * Checks again whether steps of running quests that wait for other steps can start now. A step
+     * is only checked when one it waits for changes state, so a step whose start condition was
+     * corrected in the data stayed unstarted in saves where that change lay in the past.
+     */
+    void recheckWaitingSteps(List<GameMainQuest> activeQuests) {
+        for (int[] wait : waitedForSteps(activeQuests))
+            this.queueEvent(QuestCond.QUEST_COND_STATE_EQUAL, wait[0], wait[1]);
+    }
+
+    /** The steps and states that unstarted steps of these quests wait for, each once. */
+    static List<int[]> waitedForSteps(List<GameMainQuest> activeQuests) {
+        var seen = new HashSet<Long>();
+        var waits = new ArrayList<int[]>();
+        for (var main : activeQuests) {
+            for (var step : main.getChildQuests().values()) {
+                if (step.getState() != QuestState.QUEST_STATE_UNSTARTED
+                        || step.getQuestData() == null
+                        || step.getQuestData().getAcceptCond() == null) continue;
+                for (var condition : step.getQuestData().getAcceptCond()) {
+                    if (condition.getType() != QuestCond.QUEST_COND_STATE_EQUAL
+                            || condition.getParam() == null
+                            || condition.getParam().length < 2) continue;
+                    int questId = condition.getParam()[0];
+                    int state = condition.getParam()[1];
+                    if (seen.add(((long) questId << 8) | state))
+                        waits.add(new int[] {questId, state});
+                }
+            }
+        }
+        return waits;
+    }
+
+    /**
      * Called once the player's activity manager exists, after {@link #onLogin}: the next chapter's
      * entry after Liyue Act IV is gated on an activity having ended, and checking it earlier hit a
      * null activity manager.
@@ -443,6 +476,7 @@ public final class QuestManager extends BasePlayerManager {
 
         if (isQuestingActive()) {
             this.resumeMainQuestHandoffs();
+            this.recheckWaitingSteps(activeQuests);
             eventExecutor.submit(() -> LiyueDainsleifEntrySupport.resumeOnLogin(this));
             eventExecutor.submit(() -> MondstadtStoryQuestSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> RequiredStoryChapterSupport.resumeOnLogin(this));

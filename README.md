@@ -62,16 +62,18 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter II Act III, *In the Name of the Resistance* to *Wishes* | complete, 2 fights skipped |
 | Chapter II Act IV (Liyue), *Jade Chamber Rising* to *Where the Heart Finds Rest* | complete |
 | Interlude Chapter Act II, *In the Depths, an Unexpected Reunion* to *The Black Serpent Knights' Glory* | complete |
-| Interlude Chapter Act III, *The Unexpected Guest* | does not start: it needs four other quests, among them *A Teapot to Call Home* and *Wherefore Did the Spiritstone Descend?*, whose start conditions are lost |
-| Chapter III (Sumeru) | does not start: the start condition of its first step is lost |
+| Interlude Chapter Act III, *The Unexpected Guest* | starts, but stops at its first steps: they wait for three world quest chains that do not start in the walk |
+| Chapter III (Sumeru), *A Forest of Change* to *Where the Boat of Consciousness Lies* | complete |
 
-In total the walk finishes about 990 quest steps in 114 main quests.
+In total the walk finishes about 2680 quest steps and 309 main quests, and ends at Adventure Rank 37.
 
-The main known gap is lost start conditions. In the 7.2 data, 657 quest steps in the middle of a quest
-wait for "quest 0", which no player can finish. For 188 of them, among them two in Ayaka's Story
-Quest, the server puts back the condition from the game 3.7 data
-(`src/main/resources/quests/restored_accept_conditions.json`). The rest are newer than 3.7 or were
-already unreadable there, among them 78 steps in Archon Quests from Sumeru on.
+The main known gap is lost start conditions. In the 7.2 data, many quest steps wait for
+"quest 0", which no player can finish. The server puts back the conditions of older game data
+where it still has them: from the 3.7 data
+(`src/main/resources/quests/restored_accept_conditions.json`), from the 5.0 data
+(`restored_accept_conditions_5_0.json`) and from a community 6.5 resource pack
+(`restored_accept_conditions_6_5.json`). Since game 3.0 the client data no longer carries these
+conditions at all, so steps newer than all three sources cannot be restored from data.
 
 To run it yourself, with MongoDB
 running and `resources/` in place:

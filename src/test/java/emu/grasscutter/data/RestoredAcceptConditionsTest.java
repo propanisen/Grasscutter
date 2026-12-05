@@ -115,6 +115,24 @@ class RestoredAcceptConditionsTest {
         assertTrue(ids.contains(7104405), "Chasm");
     }
 
+    @Test
+    void bundledTalkDeadlockTableIsWellFormed() {
+        var ids = new HashSet<Integer>();
+        var entries = RestoredAcceptConditions.read(RestoredAcceptConditions.TALK_DEADLOCK);
+        assertFalse(entries.isEmpty());
+        for (var entry : entries) {
+            assertTrue(ids.add(entry.subId), "listed twice: " + entry.subId);
+            assertTrue(entry.after > 0, "no step named for " + entry.subId);
+            assertFalse(entry.acceptCond.isEmpty(), "conditions of " + entry.subId);
+            for (var cond : entry.acceptCond)
+                assertNotNull(cond.getType(), "type in " + entry.subId);
+        }
+        // "Kaeya's Problem": the talk that finishes 46103 needs 46104 running.
+        var kaeya = entries.stream().filter(e -> e.subId == 46104).findFirst().orElseThrow();
+        assertEquals(46103, kaeya.after);
+        assertArrayEquals(new int[] {46109, 3}, kaeya.acceptCond.get(0).getParam());
+    }
+
     private static List<RestoredAcceptConditions.Entry> bypass(int after) {
         return List.of(
                 JsonUtils.decode(

@@ -43,6 +43,7 @@ public final class RestoredAcceptConditions {
     static final String RESOURCE_5_0 = "/quests/restored_accept_conditions_5_0.json";
     static final String RESOURCE_6_5 = "/quests/restored_accept_conditions_6_5.json";
     static final String DEAD_STEP_BYPASS = "/quests/dead_step_bypass_5_0.json";
+    static final String TALK_DEADLOCK = "/quests/talk_deadlock_6_5.json";
 
     private RestoredAcceptConditions() {}
 
@@ -51,7 +52,8 @@ public final class RestoredAcceptConditions {
         return apply(read(RESOURCE))
                 + apply(read(RESOURCE_5_0))
                 + apply(read(RESOURCE_6_5))
-                + applyBypass(read(DEAD_STEP_BYPASS));
+                + applyBypass(read(DEAD_STEP_BYPASS))
+                + applyBypass(read(TALK_DEADLOCK));
     }
 
     /**
@@ -61,6 +63,14 @@ public final class RestoredAcceptConditions {
      * Quest waits behind 1202110 that way, the Chasm behind 7104401 to 7104404. The table gives the
      * steps after them their 5.0 start condition back and keeps the unused steps from starting, as
      * in the 5.0 data. A step is only changed while it still waits for exactly the step named.
+     *
+     * <p>{@code /quests/talk_deadlock_6_5.json} uses the same rule for another kind of stop. Some
+     * steps finish on a talk that the client only offers while a later step runs, and in the 7.2
+     * data that later step only starts once the first one is finished. In "Kaeya's Problem", step
+     * 46103 finishes on talk 46104, which needs step 46104 running, and 46104 waited for 46103. In
+     * the 6.5 data these steps start together. For every main quest with such a stop, the table
+     * gives each step that waits for the step before it its 6.5 start condition back where that
+     * differs, the condition types are known and the steps it names exist.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;

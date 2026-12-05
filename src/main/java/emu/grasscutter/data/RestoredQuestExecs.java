@@ -1,0 +1,64 @@
+package emu.grasscutter.data;
+
+import emu.grasscutter.Grasscutter;
+import emu.grasscutter.data.excels.quest.QuestData.QuestExecParam;
+import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.JsonUtils;
+import java.io.StringReader;
+import java.nio.charset.StandardCharsets;
+import java.util.List;
+
+/**
+ * Puts back the actions of quest steps that the 7.2 data lost.
+ *
+ * <p>In the 7.2 data thousands of steps have no actions for when they start, finish or fail, while
+ * the quest table of the "6.5.0 GC" resource pack (guyuqaq/LunaGC-Resources) still has them. These
+ * actions spawn the chests, monsters and NPCs a step needs. In Kaeya's Story Quest, step 46204
+ * waits for an item from a chest that its start action puts in Mondstadt; without it there was no
+ * chest and the quest could not go on.
+ *
+ * <p>{@code /quests/restored_execs_6_5.json} lists, for steps in the same main quest in both data
+ * sets, the 6.5 actions of every list that is empty in 7.2, both in the quest table and in the
+ * per-quest data. A list is only taken whole, when the server runs every action in it and every
+ * scene group it names exists. A list that the 7.2 data fills is never changed.
+ */
+public final class RestoredQuestExecs {
+    static final String RESOURCE = "/quests/restored_execs_6_5.json";
+
+    private RestoredQuestExecs() {}
+
+    /** Applies the table to the loaded quest data; returns how many lists were restored. */
+    public static int apply() {
+        int restored = apply(read(RESOURCE));
+        Grasscutter.getLogger().debug("Restored actions of {} quest step lists.", restored);
+        return restored;
+    }
+
+    static int apply(List<Entry> entries) {
+        int restored = 0;
+        for (var entry : entries) {
+            var quest = GameData.getQuestDataMap().get(entry.subId);
+            if (quest == null) continue;
+            restored += quest.restoreExecs(entry.beginExec, entry.finishExec, entry.failExec);
+        }
+        return restored;
+    }
+
+    static List<Entry> read(String resource) {
+        try {
+            var raw = new String(FileUtils.readResource(resource), StandardCharsets.UTF_8);
+            return JsonUtils.loadToList(new StringReader(raw), Entry.class);
+        } catch (Exception e) {
+            Grasscutter.getLogger()
+                    .error("Could not read the restored quest actions in " + resource, e);
+            return List.of();
+        }
+    }
+
+    static final class Entry {
+        int subId;
+        List<QuestExecParam> beginExec;
+        List<QuestExecParam> finishExec;
+        List<QuestExecParam> failExec;
+    }
+}

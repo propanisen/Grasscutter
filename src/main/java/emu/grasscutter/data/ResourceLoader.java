@@ -94,6 +94,7 @@ public final class ResourceLoader {
         loadSpawnData();
         loadQuests();
         RestoredAcceptConditions.apply();
+        RestoredQuestExecs.apply();
         loadParentQuestVideoKeys();
         loadScriptSceneData();
 

@@ -74,6 +74,36 @@ public class QuestData extends GameResource {
     }
 
     /**
+     * Fills action lists that are empty with the given ones, leaving any list the data already has.
+     * Returns how many lists were filled.
+     */
+    public int restoreExecs(
+            List<QuestExecParam> begin, List<QuestExecParam> finish, List<QuestExecParam> fail) {
+        int restored = 0;
+        if (isEmptyExec(this.beginExec) && !isEmptyExec(begin)) {
+            this.beginExec = usableExecs(begin);
+            restored++;
+        }
+        if (isEmptyExec(this.finishExec) && !isEmptyExec(finish)) {
+            this.finishExec = usableExecs(finish);
+            restored++;
+        }
+        if (isEmptyExec(this.failExec) && !isEmptyExec(fail)) {
+            this.failExec = usableExecs(fail);
+            restored++;
+        }
+        return restored;
+    }
+
+    private static boolean isEmptyExec(List<QuestExecParam> execs) {
+        return execs == null || execs.stream().noneMatch(p -> p != null && p.type != null);
+    }
+
+    private static List<QuestExecParam> usableExecs(List<QuestExecParam> execs) {
+        return execs.stream().filter(p -> p != null && p.type != null).toList();
+    }
+
+    /**
      * Keep QuestExcel actions authoritative when present, but use the per-subquest BinOutput
      * actions when the Excel export has no usable entries. Quest 35302 requires its beginExec
      * group-suite refresh to spawn the combat-training slime.

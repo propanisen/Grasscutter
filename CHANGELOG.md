@@ -3,6 +3,17 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+
+- A reward multiplier, `server.game.gameOptions.rates.rewards` in `config.json` (default 1). With
+  4 or 8, quest, chest, drop, gathering, achievement, Adventure Rank, commission and expedition
+  rewards give 4 or 8 times as much: Mora, Primogems, experience (including Adventure EXP from
+  chests) and materials. Quest items, keys, Resin, characters, weapons and artifacts keep their
+  count, so quests that count items still work. Purchases, crafting, mail and `give` are not
+  multiplied.
+
 ## v7.2.0-13 (2026-12-05)
 
 ### Fixed

@@ -555,6 +555,13 @@ public class ConfigContainer {
         public static class Rates {
             public float adventureExp = 1.0f;
             public float mora = 1.0f;
+
+            /**
+             * Multiplies rewards from quests, chests, drops, achievements, Adventure Rank and other
+             * reward sources, e.g. 4 or 8. Only Mora, Primogems, experience and plain materials
+             * grow; quest items, keys, characters and equipment keep their count.
+             */
+            public float rewards = 1.0f;
         }
 
         /** Spiral Abyss. */

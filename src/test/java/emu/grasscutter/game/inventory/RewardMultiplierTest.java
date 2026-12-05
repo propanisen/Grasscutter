@@ -1,0 +1,92 @@
+package emu.grasscutter.game.inventory;
+
+import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
+import static org.junit.jupiter.api.Assertions.*;
+
+import com.google.gson.Gson;
+import emu.grasscutter.ServerResourceFixture;
+import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.game.props.ActionReason;
+import java.util.List;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+
+@ExtendWith(ServerResourceFixture.class)
+class RewardMultiplierTest {
+    private static final Gson GSON = new Gson();
+    private float saved;
+
+    private static ItemData item(String json) {
+        return GSON.fromJson(json, ItemData.class);
+    }
+
+    private static final ItemData MORA = item("{\"id\":202,\"itemType\":\"ITEM_VIRTUAL\"}");
+    private static final ItemData RESIN = item("{\"id\":106,\"itemType\":\"ITEM_VIRTUAL\"}");
+    private static final ItemData ORE =
+            item("{\"id\":101001,\"itemType\":\"ITEM_MATERIAL\",\"stackLimit\":9999}");
+    private static final ItemData QUEST_ITEM =
+            item(
+                    "{\"id\":100530,\"itemType\":\"ITEM_MATERIAL\",\"materialType\":\"MATERIAL_QUEST\","
+                            + "\"stackLimit\":9999}");
+    private static final ItemData SMALL_STACK =
+            item("{\"id\":101002,\"itemType\":\"ITEM_MATERIAL\",\"stackLimit\":10}");
+    private static final ItemData WEAPON = item("{\"id\":11101,\"itemType\":\"ITEM_WEAPON\"}");
+
+    @BeforeEach
+    void setUp() {
+        saved = GAME_OPTIONS.rates.rewards;
+        GAME_OPTIONS.rates.rewards = 8f;
+    }
+
+    @AfterEach
+    void tearDown() {
+        GAME_OPTIONS.rates.rewards = saved;
+    }
+
+    @Test
+    void rewardsOfCurrencyAndMaterialsAreMultiplied() {
+        assertEquals(
+                800,
+                RewardMultiplier.scale(new GameItem(MORA, 100), ActionReason.QuestReward)
+                        .getCount());
+        assertEquals(
+                40,
+                RewardMultiplier.scale(new GameItem(ORE, 5), ActionReason.OpenChest).getCount());
+    }
+
+    @Test
+    void questItemsUnlocksAndEquipmentKeepTheirCount() {
+        assertEquals(
+                1,
+                RewardMultiplier.scale(new GameItem(QUEST_ITEM, 1), ActionReason.QuestReward)
+                        .getCount());
+        assertEquals(
+                20,
+                RewardMultiplier.scale(new GameItem(RESIN, 20), ActionReason.QuestReward)
+                        .getCount());
+        assertFalse(RewardMultiplier.isScalable(WEAPON));
+    }
+
+    @Test
+    void purchasesAndCommandsAreNotRewards() {
+        assertEquals(
+                100, RewardMultiplier.scale(new GameItem(MORA, 100), ActionReason.Shop).getCount());
+        assertEquals(
+                100, RewardMultiplier.scale(new GameItem(MORA, 100), ActionReason.Gm).getCount());
+        assertEquals(100, RewardMultiplier.scale(new GameItem(MORA, 100), null).getCount());
+    }
+
+    @Test
+    void countsStayWithinTheStackLimit() {
+        assertEquals(10, RewardMultiplier.scaledCount(SMALL_STACK, 3, 8f));
+    }
+
+    @Test
+    void factorOneLeavesTheGrantUntouched() {
+        GAME_OPTIONS.rates.rewards = 1f;
+        var grant = List.of(new GameItem(MORA, 100));
+        assertSame(grant, RewardMultiplier.scale(grant, ActionReason.QuestReward));
+    }
+}

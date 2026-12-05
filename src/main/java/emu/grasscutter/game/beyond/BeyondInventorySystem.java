@@ -64,7 +64,7 @@ public final class BeyondInventorySystem {
             if (count > 0
                     && player.getInventory()
                             .addItemWithoutSavingHistory(
-                                    new GameItem(data, count), ActionReason.SubfieldDrop)) {
+                                    new GameItem(data, count), ActionReason.Gm)) {
                 stored += count;
                 rejected += (long) amount - count;
             } else rejected += amount;

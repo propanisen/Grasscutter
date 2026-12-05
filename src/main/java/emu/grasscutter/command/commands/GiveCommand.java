@@ -208,7 +208,7 @@ public final class GiveCommand implements CommandHandler {
                 }
                 if (!targetPlayer
                         .getInventory()
-                        .addItems(makeArtifacts(param), ActionReason.SubfieldDrop)
+                        .addItems(makeArtifacts(param), ActionReason.Gm)
                         .allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                     return;
@@ -226,7 +226,7 @@ public final class GiveCommand implements CommandHandler {
             if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
                 if (!targetPlayer
                         .getInventory()
-                        .addItems(makeUnstackableItems(param), ActionReason.SubfieldDrop)
+                        .addItems(makeUnstackableItems(param), ActionReason.Gm)
                         .allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                     return;
@@ -244,7 +244,7 @@ public final class GiveCommand implements CommandHandler {
 
             if (!targetPlayer
                     .getInventory()
-                    .addItem(new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)) {
+                    .addItem(new GameItem(param.data, param.amount), ActionReason.Gm)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                 return;
             }
@@ -564,7 +564,7 @@ public final class GiveCommand implements CommandHandler {
             pieceParam.id = piece;
             items.addAll(makeArtifacts(pieceParam));
         }
-        if (!targetPlayer.getInventory().addItems(items, ActionReason.SubfieldDrop).allAccepted()) {
+        if (!targetPlayer.getInventory().addItems(items, ActionReason.Gm).allAccepted()) {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
             return;
         }

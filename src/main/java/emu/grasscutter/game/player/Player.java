@@ -941,7 +941,9 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     private float getExpModifier() {
-        return GAME_OPTIONS.rates.adventureExp;
+        // Chests grant their Adventure EXP here instead of through the inventory.
+        return GAME_OPTIONS.rates.adventureExp
+                * emu.grasscutter.game.inventory.RewardMultiplier.factor();
     }
 
     public void earnExp(int exp) {

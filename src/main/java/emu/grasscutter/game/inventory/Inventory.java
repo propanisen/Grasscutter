@@ -170,6 +170,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
      * for a rejected grant.
      */
     public boolean addItem(GameItem item, ActionReason reason, boolean forceNotify) {
+        item = RewardMultiplier.scale(item, reason);
         return addItemsInternal(Collections.singletonList(item), reason, true, true, true)
                 .allAccepted();
     }
@@ -179,6 +180,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
      * caller. Bulk granters that already save once at the end use this to avoid one save per item.
      */
     public boolean addItemWithoutSavingHistory(GameItem item, ActionReason reason) {
+        item = RewardMultiplier.scale(item, reason);
         return addItemsInternal(Collections.singletonList(item), reason, true, true, false)
                 .allAccepted();
     }
@@ -220,7 +222,8 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
     public synchronized InventoryAddResult addItems(
             Collection<GameItem> items, ActionReason reason, InventoryAddPolicy policy) {
         if (policy == InventoryAddPolicy.BEST_EFFORT) {
-            return addItemsInternal(items, reason, false, false, true);
+            return addItemsInternal(
+                    RewardMultiplier.scale(items, reason), reason, false, false, true);
         }
         return addItems(items, reason, policy, () -> true, () -> {});
     }
@@ -241,6 +244,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         }
         Objects.requireNonNull(authorize, "authorize");
         Objects.requireNonNull(confirmed, "confirmed");
+        items = RewardMultiplier.scale(items, reason);
         return InventoryRewardAdmission.grantIfAccepted(
                 items,
                 this::getInventoryTab,

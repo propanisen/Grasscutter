@@ -5,6 +5,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-8 (2026-12-05)
+
 ### Changed
 
 - **Birthday letters of the characters after 3.4 carry their real gifts**, e.g. Furina's

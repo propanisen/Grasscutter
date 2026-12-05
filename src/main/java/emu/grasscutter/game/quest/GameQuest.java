@@ -122,6 +122,35 @@ public class GameQuest {
     }
 
     /**
+     * Puts the region triggers this step waits for back into {@code scene}. They live only in
+     * memory: a server restart forgets them, and a scene drops them when its last player leaves.
+     * Kaeya's Story Quest step 1010001 then never saw the player enter its region. Runs whenever a
+     * player enters a scene; a trigger already in place is left alone.
+     */
+    public void registerTriggers(emu.grasscutter.game.world.Scene scene) {
+        if (scene == null
+                || this.state != QuestState.QUEST_STATE_UNFINISHED
+                || this.questData == null
+                || this.questData.getFinishCond() == null) return;
+        for (var cond : this.questData.getFinishCond()) {
+            if (cond == null
+                    || cond.getType() != QuestContent.QUEST_CONTENT_TRIGGER_FIRE
+                    || cond.getParam() == null
+                    || cond.getParam().length == 0) continue;
+            var trigger = GameData.getTriggerExcelConfigDataMap().get(cond.getParam()[0]);
+            if (trigger == null || trigger.getSceneId() != scene.getId()) continue;
+            var name = trigger.getTriggerName();
+            if (this.triggerData == null) this.triggerData = new HashMap<>();
+            this.triggerData.put(name, trigger);
+            if (this.triggers == null) this.triggers = new HashMap<>();
+            this.triggers.putIfAbsent(name, false);
+            if (Boolean.TRUE.equals(this.triggers.get(name))) continue;
+            var group = SceneGroup.of(trigger.getGroupId()).load(trigger.getSceneId());
+            scene.loadTriggerFromGroup(group, name);
+        }
+    }
+
+    /**
      * Triggers events: 'QUEST_CONTENT_QUEST_STATE_EQUAL', 'QUEST_CONTENT_QUEST_STATE_NOT_EQUAL',
      * 'QUEST_COND_STATE_EQUAL', 'QUEST_COND_STATE_NOT_EQUAL'.
      *

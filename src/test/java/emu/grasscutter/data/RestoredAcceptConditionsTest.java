@@ -84,6 +84,48 @@ class RestoredAcceptConditionsTest {
         assertTrue(ids.contains(300012), "Sumeru");
     }
 
+    @Test
+    void orderConditionBehindUnusedStepIsBypassed() {
+        var quest = install("[1200999, 3]");
+
+        assertEquals(0, RestoredAcceptConditions.applyBypass(bypass(1200998)));
+        assertArrayEquals(new int[] {1200999, 3}, quest.getAcceptCond().get(0).getParam());
+
+        assertEquals(1, RestoredAcceptConditions.applyBypass(bypass(1200999)));
+        assertArrayEquals(new int[] {1200507, 3}, quest.getAcceptCond().get(0).getParam());
+        var oldKey = QuestData.questConditionKey(QuestCond.QUEST_COND_STATE_EQUAL, 1200999, "");
+        var waitingForOld = GameData.getBeginCondQuestMap().get(oldKey);
+        assertTrue(waitingForOld == null || !waitingForOld.contains(quest));
+    }
+
+    @Test
+    void bundledBypassTableIsWellFormed() {
+        var ids = new HashSet<Integer>();
+        var entries = RestoredAcceptConditions.read(RestoredAcceptConditions.DEAD_STEP_BYPASS);
+        assertFalse(entries.isEmpty());
+        for (var entry : entries) {
+            assertTrue(ids.add(entry.subId), "listed twice: " + entry.subId);
+            assertTrue(entry.after > 0, "no step named for " + entry.subId);
+            assertFalse(entry.acceptCond.isEmpty(), "conditions of " + entry.subId);
+            for (var cond : entry.acceptCond)
+                assertNotNull(cond.getType(), "type in " + entry.subId);
+        }
+        // Kokomi's Story Quest and the Chasm, which Interlude Act III waits for.
+        assertTrue(ids.contains(1202106), "Kokomi");
+        assertTrue(ids.contains(7104405), "Chasm");
+    }
+
+    private static List<RestoredAcceptConditions.Entry> bypass(int after) {
+        return List.of(
+                JsonUtils.decode(
+                        """
+                        {"subId":%d,"after":%d,"acceptCondComb":"LOGIC_NONE",
+                         "acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[1200507,3]}]}
+                        """
+                                .formatted(STEP, after),
+                        RestoredAcceptConditions.Entry.class));
+    }
+
     private QuestData install(String condition) {
         var quest =
                 JsonUtils.decode(

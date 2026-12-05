@@ -269,6 +269,8 @@ public class Scene {
 
             this.setupPlayerAvatars(player);
         }
+        if (player.getQuestManager() != null)
+            player.getQuestManager().forEachActiveQuest(quest -> quest.registerTriggers(this));
         this.playerEntryCallbacks.enter(player.getUid());
     }
 
@@ -1455,17 +1457,20 @@ public class Scene {
         });
     }
 
+    /** Registers a quest's region trigger; one already registered is not added again. */
     public void loadTriggerFromGroup(SceneGroup group, String triggerName) {
-
-        this.getScriptManager()
-                .registerTrigger(
-                        group.triggers.values().stream()
-                                .filter(p -> p.getName().contains(triggerName))
-                                .toList());
+        var manager = this.getScriptManager();
+        int configId = Integer.parseInt(triggerName.substring(13));
+        manager.registerTrigger(
+                group.triggers.values().stream()
+                        .filter(p -> p.getName().contains(triggerName))
+                        .filter(p -> !manager.hasTrigger(group.id, p.getEvent(), p.getName()))
+                        .toList());
+        if (manager.hasRegion(group.id, configId)) return;
         group.regions.values().stream()
-                .filter(q -> q.config_id == Integer.parseInt(triggerName.substring(13)))
+                .filter(q -> q.config_id == configId)
                 .map(region -> new EntityRegion(this, region))
-                .forEach(getScriptManager()::registerRegion);
+                .forEach(manager::registerRegion);
     }
 
     public void onLoadGroup(List<SceneGroup> groups) {

@@ -10,6 +10,7 @@ import emu.grasscutter.config.Configuration;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.ResourceLoader;
 import emu.grasscutter.data.excels.ChapterData;
+import emu.grasscutter.data.excels.PersonalLineData;
 import emu.grasscutter.data.excels.giving.GivingData;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.database.DatabaseManager;
@@ -137,6 +138,9 @@ final class StoryWalkTest {
         var tried = new HashSet<Integer>();
         var skipped = new TreeMap<Integer, String>();
         var rankUps = new ArrayList<String>();
+        var storyKeys = new ArrayList<String>();
+        var startTalks = new ArrayList<String>();
+        var triedTalks = new HashSet<Integer>();
         var handIns = new ArrayList<String>();
         var triedGivings = new HashSet<Integer>();
         var unfinishable = new TreeMap<Integer, String>();
@@ -161,6 +165,10 @@ final class StoryWalkTest {
             if (untried.isPresent()) {
                 var step = untried.get();
                 for (var cond : step.getQuestData().getFinishCond()) {
+                    // A player does one of the things that finish a step, not all of them; the
+                    // next step may fail on the others (7219905 fails on the second talk of
+                    // 7219901).
+                    if (step.getState() == QuestState.QUEST_STATE_FINISHED) break;
                     try {
                         actLikeTheClient(step, cond);
                         quests.triggerEvent(
@@ -232,6 +240,36 @@ final class StoryWalkTest {
                 continue;
             }
 
+            // A quest may start when the player talks to someone, e.g. the Chasm quest 71042.
+            // Talk to them once everything else the quest asks for holds, as a player who walks
+            // up to the NPC.
+            var talk = nextStartTalk(player, triedTalks);
+            if (talk != null) {
+                triedTalks.add(talk[1]);
+                quests.triggerEvent(QuestCond.QUEST_COND_COMPLETE_TALK, "", talk[1], 0);
+                drain();
+                startTalks.add(
+                        "talk " + talk[1] + " for " + talk[0] + " after " + finishedOrder.size());
+                continue;
+            }
+
+            // A Story Quest waits for the player to spend a Story Key on it. Do that once the
+            // quests it asks for are finished, as a player who has keys would.
+            var line = nextPersonalLine(player);
+            if (line != null) {
+                storyKeys.add(
+                        "line "
+                                + line.getId()
+                                + " (starts "
+                                + line.getStartQuestId()
+                                + ") after "
+                                + finishedOrder.size()
+                                + " steps");
+                player.addPersonalLine(line.getId());
+                drain();
+                continue;
+            }
+
             // Nothing a player could do moves the story on. The step left needs something the
             // walk cannot do without a scene, e.g. a fight: finish it the way the `quest finish`
             // command does and note it, so the walk can go on. Failure branches and steps that
@@ -275,6 +313,12 @@ final class StoryWalkTest {
         report.append("Adventure Rank at the end: ").append(player.getLevel()).append('\n');
         report.append("Rank raised by exploring: ").append(rankUps.size()).append('\n');
         rankUps.forEach(r -> report.append("  ").append(r).append('\n'));
+        report.append("Quests started by talking to someone: ")
+                .append(startTalks.size())
+                .append('\n');
+        startTalks.forEach(t -> report.append("  ").append(t).append('\n'));
+        report.append("Story Quests unlocked with a key: ").append(storyKeys.size()).append('\n');
+        storyKeys.forEach(k -> report.append("  ").append(k).append('\n'));
         report.append("Items handed over: ").append(handIns.size()).append('\n');
         handIns.forEach(h -> report.append("  ").append(h).append('\n'));
         report.append("Steps finished in order: ").append(finishedOrder.size()).append('\n');
@@ -410,6 +454,72 @@ final class StoryWalkTest {
      * The lowest Adventure Rank above the player's that an Archon or Story Quest step is waiting
      * for, where every other start condition of that step already holds; 0 if there is none.
      */
+    /**
+     * A quest step that starts on a talk while everything else it asks for already holds: the step
+     * and the talk, or null.
+     */
+    private static int[] nextStartTalk(Player player, Set<Integer> tried) {
+        var quests = player.getQuestManager();
+        var system = player.getServer().getQuestSystem();
+        for (var data : GameData.getQuestDataMap().values()) {
+            var conditions = data.getAcceptCond();
+            if (conditions == null || conditions.isEmpty() || quests.wasSubQuestStarted(data))
+                continue;
+            int talkId = 0;
+            var progress = new int[conditions.size()];
+            for (int i = 0; i < conditions.size(); i++) {
+                var cond = conditions.get(i);
+                if (cond.getType() == QuestCond.QUEST_COND_COMPLETE_TALK) {
+                    talkId = cond.getParam()[0];
+                    progress[i] = 1;
+                } else if (cond.getType() != null && holds(system, player, data, cond)) {
+                    progress[i] = 1;
+                }
+            }
+            if (talkId <= 0 || tried.contains(talkId)) continue;
+            var withoutTalk = progress.clone();
+            for (int i = 0; i < conditions.size(); i++)
+                if (conditions.get(i).getType() == QuestCond.QUEST_COND_COMPLETE_TALK)
+                    withoutTalk[i] = 0;
+            // The talk must be what is missing, not something else.
+            if (LogicType.calculate(data.getAcceptCondComb(), progress)
+                    && !LogicType.calculate(data.getAcceptCondComb(), withoutTalk))
+                return new int[] {data.getSubId(), talkId};
+        }
+        return null;
+    }
+
+    /** Some conditions only make sense with an event, e.g. a Lua notice; they do not hold. */
+    private static boolean holds(
+            QuestSystem system,
+            Player player,
+            QuestData data,
+            QuestData.QuestAcceptCondition cond) {
+        try {
+            return system.triggerCondition(player, data, cond, "", cond.getParam());
+        } catch (RuntimeException e) {
+            return false;
+        }
+    }
+
+    /** A Story Quest line the player could unlock now: all quests it asks for are finished. */
+    private static PersonalLineData nextPersonalLine(Player player) {
+        var quests = player.getQuestManager();
+        return GameData.getPersonalLineDataMap().values().stream()
+                .filter(line -> !player.getPersonalLineList().contains(line.getId()))
+                .filter(line ->
+                        line.getPreQuestId() != null
+                                && line.getPreQuestId().stream()
+                                        .allMatch(id -> {
+                                            var quest = quests.getQuestById(id);
+                                            return quest != null
+                                                    && quest.getState()
+                                                            == QuestState.QUEST_STATE_FINISHED;
+                                        }))
+                .min(java.util.Comparator.comparingInt(PersonalLineData::getId))
+                .orElse(null);
+    }
+
     private static int nextStoryRank(Player player) {
         var quests = player.getQuestManager();
         var system = player.getServer().getQuestSystem();

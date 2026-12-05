@@ -42,12 +42,38 @@ public final class RestoredAcceptConditions {
     static final String RESOURCE = "/quests/restored_accept_conditions.json";
     static final String RESOURCE_5_0 = "/quests/restored_accept_conditions_5_0.json";
     static final String RESOURCE_6_5 = "/quests/restored_accept_conditions_6_5.json";
+    static final String DEAD_STEP_BYPASS = "/quests/dead_step_bypass_5_0.json";
 
     private RestoredAcceptConditions() {}
 
     /** Applies the table to the loaded quest data; returns how many steps were restored. */
     public static int apply() {
-        return apply(read(RESOURCE)) + apply(read(RESOURCE_5_0)) + apply(read(RESOURCE_6_5));
+        return apply(read(RESOURCE))
+                + apply(read(RESOURCE_5_0))
+                + apply(read(RESOURCE_6_5))
+                + applyBypass(read(DEAD_STEP_BYPASS));
+    }
+
+    /**
+     * The 7.2 data starts most steps when the step before them in the list is finished. Where that
+     * step is one the game no longer uses, the chain stops there for good: in the 5.0 data such a
+     * step waits for quest 99902, which never starts, and has nothing to finish it. Kokomi's Story
+     * Quest waits behind 1202110 that way, the Chasm behind 7104401 to 7104404. The table gives the
+     * steps after them their 5.0 start condition back and keeps the unused steps from starting, as
+     * in the 5.0 data. A step is only changed while it still waits for exactly the step named.
+     */
+    static int applyBypass(List<Entry> entries) {
+        int replaced = 0;
+        if (entries == null) return 0;
+        for (var entry : entries) {
+            QuestData quest = GameData.getQuestDataMap().get(entry.subId);
+            if (quest != null
+                    && entry.after > 0
+                    && quest.replaceOrderCondition(
+                            entry.after, entry.acceptCond, entry.acceptCondComb)) replaced++;
+        }
+        Grasscutter.getLogger().debug("Bypassed unused steps for {} quest steps.", replaced);
+        return replaced;
     }
 
     static List<Entry> read(String resource) {
@@ -76,6 +102,10 @@ public final class RestoredAcceptConditions {
 
     static final class Entry {
         int subId;
+
+        /** Bypass table only: the unused step the 7.2 data makes this one wait for. */
+        int after;
+
         LogicType acceptCondComb;
         List<QuestAcceptCondition> acceptCond;
     }

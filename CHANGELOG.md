@@ -3,6 +3,37 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+
+- **Quest chains no longer stop behind steps the game does not use any more.** The 7.2 data
+  starts most steps when the step listed before them is finished. Where that step is one the game
+  dropped (in the 5.0 data it waits for quest 99902, which never starts, and nothing finishes
+  it), the chain stopped for good. 30 steps after such dropped steps, and the branches right
+  behind them, get their 5.0 start condition back, and 212 dropped steps no longer start, as in the
+  5.0 data. Among them are Kokomi's Story
+  Quest and the Chasm quests, which Interlude Act III waits for.
+
+- **Start conditions on quest variables are read from the current value.** A step that needs a
+  variable to still be at its default, such as the Chasm step 7104430, never started, because only
+  a change of the variable was checked.
+
+- **Kaeya's Story Quest no longer stops at "Go to the Adventurers' Guild".** A step that waits
+  for the player to enter a region lost that region when the server restarted or when its scene
+  emptied, so entering it did nothing. Such regions are now put back whenever a player enters the
+  scene.
+- **Interlude Act III can start.** Its start also waits for an old event to be over; that was only
+  checked when the event ended, which never happens again. It is now read from the current state.
+
+### Added
+
+- **Quests that start when you walk into an area.** The start condition "player enters a region"
+  now works; 78 quest steps that need it, mostly Sumeru world quests, get it back from the 5.0
+  data.
+- The story walk unlocks Story Quests with a Story Key once the quests they ask for are done, and
+  talks to NPCs that start quests, as a player would.
+
 ## v7.2.0-11 (2026-12-05)
 
 ### Fixed

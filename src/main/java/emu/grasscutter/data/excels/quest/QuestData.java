@@ -219,6 +219,36 @@ public class QuestData extends GameResource {
         return true;
     }
 
+    /** Whether the only start condition is "quest {@code questId} is finished". */
+    public boolean waitsOnlyFor(int questId) {
+        if (this.acceptCond == null || this.acceptCond.size() != 1) return false;
+        var cond = this.acceptCond.get(0);
+        if (cond == null
+                || cond.getType() != QuestCond.QUEST_COND_STATE_EQUAL
+                || cond.getParam() == null
+                || cond.getParam().length < 2
+                || cond.getParam()[0] != questId
+                || cond.getParam()[1] != 3) return false;
+        for (int i = 2; i < cond.getParam().length; i++) if (cond.getParam()[i] != 0) return false;
+        return true;
+    }
+
+    /**
+     * Replace the start condition "quest {@code after} is finished" that the 7.2 data put in from
+     * the order of the steps; leaves any other condition alone.
+     *
+     * @return whether the conditions were replaced
+     */
+    public boolean replaceOrderCondition(
+            int after, List<QuestAcceptCondition> conditions, LogicType combination) {
+        if (!waitsOnlyFor(after) || conditions == null || conditions.isEmpty()) return false;
+        removeFromAcceptCache();
+        this.acceptCond = List.copyOf(conditions);
+        this.acceptCondComb = combination != null ? combination : LogicType.LOGIC_NONE;
+        addToCache();
+        return true;
+    }
+
     /** Invalidate old QuestExcel condition index entries before installing BinOutput keys. */
     private void removeFromAcceptCache() {
         if (this.acceptCond == null) return;

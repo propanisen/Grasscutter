@@ -499,6 +499,21 @@ public class SceneScriptManager {
         return regions.get(id);
     }
 
+    /** Whether a trigger named {@code name} of group {@code groupId} is registered. */
+    public boolean hasTrigger(int groupId, int event, String name) {
+        return this.getTriggersByEvent(event).stream()
+                .anyMatch(t ->
+                        t.getName().equals(name)
+                                && t.getCurrentGroup() != null
+                                && t.getCurrentGroup().id == groupId);
+    }
+
+    /** Whether region {@code configId} of group {@code groupId} is registered. */
+    public boolean hasRegion(int groupId, int configId) {
+        return this.regions.values().stream()
+                .anyMatch(r -> r.getGroupId() == groupId && r.getConfigId() == configId);
+    }
+
     public void registerRegion(EntityRegion region) {
         regions.put(region.getId(), region);
         Grasscutter.getLogger()

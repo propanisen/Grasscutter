@@ -1014,6 +1014,11 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void onEnterRegion(SceneRegion region) {
+        this.getQuestManager()
+                .queueEvent(
+                        QuestCond.QUEST_COND_PLAYER_ENTER_REGION,
+                        region.getGroupId(),
+                        region.config_id);
         var enterRegionName = "ENTER_REGION_" + region.config_id;
         this.getQuestManager()
                 .forEachActiveQuest(quest -> {
@@ -1328,8 +1333,7 @@ public class Player implements PlayerHook, FieldFetch {
 
     public void addPersonalLine(int personalLineId) {
         this.getPersonalLineList().add(personalLineId);
-        session.getPlayer()
-                .getQuestManager()
+        this.getQuestManager()
                 .queueEvent(QuestCond.QUEST_COND_PERSONAL_LINE_UNLOCK, personalLineId);
     }
 

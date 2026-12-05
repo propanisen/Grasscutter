@@ -811,10 +811,11 @@ public final class QuestManager extends BasePlayerManager {
             for (int i = 0; i < acceptCond.size(); i++) {
                 val condition = acceptCond.get(i);
                 // Quest-state conditions are live gates. An earlier NOT_EQUAL
-                // may become false before the other prerequisite finishes.
-                boolean liveQuestState =
-                        condition.getType() == QuestCond.QUEST_COND_STATE_EQUAL
-                                || condition.getType() == QuestCond.QUEST_COND_STATE_NOT_EQUAL;
+                // may become false before the other prerequisite finishes. Global
+                // variables are read the same way: a variable that is never set keeps
+                // its default, so no event would ever report it (the Chasm step 7104430
+                // waits for 7104405 to still be 0).
+                boolean liveQuestState = isLiveAcceptCondition(condition.getType());
                 if (condition.getType() == condType || liveQuestState) {
                     boolean result =
                             questSystem.triggerCondition(
@@ -865,6 +866,18 @@ public final class QuestManager extends BasePlayerManager {
             }
         });
         LiyueDainsleifEntrySupport.onConditionEvent(this, condType, params);
+    }
+
+    /** Conditions read from the player's current state rather than from the event. */
+    static boolean isLiveAcceptCondition(QuestCond type) {
+        return type == QuestCond.QUEST_COND_STATE_EQUAL
+                || type == QuestCond.QUEST_COND_STATE_NOT_EQUAL
+                || type == QuestCond.QUEST_COND_QUEST_GLOBAL_VAR_EQUAL
+                || type == QuestCond.QUEST_COND_QUEST_GLOBAL_VAR_GREATER
+                || type == QuestCond.QUEST_COND_QUEST_GLOBAL_VAR_LESS
+                // An event that ended long ago never reports it again; Interlude Act III
+                // (101907) waits for event 2013001 to be over.
+                || type == QuestCond.QUEST_COND_ACTIVITY_END;
     }
 
     public boolean wasSubQuestStarted(QuestData questData) {

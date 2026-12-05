@@ -5,6 +5,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-9 (2026-12-05)
+
 ### Fixed
 
 - **About 2250 quest steps that could never start now start.** The 7.2 data lost their start

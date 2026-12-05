@@ -5,6 +5,13 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Changed
+
+- **Birthday letters of the characters after 3.4 carry their real gifts**, e.g. Furina's
+  "Pour la Justice" or Neuvillette's Pluie Lotus, for the 33 characters whose gift lists are known.
+  The original letter texts of these characters are not available, so Paimon still writes these
+  letters.
+
 ## v7.2.0-7 (2026-12-04)
 
 ### Fixed

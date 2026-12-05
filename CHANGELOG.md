@@ -3,6 +3,15 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+
+- **Sumeru no longer loops back in "Further Observation".** After step 300107 the next step
+  300105 started and failed at once on the very change that started it, so the quest went back to
+  300104 every time. Running steps now see a quest's state change before the steps it starts
+  begin. In the story walk, Sumeru now runs through Act III up to "Jnagarbha Day".
+
 ## v7.2.0-10 (2026-12-05)
 
 ### Fixed

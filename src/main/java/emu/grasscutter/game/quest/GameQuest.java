@@ -122,20 +122,25 @@ public class GameQuest {
     }
 
     /**
-     * Triggers events: 'QUEST_COND_STATE_EQUAL', 'QUEST_COND_STATE_NOT_EQUAL',
-     * 'QUEST_CONTENT_QUEST_STATE_EQUAL', 'QUEST_CONTENT_QUEST_STATE_NOT_EQUAL'
+     * Triggers events: 'QUEST_CONTENT_QUEST_STATE_EQUAL', 'QUEST_CONTENT_QUEST_STATE_NOT_EQUAL',
+     * 'QUEST_COND_STATE_EQUAL', 'QUEST_COND_STATE_NOT_EQUAL'.
+     *
+     * <p>The steps already running see the change first; only then do the steps it starts begin. A
+     * step started by the change must not fail on it: Sumeru step 300105 starts when 300107 has
+     * finished and fails "when 300107 is finished", so the other order sent the quest back to
+     * 300104 every time.
      */
     public void triggerStateEvents() {
         var questManager = this.getOwner().getQuestManager();
         var questId = this.getSubQuestId();
         var state = this.getState().getValue();
 
-        questManager.queueEvent(QuestCond.QUEST_COND_STATE_EQUAL, questId, state, 0, 0, 0);
-        questManager.queueEvent(QuestCond.QUEST_COND_STATE_NOT_EQUAL, questId, state, 0, 0, 0);
         questManager.queueEvent(
                 QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL, questId, state, 0, 0, 0);
         questManager.queueEvent(
                 QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL, questId, state, 0, 0, 0);
+        questManager.queueEvent(QuestCond.QUEST_COND_STATE_EQUAL, questId, state, 0, 0, 0);
+        questManager.queueEvent(QuestCond.QUEST_COND_STATE_NOT_EQUAL, questId, state, 0, 0, 0);
     }
 
     public String getTriggerNameById(int id) {

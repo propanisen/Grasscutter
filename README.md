@@ -156,6 +156,10 @@ quest log, check that `server.game.gameOptions.questing.enabled` and
 `server.game.enableScriptInBigWorld` are both `true`, and keep `questing.triggerAllOnLogin` at
 `false`. Restart after editing.
 
+To get more from rewards, set `server.game.gameOptions.rates.rewards` to a factor such as `4` or
+`8`. Quest, chest, drop and Adventure Rank rewards then give that many times the Mora, Primogems,
+experience and materials. Quest items, keys, characters and equipment are not multiplied.
+
 ### Running as a service
 
 To keep the server running in the background with its console reachable, run it in `tmux` from a

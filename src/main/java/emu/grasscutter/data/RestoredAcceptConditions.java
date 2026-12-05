@@ -31,18 +31,23 @@ import java.util.List;
  * Archon Quests from Sumeru on. Step 300012, the opening of Sumeru, is newer than 5.0: it was put
  * in front of 300011 and takes over the condition 300011 had in 5.0.
  *
+ * <p>{@code /quests/restored_accept_conditions_6_5.json} adds the steps that the quest table of the
+ * "6.5.0 GC" resource pack (guyuqaq/LunaGC-Resources) still has with a real condition and that the
+ * other two tables do not cover, under the same rules as the 5.0 table.
+ *
  * <p>The 3.7 table is applied first. A condition is replaced only while it is still the quest 0
  * placeholder, so newer data that fixes a step wins.
  */
 public final class RestoredAcceptConditions {
     static final String RESOURCE = "/quests/restored_accept_conditions.json";
     static final String RESOURCE_5_0 = "/quests/restored_accept_conditions_5_0.json";
+    static final String RESOURCE_6_5 = "/quests/restored_accept_conditions_6_5.json";
 
     private RestoredAcceptConditions() {}
 
     /** Applies the table to the loaded quest data; returns how many steps were restored. */
     public static int apply() {
-        return apply(read(RESOURCE)) + apply(read(RESOURCE_5_0));
+        return apply(read(RESOURCE)) + apply(read(RESOURCE_5_0)) + apply(read(RESOURCE_6_5));
     }
 
     static List<Entry> read(String resource) {

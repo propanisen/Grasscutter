@@ -59,7 +59,9 @@ class RestoredAcceptConditionsTest {
         var ids = new HashSet<Integer>();
         for (var resource :
                 new String[] {
-                    RestoredAcceptConditions.RESOURCE, RestoredAcceptConditions.RESOURCE_5_0
+                    RestoredAcceptConditions.RESOURCE,
+                    RestoredAcceptConditions.RESOURCE_5_0,
+                    RestoredAcceptConditions.RESOURCE_6_5
                 }) {
             var entries = RestoredAcceptConditions.read(resource);
             assertFalse(entries.isEmpty(), resource);

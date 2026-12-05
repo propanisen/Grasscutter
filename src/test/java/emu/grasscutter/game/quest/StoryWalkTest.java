@@ -71,7 +71,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 @ExtendWith(ServerResourceFixture.class)
 final class StoryWalkTest {
     private static final int PROLOGUE = 351;
-    private static final int MAX_ROUNDS = 2000;
+    private static final int MAX_ROUNDS = 6000;
 
     private static String database;
 

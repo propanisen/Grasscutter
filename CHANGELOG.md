@@ -5,6 +5,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+
+- **434 more quest steps that could never start now start**, from the quest table of a newer
+  community resource pack ("6.5.0 GC"), where the 3.7 and 5.0 data did not have them.
+
 ## v7.2.0-9 (2026-12-05)
 
 ### Fixed

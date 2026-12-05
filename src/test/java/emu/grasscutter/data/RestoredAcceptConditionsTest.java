@@ -6,10 +6,7 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.quest.enums.LogicType;
 import emu.grasscutter.game.quest.enums.QuestCond;
-import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
-import java.io.StringReader;
-import java.nio.charset.StandardCharsets;
 import java.util.HashSet;
 import java.util.List;
 import org.junit.jupiter.api.AfterEach;
@@ -58,27 +55,31 @@ class RestoredAcceptConditionsTest {
     }
 
     @Test
-    void bundledTableIsWellFormed() throws Exception {
-        var raw =
-                new String(
-                        FileUtils.readResource(RestoredAcceptConditions.RESOURCE),
-                        StandardCharsets.UTF_8);
-        var entries =
-                JsonUtils.loadToList(new StringReader(raw), RestoredAcceptConditions.Entry.class);
-        assertFalse(entries.isEmpty());
+    void bundledTablesAreWellFormed() {
         var ids = new HashSet<Integer>();
-        for (var entry : entries) {
-            assertTrue(ids.add(entry.subId), "listed twice: " + entry.subId);
-            assertNotNull(entry.acceptCondComb, "combination of " + entry.subId);
-            assertFalse(entry.acceptCond.isEmpty(), "conditions of " + entry.subId);
-            for (var cond : entry.acceptCond) {
-                assertNotNull(cond.getType(), "unknown condition type in " + entry.subId);
-                assertTrue(
-                        cond.getParam()[0] != 0
-                                || cond.getType() != QuestCond.QUEST_COND_STATE_EQUAL);
+        for (var resource :
+                new String[] {
+                    RestoredAcceptConditions.RESOURCE, RestoredAcceptConditions.RESOURCE_5_0
+                }) {
+            var entries = RestoredAcceptConditions.read(resource);
+            assertFalse(entries.isEmpty(), resource);
+            for (var entry : entries) {
+                // A step is restored from one table only.
+                assertTrue(ids.add(entry.subId), "listed twice: " + entry.subId);
+                assertNotNull(entry.acceptCondComb, "combination of " + entry.subId);
+                assertFalse(entry.acceptCond.isEmpty(), "conditions of " + entry.subId);
+                for (var cond : entry.acceptCond) {
+                    assertNotNull(cond.getType(), "unknown condition type in " + entry.subId);
+                    assertTrue(
+                            cond.getParam()[0] != 0
+                                    || cond.getType() != QuestCond.QUEST_COND_STATE_EQUAL);
+                }
             }
         }
         assertTrue(ids.contains(STEP));
+        // The openings Interlude Act III and Sumeru wait for.
+        assertTrue(ids.contains(1100801), "Serenitea Pot");
+        assertTrue(ids.contains(300012), "Sumeru");
     }
 
     private QuestData install(String condition) {

@@ -21,25 +21,39 @@ import java.util.List;
  * <p>{@code /quests/restored_accept_conditions.json} holds the conditions of these steps from the
  * game 3.7 data, where they were still intact. It lists only steps that wait for quest 0 in 7.2,
  * that existed in the same main quest in 3.7, whose 3.7 condition names steps that still exist and,
- * in the same main quest, come earlier, and whose condition types the server knows. A condition is
- * replaced only while it is still the quest 0 placeholder, so newer data that fixes a step wins.
+ * in the same main quest, come earlier, and whose condition types the server knows.
+ *
+ * <p>{@code /quests/restored_accept_conditions_5_0.json} does the same from the game 5.0 data,
+ * which still had many conditions lost by 7.2: steps that wait for quest 0 in 7.2 and that the 3.7
+ * table does not cover, that existed in the same main quest in 5.0 with a real condition, whose
+ * condition types the server knows and whose named steps still exist. Among them are the openings
+ * of the Serenitea Pot and of the Chasm quests that Interlude Act III waits for, and most of the
+ * Archon Quests from Sumeru on. Step 300012, the opening of Sumeru, is newer than 5.0: it was put
+ * in front of 300011 and takes over the condition 300011 had in 5.0.
+ *
+ * <p>The 3.7 table is applied first. A condition is replaced only while it is still the quest 0
+ * placeholder, so newer data that fixes a step wins.
  */
 public final class RestoredAcceptConditions {
     static final String RESOURCE = "/quests/restored_accept_conditions.json";
+    static final String RESOURCE_5_0 = "/quests/restored_accept_conditions_5_0.json";
 
     private RestoredAcceptConditions() {}
 
     /** Applies the table to the loaded quest data; returns how many steps were restored. */
     public static int apply() {
-        List<Entry> entries;
+        return apply(read(RESOURCE)) + apply(read(RESOURCE_5_0));
+    }
+
+    static List<Entry> read(String resource) {
         try {
-            var raw = new String(FileUtils.readResource(RESOURCE), StandardCharsets.UTF_8);
-            entries = JsonUtils.loadToList(new StringReader(raw), Entry.class);
+            var raw = new String(FileUtils.readResource(resource), StandardCharsets.UTF_8);
+            return JsonUtils.loadToList(new StringReader(raw), Entry.class);
         } catch (Exception e) {
-            Grasscutter.getLogger().error("Could not read the restored quest start conditions.", e);
-            return 0;
+            Grasscutter.getLogger()
+                    .error("Could not read the restored quest start conditions in " + resource, e);
+            return List.of();
         }
-        return apply(entries);
     }
 
     static int apply(List<Entry> entries) {

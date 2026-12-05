@@ -139,6 +139,7 @@ final class StoryWalkTest {
         var rankUps = new ArrayList<String>();
         var handIns = new ArrayList<String>();
         var triedGivings = new HashSet<Integer>();
+        var unfinishable = new TreeMap<Integer, String>();
         String endReason = "the walk ran out of rounds";
         for (int round = 0; round < MAX_ROUNDS; round++) {
             var waiting = waitingSteps(quests);
@@ -235,7 +236,11 @@ final class StoryWalkTest {
             // walk cannot do without a scene, e.g. a fight: finish it the way the `quest finish`
             // command does and note it, so the walk can go on. Failure branches and steps that
             // wait for other quests are never forced.
-            var forced = waiting.stream().filter(StoryWalkTest::isPlayerStep).findFirst();
+            var forced =
+                    waiting.stream()
+                            .filter(StoryWalkTest::isPlayerStep)
+                            .filter(q -> !unfinishable.containsKey(q.getSubQuestId()))
+                            .findFirst();
             if (forced.isEmpty()) {
                 endReason = "only steps that wait for other quests or for a failure are left";
                 break;
@@ -245,8 +250,11 @@ final class StoryWalkTest {
             step.finish();
             drain();
             if (step.getState() != QuestState.QUEST_STATE_FINISHED) {
-                endReason = step.getSubQuestId() + " cannot be finished even by command";
-                break;
+                // Note it and go on with the other quests; one stuck side quest must not end the
+                // walk through the story.
+                skipped.remove(step.getSubQuestId());
+                unfinishable.put(step.getSubQuestId(), describe(step));
+                continue;
             }
             if (finished.add(step.getSubQuestId())) finishedOrder.add(step.getSubQuestId());
         }
@@ -275,6 +283,11 @@ final class StoryWalkTest {
                 .append(skipped.size())
                 .append('\n');
         skipped.forEach(
+                (id, why) -> report.append("  ").append(id).append(' ').append(why).append('\n'));
+        report.append("Steps that cannot be finished even by command: ")
+                .append(unfinishable.size())
+                .append('\n');
+        unfinishable.forEach(
                 (id, why) -> report.append("  ").append(id).append(' ').append(why).append('\n'));
         report.append("Steps still waiting: ").append(stuck.size()).append('\n');
         stuck.forEach(

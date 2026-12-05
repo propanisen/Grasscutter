@@ -5,6 +5,13 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+
+- **About 2250 quest steps that could never start now start.** The 7.2 data lost their start
+  conditions; the game 5.0 data still has them, and the server now puts them back where the 3.7
+  data did not. Among them are the Serenitea Pot quest, many world quests, and most Archon Quests
+  from Sumeru on: Sumeru now begins after Interlude Act II.
+
 ## v7.2.0-8 (2026-12-05)
 
 ### Changed

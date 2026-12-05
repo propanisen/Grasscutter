@@ -40,7 +40,12 @@ public final class RewardMultiplier {
                     ActionReason.TowerSkipFloorReward,
                     ActionReason.FetterLevelReward,
                     ActionReason.HomeAvatarEventReward,
-                    ActionReason.TrialAvatarActivityFirstPassReward);
+                    ActionReason.TrialAvatarActivityFirstPassReward,
+                    ActionReason.OfferingItem,
+                    ActionReason.ActivityWatcher,
+                    ActionReason.PushTipsReward,
+                    ActionReason.BattlePassLevelReward,
+                    ActionReason.BattlePassPaidReward);
 
     /** Virtual items that are plain currencies or experience. Resin and keys are left alone. */
     private static final Set<Integer> VIRTUAL_IDS = Set.of(101, 102, 105, 121, 201, 202, 204);

@@ -3,6 +3,13 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Changed
+
+- The reward multiplier also covers offering levels (Frostbearing Tree, Sacred Sakura and the
+  like), event rewards, tutorial rewards and Battle Pass rewards.
+
 ## v7.2.0-14 (2026-12-06)
 
 ### Added

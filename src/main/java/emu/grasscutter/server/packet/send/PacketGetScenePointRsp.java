@@ -49,7 +49,7 @@ public class PacketGetScenePointRsp extends BasePacket {
         for (int pointId : pointIds) {
             boolean locked =
                     player.isScenePointForceLocked(sceneId, pointId)
-                            || !unlockedSet.contains(pointId);
+                            || !(unlockedSet.contains(pointId) || isOpenDoor(sceneId, pointId));
 
             // A locked point is simply left out of the unlocked list, which the client draws as a
             // locked waypoint. Putting it on hide_point_list as well took it off the map entirely.
@@ -87,5 +87,18 @@ public class PacketGetScenePointRsp extends BasePacket {
                         player.getUid());
 
         this.setData(p);
+    }
+
+    /**
+     * A building door that the game data marks as open from the start, such as the Knights of
+     * Favonius headquarters in Mondstadt. Nothing ever unlocks these for the player, so without
+     * this the client showed no way in.
+     */
+    static boolean isOpenDoor(int sceneId, int pointId) {
+        var entry = GameData.getScenePointEntryById(sceneId, pointId);
+        var point = entry == null ? null : entry.getPointData();
+        return point != null
+                && point.isUnlocked()
+                && "PersonalSceneJumpPoint".equals(point.getType());
     }
 }

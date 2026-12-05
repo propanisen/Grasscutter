@@ -62,10 +62,11 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter II Act III, *In the Name of the Resistance* to *Wishes* | complete, 2 fights skipped |
 | Chapter II Act IV (Liyue), *Jade Chamber Rising* to *Where the Heart Finds Rest* | complete |
 | Interlude Chapter Act II, *In the Depths, an Unexpected Reunion* to *The Black Serpent Knights' Glory* | complete |
-| Interlude Chapter Act III, *The Unexpected Guest* | starts, but stops at its first steps: they wait for three world quest chains that do not start in the walk |
+| Interlude Chapter Act III, *The Unexpected Guest* | starts, but stops at its first steps: one waits for world quest chains that do not start in the walk, and step 101907 has no finish condition in the 7.2 data |
 | Chapter III (Sumeru), *A Forest of Change* to *Where the Boat of Consciousness Lies* | complete |
 
-In total the walk finishes about 2680 quest steps and 309 main quests, and ends at Adventure Rank 37.
+In total the walk finishes about 4280 quest steps and 683 main quests (story, Story Quests and
+world quests), and ends at Adventure Rank 47.
 
 The main known gap is lost start conditions. In the 7.2 data, many quest steps wait for
 "quest 0", which no player can finish. The server puts back the conditions of older game data
@@ -74,6 +75,21 @@ where it still has them: from the 3.7 data
 (`restored_accept_conditions_5_0.json`) and from a community 6.5 resource pack
 (`restored_accept_conditions_6_5.json`). Since game 3.0 the client data no longer carries these
 conditions at all, so steps newer than all three sources cannot be restored from data.
+
+Two more gaps come from the same data loss:
+
+- **Talks that never appear.** Some steps finish on a talk that the game only offers while a
+  later step is running, but that later step waits for the first one. The 6.5 conditions of
+  these quests are put back (`talk_deadlock_6_5.json`). Where 6.5 has nothing, the later step
+  starts as soon as the first one runs (`talk_deadlock_derived.json`). On login the server
+  checks waiting steps again, so existing saves pick up corrected conditions.
+- **Missing quest actions.** The 7.2 data lost the actions of about 4500 steps that spawn
+  chests, monsters or NPCs. They are put back from the 6.5 data (`restored_execs_6_5.json`).
+  A step that was already running before an update does not run them again.
+
+The walk fires talks directly and does not check when the game would offer them, so it cannot
+find talks that never appear. Steps that need a quest item the player picks up in the world
+also stay waiting in the walk.
 
 To run it yourself, with MongoDB
 running and `resources/` in place:

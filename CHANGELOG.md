@@ -3,6 +3,38 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## v7.2.0-13 (2026-12-05)
+
+### Fixed
+
+- **Quests no longer wait for a talk the game never offers.** Some steps finish on a talk that the
+  client only offers while a later step runs, but in the 7.2 data that later step only started
+  once the first one was finished. "Kaeya's Problem" stopped at "Go to the Adventurers' Guild"
+  this way: Cyrus had nothing to say. For the 241 main quests with such a stop, steps that wait
+  for the step before them get their start condition from the 6.5 data back (1752 steps).
+- **Quest steps spawn their chests, monsters and NPCs again.** In the 7.2 data 4478 quest steps
+  lost the actions they run when they start, finish or fail, while the 6.5 data still has them.
+  These actions put out what a step needs: in "Secret Pirate Treasure" (Kaeya's Story Quest) the
+  chest with the riddle never appeared. Empty action lists get their 6.5 actions back; lists the
+  7.2 data fills are kept, and a list is only taken whole when the server runs every action in it.
+- **The same talk stop in quests the 6.5 data cannot fix.** In 131 more main quests, mostly newer
+  world quests and commissions, the step whose talk is needed now starts as soon as the step that
+  needs it runs. This rule is derived, not game data; where the 6.5 data has such steps, they
+  start the same way.
+- **Corrected start conditions also reach existing saves.** A step was only checked when a step it
+  waits for changed state, so a step whose condition was corrected stayed unstarted where that
+  change lay in the past. Logging in now checks the waiting steps of running quests again.
+- Building doors that the game data opens from the start are sent to the client as unlocked.
+  The door of the Knights of Favonius headquarters still shows no way in; that is not solved
+  yet.
+- v7.2.0-12 named the step it fixed as Kaeya's Story Quest; it was a step of Lisa's Story Quest
+  inside the Knights of Favonius headquarters.
+
+### Removed
+
+- Old audit notes and issue lists in `docs/` that described fixed problems or older game
+  versions.
+
 ## v7.2.0-12 (2026-12-05)
 
 ### Fixed

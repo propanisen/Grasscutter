@@ -10,7 +10,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - **Sumeru no longer loops back in "Further Observation".** After step 300107 the next step
   300105 started and failed at once on the very change that started it, so the quest went back to
   300104 every time. Running steps now see a quest's state change before the steps it starts
-  begin. In the story walk, Sumeru now runs through Act III up to "Jnagarbha Day".
+  begin.
+- **"Jnagarbha Day" no longer fails in the Sumeru Archon Quest.** Step 302231 fails when the scene
+  script sends "220162002" again, but the notice that finished the step before still counted, so
+  the next notice failed it. Script notices now fail a step only when they arrive while it runs.
+  In the story walk, the whole Sumeru Archon Quest (chapters 3000 to 3028) now runs through.
 
 ## v7.2.0-10 (2026-12-05)
 

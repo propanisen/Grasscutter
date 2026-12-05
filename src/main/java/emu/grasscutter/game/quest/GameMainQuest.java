@@ -783,6 +783,9 @@ public class GameMainQuest {
             if (failure
                     && type == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
                     && !isStateChangeOf(condition, event, params)) continue;
+            if (failure
+                    && type == QuestContent.QUEST_CONTENT_LUA_NOTIFY
+                    && !isNotifyOf(condition, event, paramStr)) continue;
             boolean liveState =
                     type == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
                             || type == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL;
@@ -854,6 +857,19 @@ public class GameMainQuest {
     }
 
     /** Whether the event reports that the quest named by the condition changed state. */
+    /**
+     * A script notice fails a step only when the script sends it while the step runs. The count
+     * kept for finishing still holds the notice that finished an earlier step: Sumeru step 302209
+     * finishes on "220162002", the next step 302231 fails on it, and any later notice failed 302231
+     * on the old count.
+     */
+    static boolean isNotifyOf(
+            QuestData.QuestContentCondition condition, QuestContent event, String paramStr) {
+        return event == QuestContent.QUEST_CONTENT_LUA_NOTIFY
+                && paramStr != null
+                && paramStr.equals(condition.getParamStr());
+    }
+
     static boolean isStateChangeOf(
             QuestData.QuestContentCondition condition, QuestContent event, int... params) {
         var expected = condition.getParam();

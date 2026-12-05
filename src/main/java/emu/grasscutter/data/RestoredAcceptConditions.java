@@ -44,6 +44,7 @@ public final class RestoredAcceptConditions {
     static final String RESOURCE_6_5 = "/quests/restored_accept_conditions_6_5.json";
     static final String DEAD_STEP_BYPASS = "/quests/dead_step_bypass_5_0.json";
     static final String TALK_DEADLOCK = "/quests/talk_deadlock_6_5.json";
+    static final String TALK_DEADLOCK_DERIVED = "/quests/talk_deadlock_derived.json";
 
     private RestoredAcceptConditions() {}
 
@@ -53,7 +54,8 @@ public final class RestoredAcceptConditions {
                 + apply(read(RESOURCE_5_0))
                 + apply(read(RESOURCE_6_5))
                 + applyBypass(read(DEAD_STEP_BYPASS))
-                + applyBypass(read(TALK_DEADLOCK));
+                + applyBypass(read(TALK_DEADLOCK))
+                + applyBypass(read(TALK_DEADLOCK_DERIVED));
     }
 
     /**
@@ -71,6 +73,12 @@ public final class RestoredAcceptConditions {
      * the 6.5 data these steps start together. For every main quest with such a stop, the table
      * gives each step that waits for the step before it its 6.5 start condition back where that
      * differs, the condition types are known and the steps it names exist.
+     *
+     * <p>{@code /quests/talk_deadlock_derived.json} covers the stops of this kind that the 6.5 data
+     * cannot fix, mostly newer world quests and commissions. It is derived, not taken from game
+     * data: a step whose talk the client only offers while the step runs, and that talk is needed
+     * by, or only offered before the end of, an earlier step, starts as soon as that earlier step
+     * runs. Where the 6.5 data has such steps, they start together with the earlier step too.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;

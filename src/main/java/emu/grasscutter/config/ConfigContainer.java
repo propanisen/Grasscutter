@@ -367,6 +367,10 @@ public class ConfigContainer {
          * on GitHub; "official" keeps the page of a downloaded region file. */
         public String feedbackUrl = "";
 
+        /* The page the community (HoYoLAB) button opens in the player's browser. "official"
+         * keeps the page of a downloaded region file. */
+        public String communityUrl = "https://github.com/propanisen/Grasscutter";
+
         /* Controls whether http requests should be logged in console or not */
         public ServerDebugMode logRequests = ServerDebugMode.NONE;
     }

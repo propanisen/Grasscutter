@@ -546,14 +546,19 @@ public final class RegionHandler implements Router {
             regionInfo.setGateserverPort(baseQuery.getRegionInfo().getGateserverPort());
         }
         // Point feedback at this server's project instead of the official support page.
+        // Feedback opens this server's own page in the game's browser.
         String feedbackUrl = feedbackUrl();
         if (feedbackUrl == null || feedbackUrl.isBlank()) {
-            regionInfo.setFeedbackUrl(
+            feedbackUrl =
                     getEffectiveDispatchDomain(ctx)
-                            + emu.grasscutter.server.http.handlers.FeedbackPageHandler.PATH);
-        } else if (!feedbackUrl.equals("official")) {
-            regionInfo.setFeedbackUrl(feedbackUrl);
+                            + emu.grasscutter.server.http.handlers.FeedbackPageHandler.PATH;
         }
+        if (!feedbackUrl.equals("official")) regionInfo.setFeedbackUrl(feedbackUrl);
+        // The community button (HoYoLAB) opens a tab in the real browser.
+        var dispatch = Grasscutter.getConfig().server.dispatch;
+        String communityUrl = dispatch == null ? null : dispatch.communityUrl;
+        if (communityUrl != null && !communityUrl.isBlank() && !communityUrl.equals("official"))
+            regionInfo.setOfficialCommunityUrl(communityUrl);
 
         // Rebuilt per request so that a reloaded config reaches the next login.
         return baseQuery.toBuilder()

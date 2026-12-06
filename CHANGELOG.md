@@ -13,6 +13,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The Battle Pass no longer runs out. Its season was fixed to end on 2026-11-29, after which the
   game showed an empty pass. Seasons of six weeks now follow each other, and each new season
   starts the pass over from level 0, as in the game.
+- The Battle Pass window no longer freezes. The server could not answer the client's "viewed"
+  request because the 7.2 number of the answer was unknown; it is taken from LunaGC 7.2, as is
+  the answer to buying levels.
 - Web pages in the game, such as the feedback page, no longer show "internal server error". The
   server refused every request for a web page key.
 
@@ -23,7 +26,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - `gameOptions.battlePassPaidForAll`: every player has the paid Battle Pass track without buying
   it, since this server has no shop to buy it in.
 - A feedback page at `/feedback`, which the game opens from its feedback button instead of the
-  official support page. It thanks the player and gives the GitHub address to open in a browser.
+  official support page. The community button opens this project on GitHub in the browser
+  instead of HoYoLAB (`server.dispatch.communityUrl`). It thanks the player and gives the GitHub address to open in a browser.
   `server.dispatch.feedbackUrl` in `config.json` can point the button elsewhere.
 
 ## v7.2.0-15 (2026-12-06)

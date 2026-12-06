@@ -1617,7 +1617,7 @@ public final class PacketOpcodes {
     public static final int SeaLampTakeContributionRewardRsp = 0; // 7.2 CmdId unknown (7.1: 25241)
     public static final int DungeonCandidateTeamSetReadyReq = 21699; // 7.1: 24565
     // public static final int EffigyChallengeV4DungeonInfoNotify = 29493;
-    public static final int SetBattlePassViewedRsp = 0; // 7.2 CmdId unknown (7.1: 20)
+    public static final int SetBattlePassViewedRsp = 27852; // 7.1: 20; 7.2 from LunaGC 7.2
     public static final int UpdatePlayerShowAvatarListRsp = 29078; // 7.1: 25577
     public static final int PlayerQuitDungeonRsp = 6314; // 7.1: 20129
     public static final int CommonPlayerTipsNotify = 25872; // 7.1: 25755
@@ -2839,7 +2839,7 @@ public final class PacketOpcodes {
     public static final int PlayerSetLanguageReq = 9823; // 7.1: 24516
     // public static final int DMEAKHDFOIG = 25611;
     public static final int GetReunionPrivilegeInfoRsp = 29513; // 7.1: 26119
-    // public static final int BPJBKFPPJBH = 24050;
+    // BPJBKFPPJBH (24050) is BuyBattlePassLevelRsp.
     public static final int AvatarUnlockTalentNotify = 3996; // 7.1: 8243
     public static final int FungusCultivateReq = 0; // 7.2 CmdId unknown (7.1: 4316)
     public static final int McoinExchangeHcoinReq = 6708; // 7.1: 1843
@@ -3021,7 +3021,7 @@ public final class PacketOpcodes {
             0; // 7.2 CmdId unknown (7.1: 36874)
     public static final int AddCustomTeamRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int AskAddFriendNotify = 21995; // 7.1: 5093
-    public static final int BuyBattlePassLevelRsp = 0; // 7.2 CmdId unknown (7.1: 23240)
+    public static final int BuyBattlePassLevelRsp = 24050; // 7.1: 23240; 7.2 from LunaGC 7.2
     public static final int CancelCoopTaskRsp = 3565; // 7.1: 26816
     public static final int CheckUgcStateRsp = 0; // 7.2 CmdId unknown (7.1: 7329)
     public static final int CloseCommonTipsNotify = 5764; // 7.1: 27695

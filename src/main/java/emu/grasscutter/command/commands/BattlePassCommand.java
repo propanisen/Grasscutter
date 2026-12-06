@@ -28,6 +28,7 @@ public final class BattlePassCommand implements CommandHandler {
         commandLine.addSubcommand("buy", new Buy(sender, targetPlayer));
         commandLine.addSubcommand("paid", new Paid(sender, targetPlayer));
         commandLine.addSubcommand("planflags", new PlanFlags(sender, targetPlayer));
+        commandLine.addSubcommand("planmode", new PlanMode(sender, targetPlayer));
         // Converters only reach the subcommands that exist when they are registered.
         CommandHandler.registerConverterTree(
                 commandLine, PaidFlag.class, BattlePassCommand::parsePaidFlag);
@@ -84,6 +85,36 @@ public final class BattlePassCommand implements CommandHandler {
         if (player == null) return;
         player.sendPacket(new PacketBattlePassAllDataNotify(player));
         player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
+    }
+
+    /** Test switch: what the plan options carry in FBHFDJJIDBD, see SafeBattlePassSchedule. */
+    @CommandLine.Command(name = "planmode")
+    private static final class PlanMode extends PlayerCommand {
+        @Parameters(index = "0", arity = "0..1", paramLabel = "[0-2]")
+        private Integer value;
+
+        private PlanMode(Player sender, Player targetPlayer) {
+            super(sender, targetPlayer);
+        }
+
+        @Override
+        public void run() {
+            if (value != null) {
+                try {
+                    SafeBattlePassSchedule.setPlanMode(value);
+                } catch (IllegalArgumentException e) {
+                    CommandOutput.sendMessage(sender, e.getMessage());
+                    return;
+                }
+                resend(targetPlayer != null ? targetPlayer : sender);
+            }
+            CommandOutput.sendMessage(
+                    sender,
+                    "BP plan mode "
+                            + SafeBattlePassSchedule.getPlanMode()
+                            + ", plan flags "
+                            + (SafeBattlePassSchedule.isFlagAllPlans() ? "all" : "selected"));
+        }
     }
 
     /** Test switch: flag every reward plan, or only the selected one. */

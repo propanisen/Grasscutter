@@ -116,6 +116,25 @@ class BattlePassGameplayTest {
     }
 
     @Test
+    void planModesChangeThePlanOptions() {
+        try {
+            SafeBattlePassSchedule.setPlanMode(1);
+            var options = SafeBattlePassSchedule.build(null, 0L).getRewardPlanOptionListList();
+            for (var option : options) {
+                assertEquals(option.getBattlePassPlan(), option.getFBHFDJJIDBD());
+            }
+            SafeBattlePassSchedule.setPlanMode(2);
+            options = SafeBattlePassSchedule.build(null, 0L).getRewardPlanOptionListList();
+            assertEquals(5, options.size());
+            assertEquals(5, options.get(4).getFBHFDJJIDBD());
+            assertThrows(
+                    IllegalArgumentException.class, () -> SafeBattlePassSchedule.setPlanMode(3));
+        } finally {
+            SafeBattlePassSchedule.setPlanMode(0);
+        }
+    }
+
+    @Test
     void thePaidTrackCanBeOpenForEveryone() {
         var pass = new BattlePassManager();
         boolean saved = GAME_OPTIONS.battlePassPaidForAll;

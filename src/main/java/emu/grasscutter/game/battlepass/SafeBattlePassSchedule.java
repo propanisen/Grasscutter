@@ -28,7 +28,24 @@ public final class SafeBattlePassSchedule {
     /** Whether every reward plan carries the ENGHPDCKACD flag, or only the selected one. */
     private static volatile boolean flagAllPlans = false;
 
+    /**
+     * Test switch for the plan options' FBHFDJJIDBD number, set with {@code battlepass planmode}: 0
+     * sends 0, 1 sends the option's own plan (1 to 4), 2 sends the 7.1 layout (five options, each
+     * with the selected plan, FBHFDJJIDBD 1 to 5 and the flag off).
+     */
+    private static volatile int planMode = 0;
+
     private SafeBattlePassSchedule() {}
+
+    public static int getPlanMode() {
+        return planMode;
+    }
+
+    public static void setPlanMode(int value) {
+        if (value < 0 || value > 2)
+            throw new IllegalArgumentException("planmode must be 0, 1 or 2");
+        planMode = value;
+    }
 
     public static boolean isFlagAllPlans() {
         return flagAllPlans;
@@ -104,12 +121,25 @@ public final class SafeBattlePassSchedule {
                 battlePassManager != null
                         ? BattlePassCompatHelper.getSelectedPlan(battlePassManager.getPlayer())
                         : 1;
-        for (int option = 1; option <= REWARD_PLANS; option++) {
-            builder.addRewardPlanOptionList(
-                    _BattlePassRewardPlanOption.newBuilder()
-                            .setBattlePassPlan(option)
-                            .setENGHPDCKACD(flagAllPlans || option == selected)
-                            .build());
+        int mode = planMode;
+        if (mode == 2) {
+            for (int i = 1; i <= 5; i++) {
+                builder.addRewardPlanOptionList(
+                        _BattlePassRewardPlanOption.newBuilder()
+                                .setBattlePassPlan(selected)
+                                .setFBHFDJJIDBD(i)
+                                .setENGHPDCKACD(flagAllPlans)
+                                .build());
+            }
+        } else {
+            for (int option = 1; option <= REWARD_PLANS; option++) {
+                builder.addRewardPlanOptionList(
+                        _BattlePassRewardPlanOption.newBuilder()
+                                .setBattlePassPlan(option)
+                                .setFBHFDJJIDBD(mode == 1 ? option : 0)
+                                .setENGHPDCKACD(flagAllPlans || option == selected)
+                                .build());
+            }
         }
 
         if (battlePassManager != null && battlePassManager.getTakenRewards() != null) {

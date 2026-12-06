@@ -13,6 +13,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   plan response and two product fields were on placeholder numbers. All other Battle Pass
   packets already matched.
 
+### Added
+- Test switch `battlepass planmode 0|1|2` for the reward plan options of the 7.2 Battle Pass:
+  0 sends 0 in their second number, 1 sends each option's plan, 2 sends the five-option layout
+  of the 7.1 code.
+
 ### Removed
 - The `battlepass variant` test switch; the 7.2 dump settles the field numbers it tried.
 

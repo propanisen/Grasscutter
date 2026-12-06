@@ -3,6 +3,17 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+- Viewpoints work: looking at one answers the client and adds the view to the archive, and the
+  archive lists the viewpoints seen so far after a login. Before, the server ignored viewpoints,
+  so nothing happened when looking at one.
+- The server now grants the achievements the client never reports: finished quests and quest
+  lines, revealed map regions, unlocked waypoints and opened world chests. Quest, region and
+  waypoint achievements also catch up on the next login for progress made earlier. Chests count
+  from now on, as the server has no record of which region past chests were in.
+
 ## v7.2.0-18 (2026-12-06)
 
 ### Fixed

@@ -325,6 +325,8 @@ public class GameQuest {
             Grasscutter.getLogger()
                     .warn("[PushTips] quest {} hook failed: {}", this.subQuestId, t.toString());
         }
+        // Also covers the parent quest, which finish() above may just have completed.
+        emu.grasscutter.game.achievement.AchievementStateSync.sync(this.getOwner());
         this.getOwner()
                 .getScene()
                 .triggerDungeonEvent(

@@ -121,9 +121,9 @@ public class Achievements {
     }
 
     /**
-     * Apply one progress value per watcher group and persist the whole event in one round. Single-ID
-     * updates keep their immediate save; a client event that fans out over several groups only needs
-     * the history of that event written once.
+     * Apply one progress value per watcher group and persist the whole event in one round.
+     * Single-ID updates keep their immediate save; a client event that fans out over several groups
+     * only needs the history of that event written once.
      */
     synchronized void progressBatch(Map<Integer, Integer> targets) {
         if (targets == null || targets.isEmpty()) return;
@@ -136,6 +136,21 @@ public class Achievements {
             this.updateRelatedAchievements(achievement, batch);
         }
         this.finishBulkUpdate(batch);
+    }
+
+    /** Like {@link #progressBatch}, but without update packets: the login sends the full list. */
+    synchronized void progressBatchQuietly(Map<Integer, Integer> targets) {
+        if (targets == null || targets.isEmpty()) return;
+        var batch = new UpdateBatch();
+        for (var entry : targets.entrySet()) {
+            var achievement = this.getAchievement(entry.getKey());
+            if (achievement == null) continue;
+            achievement.setCurProgress(entry.getValue());
+            this.updateRelatedAchievements(achievement, batch);
+        }
+        if (batch.isEmpty()) return;
+        this.computeFinishedAchievementNum();
+        this.save();
     }
 
     /**
@@ -497,6 +512,7 @@ public class Achievements {
         }
 
         this.registerNewAchievementsIfExist();
+        AchievementStateSync.syncQuietly(this.player);
         this.player.sendPacket(new PacketAchievementAllDataNotify(this.player));
         AchievementWatchers.sendAll(this.player);
     }

@@ -518,6 +518,15 @@ public class GadgetChest extends GadgetContent {
                     1);
         } catch (Throwable ignored) {
         }
+        try {
+            var gadget = getGadget();
+            int area =
+                    emu.grasscutter.game.world.WorldAreaIndex.forScene(gadget.getScene().getId())
+                            .level1AreaAt(gadget.getPosition().getX(), gadget.getPosition().getZ());
+            emu.grasscutter.game.achievement.AchievementStateSync.onChestOpened(
+                    player, gadget.getGadgetId(), area);
+        } catch (Throwable ignored) {
+        }
     }
 
     private void scheduleDespawn(EntityGadget entityGadget) {

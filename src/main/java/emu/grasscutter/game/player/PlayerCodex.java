@@ -21,7 +21,7 @@ public class PlayerCodex {
     @Getter private Set<Integer> unlockedBook;
     // Legacy, never written; push tip state lives in pushTipsState.
     @Getter private Set<Integer> unlockedTip;
-    @Getter private Set<Integer> unlockedView;
+    private Set<Integer> unlockedView;
     @Getter private Set<Integer> unlockedReliquary;
     @Getter private Set<Integer> unlockedReliquarySuitCodex;
 
@@ -56,6 +56,19 @@ public class PlayerCodex {
     public Set<Integer> getClaimedPushTipsReward() {
         if (this.claimedPushTipsReward == null) this.claimedPushTipsReward = new HashSet<>();
         return this.claimedPushTipsReward;
+    }
+
+    /** Viewpoints (ViewCodexExcelConfigData ids) the player has looked at. */
+    public Set<Integer> getUnlockedView() {
+        if (this.unlockedView == null) this.unlockedView = new HashSet<>();
+        return this.unlockedView;
+    }
+
+    /** Adds a viewpoint to the archive; true if it is new. */
+    public boolean unlockView(int viewId) {
+        if (!this.getUnlockedView().add(viewId)) return false;
+        if (this.player != null) this.player.save();
+        return true;
     }
 
     public Set<Integer> getViewedPushTipsCodex() {

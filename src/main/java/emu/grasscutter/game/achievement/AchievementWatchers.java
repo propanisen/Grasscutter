@@ -148,7 +148,7 @@ public final class AchievementWatchers {
     }
 
     /** The finished achievement and any linked stage it completed stop being watched. */
-    private static void sendWatcherChanges(
+    static void sendWatcherChanges(
             Player player, Achievements achievements, Iterable<Integer> progressed) {
         var removed = new LinkedHashSet<Integer>();
         for (int id : progressed) {

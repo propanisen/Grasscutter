@@ -32,6 +32,9 @@ public class PacketCodexDataFullNotify extends BasePacket {
 
         // Views
         CodexTypeData.Builder viewTypeData = CodexTypeData.newBuilder().setTypeValue(7);
+        player.getCodex().getUnlockedView().stream()
+                .sorted()
+                .forEach(viewId -> viewTypeData.addCodexIdList(viewId).addHaveViewedList(true));
 
         // Reliquary
         CodexTypeData.Builder reliquaryData = CodexTypeData.newBuilder().setTypeValue(8);

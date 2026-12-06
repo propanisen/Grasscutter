@@ -1109,6 +1109,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     total);
         } catch (Throwable ignored) {
         }
+        emu.grasscutter.game.achievement.AchievementStateSync.sync(this.player);
         this.player.save();
         if (pendingReward) tryPendingTransPointReward(sceneId, pointId);
         return true;
@@ -1335,6 +1336,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     1);
         } catch (Throwable ignored) {
         }
+        if (changed) emu.grasscutter.game.achievement.AchievementStateSync.sync(this.player);
     }
 
     /**

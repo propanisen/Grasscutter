@@ -19,6 +19,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The Battle Pass sends the newest schedule of the 7.2 data (7100) and its reward plans with the
   field numbers that LunaGC 7.2 uses. Only the selected reward plan is flagged, and the cycle
   points and paid flags use the two field numbers that are still free in 7.2 (7 and 14).
+- Test switches for the 7.2 Battle Pass window: `battlepass variant <0-6>` places the three
+  schedule fields with unknown numbers on 7, 8 and 14 in each possible order, and
+  `battlepass planflags all|selected` flags every reward plan or only the chosen one. They reset
+  when the server restarts.
 - Web pages in the game, such as the feedback page, no longer show "internal server error". The
   server refused every request for a web page key.
 

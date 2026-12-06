@@ -1,5 +1,6 @@
 package emu.grasscutter.game.battlepass;
 
+import com.google.protobuf.UnknownFieldSet;
 import emu.grasscutter.net.proto.BattlePassCycleOuterClass.BattlePassCycle;
 import emu.grasscutter.net.proto.BattlePassProductOuterClass.BattlePassProduct;
 import emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption;
@@ -25,7 +26,72 @@ public final class SafeBattlePassSchedule {
     /** A season lasts six weekly cycles, as {@code cycleList} of schedule 6700 says. */
     public static final int SEASON_SECONDS = 6 * 7 * 24 * 3600;
 
+    /**
+     * The numbers in 1 to 15 that no known 7.2 field uses. The three fields whose 7.2 numbers are
+     * unknown (JIPEKMKKHOI, cur_cycle_points, paid_platform_flags) must sit on these.
+     */
+    static final int[] FREE_NUMBERS = {7, 8, 14};
+
+    /** The six ways to put the three unknown fields on {@link #FREE_NUMBERS}, as indexes. */
+    static final int[][] LAYOUTS = {
+        {0, 1, 2}, {0, 2, 1}, {1, 0, 2}, {1, 2, 0}, {2, 0, 1}, {2, 1, 0}
+    };
+
+    /**
+     * Test switch for the 7.2 client, set with {@code battlepass variant}: 0 leaves the three
+     * fields out, 1 to 6 picks a layout from {@link #LAYOUTS}.
+     */
+    private static volatile int variant = 0;
+
+    /** Whether every reward plan carries the ENGHPDCKACD flag, or only the selected one. */
+    private static volatile boolean flagAllPlans = false;
+
     private SafeBattlePassSchedule() {}
+
+    public static int getVariant() {
+        return variant;
+    }
+
+    public static void setVariant(int value) {
+        if (value < 0 || value > LAYOUTS.length) {
+            throw new IllegalArgumentException("variant must be 0 to " + LAYOUTS.length);
+        }
+        variant = value;
+    }
+
+    public static boolean isFlagAllPlans() {
+        return flagAllPlans;
+    }
+
+    public static void setFlagAllPlans(boolean value) {
+        flagAllPlans = value;
+    }
+
+    /** Human-readable layout of a variant, for the command output. */
+    public static String describe(int value) {
+        if (value == 0) return "the three fields are not sent";
+        int[] layout = LAYOUTS[value - 1];
+        return "JIPEKMKKHOI="
+                + FREE_NUMBERS[layout[0]]
+                + ", cur_cycle_points="
+                + FREE_NUMBERS[layout[1]]
+                + ", paid_platform_flags="
+                + FREE_NUMBERS[layout[2]];
+    }
+
+    /** The three unknown fields as raw wire fields on the numbers the variant picks. */
+    static UnknownFieldSet unknownFields(int value, int cyclePoints, boolean paid) {
+        if (value == 0) return UnknownFieldSet.getDefaultInstance();
+        int[] layout = LAYOUTS[value - 1];
+        long[] values = {1L, cyclePoints, paid ? 3L : 0L};
+        var fields = UnknownFieldSet.newBuilder();
+        for (int i = 0; i < 3; i++) {
+            fields.addField(
+                    FREE_NUMBERS[layout[i]],
+                    UnknownFieldSet.Field.newBuilder().addVarint(values[i]).build());
+        }
+        return fields.build();
+    }
 
     /**
      * Start of the season that runs at {@code now}. Seasons follow each other without a gap, so the
@@ -83,9 +149,8 @@ public final class SafeBattlePassSchedule {
                         .setScheduleId(SCHEDULE_ID)
                         .setBeginTime(beginTime)
                         .setLevel(level)
-                        .setPaidPlatformFlags(paid ? 3 : 0)
-                        .setCurCyclePoints(cyclePoints)
-                        .setPoint(point);
+                        .setPoint(point)
+                        .setUnknownFields(unknownFields(variant, cyclePoints, paid));
 
         // Offer every reward plan; only the selected one carries the flag, as the 7.1 code did
         // with false for the plans that are not chosen.
@@ -97,7 +162,7 @@ public final class SafeBattlePassSchedule {
             builder.addRewardPlanOptionList(
                     _BattlePassRewardPlanOption.newBuilder()
                             .setBattlePassPlan(option)
-                            .setENGHPDCKACD(option == selected)
+                            .setENGHPDCKACD(flagAllPlans || option == selected)
                             .build());
         }
 

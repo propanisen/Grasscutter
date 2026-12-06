@@ -4,6 +4,7 @@ import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.battlepass.BattlePassManager;
+import emu.grasscutter.game.battlepass.SafeBattlePassSchedule;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketBattlePassAllDataNotify;
 import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotify;
@@ -26,6 +27,8 @@ public final class BattlePassCommand implements CommandHandler {
         var commandLine = new CommandLine(new Root(sender));
         commandLine.addSubcommand("buy", new Buy(sender, targetPlayer));
         commandLine.addSubcommand("paid", new Paid(sender, targetPlayer));
+        commandLine.addSubcommand("variant", new Variant(sender, targetPlayer));
+        commandLine.addSubcommand("planflags", new PlanFlags(sender, targetPlayer));
         // Converters only reach the subcommands that exist when they are registered.
         CommandHandler.registerConverterTree(
                 commandLine, PaidFlag.class, BattlePassCommand::parsePaidFlag);
@@ -74,6 +77,71 @@ public final class BattlePassCommand implements CommandHandler {
             BattlePassManager battlePass = player.getBattlePassManager();
             if (battlePass == null) CommandOutput.sendMessage(sender, "No battle pass manager.");
             return battlePass;
+        }
+    }
+
+    /** Sends the whole Battle Pass state again, so the client sees a changed layout. */
+    private static void resend(Player player) {
+        if (player == null) return;
+        player.sendPacket(new PacketBattlePassAllDataNotify(player));
+        player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
+    }
+
+    /** Test switch: where the three 7.2 schedule fields with unknown numbers are sent. */
+    @CommandLine.Command(name = "variant")
+    private static final class Variant extends PlayerCommand {
+        @Parameters(index = "0", arity = "0..1", paramLabel = "[0-6]")
+        private Integer value;
+
+        private Variant(Player sender, Player targetPlayer) {
+            super(sender, targetPlayer);
+        }
+
+        @Override
+        public void run() {
+            if (value != null) {
+                try {
+                    SafeBattlePassSchedule.setVariant(value);
+                } catch (IllegalArgumentException e) {
+                    CommandOutput.sendMessage(sender, e.getMessage());
+                    return;
+                }
+                resend(targetPlayer != null ? targetPlayer : sender);
+            }
+            int current = SafeBattlePassSchedule.getVariant();
+            CommandOutput.sendMessage(
+                    sender,
+                    "BP variant "
+                            + current
+                            + ": "
+                            + SafeBattlePassSchedule.describe(current)
+                            + "; plan flags "
+                            + (SafeBattlePassSchedule.isFlagAllPlans() ? "all" : "selected"));
+        }
+    }
+
+    /** Test switch: flag every reward plan, or only the selected one. */
+    @CommandLine.Command(name = "planflags")
+    private static final class PlanFlags extends PlayerCommand {
+        @Parameters(index = "0", paramLabel = "<all|selected>")
+        private String value;
+
+        private PlanFlags(Player sender, Player targetPlayer) {
+            super(sender, targetPlayer);
+        }
+
+        @Override
+        public void run() {
+            switch (value.trim().toLowerCase(Locale.ROOT)) {
+                case "all" -> SafeBattlePassSchedule.setFlagAllPlans(true);
+                case "selected" -> SafeBattlePassSchedule.setFlagAllPlans(false);
+                default -> {
+                    CommandOutput.sendMessage(sender, "Expected all or selected");
+                    return;
+                }
+            }
+            resend(targetPlayer != null ? targetPlayer : sender);
+            CommandOutput.sendMessage(sender, "BP plan flags: " + value);
         }
     }
 

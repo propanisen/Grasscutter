@@ -445,6 +445,12 @@ public class ConfigContainer {
          */
         public boolean battlePassPaidForAll = false;
 
+        /**
+         * Shows the Battle Pass in the Paimon menu. {@code false} keeps its open states locked, so
+         * the client hides the entry; the 7.2 Battle Pass window cannot be closed again.
+         */
+        public boolean battlePassEnabled = true;
+
         /** Sandbox-only: unlock all supported OpenStates on login. Disabled by default. */
         public boolean unlockAllOpenStatesOnLogin = false;
 

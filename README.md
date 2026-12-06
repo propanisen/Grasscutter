@@ -173,8 +173,9 @@ for one player with the command `battlepass paid on`.
 
 **Known issue:** the Battle Pass window does not work with the 7.2 client yet. The season, level
 and points show, but the reward track stays empty and no button in the window reacts, so the only
-way out is to close the game. Do not open it for now. The 7.2 field numbers the client needs for
-the track are not known.
+way out is to close the game. The 7.2 field numbers the client needs for the track are not known.
+Set `server.game.gameOptions.battlePassEnabled` to `false` to remove it from the Paimon menu; it
+takes effect at each player's next login.
 
 ### Running as a service
 

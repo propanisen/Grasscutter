@@ -3,6 +3,12 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- `gameOptions.battlePassEnabled`: `false` keeps the Battle Pass locked, so it disappears from
+  the Paimon menu at the next login. The 7.2 Battle Pass window cannot be closed again once open.
+
 ## v7.2.0-16 (2026-12-06)
 
 ### Fixed

@@ -83,6 +83,14 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                                         .anyMatch(c -> c.getCondType() != null)));
     }
 
+    /** OPEN_STATE_BATTLE_PASS and OPEN_STATE_BATTLE_PASS_ENTRY. */
+    static final Set<Integer> BATTLE_PASS_OPEN_STATES = Set.of(1300, 1301);
+
+    /** Open states that stay locked because of the server config. */
+    static boolean isDisabledByConfig(int openState) {
+        return !GAME_OPTIONS.battlePassEnabled && BATTLE_PASS_OPEN_STATES.contains(openState);
+    }
+
     public PlayerProgressManager(Player player) {
         super(player);
     }
@@ -152,6 +160,11 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                             this.player.getUid(),
                             this.player.getOpenStates().size(),
                             unlocked);
+        }
+
+        // Features switched off in the config stay locked, also for accounts that had them.
+        for (int id : BATTLE_PASS_OPEN_STATES) {
+            if (isDisabledByConfig(id)) this.setOpenState(id, 0, false);
         }
 
         // Send notify after optional mass unlock so the login snapshot is complete.
@@ -293,7 +306,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         // Make sure that this is an open state that the client is allowed to set,
         // and that it doesn't have any further conditions attached.
-        if (!data.isAllowClientOpen() || !this.areConditionsMet(data)) {
+        if (!data.isAllowClientOpen()
+                || !this.areConditionsMet(data)
+                || isDisabledByConfig(openState)) {
             this.player.sendPacket(new PacketSetOpenStateRsp(Retcode.RET_FAIL));
             return;
         }
@@ -324,7 +339,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             if (isAutomaticOpenStateCandidate(state)
                     && this.areConditionsMet(state)
                     && !BLACKLIST_OPEN_STATES.contains(state.getId())
-                    && !IGNORED_OPEN_STATES.contains(state.getId())) {
+                    && !IGNORED_OPEN_STATES.contains(state.getId())
+                    && !isDisabledByConfig(state.getId())) {
                 this.setOpenState(state.getId(), 1, sendNotify);
             }
         }

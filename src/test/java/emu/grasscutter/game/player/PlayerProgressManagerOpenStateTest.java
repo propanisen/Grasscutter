@@ -78,6 +78,23 @@ final class PlayerProgressManagerOpenStateTest {
     }
 
     @Test
+    void theBattlePassCanBeSwitchedOff() {
+        var options = emu.grasscutter.config.Configuration.GAME_OPTIONS;
+        boolean saved = options.battlePassEnabled;
+        try {
+            assertTrue(new ConfigContainer.GameOptions().battlePassEnabled);
+            options.battlePassEnabled = true;
+            assertFalse(PlayerProgressManager.isDisabledByConfig(1300));
+            options.battlePassEnabled = false;
+            assertTrue(PlayerProgressManager.isDisabledByConfig(1300));
+            assertTrue(PlayerProgressManager.isDisabledByConfig(1301));
+            assertFalse(PlayerProgressManager.isDisabledByConfig(1302));
+        } finally {
+            options.battlePassEnabled = saved;
+        }
+    }
+
+    @Test
     void realSevenOneQuestConditionIsDecoded() {
         var quest =
                 state(

@@ -26,9 +26,21 @@ public final class GadgetViewPoint extends GadgetContent {
         if (view != null && player.getCodex().unlockView(view.getId())) {
             player.sendPacket(new PacketCodexDataUpdateNotify(CODEX_TYPE_VIEW, view.getId()));
         }
-        // Kept: the group does not mark it persistent, so a removed viewpoint would come back on
-        // the next load anyway, and looking again only replays the camera.
-        return false;
+        // Gone once seen, as in the original game; seenByAll keeps it from spawning again.
+        return view != null;
+    }
+
+    /** Whether every player has seen the viewpoint at this group gadget (false if none is). */
+    public static boolean seenByAll(Iterable<Player> players, int groupId, int configId) {
+        var view = CodexViewData.byGadget(groupId, configId);
+        if (view == null || players == null) return false;
+        boolean any = false;
+        for (Player player : players) {
+            if (player == null || player.getCodex() == null) continue;
+            if (!player.getCodex().getUnlockedView().contains(view.getId())) return false;
+            any = true;
+        }
+        return any;
     }
 
     @Override

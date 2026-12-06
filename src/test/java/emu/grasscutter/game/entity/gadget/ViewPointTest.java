@@ -34,4 +34,16 @@ class ViewPointTest {
         assertFalse(codex.unlockView(70100004));
         assertEquals(java.util.Set.of(70100004), codex.getUnlockedView());
     }
+
+    @Test
+    void aSeenViewpointIsNotSpawnedAgain() {
+        theCathedralViewpointIsFoundByItsGadget();
+        var seen = new emu.grasscutter.game.player.Player();
+        seen.getCodex().unlockView(70100004);
+        var fresh = new emu.grasscutter.game.player.Player();
+        assertTrue(GadgetViewPoint.seenByAll(java.util.List.of(seen), 201008004, 4001));
+        assertFalse(GadgetViewPoint.seenByAll(java.util.List.of(seen, fresh), 201008004, 4001));
+        assertFalse(GadgetViewPoint.seenByAll(java.util.List.of(), 201008004, 4001));
+        assertFalse(GadgetViewPoint.seenByAll(java.util.List.of(seen), 201008004, 4002));
+    }
 }

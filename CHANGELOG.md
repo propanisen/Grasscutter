@@ -6,8 +6,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 ## Unreleased
 
 ### Fixed
-- Viewpoints work: looking at one answers the client and adds the view to the archive, and the
-  archive lists the viewpoints seen so far after a login. Before, the server ignored viewpoints,
+- Viewpoints work: looking at one answers the client, adds the view to the archive and removes
+  the viewpoint, which does not come back once seen. The archive lists the viewpoints seen so far
+  after a login. Before, the server ignored viewpoints,
   so nothing happened when looking at one.
 - The server now grants the achievements the client never reports: finished quests and quest
   lines, revealed map regions, unlocked waypoints and opened world chests. Quest, region and

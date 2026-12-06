@@ -1496,6 +1496,9 @@ public class SceneScriptManager {
                 return null;
             }
         }
+        // A viewpoint the players here have already seen stays gone, as in the original game.
+        if (emu.grasscutter.game.entity.gadget.GadgetViewPoint.seenByAll(
+                getScene().getPlayers(), groupId, g.config_id)) return null;
         EntityGadget entity = new EntityGadget(getScene(), g.gadget_id, g.pos);
 
         if (entity.getGadgetData() == null) {

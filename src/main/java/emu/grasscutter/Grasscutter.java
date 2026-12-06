@@ -132,7 +132,9 @@ public final class Grasscutter {
         logger.info(translate("messages.status.starting"));
         logger.info(translate("messages.status.game_version", GameConstants.VERSION));
         String shortHash =
-                BuildConfig.GIT_HASH.length() > 7 ? BuildConfig.GIT_HASH.substring(0, 7) : BuildConfig.GIT_HASH;
+                BuildConfig.GIT_HASH.length() > 7
+                        ? BuildConfig.GIT_HASH.substring(0, 7)
+                        : BuildConfig.GIT_HASH;
         logger.info(translate("messages.status.version", GameConstants.VERSION, shortHash));
         logger.info("Commit: {} | Built: {}", BuildConfig.GIT_HASH, BuildConfig.BUILD_DATETIME);
 
@@ -163,6 +165,7 @@ public final class Grasscutter {
             httpServer.addRouter(LogHandler.class);
             httpServer.addRouter(GenericHandler.class);
             httpServer.addRouter(AnnouncementsHandler.class);
+            httpServer.addRouter(FeedbackPageHandler.class);
             httpServer.addRouter(AuthenticationHandler.class);
             httpServer.addRouter(GachaHandler.class);
             httpServer.addRouter(DocumentationServerHandler.class);

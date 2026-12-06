@@ -363,8 +363,9 @@ public class ConfigContainer {
         public int[] hiddenMenuIcons = {40, 41, 42};
 
         /* The page the client opens for feedback, e.g. "Leave a comment" in the rating prompt.
-         * Replaces the official feedback page of a downloaded region file. Empty keeps it. */
-        public String feedbackUrl = "https://github.com/propanisen/Grasscutter/issues";
+         * Empty serves this server's own page at /feedback, which points players to the project
+         * on GitHub; "official" keeps the page of a downloaded region file. */
+        public String feedbackUrl = "";
 
         /* Controls whether http requests should be logged in console or not */
         public ServerDebugMode logRequests = ServerDebugMode.NONE;

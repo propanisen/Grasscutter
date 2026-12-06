@@ -24,8 +24,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   multiplier for the free and the paid Battle Pass track, e.g. 4 and 8. 0 uses `rates.rewards`.
 - `gameOptions.battlePassPaidForAll`: every player has the paid Battle Pass track without buying
   it, since this server has no shop to buy it in.
-- `server.dispatch.feedbackUrl` in `config.json`: the feedback page the game opens, by default
-  this project's GitHub issues instead of the official support page.
+- A feedback page at `/feedback`, which the game opens from its feedback button instead of the
+  official support page. It thanks the player and gives the GitHub address to open in a browser.
+  `server.dispatch.feedbackUrl` in `config.json` can point the button elsewhere.
 
 ## v7.2.0-15 (2026-12-06)
 

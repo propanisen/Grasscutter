@@ -547,7 +547,13 @@ public final class RegionHandler implements Router {
         }
         // Point feedback at this server's project instead of the official support page.
         String feedbackUrl = feedbackUrl();
-        if (feedbackUrl != null && !feedbackUrl.isBlank()) regionInfo.setFeedbackUrl(feedbackUrl);
+        if (feedbackUrl == null || feedbackUrl.isBlank()) {
+            regionInfo.setFeedbackUrl(
+                    getEffectiveDispatchDomain(ctx)
+                            + emu.grasscutter.server.http.handlers.FeedbackPageHandler.PATH);
+        } else if (!feedbackUrl.equals("official")) {
+            regionInfo.setFeedbackUrl(feedbackUrl);
+        }
 
         // Rebuilt per request so that a reloaded config reaches the next login.
         return baseQuery.toBuilder()

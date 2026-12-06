@@ -10,6 +10,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - Interlude Chapter Act III, *The Unexpected Guest*, no longer stops before its first scene.
   Step 101907 checks the requirements of the act and has no finish condition of its own, so the
   next step waited for it forever. Such a step now counts as done as soon as it starts.
+- The Battle Pass no longer runs out. Its season was fixed to end on 2026-11-29, after which the
+  game showed an empty pass. Seasons of six weeks now follow each other, and each new season
+  starts the pass over from level 0, as in the game.
 
 ### Added
 

@@ -30,6 +30,9 @@ public class BattlePassManager extends BasePlayerDataManager {
     @Getter private boolean viewed;
     private boolean paid;
 
+    /** Start of the season the progress belongs to; 0 before seasons were tracked. */
+    @Getter private int seasonBegin;
+
     private Map<Integer, BattlePassMission> missions;
     private Map<Integer, BattlePassReward> takenRewards;
 
@@ -331,9 +334,33 @@ public class BattlePassManager extends BasePlayerDataManager {
 
     //
     public BattlePassSchedule getScheduleProto() {
+        this.startSeason(java.time.Instant.now().getEpochSecond());
         // LunaGC/0be043a path: schedule 6700 + reward plans. The old inline 2700 proto had no
         // reward-plan options, so the client showed an empty track and a ~3000-day timer.
         return SafeBattlePassSchedule.build(this);
+    }
+
+    /**
+     * Starts the pass over when a new season has begun since the progress was made: level, points,
+     * purchase, claimed rewards and missions belong to one season. Progress from before seasons
+     * were tracked is kept. Returns whether a new season started.
+     */
+    boolean startSeason(long now) {
+        int begin = SafeBattlePassSchedule.seasonBegin(now);
+        if (this.seasonBegin == begin) return false;
+        boolean reset = this.seasonBegin != 0;
+        if (reset) {
+            this.level = 0;
+            this.point = 0;
+            this.cyclePoints = 0;
+            this.paid = false;
+            this.getTakenRewards().clear();
+            this.getMissions().clear();
+        }
+        this.seasonBegin = begin;
+        // Without a reset the season is stored with the next change to the pass.
+        if (reset && this.player != null) this.save();
+        return reset;
     }
 
     public void save() {

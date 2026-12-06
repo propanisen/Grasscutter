@@ -86,11 +86,39 @@ class BattlePassGameplayTest {
         assertEquals(mondayReset - 1, before.getEndTime());
         assertEquals(mondayReset, after.getBeginTime());
         assertEquals(mondayReset + 7 * 24 * 3600 - 1, after.getEndTime());
+    }
+
+    @Test
+    void seasonsFollowEachOtherSoThePassNeverRunsOut() {
+        long first = SafeBattlePassSchedule.FIRST_BEGIN_TIME;
+        long season = SafeBattlePassSchedule.SEASON_SECONDS;
+        // 2026-12-06, a week after the first fixed schedule had ended.
+        long now = OffsetDateTime.parse("2026-12-06T12:00:00Z").toEpochSecond();
+        var schedule = SafeBattlePassSchedule.build(null, now);
+
+        assertTrue(schedule.getBeginTime() <= now && now <= schedule.getEndTime());
+        assertEquals(first + 3 * season, schedule.getBeginTime());
+        assertEquals(first + 4 * season - 1, schedule.getEndTime());
+        assertTrue(schedule.getCurCycle().getEndTime() <= schedule.getEndTime());
         assertEquals(
-                SafeBattlePassSchedule.END_TIME,
-                SafeBattlePassSchedule.build(null, SafeBattlePassSchedule.END_TIME + 1L)
-                        .getCurCycle()
-                        .getEndTime());
+                schedule.getEndTime() + 1,
+                SafeBattlePassSchedule.build(null, schedule.getEndTime() + 1L).getBeginTime());
+    }
+
+    @Test
+    void aNewSeasonStartsThePassOver() {
+        var pass = new BattlePassManager();
+        long now = OffsetDateTime.parse("2026-12-06T12:00:00Z").toEpochSecond();
+        assertFalse(pass.startSeason(now));
+        pass.addPointsDirectly(GameConstants.BATTLE_PASS_POINT_PER_LEVEL * 3, false);
+        pass.setPaid(true);
+
+        assertFalse(pass.startSeason(now + 3600));
+        assertEquals(3, pass.getLevel());
+
+        assertTrue(pass.startSeason(now + SafeBattlePassSchedule.SEASON_SECONDS));
+        assertEquals(0, pass.getLevel());
+        assertFalse(pass.isPaid());
     }
 
     @Test

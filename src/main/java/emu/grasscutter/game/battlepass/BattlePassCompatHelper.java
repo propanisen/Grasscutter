@@ -158,12 +158,14 @@ public final class BattlePassCompatHelper {
         PROBED_THIS_SESSION.remove(n);
     }
 
+    /** Start of the current Battle Pass season. */
     public static int beginTime() {
-        return 1785528000;
+        return SafeBattlePassSchedule.seasonBegin(java.time.Instant.now().getEpochSecond());
     }
 
+    /** End of the current Battle Pass season. */
     public static int endTime() {
-        return 1795982399;
+        return SafeBattlePassSchedule.seasonEnd(java.time.Instant.now().getEpochSecond());
     }
 
     public static BattlePassScheduleOuterClass.BattlePassSchedule buildSchedule(

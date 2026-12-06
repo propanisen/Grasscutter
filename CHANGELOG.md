@@ -3,6 +3,14 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+
+- Interlude Chapter Act III, *The Unexpected Guest*, no longer stops before its first scene.
+  Step 101907 checks the requirements of the act and has no finish condition of its own, so the
+  next step waited for it forever. Such a step now counts as done as soon as it starts.
+
 ## v7.2.0-15 (2026-12-06)
 
 ### Added

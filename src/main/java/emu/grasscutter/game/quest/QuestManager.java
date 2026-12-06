@@ -960,6 +960,7 @@ public final class QuestManager extends BasePlayerManager {
         if (isQuestingActive()) LiyueRescuePlotRecovery.replayReportedCompletion(quest);
         // Keep replay checks on the quest event queue, after any queued begin actions.
         eventExecutor.submit(() -> conditions.forEach(this::recheckWithEventParams));
+        if (isQuestingActive()) eventExecutor.submit(() -> GateStepSupport.finishIfGate(quest));
     }
 
     private static boolean recheckWithoutEventParams(QuestContent type) {

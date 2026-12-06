@@ -62,7 +62,7 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter II Act III, *In the Name of the Resistance* to *Wishes* | complete, 2 fights skipped |
 | Chapter II Act IV (Liyue), *Jade Chamber Rising* to *Where the Heart Finds Rest* | complete |
 | Interlude Chapter Act II, *In the Depths, an Unexpected Reunion* to *The Black Serpent Knights' Glory* | complete |
-| Interlude Chapter Act III, *The Unexpected Guest* | starts, but stops at its first steps: one waits for world quest chains that do not start in the walk, and step 101907 has no finish condition in the 7.2 data |
+| Interlude Chapter Act III, *The Unexpected Guest* | starts, then waits for its requirements: *A Teapot to Call Home: Part I*, *Wherefore Did the Spiritstone Descend?*, Arataki Itto's first Story Quest act and the second act of the Raiden Shogun's Story Quest. The walk does not play these |
 | Chapter III (Sumeru), *A Forest of Change* to *Where the Boat of Consciousness Lies* | complete |
 
 In total the walk finishes about 4280 quest steps and 683 main quests (story, Story Quests and

@@ -227,6 +227,7 @@ Players without permissions can use `/gm`. The server's chat message at every lo
 | --- | --- |
 | `/gm help` | Lists what a player can do on this server: the `/gm` commands and every other command their account may use. |
 | `/gm oculus status` | Oculi collected and left, per region. |
+| `/gm oculus offer` | Offers the oculi in the bag to the Statue of The Seven of the region you stand in, as the statue's menu does: the statue levels up, with its rewards, quest step and achievements. For when the statue's menu shows no offering. |
 | `/gm oculus collect <region\|all>` | Collects every oculus of a region, or of all regions: they disappear from the map, do not come back, and go into the bag. Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`, `nodkrai`, `snezhnaya`, `other`. |
 
 The oculi come from the scene scripts in the resource pack; regions whose oculi are missing there

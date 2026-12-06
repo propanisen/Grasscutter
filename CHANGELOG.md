@@ -10,6 +10,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   the server now grants them on the level-up and catches up on the next login for statues
   levelled before.
 
+- `/gm oculus offer` offers the oculi in the bag to the Statue of The Seven of the current region,
+  as the statue's menu does. The 7.2 statue menu shows only the healing, without the offering.
+
 ### Fixed
 - A level-up showed a huge Adventure EXP gain such as +4294963571 once; the real EXP was right.
   The notice now shows the EXP actually gained.

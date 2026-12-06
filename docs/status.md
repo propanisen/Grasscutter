@@ -47,7 +47,7 @@ Last updated: 2026-12-06 (after v7.2.0-20).
 | Chests | ✅ | |
 | Viewpoints | ✅ | Fixed after v7.2.0-18: the server ignored them. They now go into the archive and disappear once seen. |
 | Gliding challenges with rings | ✅ | Fixed in v7.2.0-18: fast gliding skipped checkpoints. |
-| Oculi | 🟡 | `/gm oculus collect mondstadt` played in the game: the oculi are gone from the map. After v7.2.0-20: collected oculi from the later regions could come back when their group loaded again, and each one counted 8 times with the reward multiplier. `/gm oculus collect <region\|all>` collects a whole region; whether the map's oculus counter follows is not tested yet. |
+| Oculi | 🟡 | `/gm oculus collect mondstadt` played in the game: the oculi are gone from the map. After v7.2.0-20: collected oculi from the later regions could come back when their group loaded again, and each one counted 8 times with the reward multiplier. `/gm oculus collect <region\|all>` collects a whole region. The statue's menu shows no offering (only healing); `/gm oculus offer` offers them instead, not tested in the game yet; whether the map's oculus counter follows is not tested yet. |
 | Door of the Knights of Favonius headquarters | ❌ | Shows no way in. Not solved yet. |
 | Map fog, the Chasm underground map | ❔ | Fixed in AstaPS, taken over in v7.2.0-15. |
 | Phlogiston in Natlan | ❔ | Added in v7.2.0-15. |

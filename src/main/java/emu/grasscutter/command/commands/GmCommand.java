@@ -9,6 +9,7 @@ import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.world.OculusIndex;
 import emu.grasscutter.game.world.OculusIndex.Oculus;
 import emu.grasscutter.game.world.OpenWorldSpawnHelper;
+import emu.grasscutter.game.world.WorldAreaIndex;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import java.util.ArrayList;
 import java.util.List;
@@ -27,7 +28,9 @@ public final class GmCommand implements CommandHandler {
                     "gm help - what you can do on this server",
                     "gm oculus status - oculi collected and left, per region",
                     "gm oculus collect <region|all> - collect every oculus of a region: they"
-                            + " disappear from the map and go into your bag");
+                            + " disappear from the map and go into your bag",
+                    "gm oculus offer - offer your oculi to the Statue of The Seven of the region"
+                            + " you are in, as its menu would");
 
     @Override
     public CommandLine createCommandLine(Player sender, Player targetPlayer) {
@@ -36,6 +39,7 @@ public final class GmCommand implements CommandHandler {
         var oculus = new CommandLine(new OculusRoot(sender));
         oculus.addSubcommand("status", new OculusStatus(sender, targetPlayer));
         oculus.addSubcommand("collect", new OculusCollect(sender, targetPlayer));
+        oculus.addSubcommand("offer", new OculusOffer(sender, targetPlayer));
         root.addSubcommand("oculus", oculus);
         return root;
     }
@@ -78,7 +82,7 @@ public final class GmCommand implements CommandHandler {
 
         @Override
         public void run() {
-            CommandOutput.sendMessage(sender, String.join("\n", SUBCOMMANDS.subList(1, 3)));
+            CommandOutput.sendMessage(sender, String.join("\n", SUBCOMMANDS.subList(1, 4)));
             var regions = new ArrayList<String>();
             tally(OculusIndex.all(), Set.of())
                     .forEach((name, count) -> regions.add(name + " (" + count[1] + ")"));
@@ -180,6 +184,56 @@ public final class GmCommand implements CommandHandler {
                             + " oculi ("
                             + wanted
                             + "). Offer them at the Statues of The Seven.");
+        }
+    }
+
+    @CommandLine.Command(name = "offer")
+    private static final class OculusOffer implements Runnable {
+        private final Player sender;
+        private final Player target;
+
+        private OculusOffer(Player sender, Player target) {
+            this.sender = sender;
+            this.target = target;
+        }
+
+        @Override
+        public void run() {
+            var pos = target.getPosition();
+            int sceneId = target.getSceneId();
+            int area = WorldAreaIndex.forScene(sceneId).level1AreaAt(pos.getX(), pos.getZ());
+            var sots = target.getSotsManager();
+            var city = area > 0 ? sots.getCityByAreaId(area) : null;
+            if (city == null) {
+                CommandOutput.sendMessage(
+                        sender,
+                        "No Statue of The Seven here. Go to the region you want to offer in.");
+                return;
+            }
+            var info = sots.getCityInfo(city.getCityId());
+            int level = info.getLevel();
+            int offered = info.getNumCrystal();
+            // The same request the statue's menu sends, with every oculus in the bag.
+            sots.levelUpSotS(area, sceneId, Integer.MAX_VALUE);
+            info = sots.getCityInfo(city.getCityId());
+            if (info.getLevel() == level && info.getNumCrystal() == offered) {
+                CommandOutput.sendMessage(
+                        sender,
+                        "Nothing offered: no oculi of this region in your bag, or the statue is at"
+                                + " its highest level ("
+                                + level
+                                + ").");
+                return;
+            }
+            CommandOutput.sendMessage(
+                    sender,
+                    "Statue of The Seven: level "
+                            + level
+                            + " -> "
+                            + info.getLevel()
+                            + ", "
+                            + info.getNumCrystal()
+                            + " oculi toward the next level.");
         }
     }
 

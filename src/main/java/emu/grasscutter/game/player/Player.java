@@ -952,7 +952,8 @@ public class Player implements PlayerHook, FieldFetch {
 
     public void addExpDirectly(int gain) {
         int level = getLevel();
-        int exp = getExp();
+        int oldExp = getExp();
+        int exp = oldExp;
         int reqExp = getExpRequired(level);
 
         exp += gain;
@@ -965,7 +966,24 @@ public class Player implements PlayerHook, FieldFetch {
             this.setLevel(level);
         }
 
-        this.setProperty(PlayerProperty.PROP_PLAYER_EXP, exp);
+        if (!this.setProperty(PlayerProperty.PROP_PLAYER_EXP, exp, false)) return;
+        // The client shows the delta as "Adventure EXP +n". After a level-up the new value is
+        // below the old one, and new minus old wrapped around as an unsigned number.
+        for (var packet : expPackets(oldExp, exp, gain)) this.sendPacket(packet);
+    }
+
+    /** What an EXP gain tells the client: the gain itself as the delta, even across a level-up. */
+    List<BasePacket> expPackets(int oldExp, int newExp, int gain) {
+        var prop = PlayerProperty.PROP_PLAYER_EXP;
+        return List.of(
+                new PacketPlayerPropChangeReasonNotify(
+                        this,
+                        prop,
+                        oldExp,
+                        newExp,
+                        PropChangeReason.PropChangeReason_PROP_CHANGE_PLAYER_ADD_EXP),
+                new PacketPlayerPropNotify(this, prop),
+                new PacketPlayerPropChangeNotify(this, prop, Math.max(0, gain)));
     }
 
     private void updateWorldLevel() {

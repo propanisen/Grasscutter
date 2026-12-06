@@ -56,7 +56,7 @@ Last updated: 2026-12-06 (after v7.2.0-20).
 
 | Part | State | Notes |
 | --- | --- | --- |
-| Adventure Rank, World Level | ✅ | Enemy levels follow the World Level as in the game (World Level 2: level 34). |
+| Adventure Rank, World Level | 🟡 | Enemy levels follow the World Level as in the game (World Level 2: level 34). After v7.2.0-21 the World Level waits for the Ascension Quests at rank 25, 35, 45, 50 and 58; whether those domain trials can be played is not tested yet. |
 | Lowering the World Level in the menu | ❌ | The 7.2 number of that request is unknown. An admin can set it with `setprop wl <n> @<uid>`. |
 | Achievements | 🟡 | Since after v7.2.0-18 the server grants finished quests, revealed regions, waypoints and opened chests; quest, region and waypoint ones catch up on login. After v7.2.0-21: the oculus achievements at Statue of The Seven level 10 (not tested in the game yet). Achievements the client reports itself (watchers) and many other types are not checked yet. |
 | Reward multiplier | ✅ | `rates.rewards` in `config.json`, see [setup.md](setup.md#rewards). |

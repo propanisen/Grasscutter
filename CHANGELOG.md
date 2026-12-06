@@ -14,6 +14,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   as the statue's menu does. The 7.2 statue menu shows only the healing, without the offering.
 
 ### Fixed
+- The World Level rose with the Adventure Rank alone. As the game's guide says, at Adventure Rank
+  25, 35, 45, 50 and 58 it now waits for that rank's Ascension Quest (25001, 25005, 25009, 25011,
+  25015). Saves above what their quests allow go down at the next login. A World Level lowered
+  with `setprop wl` stays until a higher one is unlocked.
 - A defeated quest boss came back when its group loaded again, such as the Eye of the Storm next
   to the Statue of The Seven near Mondstadt after quest 373. Monsters of a suite marked
   `ban_refresh` now stay defeated.

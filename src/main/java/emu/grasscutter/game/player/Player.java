@@ -107,6 +107,10 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter @Setter private Position prevPos;
     @Getter @Setter private Position prevPosForHome;
     @Getter @Setter private int prevScene;
+
+    /** Highest World Level unlocked so far; -1 for saves from before it was kept. */
+    private int unlockedWorldLevel = -1;
+
     // Written and read only as a pair, unlike prevScene, which entering a home also overwrites.
     @Getter @Setter private Position prevPosForDungeon;
     @Getter @Setter private int prevSceneForDungeon;
@@ -986,35 +990,33 @@ public class Player implements PlayerHook, FieldFetch {
                 new PacketPlayerPropChangeNotify(this, prop, Math.max(0, gain)));
     }
 
-    private void updateWorldLevel() {
-        int currentWorldLevel = this.getWorldLevel();
-        int currentLevel = this.getLevel();
+    /**
+     * Raise or cap the World Level by Adventure Rank and Ascension Quests, see {@link
+     * WorldLevelAscension}. Called on a rank-up, at login and when an Ascension Quest is done.
+     */
+    public void updateWorldLevel() {
+        int current = this.getWorldLevel();
+        int allowed =
+                WorldLevelAscension.allowed(
+                        this.getLevel(),
+                        subQuestId -> {
+                            var quest = this.getQuestManager().getQuestById(subQuestId);
+                            return quest != null
+                                    && quest.getState()
+                                            == emu.grasscutter.game.quest.enums.QuestState
+                                                    .QUEST_STATE_FINISHED;
+                        });
+        int next = WorldLevelAscension.next(current, this.unlockedWorldLevel, allowed);
+        this.unlockedWorldLevel = allowed;
+        if (next != current) this.setWorldLevel(next);
+    }
 
-        int newWorldLevel =
-                (currentLevel >= 58)
-                        ? 9
-                        : (currentLevel >= 55)
-                                ? 8
-                                : (currentLevel >= 50)
-                                        ? 7
-                                        : (currentLevel >= 45)
-                                                ? 6
-                                                : (currentLevel >= 40)
-                                                        ? 5
-                                                        : (currentLevel >= 35)
-                                                                ? 4
-                                                                : (currentLevel >= 30)
-                                                                        ? 3
-                                                                        : (currentLevel >= 25)
-                                                                                ? 2
-                                                                                : (currentLevel
-                                                                                                >= 20)
-                                                                                        ? 1
-                                                                                        : 0;
-
-        if (newWorldLevel != currentWorldLevel) {
-            this.setWorldLevel(newWorldLevel);
+    /** Whether this sub quest finishes an Ascension Quest, which may unlock a World Level. */
+    public static boolean isAscensionStep(int subQuestId) {
+        for (int[] gate : WorldLevelAscension.GATES) {
+            if (gate[1] == subQuestId) return true;
         }
+        return false;
     }
 
     private void updateProfile() {
@@ -2039,6 +2041,8 @@ public class Player implements PlayerHook, FieldFetch {
         this.doDailyReset();
 
         getQuestManager().onLogin();
+        // Needs the quests: Ascension Quests cap the World Level.
+        this.updateWorldLevel();
 
         getStaminaManager().onPlayerLogin();
         session.send(new PacketPlayerDataNotify(this));

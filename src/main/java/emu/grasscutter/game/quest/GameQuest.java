@@ -327,6 +327,9 @@ public class GameQuest {
         }
         // Also covers the parent quest, which finish() above may just have completed.
         emu.grasscutter.game.achievement.AchievementStateSync.sync(this.getOwner());
+        if (emu.grasscutter.game.player.Player.isAscensionStep(this.subQuestId)) {
+            this.getOwner().updateWorldLevel();
+        }
         this.getOwner()
                 .getScene()
                 .triggerDungeonEvent(

@@ -17,7 +17,7 @@ message BattlePassSchedule {
   bool is_viewed = 12;
   bool JIPEKMKKHOI = 20000;
   bool is_extra_paid_reward_taken = 11;
-  uint32 cur_cycle_points = 20001;
+  uint32 cur_cycle_points = 14;
   uint32 schedule_id = 15;
   uint32 point = 3;
   BattlePassUnlockStatus unlock_status = 13;

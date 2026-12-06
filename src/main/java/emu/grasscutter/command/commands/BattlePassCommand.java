@@ -87,10 +87,10 @@ public final class BattlePassCommand implements CommandHandler {
         player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
     }
 
-    /** Test switch: where the three 7.2 schedule fields with unknown numbers are sent. */
+    /** Test switch: where the two 7.2 schedule fields with unknown numbers are sent. */
     @CommandLine.Command(name = "variant")
     private static final class Variant extends PlayerCommand {
-        @Parameters(index = "0", arity = "0..1", paramLabel = "[0-6]")
+        @Parameters(index = "0", arity = "0..1", paramLabel = "[0-2]")
         private Integer value;
 
         private Variant(Player sender, Player targetPlayer) {

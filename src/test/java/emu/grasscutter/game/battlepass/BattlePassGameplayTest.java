@@ -121,12 +121,12 @@ class BattlePassGameplayTest {
             for (int v = 1; v <= SafeBattlePassSchedule.LAYOUTS.length; v++) {
                 SafeBattlePassSchedule.setVariant(v);
                 var fields = SafeBattlePassSchedule.build(null, 0L).getUnknownFields().asMap();
-                assertEquals(java.util.Set.of(7, 8, 14), fields.keySet());
+                assertEquals(java.util.Set.of(7, 8), fields.keySet());
             }
             SafeBattlePassSchedule.setVariant(0);
             assertTrue(SafeBattlePassSchedule.build(null, 0L).getUnknownFields().asMap().isEmpty());
             assertThrows(
-                    IllegalArgumentException.class, () -> SafeBattlePassSchedule.setVariant(7));
+                    IllegalArgumentException.class, () -> SafeBattlePassSchedule.setVariant(3));
         } finally {
             SafeBattlePassSchedule.setVariant(0);
         }

@@ -27,19 +27,18 @@ public final class SafeBattlePassSchedule {
     public static final int SEASON_SECONDS = 6 * 7 * 24 * 3600;
 
     /**
-     * The numbers in 1 to 15 that no known 7.2 field uses. The three fields whose 7.2 numbers are
-     * unknown (JIPEKMKKHOI, cur_cycle_points, paid_platform_flags) must sit on these.
+     * The numbers in 1 to 15 that no known 7.2 field uses. cur_cycle_points turned out to be 14
+     * (the client showed the value sent there as the weekly EP); JIPEKMKKHOI and
+     * paid_platform_flags must sit on the other two.
      */
-    static final int[] FREE_NUMBERS = {7, 8, 14};
+    static final int[] FREE_NUMBERS = {7, 8};
 
-    /** The six ways to put the three unknown fields on {@link #FREE_NUMBERS}, as indexes. */
-    static final int[][] LAYOUTS = {
-        {0, 1, 2}, {0, 2, 1}, {1, 0, 2}, {1, 2, 0}, {2, 0, 1}, {2, 1, 0}
-    };
+    /** The two ways to put JIPEKMKKHOI and paid_platform_flags on {@link #FREE_NUMBERS}. */
+    static final int[][] LAYOUTS = {{0, 1}, {1, 0}};
 
     /**
-     * Test switch for the 7.2 client, set with {@code battlepass variant}: 0 leaves the three
-     * fields out, 1 to 6 picks a layout from {@link #LAYOUTS}.
+     * Test switch for the 7.2 client, set with {@code battlepass variant}: 0 leaves the two fields
+     * out, 1 or 2 picks a layout from {@link #LAYOUTS}.
      */
     private static volatile int variant = 0;
 
@@ -69,23 +68,21 @@ public final class SafeBattlePassSchedule {
 
     /** Human-readable layout of a variant, for the command output. */
     public static String describe(int value) {
-        if (value == 0) return "the three fields are not sent";
+        if (value == 0) return "JIPEKMKKHOI and paid_platform_flags are not sent";
         int[] layout = LAYOUTS[value - 1];
         return "JIPEKMKKHOI="
                 + FREE_NUMBERS[layout[0]]
-                + ", cur_cycle_points="
-                + FREE_NUMBERS[layout[1]]
                 + ", paid_platform_flags="
-                + FREE_NUMBERS[layout[2]];
+                + FREE_NUMBERS[layout[1]];
     }
 
-    /** The three unknown fields as raw wire fields on the numbers the variant picks. */
-    static UnknownFieldSet unknownFields(int value, int cyclePoints, boolean paid) {
+    /** The two unknown fields as raw wire fields on the numbers the variant picks. */
+    static UnknownFieldSet unknownFields(int value, boolean paid) {
         if (value == 0) return UnknownFieldSet.getDefaultInstance();
         int[] layout = LAYOUTS[value - 1];
-        long[] values = {1L, cyclePoints, paid ? 3L : 0L};
+        long[] values = {1L, paid ? 3L : 0L};
         var fields = UnknownFieldSet.newBuilder();
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < values.length; i++) {
             fields.addField(
                     FREE_NUMBERS[layout[i]],
                     UnknownFieldSet.Field.newBuilder().addVarint(values[i]).build());
@@ -150,7 +147,8 @@ public final class SafeBattlePassSchedule {
                         .setBeginTime(beginTime)
                         .setLevel(level)
                         .setPoint(point)
-                        .setUnknownFields(unknownFields(variant, cyclePoints, paid));
+                        .setCurCyclePoints(cyclePoints)
+                        .setUnknownFields(unknownFields(variant, paid));
 
         // Offer every reward plan; only the selected one carries the flag, as the 7.1 code did
         // with false for the plans that are not chosen.

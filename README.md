@@ -39,7 +39,8 @@ On purpose, and mostly adjustable in `config.json`:
 - **Rewards** can be multiplied, e.g. 8× Mora, Primogems, experience (Adventure EXP and EXP
   materials) and materials.
 - **Welcome mails** with 1,000,000 Primogems, 10,000,000 Mora and 100,000 Genesis Crystals.
-- **One permanent wish banner** on which every 5-star can be chosen, at 1 Mora per wish. Or,
+- **One permanent wish banner** on which every 5-star can be chosen, paid with Intertwined Fates
+  (bought with Primogems). Or,
   switched on in `config.json`, the event banners of every version, a new one each week.
 - **`/gm` for players**: `/gm help` lists what you can do, `/gm oculus collect <region|all>`
   collects all oculi of a region.

@@ -607,6 +607,7 @@ public class SotSManager extends BasePlayerManager {
 
         if (anyLevelUp) {
             player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_CITY_LEVEL_UP, cityId);
+            emu.grasscutter.game.achievement.AchievementStateSync.sync(player);
         }
 
         try {

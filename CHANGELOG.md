@@ -3,6 +3,17 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- The oculus achievements of each region: they come with the Statue of The Seven's level 10, and
+  the server now grants them on the level-up and catches up on the next login for statues
+  levelled before.
+
+### Changed
+- The Chronicle banner costs Intertwined Fates, bought with Primogems, as event banners do in the
+  game, instead of 1 Mora per wish.
+
 ## v7.2.0-21 (2026-12-06)
 
 ### Added

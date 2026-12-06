@@ -38,6 +38,11 @@ class AchievementStateSyncTest {
                 public int unlockedTransPoints(Set<Integer> level1AreaIds) {
                     return level1AreaIds.contains(1) ? 5 : 0;
                 }
+
+                @Override
+                public int cityLevel(int cityId) {
+                    return cityId == 1 ? 10 : 4;
+                }
             };
 
     @Test
@@ -53,6 +58,10 @@ class AchievementStateSyncTest {
         assertEquals(5, progress(row(1, 23, "TRIGGER_UNLOCK_TRANS_POINT", "1", "1", "1,2,3,4")));
         assertEquals(0, progress(row(1, 40, "TRIGGER_UNLOCK_TRANS_POINT", "2", "1", "5,6")));
         assertEquals(0, progress(row(1, 1, "TRIGGER_GROUP_NOTIFY", "101")));
+        // Mondstadt's statue is at level 10, Liyue's at 4.
+        assertEquals(1, progress(row(1, 1, "TRIGGER_CITY_LEVEL_UP", "1", "10")));
+        assertEquals(0, progress(row(1, 1, "TRIGGER_CITY_LEVEL_UP", "2", "10")));
+        assertEquals(1, progress(row(1, 1, "TRIGGER_CITY_LEVEL_UP", "6", "4", "43,44,45,46")));
     }
 
     @Test

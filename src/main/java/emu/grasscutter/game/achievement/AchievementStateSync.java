@@ -13,8 +13,9 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Server-side achievements: finished quests, revealed map areas, unlocked waypoints and opened
- * world chests. The client never reports these, so the server has to grant them.
+ * Server-side achievements: finished quests, revealed map areas, unlocked waypoints, Statue of The
+ * Seven levels and opened world chests. The client never reports these, so the server has to grant
+ * them.
  *
  * <p>Quest, area and waypoint achievements are read from the player's state, so they also catch up
  * on progress made before this existed. Chest achievements count each opening.
@@ -34,6 +35,9 @@ public final class AchievementStateSync {
         boolean areaUnlocked(int level1AreaId);
 
         int unlockedTransPoints(Set<Integer> level1AreaIds);
+
+        /** Level of the Statue of The Seven of a city; 0 when never offered to. */
+        int cityLevel(int cityId);
     }
 
     /** Raise every state achievement to what the player's state says, with update packets. */
@@ -100,6 +104,15 @@ public final class AchievementStateSync {
             case TRIGGER_UNLOCK_TRANS_POINT -> {
                 var areas = ids(params, 2);
                 yield areas.isEmpty() ? 0 : state.unlockedTransPoints(areas);
+            }
+            case TRIGGER_CITY_LEVEL_UP -> {
+                // Statue of The Seven at a level: the oculus achievements of each region.
+                var cities = ids(params, 0);
+                var levels = ids(params, 1);
+                if (cities.size() != 1 || levels.size() != 1) yield 0;
+                yield state.cityLevel(cities.iterator().next()) >= levels.iterator().next()
+                        ? total
+                        : 0;
             }
             default -> 0;
         };
@@ -222,6 +235,13 @@ public final class AchievementStateSync {
                 }
             }
             return count;
+        }
+
+        @Override
+        public int cityLevel(int cityId) {
+            var cities = player.getCityInfoData();
+            var city = cities == null ? null : cities.get(cityId);
+            return city == null ? 0 : city.getLevel();
         }
     }
 }

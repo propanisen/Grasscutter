@@ -20,7 +20,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
-| Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner (*晨风之诗*) on which every 5-star character and weapon of 7.2 can be picked as the Epitomized Path target. It costs **1 Mora per wish** instead of Intertwined Fates. Its pool is in `data/Banners.json`. | |
+| Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner (*晨风之诗*) on which every 5-star character and weapon of 7.2 can be picked as the Epitomized Path target. It costs Intertwined Fates, as in the game, bought in the shop with Primogems; the welcome mail has 1,000,000 Primogems. Its pool is in `data/Banners.json`. | |
 | Banner rotation | A new event banner every three weeks. | Instead of the Chronicle banner, the event banners of every version from 1.0 on can run one after another, a new one every week from the server's first day, starting with Venti and starting over after the last. The same for every player. Off by default. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
 
 ## Menus and pages

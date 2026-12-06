@@ -27,7 +27,6 @@ public final class BattlePassCommand implements CommandHandler {
         var commandLine = new CommandLine(new Root(sender));
         commandLine.addSubcommand("buy", new Buy(sender, targetPlayer));
         commandLine.addSubcommand("paid", new Paid(sender, targetPlayer));
-        commandLine.addSubcommand("variant", new Variant(sender, targetPlayer));
         commandLine.addSubcommand("planflags", new PlanFlags(sender, targetPlayer));
         // Converters only reach the subcommands that exist when they are registered.
         CommandHandler.registerConverterTree(
@@ -85,39 +84,6 @@ public final class BattlePassCommand implements CommandHandler {
         if (player == null) return;
         player.sendPacket(new PacketBattlePassAllDataNotify(player));
         player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
-    }
-
-    /** Test switch: where the two 7.2 schedule fields with unknown numbers are sent. */
-    @CommandLine.Command(name = "variant")
-    private static final class Variant extends PlayerCommand {
-        @Parameters(index = "0", arity = "0..1", paramLabel = "[0-2]")
-        private Integer value;
-
-        private Variant(Player sender, Player targetPlayer) {
-            super(sender, targetPlayer);
-        }
-
-        @Override
-        public void run() {
-            if (value != null) {
-                try {
-                    SafeBattlePassSchedule.setVariant(value);
-                } catch (IllegalArgumentException e) {
-                    CommandOutput.sendMessage(sender, e.getMessage());
-                    return;
-                }
-                resend(targetPlayer != null ? targetPlayer : sender);
-            }
-            int current = SafeBattlePassSchedule.getVariant();
-            CommandOutput.sendMessage(
-                    sender,
-                    "BP variant "
-                            + current
-                            + ": "
-                            + SafeBattlePassSchedule.describe(current)
-                            + "; plan flags "
-                            + (SafeBattlePassSchedule.isFlagAllPlans() ? "all" : "selected"));
-        }
     }
 
     /** Test switch: flag every reward plan, or only the selected one. */

@@ -5,6 +5,17 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Fixed
+- Battle Pass field numbers checked against a full dump of the 7.2 client protocol
+  ([capyb2222/genshin-protocol](https://github.com/capyb2222/genshin-protocol), OSRELWin7.2.0).
+  The "viewed" response carried the schedule on field 10 instead of 15, the level purchase
+  response had its retcode on 4 instead of 12, and the paid flags, one schedule flag, the reward
+  plan response and two product fields were on placeholder numbers. All other Battle Pass
+  packets already matched.
+
+### Removed
+- The `battlepass variant` test switch; the 7.2 dump settles the field numbers it tried.
+
 ### Added
 - `gameOptions.battlePassEnabled`: `false` keeps the Battle Pass locked, so it disappears from
   the Paimon menu at the next login. The 7.2 Battle Pass window cannot be closed again once open.

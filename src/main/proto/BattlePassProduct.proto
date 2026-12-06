@@ -3,9 +3,9 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BattlePassProduct {
-  string LJKGANJLFNJ = 20001;
+  string LJKGANJLFNJ = 8;
   string normal_product_id = 7;
-  string LGOGOFAFJBK = 20000;
+  string LGOGOFAFJBK = 4;
   string upgrade_product_id = 1;
   string extra_product_id = 5;
 }

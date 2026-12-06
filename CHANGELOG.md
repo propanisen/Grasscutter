@@ -16,6 +16,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The Battle Pass window no longer freezes. The server could not answer the client's "viewed"
   request because the 7.2 number of the answer was unknown; it is taken from LunaGC 7.2, as is
   the answer to buying levels.
+- The Battle Pass sends the newest schedule of the 7.2 data (7100) and its reward plans with the
+  field numbers that LunaGC 7.2 uses.
 - Web pages in the game, such as the feedback page, no longer show "internal server error". The
   server refused every request for a web page key.
 

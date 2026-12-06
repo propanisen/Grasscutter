@@ -10,7 +10,14 @@ import java.time.Instant;
 
 /** Builds the compatibility schedule with generated protobuf classes only. */
 public final class SafeBattlePassSchedule {
-    public static final int SCHEDULE_ID = 6700;
+    /**
+     * The newest schedule in the 7.2 data. The client draws the reward track from its own data for
+     * this schedule.
+     */
+    public static final int SCHEDULE_ID = 7100;
+
+    /** Reward plans 1 to 4 of BattlePassRewardPlanExcelConfigData. */
+    public static final int REWARD_PLANS = 4;
 
     /** Start of the first season, 2026-07-31 20:00 UTC. */
     public static final int FIRST_BEGIN_TIME = 1785528000;
@@ -42,14 +49,6 @@ public final class SafeBattlePassSchedule {
         int point = battlePassManager != null ? battlePassManager.getPoint() : 0;
         int cyclePoints = battlePassManager != null ? battlePassManager.getCyclePoints() : 0;
         boolean paid = battlePassManager != null && battlePassManager.isPaid();
-        int plan =
-                battlePassManager != null && battlePassManager.getPlayer() != null
-                        ? Math.max(
-                                1,
-                                BattlePassCompatHelper.getSelectedPlan(
-                                        battlePassManager.getPlayer()))
-                        : 1;
-
         int beginTime = seasonBegin(now);
         int endTime = seasonEnd(now);
         long activeTime = Math.clamp(now, beginTime, endTime);
@@ -88,12 +87,12 @@ public final class SafeBattlePassSchedule {
                         .setCurCyclePoints(cyclePoints)
                         .setPoint(point);
 
-        for (int i = 1; i <= 5; i++) {
+        // Offer every reward plan, as LunaGC 7.2 does; the player picks one in the client.
+        for (int option = 1; option <= REWARD_PLANS; option++) {
             builder.addRewardPlanOptionList(
                     _BattlePassRewardPlanOption.newBuilder()
-                            .setBattlePassPlan(plan)
-                            .setFBHFDJJIDBD(i)
-                            .setENGHPDCKACD(false)
+                            .setBattlePassPlan(option)
+                            .setENGHPDCKACD(true)
                             .build());
         }
 

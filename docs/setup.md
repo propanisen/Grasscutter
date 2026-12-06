@@ -1,0 +1,190 @@
+# Setting up the server
+
+Everything needed to run your own server: what to install, the settings in `config.json`, running
+it as a service and updating it. The short version is in the [README](../README.md#quick-start).
+
+- [Requirements](#requirements)
+- [Install](#install)
+- [Settings](#settings)
+  - [Quests](#quests)
+  - [Rewards](#rewards)
+  - [Battle Pass](#battle-pass)
+  - [Feedback and community buttons](#feedback-and-community-buttons)
+  - [Birthday letters](#birthday-letters)
+  - [Hiding Paimon menu icons](#hiding-paimon-menu-icons)
+- [Running as a service](#running-as-a-service)
+- [Updating](#updating)
+- [Commands](#commands)
+
+## Requirements
+
+| | |
+| --- | --- |
+| Java | **Java 21** to run, **JDK 21** to build. |
+| MongoDB | Community Server, running before the server starts. |
+| Resources | The 7.2.0 resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
+| Game client | Genshin Impact 7.2.0 with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). On Linux, [GCLauncher](https://github.com/propanisen/GCLauncher) applies the patch and starts the game through Proton. |
+
+The server runs anywhere Java 21 does. These instructions use Debian/Ubuntu; it is developed and
+played on a Debian 13 container.
+
+## Install
+
+1. Install Java 21 and MongoDB, and start MongoDB:
+
+   ```sh
+   sudo apt install openjdk-21-jre-headless
+   # MongoDB: follow https://www.mongodb.com/docs/manual/administration/install-on-linux/
+   sudo systemctl enable --now mongod
+   ```
+
+2. Download `grasscutter-7.2.0-<n>.zip` from the
+   [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it, for
+   example to `/opt/grasscutter`. It contains the jar, the `data/` folder and start scripts.
+
+3. Put the resource pack into `resources/`:
+
+   ```sh
+   cd /opt/grasscutter
+   git clone --depth 1 https://github.com/propanisen/Grasscutter-Resource.git resources
+   ```
+
+4. Start the server once with `./start.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
+   Stop it with `stop`.
+
+5. Set the address that game clients connect to. In `config.json`, set both
+   `server.http.accessAddress` and `server.game.accessAddress` to the server's LAN IP (for example
+   `192.168.1.30`). With the default `127.0.0.1`, login works only on the server machine itself.
+
+6. Start it again. The dispatch server listens on TCP `8088`, the game server on UDP `22101`.
+   Open both in your firewall.
+
+7. Create an account in the server console. Accounts are not created automatically:
+
+   ```text
+   account create <name>
+   ```
+
+   In the game, log in with that name and any password.
+
+## Settings
+
+All settings are in `config.json` next to the jar. Restart the server after editing it, unless
+the setting says that `reload config` is enough. More technical settings are described in
+[dev/config-layout.md](dev/config-layout.md).
+
+### Quests
+
+New configurations enable quests and open-world scripts. For an older `config.json` with an empty
+quest log, check that `server.game.gameOptions.questing.enabled` and
+`server.game.enableScriptInBigWorld` are both `true`, and keep `questing.triggerAllOnLogin` at
+`false`.
+
+### Rewards
+
+To get more from rewards, set `server.game.gameOptions.rates.rewards` to a factor such as `4` or
+`8`. Quest, chest, drop and Adventure Rank rewards then give that many times the Mora, Primogems,
+experience and materials. Quest items, keys, characters and equipment are not multiplied, and
+neither are purchases, crafting, mail or `give`. The two Battle Pass tracks can have their own factor: `rates.battlePassFree` and
+`rates.battlePassPaid`, for example `4` and `8`; `0` uses `rates.rewards`.
+
+### Battle Pass
+
+The Battle Pass window does not work with the 7.2 client yet (see
+[status.md](status.md#shop-and-wishes)). Set `server.game.gameOptions.battlePassEnabled` to
+`false` to remove it from the Paimon menu; it takes effect at each player's next login. Hiding its
+icon (ID 3, below) also works.
+
+This server has no shop to buy the paid Battle Pass track in. Set
+`server.game.gameOptions.battlePassPaidForAll` to `true` to give it to every player, or unlock it
+for one player with the command `battlepass paid on`.
+
+The `battlepass planmode` and `battlepass planflags` commands switch details of the reward plans
+without a rebuild, to test new ideas for the window.
+
+### Feedback and community buttons
+
+The game's feedback button opens the server's own page at `/feedback`, and the community button
+opens this project on GitHub. `server.dispatch.feedbackUrl` and `server.dispatch.communityUrl`
+point them elsewhere.
+
+### Birthday letters
+
+On a character's birthday every player gets their letter with a small gift. The letters are in
+`data/BirthdayLetters.json`; `birthdayMail.characterLetters` turns them off.
+
+### Hiding Paimon menu icons
+
+`server.dispatch.hiddenMenuIcons` lists the Paimon menu icons the client hides. The default
+`[40, 41, 42]` hides the cloud gaming entry. `reload config` applies a change without a restart;
+players see it the next time they start the game (logging in again is not enough). The IDs in the
+7.2 client:
+
+| ID | Icon | ID | Icon |
+|---|---|---|---|
+| 1 | Wish | 13 | Friends |
+| 2 | Shop | 14 | Character Archive |
+| 3 | Battle Pass | 15 | Characters |
+| 4 | Notices (left bar) | 16 | Events |
+| 5 | Mail (left bar) | 17 | Co-Op Mode |
+| 6 | Time (left bar) | 24 | Achievements |
+| 7 | Community | 25 | Photo mode (left bar) |
+| 8 | Version highlights | 30 | Adventurer Handbook |
+| 9 | Feedback | 38 | Survey |
+| 10 | Quests | 40 | Cloud gaming |
+| 11 | Map | | |
+| 12 | Party Setup | | |
+
+Inventory, Adventurer License, Settings and the two Miliastra entries cannot be hidden this way. To
+hide the Battle Pass and the community, highlights, feedback and survey buttons, use
+`[3, 7, 8, 9, 38, 40, 41, 42]`.
+
+## Running as a service
+
+To keep the server running in the background with its console reachable, run it in `tmux` from a
+systemd unit, for example `/etc/systemd/system/grasscutter.service`:
+
+```ini
+[Unit]
+Description=Grasscutter 7.2.0
+After=network-online.target mongod.service
+Requires=mongod.service
+
+[Service]
+Type=forking
+WorkingDirectory=/opt/grasscutter
+ExecStart=/usr/bin/tmux new-session -d -s grasscutter "/opt/grasscutter/start.sh"
+ExecStop=/usr/bin/tmux send-keys -t grasscutter "stop" Enter
+ExecStopPost=/bin/sleep 5
+ExecStopPost=-/usr/bin/tmux kill-session -t grasscutter
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```sh
+sudo systemctl enable --now grasscutter
+tmux attach -t grasscutter   # console; leave it with Ctrl+B, then D
+```
+
+## Updating
+
+Stop the server, replace `grasscutter-7.2.0.jar` with the one from the new release, and start it
+again. `config.json`, `data/`, `resources/` and the database are kept. Update the resource pack with
+`git -C resources pull`.
+
+## Commands
+
+In-game commands start with `/`; in the server console the `/` is left out. `help` lists commands,
+`help <command> [subcommand...]` shows syntax and aliases. The console supports Tab completion and
+shows the matching syntax for invalid arguments.
+
+Player selectors: `@UID`, `username@`, or `username@UID`. Account management is console-only.
+
+```text
+help teleport pos
+give 202 --amount 3 @10001
+```
+
+See the [CLI guide](dev/cli-picocli-migration.md) and the
+[command API v5 guide](dev/plugin-command-api-v5.md) for plugins.

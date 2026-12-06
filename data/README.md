@@ -24,7 +24,7 @@ The main datasets currently maintained as local files include:
   `specialty_materials_points.json`.
 - **Gacha and shop data:** `GachaEpitomized*.json` and `Shop.json`.
   Extra shop examples and the historical banner-name reference are archived at
-  `docs/reference/data/`, not loaded at runtime.
+  `docs/dev/reference/data/`, not loaded at runtime.
 - **Other server data:** `AvatarBaseStats.json`, `boss-drop-tags.json`,
   and client dispatch/version configuration under `version/`.
 

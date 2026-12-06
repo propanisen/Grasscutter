@@ -9,7 +9,7 @@ Rules use `transpoint` selectors with a string `type` (`waypoint`,
 `statue`, or `domain`) and integer `scene` and `point` attributes.
 All reward contents, quantities, and probabilities are operator-defined.
 The bundled example is **not** verified official Global 7.1 payout data;
-see `docs/rewards/source-provenance.md`.
+see `docs/dev/rewards/source-provenance.md`.
 
 ## Activation and settlement are separate
 

@@ -1,0 +1,88 @@
+# What works and what does not
+
+The state of each part of the game on this server with the 7.2.0 client. It is updated with
+every fix. For the story and quests, see [story.md](story.md).
+
+| Mark | Meaning |
+| --- | --- |
+| ✅ | Works, played in the game. |
+| 🟡 | Works in part. The notes say what is missing. |
+| ❌ | Does not work. |
+| ❔ | Not tested in the game yet. The code may be there. |
+
+Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
+with what you saw.
+
+Last updated: 2026-12-06 (after v7.2.0-18).
+
+## Account and menus
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Login, logging in again | ✅ | Fixed in v7.2.0-1: logging in a second time failed on saved quest data. |
+| Mail | ✅ | Fixed in v7.2.0-4: the mailbox kept "receiving mail". Every release sends its notes as a mail. |
+| Announcements board | ❌ | Does not load with the 7.2 client. Release notes come by mail instead. Hide the icon with ID 4, see [setup.md](setup.md#hiding-paimon-menu-icons). |
+| Paimon menu icons | ✅ | Any icon in the list can be hidden through `config.json`, see [setup.md](setup.md#hiding-paimon-menu-icons). |
+| Feedback and community buttons | ✅ | Open this server's `/feedback` page and the GitHub project instead of the official pages. |
+| Reviving after death | ✅ | Fixed in v7.2.0-3: pressing OK on the revive notice did nothing. |
+| Birthday letters, welcome mail | ❔ | Added in v7.2.0-6. |
+
+## Story and quests
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Archon Quests up to Sumeru Act V | 🟡 | The server-side story walk gets through. In the game, played through the start of Mondstadt so far. See [story.md](story.md). |
+| Chapter III Act VI and Fontaine on | ❌ | They do not start: their first steps have no start condition in any data the server has. |
+| Story Quests | 🟡 | The story walk gets through Amber, Razor, Yoimiya and Ayaka. Amber's flight exam works in the game since the swept region check. |
+| World quests | 🟡 | Many steps get their lost start conditions and actions back from older data. "Kaeya's Problem" and "Secret Pirate Treasure" were fixed after playing. |
+| Commissions | ❔ | |
+| Events | ❔ | |
+
+## World and exploration
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Teleport Waypoints, Statues of The Seven | ✅ | |
+| Chests | ✅ | |
+| Viewpoints | ✅ | Fixed after v7.2.0-18: the server ignored them. They now go into the archive and disappear once seen. |
+| Gliding challenges with rings | ✅ | Fixed in v7.2.0-18: fast gliding skipped checkpoints. |
+| Door of the Knights of Favonius headquarters | ❌ | Shows no way in. Not solved yet. |
+| Map fog, the Chasm underground map | ❔ | Fixed in AstaPS, taken over in v7.2.0-15. |
+| Phlogiston in Natlan | ❔ | Added in v7.2.0-15. |
+
+## Progression
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Adventure Rank, World Level | ✅ | Enemy levels follow the World Level as in the game (World Level 2: level 34). |
+| Lowering the World Level in the menu | ❌ | The 7.2 number of that request is unknown. An admin can set it with `setprop wl <n> @<uid>`. |
+| Achievements | 🟡 | Since after v7.2.0-18 the server grants finished quests, revealed regions, waypoints and opened chests; quest, region and waypoint ones catch up on login. Achievements the client reports itself (watchers) and many other types are not checked yet. |
+| Reward multiplier | ✅ | `rates.rewards` in `config.json`, see [setup.md](setup.md#rewards). |
+| Adventurer Handbook | ❔ | |
+| Reputation, offerings | ❔ | |
+
+## Shop and wishes
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Battle Pass | ❌ | The season, level and points show, but the reward track stays empty and no button in the window reacts; only closing the game gets out. All its packets match the 7.2 client protocol, and the client sends nothing after marking the pass as viewed, so it breaks on a value the server does not know yet. Hidden by default through its menu icon (ID 3) or `battlePassEnabled: false`. |
+| Wishes | ❔ | |
+| Shops | ❔ | |
+
+## Activities
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Miliastra Wonderland | 🟡 | The lobby, costumes and items work. Popular Wonderlands, creating levels, tasks and rewards do not. The shop is not tested. Its buttons cannot be hidden. |
+| Domains | ❔ | |
+| Ley Line Outcrops | ❔ | Claiming with Condensed Resin was fixed in AstaPS (v7.2.0-15). |
+| Stygian Onslaught | ❔ | Taken over from AstaPS in v7.2.0-15. |
+| Serenitea Pot | ❔ | Leaving, saving furniture and the first layout were fixed in AstaPS (v7.2.0-15). |
+| Spiral Abyss, Imaginarium Theater | ❔ | |
+| Fishing, cooking, crafting, forging | ❔ | |
+
+## Multiplayer
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Co-Op Mode, friends, chat | ❔ | Commands in the chat work (`/` or `!` in front). |

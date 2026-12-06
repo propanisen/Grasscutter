@@ -56,7 +56,7 @@ public final class TpsWeaponSystem {
 
     /**
      * How TpsWeaponAmmunitionInfo is filled. What the client reads from it is not settled (see
-     * docs/tps), so {@code /tps ammo} can switch these at runtime to try the candidates.
+     * docs/dev/tps), so {@code /tps ammo} can switch these at runtime to try the candidates.
      */
     public enum AmmoCurrent {
         RESERVE,

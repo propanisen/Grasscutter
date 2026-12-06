@@ -1,5 +1,5 @@
 # Reward candidate pools used by the bundled reward CSS.
-# Source authenticity is unresolved; see docs/rewards/source-provenance.md.
+# Source authenticity is unresolved; see docs/dev/rewards/source-provenance.md.
 # Historical-reference agreement does not certify original-game reward values.
 # Entries select items and properties; CSS controls when and how often pools run.
 #

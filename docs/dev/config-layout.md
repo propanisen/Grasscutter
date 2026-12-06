@@ -32,14 +32,14 @@ Grasscutter/
 
 At first startup, Grasscutter copies packaged defaults into `rewards/`.
 Subsequent startup and reload operations preserve that directory. See
-`docs/rewards/external-configuration.md` for editing and reload commands.
+`docs/dev/rewards/external-configuration.md` for editing and reload commands.
 
 ## Boundaries between reward sources
 
 - Teleport waypoints, Statues of the Seven, and manually activated dungeon
   entrances select first-activation rewards through `transpoints.lcss`.
   Reward failures must not withdraw progression. See
-  `docs/trans-point-rewards.md`.
+  `docs/dev/trans-point-rewards.md`.
 - Ordinary world chests select LootCSS reward rules according to their
   supported chest attributes and native scene metadata. Failure to admit a
   reward batch preserves the unclaimed chest.
@@ -50,7 +50,7 @@ Subsequent startup and reload operations preserve that directory. See
 
 The bundled reward values have not all been verified against the Global 7.1
 client. Treat them as server-owned defaults, not authoritative official drop
-rates. See `docs/rewards/source-provenance.md`.
+rates. See `docs/dev/rewards/source-provenance.md`.
 
 Do not reintroduce legacy reward file paths or an implicit native reward-table
 fallback. Unknown attributes, malformed selectors, and invalid item references

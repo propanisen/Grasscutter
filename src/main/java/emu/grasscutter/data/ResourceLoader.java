@@ -742,7 +742,7 @@ public final class ResourceLoader {
                 // Parser exceptions may contain key material. Report the file, never its contents.
                 Grasscutter.getLogger()
                         .error(
-                                "Unable to load {}. Check the format in docs/parent-quest-video-keys-7.2.md.",
+                                "Unable to load {}. Check the format in docs/dev/parent-quest-video-keys-7.2.md.",
                                 path);
             }
         }

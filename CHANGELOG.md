@@ -3,7 +3,7 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-19 (2026-12-06)
 
 ### Fixed
 - Viewpoints work: looking at one answers the client, adds the view to the archive and removes
@@ -14,6 +14,14 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   lines, revealed map regions, unlocked waypoints and opened world chests. Quest, region and
   waypoint achievements also catch up on the next login for progress made earlier. Chests count
   from now on, as the server has no record of which region past chests were in.
+
+### Changed
+- The README is short now: what works and what does not as a table, a quick start, and links.
+  The details moved to `docs/`: [status.md](docs/status.md) lists every part of the game as works,
+  in part, broken or not tested yet; [story.md](docs/story.md) has the story progress, both played
+  and from the story walk; [setup.md](docs/setup.md) has the full install guide and all settings.
+  Technical notes moved to [docs/dev/](docs/dev/README.md) with an index. The empty feature
+  tracker taken over from the original project (`docs/features/`) is removed.
 
 ## v7.2.0-18 (2026-12-06)
 

@@ -8,7 +8,7 @@ Grasscutter uses separate rules for the Adventurer Handbook, world-map discovery
 - `GetDailyDungeonEntryInfoRsp` reports `isQuickOpen` only for a genuinely unlocked, not force-locked point. Dungeon `isPassed` reflects recorded dungeon completion instead of being hardcoded.
 - `DomainHandbookHelper` may synchronize known state to the client but never adds handbook entries to `unlockedScenePoints`.
 
-Reward selection is server-owned in `rewards/transpoints.lcss`. A client activation request establishes eligibility for an independent pending reward (`pendingTransPointRewards`); `rewardedDungeonEntries` tracks successfully settled domain activations. Reward failures do not withdraw an already-unlocked point. See `docs/trans-point-rewards.md`.
+Reward selection is server-owned in `rewards/transpoints.lcss`. A client activation request establishes eligibility for an independent pending reward (`pendingTransPointRewards`); `rewardedDungeonEntries` tracks successfully settled domain activations. Reward failures do not withdraw an already-unlocked point. See `docs/dev/trans-point-rewards.md`.
 
 ## Existing player data
 

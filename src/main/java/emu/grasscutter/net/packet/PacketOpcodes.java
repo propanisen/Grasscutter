@@ -3076,7 +3076,7 @@ public final class PacketOpcodes {
     public static final int Unk2700_OGHMHELMBNN_ServerRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int WindSeedType1Notify = 21002; // 7.1: 29056
 
-    // TPS (Third-Person Shooter) weapon system. See docs/tps/README.md for how these were matched.
+    // TPS (Third-Person Shooter) weapon system. See docs/dev/tps/README.md for how these were matched.
     public static final int WearTpsEquipReq = 0; // 7.2 CmdId unknown (7.1: 20756)
     public static final int WearTpsEquipRsp = 0; // 7.2 CmdId unknown (7.1: 25902)
     public static final int TpsEquipChangeNotify = 0; // 7.2 CmdId unknown (7.1: 21312)

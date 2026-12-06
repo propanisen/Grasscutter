@@ -38,7 +38,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
   }
   /**
    * <pre>
-   * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/parent-quest-video-keys-7.2.md.
+   * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/dev/parent-quest-video-keys-7.2.md.
    * </pre>
    *
    * Protobuf type {@code GetParentQuestVideoKeyReq}
@@ -256,7 +256,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
     }
     /**
      * <pre>
-     * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/parent-quest-video-keys-7.2.md.
+     * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/dev/parent-quest-video-keys-7.2.md.
      * </pre>
      *
      * Protobuf type {@code GetParentQuestVideoKeyReq}

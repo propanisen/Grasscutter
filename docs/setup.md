@@ -84,10 +84,34 @@ quest log, check that `server.game.gameOptions.questing.enabled` and
 ### Rewards
 
 To get more from rewards, set `server.game.gameOptions.rates.rewards` to a factor such as `4` or
-`8`. Quest, chest, drop and Adventure Rank rewards then give that many times the Mora, Primogems,
-experience and materials. Quest items, keys, characters and equipment are not multiplied, and
-neither are purchases, crafting, mail or `give`. The two Battle Pass tracks can have their own factor: `rates.battlePassFree` and
-`rates.battlePassPaid`, for example `4` and `8`; `0` uses `rates.rewards`.
+`8`. Quest, chest, drop, gathering and Adventure Rank rewards then give that many times the Mora,
+Primogems, experience and materials. Experience means Adventure EXP, Companionship EXP and the
+character and weapon EXP materials such as Hero's Wit. Quest items, keys, oculi, characters and
+equipment are not multiplied, and neither are purchases, crafting, mail or `give`. The two Battle
+Pass tracks can have their own factor: `rates.battlePassFree` and `rates.battlePassPaid`, for
+example `4` and `8`; `0` uses `rates.rewards`.
+
+### Wish banners
+
+By default there is one permanent Chronicle banner (see [differences.md](differences.md#wishes)).
+With event banners of your own in `data/Banners.json`, each with a `beginTime`, the server can play
+them one after another, the same for every player:
+
+```json
+"bannerRotation": {
+  "enabled": true,
+  "start": "2026-12-02T04:00:00Z",
+  "weeks": 1,
+  "loop": true
+}
+```
+
+This goes under `server.game.gameOptions`. Banners with the same `beginTime` form one phase, such
+as a character banner and its weapon banner. The phases keep the order of their `beginTime`; the
+dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. After the
+last phase the rotation starts over, or with `loop: false` it stays on the last phase. The
+standard banner is always there. With `enabled: false` (the default) each banner runs from its
+`beginTime` to its `endTime`.
 
 ### Battle Pass
 
@@ -190,6 +214,18 @@ In-game commands start with `/`; in the server console the `/` is left out. `hel
 shows the matching syntax for invalid arguments.
 
 Player selectors: `@UID`, `username@`, or `username@UID`. Account management is console-only.
+
+Players without permissions can use `/gm`:
+
+| Command | What it does |
+| --- | --- |
+| `/gm help` | Lists what a player can do on this server: the `/gm` commands and every other command their account may use. |
+| `/gm oculus status` | Oculi collected and left, per region. |
+| `/gm oculus collect <region\|all>` | Collects every oculus of a region, or of all regions: they disappear from the map, do not come back, and go into the bag. Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`, `nodkrai`, `snezhnaya`, `other`. |
+
+The oculi come from the scene scripts in the resource pack; regions whose oculi are missing there
+(Sumeru has only 2) cannot be collected in full. An admin can run it for another player with the
+`player.gm.others` permission, e.g. `gm oculus collect all @10001` in the console.
 
 ```text
 help teleport pos

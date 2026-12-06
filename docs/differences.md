@@ -8,7 +8,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
-| Reward amounts | 1× | Any factor, e.g. 8×: quests, chests, drops, gathering, achievements, Adventure Rank, commissions, expeditions, offerings, events, tutorials. Mora, Primogems, experience and materials are multiplied; quest items, keys, Resin, characters, weapons and artifacts are not, and neither are purchases, crafting, mail or `give`. The default is 1×. | `rates.rewards` |
+| Reward amounts | 1× | Any factor, e.g. 8×: quests, chests, drops, gathering, achievements, Adventure Rank, commissions, expeditions, offerings, events, tutorials. Mora, Primogems, experience (Adventure EXP, Companionship EXP, character and weapon EXP materials) and materials are multiplied; quest items, keys, oculi, Resin, characters, weapons and artifacts are not, and neither are purchases, crafting, mail or `give`. The default is 1×. | `rates.rewards` |
 | Battle Pass rewards | 1× | Their own factor per track, e.g. 4× free and 8× paid. | `rates.battlePassFree`, `rates.battlePassPaid` |
 | Welcome mail | none | 1,000,000 Primogems and 10,000,000 Mora. | `joinOptions.welcomeMail` |
 | Genesis Crystals | bought with money | 100,000 in a second welcome mail, for outfits in the shop. | `joinOptions.extraWelcomeMails` |
@@ -18,9 +18,10 @@ because they do not work yet are listed in [status.md](status.md) instead.
 
 ## Wishes
 
-| What | Official game | Here |
-| --- | --- | --- |
-| Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner (*晨风之诗*) on which every 5-star character and weapon of 7.2 can be picked as the Epitomized Path target. It costs **1 Mora per wish** instead of Intertwined Fates. Its pool is in `data/Banners.json`. |
+| What | Official game | Here | Setting |
+| --- | --- | --- | --- |
+| Banners | A new event banner every three weeks, plus the standard and weapon banners. | One permanent Chronicle banner (*晨风之诗*) on which every 5-star character and weapon of 7.2 can be picked as the Epitomized Path target. It costs **1 Mora per wish** instead of Intertwined Fates. Its pool is in `data/Banners.json`. | |
+| Banner order | By date, once. | With your own event banners in `data/Banners.json`, they can run one after another, e.g. a new one every week, starting over after the last. The same for every player. Off by default. | `bannerRotation`, see [setup.md](setup.md#wish-banners) |
 
 ## Menus and pages
 
@@ -36,6 +37,12 @@ because they do not work yet are listed in [status.md](status.md) instead.
 | What | Official game | Here |
 | --- | --- | --- |
 | Earning them later | Granted only when they happen. | Achievements for quests, regions and waypoints the player reached before the server granted them are granted at the next login. |
+
+## Player commands
+
+| What | Official game | Here |
+| --- | --- | --- |
+| Oculi | Found one by one on the map. | `/gm oculus collect <region\|all>` collects all of a region at once; they disappear from the map and go into the bag. `/gm help` lists what a player can do. See [setup.md](setup.md#commands). |
 
 ## Admin commands
 

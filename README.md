@@ -36,9 +36,13 @@ Every part in detail: [docs/status.md](docs/status.md).
 
 On purpose, and mostly adjustable in `config.json`:
 
-- **Rewards** can be multiplied, e.g. 8× Mora, Primogems, experience and materials.
+- **Rewards** can be multiplied, e.g. 8× Mora, Primogems, experience (Adventure EXP and EXP
+  materials) and materials.
 - **Welcome mails** with 1,000,000 Primogems, 10,000,000 Mora and 100,000 Genesis Crystals.
-- **One permanent wish banner** on which every 5-star can be chosen, at 1 Mora per wish.
+- **One permanent wish banner** on which every 5-star can be chosen, at 1 Mora per wish; your
+  own event banners can instead rotate weekly for all players.
+- **`/gm` for players**: `/gm help` lists what you can do, `/gm oculus collect <region|all>`
+  collects all oculi of a region.
 - **Release notes** come by mail; feedback and community buttons lead to this project.
 
 All of it, with the settings: [docs/differences.md](docs/differences.md).

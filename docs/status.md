@@ -13,7 +13,7 @@ every fix. For the story and quests, see [story.md](story.md).
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-06 (after v7.2.0-19).
+Last updated: 2026-12-06 (after v7.2.0-20).
 
 ## Account and menus
 
@@ -47,6 +47,7 @@ Last updated: 2026-12-06 (after v7.2.0-19).
 | Chests | ✅ | |
 | Viewpoints | ✅ | Fixed after v7.2.0-18: the server ignored them. They now go into the archive and disappear once seen. |
 | Gliding challenges with rings | ✅ | Fixed in v7.2.0-18: fast gliding skipped checkpoints. |
+| Oculi | ❔ | After v7.2.0-20: collected oculi from the later regions could come back when their group loaded again, and each one counted 8 times with the reward multiplier. `/gm oculus collect <region\|all>` collects a whole region; whether the map's oculus counter follows is not tested yet. |
 | Door of the Knights of Favonius headquarters | ❌ | Shows no way in. Not solved yet. |
 | Map fog, the Chasm underground map | ❔ | Fixed in AstaPS, taken over in v7.2.0-15. |
 | Phlogiston in Natlan | ❔ | Added in v7.2.0-15. |
@@ -67,7 +68,7 @@ Last updated: 2026-12-06 (after v7.2.0-19).
 | Part | State | Notes |
 | --- | --- | --- |
 | Battle Pass | ❌ | The season, level and points show, but the reward track stays empty and no button in the window reacts; only closing the game gets out. All its packets match the 7.2 client protocol, and the client sends nothing after marking the pass as viewed, so it breaks on a value the server does not know yet. Hidden by default through its menu icon (ID 3) or `battlePassEnabled: false`. |
-| Wishes | ✅ | |
+| Wishes | ✅ | Weekly banner rotation (`bannerRotation`) added after v7.2.0-20, not tested in the game yet. |
 | Shops | ✅ | Paying with real money does not work; Genesis Crystals come by welcome mail instead. |
 
 ## Activities
@@ -86,4 +87,4 @@ Last updated: 2026-12-06 (after v7.2.0-19).
 
 | Part | State | Notes |
 | --- | --- | --- |
-| Co-Op Mode, friends, chat | ❔ | Commands in the chat work (`/` or `!` in front). |
+| Co-Op Mode, friends, chat | ❔ | Commands in the chat work (`/` or `!` in front). `/gm help` lists what a player can do. |

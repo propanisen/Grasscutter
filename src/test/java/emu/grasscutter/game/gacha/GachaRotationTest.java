@@ -1,0 +1,86 @@
+package emu.grasscutter.game.gacha;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+import com.google.gson.Gson;
+import emu.grasscutter.config.ConfigContainer.BannerRotationOptions;
+import java.time.Instant;
+import java.util.List;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
+
+class GachaRotationTest {
+    private static final Gson GSON = new Gson();
+    private static final long WEEK = 7L * 24 * 3600;
+    private static final long START = Instant.parse("2026-12-02T04:00:00Z").getEpochSecond();
+
+    // Two phases dated years apart: the rotation only takes their order from the dates.
+    private final GachaBanner venti = banner("CHARACTER", 1000);
+    private final GachaBanner ventiWeapons = banner("WEAPON", 1000);
+    private final GachaBanner klee = banner("CHARACTER", 900_000_000);
+    private final GachaBanner standard = banner("STANDARD", 0);
+
+    @AfterEach
+    void forgetPhases() {
+        GachaRotation.load(List.of());
+    }
+
+    @Test
+    void eachPhaseRunsForItsWeeksInOrderAndStartsOver() {
+        GachaRotation.load(List.of(klee, venti, ventiWeapons, standard));
+        var options = options(true);
+        assertEquals(2, GachaRotation.phaseCount());
+
+        assertTrue(GachaRotation.isActive(venti, options, START - 10));
+        assertTrue(GachaRotation.isActive(venti, options, START));
+        assertTrue(GachaRotation.isActive(ventiWeapons, options, START + WEEK - 1));
+        assertFalse(GachaRotation.isActive(klee, options, START + WEEK - 1));
+        assertTrue(GachaRotation.isActive(klee, options, START + WEEK));
+        assertFalse(GachaRotation.isActive(venti, options, START + WEEK));
+        assertTrue(GachaRotation.isActive(venti, options, START + 2 * WEEK));
+
+        assertArrayEquals(
+                new int[] {(int) (START + WEEK), (int) (START + 2 * WEEK - 1)},
+                GachaRotation.window(options, START + WEEK + 5));
+    }
+
+    @Test
+    void withoutLoopTheLastPhaseStaysAndNoLongerEnds() {
+        GachaRotation.load(List.of(venti, klee));
+        var options = options(false);
+
+        assertTrue(GachaRotation.isActive(klee, options, START + 50 * WEEK));
+        assertFalse(GachaRotation.isActive(venti, options, START + 50 * WEEK));
+        assertEquals(Integer.MAX_VALUE, GachaRotation.window(options, START + 50 * WEEK)[1]);
+    }
+
+    @Test
+    void onlyEventBannersWithADateRotateAndOnlyWhenSwitchedOn() {
+        assertTrue(GachaRotation.rotates(venti, options(true)));
+        assertTrue(GachaRotation.rotates(ventiWeapons, options(true)));
+        assertFalse(GachaRotation.rotates(standard, options(true)));
+        assertFalse(GachaRotation.rotates(banner("CHARACTER", 0), options(true)));
+        assertFalse(GachaRotation.rotates(venti, options(false, false)));
+        assertFalse(GachaRotation.rotates(venti, null));
+    }
+
+    private static BannerRotationOptions options(boolean loop) {
+        return options(true, loop);
+    }
+
+    private static BannerRotationOptions options(boolean enabled, boolean loop) {
+        var options = new BannerRotationOptions();
+        options.enabled = enabled;
+        options.loop = loop;
+        return options;
+    }
+
+    private static GachaBanner banner(String type, int beginTime) {
+        return GSON.fromJson(
+                """
+                {"bannerType":"%s","beginTime":%d,"endTime":%d}
+                """
+                        .formatted(type, beginTime, beginTime + 100),
+                GachaBanner.class);
+    }
+}

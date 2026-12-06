@@ -251,6 +251,89 @@ public final class OpenWorldSpawnHelper {
         return OpenWorldSpawnHelper.resolveRefreshId(scene, n);
     }
 
+    /** Record a gathered gadget for its world owner, the same way picking it up does. */
+    public static void persistGather(
+            int ownerUid,
+            int sceneId,
+            int groupId,
+            int configId,
+            int gadgetId,
+            int itemId,
+            float x,
+            float y,
+            float z,
+            int refreshId,
+            long consumedAt) {
+        LOCAL_COOLDOWN.put(key(ownerUid, sceneId, groupId, configId), consumedAt);
+        try {
+            Document persistDoc =
+                    new Document("ownerUid", ownerUid)
+                            .append("sceneId", sceneId)
+                            .append("groupId", groupId)
+                            .append("configId", configId)
+                            .append("gadgetId", gadgetId)
+                            .append("monsterId", 0)
+                            .append("gatherItemId", itemId)
+                            .append("posX", x)
+                            .append("posY", y)
+                            .append("posZ", z)
+                            .append("consumedAt", consumedAt)
+                            .append("refreshId", refreshId);
+            col().replaceOne(
+                            Filters.and(
+                                    Filters.eq("ownerUid", ownerUid),
+                                    Filters.eq("sceneId", sceneId),
+                                    Filters.eq("groupId", groupId),
+                                    Filters.eq("configId", configId)),
+                            persistDoc,
+                            new ReplaceOptions().upsert(true));
+        } catch (Throwable throwable) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "OpenWorldSpawnHelper persist gather failed uid={} group={} cfg={}: {}",
+                            new Object[] {ownerUid, groupId, configId, throwable.toString()});
+        }
+    }
+
+    /** {@code sceneId:groupId:configId} of every oculus this world owner has collected. */
+    public static Set<String> collectedOculi(int ownerUid) {
+        var keys = new HashSet<String>();
+        try {
+            for (var document : col().find(Filters.eq("ownerUid", ownerUid))) {
+                if (document.get("gatherItemId") instanceof Number item
+                        && isPermanentGather(item.intValue())
+                        && document.get("sceneId") instanceof Number scene
+                        && document.get("groupId") instanceof Number group
+                        && document.get("configId") instanceof Number config) {
+                    keys.add(scene.intValue() + ":" + group.intValue() + ":" + config.intValue());
+                }
+            }
+        } catch (Throwable throwable) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "OpenWorldSpawnHelper read oculi failed uid={}: {}",
+                            ownerUid,
+                            throwable.toString());
+        }
+        return keys;
+    }
+
+    /** A gadget that is an oculus by itself, without a gather point type. */
+    public static boolean isPermanentGatherGadget(int gadgetId) {
+        if (gadgetId <= 0) return false;
+        var gadgets = oculusGadgets;
+        if (gadgets == null || gadgets.isEmpty()) {
+            gadgets = new HashSet<>();
+            for (GatherData gather : GameData.getGatherDataMap().values()) {
+                if (isPermanentGather(gather.getItemId())) gadgets.add(gather.getGadgetId());
+            }
+            oculusGadgets = gadgets;
+        }
+        return gadgets.contains(gadgetId);
+    }
+
+    private static volatile Set<Integer> oculusGadgets;
+
     /** Oculi (MATERIAL_ELEM_CRYSTAL) are collected once per world and never come back. */
     public static boolean isPermanentGather(int itemId) {
         var item = GameData.getItemDataMap().get(itemId);
@@ -321,49 +404,19 @@ public final class OpenWorldSpawnHelper {
         }
         int n5 = OpenWorldSpawnHelper.resolveGatherRefreshId(entityGadget, n);
         long l = System.currentTimeMillis() / 1000L;
-        String string = OpenWorldSpawnHelper.key(n2, scene.getId(), n3, n4);
-        LOCAL_COOLDOWN.put(string, l);
-        try {
-            Document persistDoc =
-                    new Document("ownerUid", n2)
-                            .append("sceneId", scene.getId())
-                            .append("groupId", n3)
-                            .append("configId", n4)
-                            .append("gadgetId", entityGadget.getGadgetId())
-                            .append("monsterId", 0)
-                            .append("gatherItemId", n)
-                            .append(
-                                    "posX",
-                                    entityGadget.getPosition() != null
-                                            ? entityGadget.getPosition().getX()
-                                            : 0.0f)
-                            .append(
-                                    "posY",
-                                    entityGadget.getPosition() != null
-                                            ? entityGadget.getPosition().getY()
-                                            : 0.0f)
-                            .append(
-                                    "posZ",
-                                    entityGadget.getPosition() != null
-                                            ? entityGadget.getPosition().getZ()
-                                            : 0.0f)
-                            .append("consumedAt", l)
-                            .append("refreshId", n5);
-            OpenWorldSpawnHelper.col()
-                    .replaceOne(
-                            Filters.and(
-                                    Filters.eq("ownerUid", n2),
-                                    Filters.eq("sceneId", scene.getId()),
-                                    Filters.eq("groupId", n3),
-                                    Filters.eq("configId", n4)),
-                            persistDoc,
-                            new ReplaceOptions().upsert(true));
-        } catch (Throwable throwable) {
-            Grasscutter.getLogger()
-                    .warn(
-                            "OpenWorldSpawnHelper persist gather failed uid={} group={} cfg={}: {}",
-                            new Object[] {n2, n3, n4, throwable.toString()});
-        }
+        var pos = entityGadget.getPosition();
+        persistGather(
+                n2,
+                scene.getId(),
+                n3,
+                n4,
+                entityGadget.getGadgetId(),
+                n,
+                pos != null ? pos.getX() : 0f,
+                pos != null ? pos.getY() : 0f,
+                pos != null ? pos.getZ() : 0f,
+                n5,
+                l);
         try {
             if (scene.getScriptManager() != null) {
                 SceneGroupInstance groupInstance =

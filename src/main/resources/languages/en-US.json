@@ -187,6 +187,9 @@
     "battlepass": {
       "description": "Manage battle-pass level purchases and premium reward access."
     },
+    "gm": {
+      "description": "Player tools without admin rights: /gm help lists them, /gm oculus collects oculi."
+    },
     "give": {
       "usage_relic": "Usage: give <artifactID> [mainPropID] [<appendPropID>[,<times>]]... [lv<level 0-20>]",
       "illegal_relic": "This artifactID belongs to a blacklisted range, it may not be the one you wanted.",

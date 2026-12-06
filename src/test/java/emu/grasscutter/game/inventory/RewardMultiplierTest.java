@@ -33,6 +33,10 @@ class RewardMultiplierTest {
     private static final ItemData SMALL_STACK =
             item("{\"id\":101002,\"itemType\":\"ITEM_MATERIAL\",\"stackLimit\":10}");
     private static final ItemData WEAPON = item("{\"id\":11101,\"itemType\":\"ITEM_WEAPON\"}");
+    private static final ItemData ANEMOCULUS =
+            item(
+                    "{\"id\":107001,\"itemType\":\"ITEM_MATERIAL\","
+                            + "\"materialType\":\"MATERIAL_ELEM_CRYSTAL\",\"stackLimit\":9999}");
 
     @BeforeEach
     void setUp() {
@@ -67,6 +71,10 @@ class RewardMultiplierTest {
                 RewardMultiplier.scale(new GameItem(RESIN, 20), ActionReason.QuestReward)
                         .getCount());
         assertFalse(RewardMultiplier.isScalable(WEAPON));
+        assertEquals(
+                1,
+                RewardMultiplier.scale(new GameItem(ANEMOCULUS, 1), ActionReason.Gather)
+                        .getCount());
     }
 
     @Test

@@ -193,8 +193,16 @@ public class GachaBanner {
     }
 
     public boolean isActiveAt(long time) {
-        return this.bannerType == BannerType.STANDARD
-                || this.beginTime <= time && time <= this.endTime;
+        if (this.bannerType == BannerType.STANDARD) return true;
+        var rotation = rotationOptions();
+        if (GachaRotation.rotates(this, rotation))
+            return GachaRotation.isActive(this, rotation, time);
+        return this.beginTime <= time && time <= this.endTime;
+    }
+
+    private static emu.grasscutter.config.ConfigContainer.BannerRotationOptions rotationOptions() {
+        var options = emu.grasscutter.config.Configuration.GAME_OPTIONS;
+        return options == null ? null : options.bannerRotation;
     }
 
     public boolean isWeaponFocusedPool() {
@@ -419,12 +427,15 @@ public class GachaBanner {
         if (previewPath == null || previewPath.isEmpty()) {
             previewPath = "UI_Tab_" + this.getPrefabPath();
         }
+        int[] shownTime = {this.getBeginTime(), this.getEndTime()};
+        if (GachaRotation.rotates(this, rotationOptions()))
+            shownTime = GachaRotation.window(rotationOptions(), System.currentTimeMillis() / 1000L);
         GachaInfo.Builder info =
                 GachaInfo.newBuilder()
                         .setGachaType(this.getGachaType())
                         .setScheduleId(this.getScheduleId())
-                        .setBeginTime(this.getBeginTime())
-                        .setEndTime(this.getEndTime())
+                        .setBeginTime(shownTime[0])
+                        .setEndTime(shownTime[1])
                         .setCostItemId(this.costItemId)
                         .setCostItemNum(this.costItemAmount)
                         .setTenCostItemNum(this.costItemAmount10)

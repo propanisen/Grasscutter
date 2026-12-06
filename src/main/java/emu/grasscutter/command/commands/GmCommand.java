@@ -1,0 +1,239 @@
+package emu.grasscutter.command.commands;
+
+import emu.grasscutter.command.Command;
+import emu.grasscutter.command.CommandHandler;
+import emu.grasscutter.command.CommandMap;
+import emu.grasscutter.command.CommandOutput;
+import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.world.OculusIndex;
+import emu.grasscutter.game.world.OculusIndex.Oculus;
+import emu.grasscutter.game.world.OpenWorldSpawnHelper;
+import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
+import picocli.CommandLine;
+import picocli.CommandLine.Parameters;
+
+/** Things every player may do on this server without admin permissions. */
+@Command(label = "gm", permission = "", permissionTargeted = "player.gm.others")
+public final class GmCommand implements CommandHandler {
+    static final List<String> SUBCOMMANDS =
+            List.of(
+                    "gm help - what you can do on this server",
+                    "gm oculus status - oculi collected and left, per region",
+                    "gm oculus collect <region|all> - collect every oculus of a region: they"
+                            + " disappear from the map and go into your bag");
+
+    @Override
+    public CommandLine createCommandLine(Player sender, Player targetPlayer) {
+        var root = new CommandLine(new Root(sender));
+        root.addSubcommand("help", new Help(sender));
+        var oculus = new CommandLine(new OculusRoot(sender));
+        oculus.addSubcommand("status", new OculusStatus(sender, targetPlayer));
+        oculus.addSubcommand("collect", new OculusCollect(sender, targetPlayer));
+        root.addSubcommand("oculus", oculus);
+        return root;
+    }
+
+    @CommandLine.Command(name = "gm")
+    private static final class Root implements Runnable {
+        private final Player sender;
+
+        private Root(Player sender) {
+            this.sender = sender;
+        }
+
+        @Override
+        public void run() {
+            sendHelp(sender);
+        }
+    }
+
+    @CommandLine.Command(name = "help")
+    private static final class Help implements Runnable {
+        private final Player sender;
+
+        private Help(Player sender) {
+            this.sender = sender;
+        }
+
+        @Override
+        public void run() {
+            sendHelp(sender);
+        }
+    }
+
+    @CommandLine.Command(name = "oculus")
+    private static final class OculusRoot implements Runnable {
+        private final Player sender;
+
+        private OculusRoot(Player sender) {
+            this.sender = sender;
+        }
+
+        @Override
+        public void run() {
+            CommandOutput.sendMessage(sender, String.join("\n", SUBCOMMANDS.subList(1, 3)));
+            CommandOutput.sendMessage(sender, "Regions: " + String.join(", ", regionNames()));
+        }
+    }
+
+    @CommandLine.Command(name = "status")
+    private static final class OculusStatus implements Runnable {
+        private final Player sender;
+        private final Player target;
+
+        private OculusStatus(Player sender, Player target) {
+            this.sender = sender;
+            this.target = target;
+        }
+
+        @Override
+        public void run() {
+            var collected = OpenWorldSpawnHelper.collectedOculi(target.getUid());
+            var lines = new ArrayList<String>();
+            tally(OculusIndex.all(), collected)
+                    .forEach((region, count) ->
+                            lines.add(region + ": " + count[0] + " / " + count[1] + " collected"));
+            CommandOutput.sendMessage(
+                    sender,
+                    lines.isEmpty() ? "No oculi in the scene scripts." : String.join("\n", lines));
+        }
+    }
+
+    @CommandLine.Command(name = "collect")
+    private static final class OculusCollect implements Runnable {
+        private final Player sender;
+        private final Player target;
+
+        @Parameters(index = "0", paramLabel = "<region|all>")
+        private String region;
+
+        private OculusCollect(Player sender, Player target) {
+            this.sender = sender;
+            this.target = target;
+        }
+
+        @Override
+        public void run() {
+            String wanted = region.toLowerCase(Locale.ROOT).replace("-", "");
+            if (!wanted.equals("all") && !regionNames().contains(wanted)) {
+                CommandOutput.sendMessage(
+                        sender,
+                        "Unknown region: "
+                                + region
+                                + ". Regions: all, "
+                                + String.join(", ", regionNames()));
+                return;
+            }
+            var collected = OpenWorldSpawnHelper.collectedOculi(target.getUid());
+            var todo = pending(OculusIndex.all(), collected, wanted);
+            if (todo.isEmpty()) {
+                CommandOutput.sendMessage(sender, "Nothing left to collect in " + wanted + ".");
+                return;
+            }
+
+            long now = System.currentTimeMillis() / 1000L;
+            var items = new TreeMap<Integer, Integer>();
+            var scene = target.getScene();
+            for (var oculus : todo) {
+                var pos = oculus.pos();
+                OpenWorldSpawnHelper.persistGather(
+                        target.getUid(),
+                        oculus.sceneId(),
+                        oculus.groupId(),
+                        oculus.configId(),
+                        oculus.gadgetId(),
+                        oculus.itemId(),
+                        pos.getX(),
+                        pos.getY(),
+                        pos.getZ(),
+                        0,
+                        now);
+                items.merge(oculus.itemId(), 1, Integer::sum);
+                if (scene != null && scene.getId() == oculus.sceneId()) {
+                    var entity = scene.getEntityByConfigId(oculus.configId(), oculus.groupId());
+                    if (entity != null && entity.getGroupId() == oculus.groupId()) {
+                        scene.removeEntity(entity, VisionType.VisionType_VISION_REMOVE);
+                    }
+                    var group = scene.getScriptManager().getGroupInstanceById(oculus.groupId());
+                    if (group != null && group.getDeadEntities().add(oculus.configId()))
+                        group.save();
+                }
+            }
+            items.forEach((itemId, count) ->
+                    target.getInventory().addItem(itemId, count, ActionReason.Gather));
+            CommandOutput.sendMessage(
+                    sender,
+                    "Collected "
+                            + todo.size()
+                            + " oculi ("
+                            + wanted
+                            + "). Offer them at the Statues of The Seven.");
+        }
+    }
+
+    /** Regions that have oculi in the scene scripts, in map order. */
+    static List<String> regionNames() {
+        var present = new ArrayList<String>();
+        var all = OculusIndex.all();
+        for (var name : OculusIndex.regions()) {
+            if (all.stream().anyMatch(o -> o.region().equals(name))) present.add(name);
+        }
+        if (all.stream().anyMatch(o -> !OculusIndex.regions().contains(o.region())))
+            present.add("other");
+        return present;
+    }
+
+    /** The oculi of a region, or of all regions, not collected yet. */
+    static List<Oculus> pending(List<Oculus> all, Set<String> collected, String region) {
+        return all.stream()
+                .filter(o -> region.equals("all") || o.region().equals(region))
+                .filter(o -> !collected.contains(o.key()))
+                .toList();
+    }
+
+    /** Collected and total oculi per region, in map order. */
+    static Map<String, int[]> tally(List<Oculus> all, Set<String> collected) {
+        var order = new ArrayList<>(OculusIndex.regions());
+        order.add("other");
+        var counts = new TreeMap<String, int[]>((a, b) -> order.indexOf(a) - order.indexOf(b));
+        for (var oculus : all) {
+            var count = counts.computeIfAbsent(oculus.region(), k -> new int[2]);
+            if (collected.contains(oculus.key())) count[0]++;
+            count[1]++;
+        }
+        return counts;
+    }
+
+    static void sendHelp(Player player) {
+        var builder = new StringBuilder("What you can do on this server:");
+        for (var line : SUBCOMMANDS) builder.append("\n  /").append(line);
+        var account = player == null ? null : player.getAccount();
+        var others = new ArrayList<String>();
+        CommandMap.getInstance()
+                .getHandlers()
+                .forEach((label, handler) -> {
+                    var metadata = handler.getClass().getAnnotation(Command.class);
+                    if (metadata == null || label.equals("gm") || !label.equals(metadata.label()))
+                        return;
+                    boolean allowed =
+                            player == null
+                                    || account != null
+                                            && account.hasPermission(metadata.permission());
+                    if (allowed)
+                        others.add("/" + label + " - " + handler.getDescriptionString(player));
+                });
+        if (!others.isEmpty()) {
+            others.sort(null);
+            builder.append("\nOther commands you can use:");
+            for (var line : others) builder.append("\n  ").append(line);
+        }
+        CommandOutput.sendMessage(player, builder.toString());
+    }
+}

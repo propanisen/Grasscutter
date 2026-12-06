@@ -78,7 +78,9 @@ public final class RewardMultiplier {
                     MaterialType.MATERIAL_ACTIVITY_GEAR,
                     MaterialType.MATERIAL_ACTIVITY_JIGSAW,
                     MaterialType.MATERIAL_ARANARA,
-                    MaterialType.MATERIAL_DESHRET_MANUAL);
+                    MaterialType.MATERIAL_DESHRET_MANUAL,
+                    // Oculi: each one on the map is one offering at the Statues of The Seven.
+                    MaterialType.MATERIAL_ELEM_CRYSTAL);
 
     private RewardMultiplier() {}
 

@@ -3,6 +3,28 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- `/gm` for every player, no permission needed: `/gm help` lists what a player can do on the
+  server, `/gm oculus status` shows the oculi collected per region, and
+  `/gm oculus collect <region|all>` collects every oculus of a region at once. They disappear from
+  the map, do not come back, and go into the bag.
+- Banner rotation: with `server.game.gameOptions.bannerRotation.enabled`, the event banners of
+  `data/Banners.json` run one after another, a new one every `weeks` weeks from `start`, the same
+  for every player, and start over after the last. See
+  [docs/setup.md](docs/setup.md#wish-banners).
+
+### Fixed
+- Collected oculi of the later regions (Natlan, Nod-Krai and others, whose oculus is the gadget
+  itself and not a gather point) could come back when their group loaded again.
+- Oculi are no longer multiplied by `rates.rewards`: one oculus on the map is one oculus in the
+  bag.
+
+### Changed
+- The docs say what the reward multiplier does to experience: Adventure EXP, Companionship EXP and
+  the character and weapon EXP materials are multiplied too.
+
 ## v7.2.0-20 (2026-12-06)
 
 ### Added

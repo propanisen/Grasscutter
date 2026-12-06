@@ -560,6 +560,7 @@ public class ConfigContainer {
         public HandbookOptions handbook = new HandbookOptions();
         public BirthdayMailOptions birthdayMail = new BirthdayMailOptions();
         public WatermarkOptions watermark = new WatermarkOptions();
+        public BannerRotationOptions bannerRotation = new BannerRotationOptions();
 
         public static class InventoryLimits {
             public int weapons = Integer.MAX_VALUE;
@@ -741,6 +742,21 @@ public class ConfigContainer {
             this.visionRange = visionRange;
             this.gridWidth = gridWidth;
         }
+    }
+
+    /** Event banners one after another, see {@code GachaRotation}. */
+    public static class BannerRotationOptions {
+        /** Off shows each banner between its own beginTime and endTime. */
+        public boolean enabled = false;
+
+        /** When the first banner starts, as an ISO time such as 2026-12-02T04:00:00Z. */
+        public String start = "2026-12-02T04:00:00Z";
+
+        /** How many weeks each banner runs. */
+        public int weeks = 1;
+
+        /** Start over after the last banner; off stays on the last one. */
+        public boolean loop = true;
     }
 
     public static class JoinOptions {

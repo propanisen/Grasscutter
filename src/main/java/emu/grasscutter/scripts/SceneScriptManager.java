@@ -976,14 +976,20 @@ public class SceneScriptManager {
         return suite.sceneGadgets.stream()
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
+                    // Many oculi are oneoff without persistent, as a gather point or as the
+                    // gadget itself.
+                    boolean oculus =
+                            OpenWorldSpawnHelper.isPermanentGatherPoint(m.point_type)
+                                    || OpenWorldSpawnHelper.isPermanentGatherGadget(m.gadget_id);
+                    // Collected by /gm oculus collect: only the gather record knows it.
+                    if (oculus
+                            && OpenWorldSpawnHelper.isEntityRespawnBlocked(
+                                    scene, group.id, m.config_id)) return false;
                     return shouldSpawnGadget(
                             entity != null && entity.getGroupId() == group.id,
                             groupInstance.isScriptGadgetDestroyed(m.config_id),
                             m.isOneoff,
-                            // Many oculus gather points are oneoff without persistent.
-                            m.persistent
-                                    || emu.grasscutter.game.world.OpenWorldSpawnHelper
-                                            .isPermanentGatherPoint(m.point_type),
+                            m.persistent || oculus,
                             groupInstance.getDeadEntities().contains(m.config_id));
                 })
                 .map(g ->

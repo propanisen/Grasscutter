@@ -63,8 +63,12 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter II Act IV (Liyue), *Jade Chamber Rising* to *Where the Heart Finds Rest* | complete |
 | Interlude Chapter Act II, *In the Depths, an Unexpected Reunion* to *The Black Serpent Knights' Glory* | complete |
 | Interlude Chapter Act III, *The Unexpected Guest* to *At Tunnel's End, Light* | complete |
-| Chapter III (Sumeru), *A Forest of Change* to *Where the Boat of Consciousness Lies* | complete |
-| Sumeru Act VI, *The Night-Bird Falls at the Curtain's Call*, and Chapter IV (Fontaine) | do not start: their first steps have no start condition in any data the server has |
+| Chapter III Act I (Sumeru, from AR 35), *A Forest of Change* to *Ever So Close* | complete |
+| Chapter III Act II, *The Coming of the Sabzeruz Festival* to *The End of the Sabzeruz Festival* | complete |
+| Chapter III Act III, *Like a Triumphant Hero* to *The Four at Loggerheads* | complete |
+| Chapter III Act IV, *The Missing Village Keepers* to *Secret of the Scorching Desert* | complete |
+| Chapter III Act V, *Through the Predawn Night* to *A Toast to Victory* | complete |
+| Chapter III Act VI, *The Night-Bird Falls at the Curtain's Call*, and Chapter IV (Fontaine) | do not start: their first steps have no start condition in any data the server has |
 
 In total the walk finishes about 4690 quest steps and 735 main quests (story, Story Quests and
 world quests), and ends at Adventure Rank 47.

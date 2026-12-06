@@ -748,6 +748,29 @@ public class ConfigContainer {
         public String welcomeMessage = "Welcome to Grasscutter 7.2.0!";
         public JoinOptions.Mail welcomeMail = new JoinOptions.Mail();
 
+        /** More mails a new player gets after the welcome mail, each on its own. */
+        public JoinOptions.Mail[] extraWelcomeMails = {genesisCrystalMail()};
+
+        /** Genesis Crystals buy outfits in the shop, which has no way to pay for them here. */
+        static JoinOptions.Mail genesisCrystalMail() {
+            var mail = new JoinOptions.Mail();
+            mail.title = "Genesis Crystals for the shop";
+            mail.content =
+                    """
+                    Hi Traveler!
+
+                    Genesis Crystals buy character outfits in the shop, and this server has no way \
+                    to buy them with money. 100,000 of them are attached, so you can try the shop.
+
+                    propani\
+                    """;
+            mail.items =
+                    new emu.grasscutter.game.mail.Mail.MailItem[] {
+                        new emu.grasscutter.game.mail.Mail.MailItem(203, 100_000) // Genesis Crystal
+                    };
+            return mail;
+        }
+
         public static class Mail {
             public String title = "Welcome to Grasscutter 7.2.0";
             public String content =

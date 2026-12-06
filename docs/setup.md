@@ -10,6 +10,7 @@ it as a service and updating it. The short version is in the [README](../README.
   - [Rewards](#rewards)
   - [Battle Pass](#battle-pass)
   - [Feedback and community buttons](#feedback-and-community-buttons)
+  - [Welcome mails](#welcome-mails)
   - [Birthday letters](#birthday-letters)
   - [Hiding Paimon menu icons](#hiding-paimon-menu-icons)
 - [Running as a service](#running-as-a-service)
@@ -107,6 +108,15 @@ without a rebuild, to test new ideas for the window.
 The game's feedback button opens the server's own page at `/feedback`, and the community button
 opens this project on GitHub. `server.dispatch.feedbackUrl` and `server.dispatch.communityUrl`
 point them elsewhere.
+
+### Welcome mails
+
+A new player gets the welcome mail from `server.game.joinOptions.welcomeMail` (1,000,000
+Primogems and 10,000,000 Mora), then each mail in `server.game.joinOptions.extraWelcomeMails`
+on its own. By default that is one mail with 100,000 Genesis Crystals, since outfits in the shop
+cost Genesis Crystals and this server has no way to buy them. Each mail has `title`, `content`,
+`sender` and `items` (`itemId`, `itemCount`); set `extraWelcomeMails` to `[]` to send none.
+Players who already exist do not get them; send them a mail with `sendMail` instead.
 
 ### Birthday letters
 

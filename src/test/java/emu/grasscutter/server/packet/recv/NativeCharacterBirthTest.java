@@ -98,7 +98,7 @@ final class NativeCharacterBirthTest {
         assertEquals(1, player.saves);
         assertEquals(1, player.avatarAdds);
         assertFalse(player.addedToCurrentTeam);
-        assertEquals(1, player.mails.size());
+        assertEquals(2, player.mails.size()); // welcome mail and Genesis Crystals
         assertEquals(0, player.logins);
         assertNull(player.getWorld());
         assertEquals(SessionState.ACTIVE, session.getState());
@@ -164,7 +164,7 @@ final class NativeCharacterBirthTest {
                 session.player.teams.getCurrentSinglePlayerTeamInfo().getAvatars());
         assertEquals(1, session.player.avatarAdds);
         assertEquals(1, session.player.saves);
-        assertEquals(1, session.player.mails.size());
+        assertEquals(2, session.player.mails.size());
         assertEquals(0, session.player.logins);
         assertEquals(2, session.packets.size());
         assertSame(bootstrap, bootstraps().get(session.player.getUid()));

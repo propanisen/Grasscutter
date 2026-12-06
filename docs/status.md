@@ -13,7 +13,7 @@ every fix. For the story and quests, see [story.md](story.md).
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-06 (after v7.2.0-18).
+Last updated: 2026-12-06 (after v7.2.0-19).
 
 ## Account and menus
 
@@ -25,7 +25,8 @@ Last updated: 2026-12-06 (after v7.2.0-18).
 | Paimon menu icons | ✅ | Any icon in the list can be hidden through `config.json`, see [setup.md](setup.md#hiding-paimon-menu-icons). |
 | Feedback and community buttons | ✅ | Open this server's `/feedback` page and the GitHub project instead of the official pages. |
 | Reviving after death | ✅ | Fixed in v7.2.0-3: pressing OK on the revive notice did nothing. |
-| Birthday letters, welcome mail | ❔ | Added in v7.2.0-6. |
+| Welcome mails | ✅ | A new account gets 1,000,000 Primogems and 10,000,000 Mora, and in a second mail 100,000 Genesis Crystals for the outfit shop. |
+| Birthday letters | ❔ | Added in v7.2.0-6. |
 
 ## Story and quests
 
@@ -66,8 +67,8 @@ Last updated: 2026-12-06 (after v7.2.0-18).
 | Part | State | Notes |
 | --- | --- | --- |
 | Battle Pass | ❌ | The season, level and points show, but the reward track stays empty and no button in the window reacts; only closing the game gets out. All its packets match the 7.2 client protocol, and the client sends nothing after marking the pass as viewed, so it breaks on a value the server does not know yet. Hidden by default through its menu icon (ID 3) or `battlePassEnabled: false`. |
-| Wishes | ❔ | |
-| Shops | ❔ | |
+| Wishes | ✅ | |
+| Shops | ✅ | Paying with real money does not work; Genesis Crystals come by welcome mail instead. |
 
 ## Activities
 

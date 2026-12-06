@@ -20,13 +20,14 @@ fix where possible.
 | ✅ | Login, mail, Paimon menu, reviving | |
 | ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
 | ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level in the menu does not work. |
+| ✅ | Wishes, shops | Genesis Crystals for outfits come by welcome mail. |
 | 🟡 | Story | Server-side up to Sumeru Act V; played in the game through the start of Mondstadt. [More](docs/story.md) |
 | 🟡 | Achievements | Quests, regions, waypoints and chests are granted; many other kinds are not checked yet. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items work; levels, tasks and rewards do not. |
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
 | ❌ | Announcements board | Does not load; release notes come by mail. |
 | ❌ | Story from Sumeru Act VI on (Fontaine and later) | Does not start: the start conditions are missing from the game data. |
-| ❔ | Wishes, shops, domains, Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
+| ❔ | Domains, Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Every part in detail: [docs/status.md](docs/status.md).

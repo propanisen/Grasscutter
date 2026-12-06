@@ -3,6 +3,13 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- A second welcome mail with 100,000 Genesis Crystals, so new players can buy outfits in the
+  shop, which has no other way to get them. More welcome mails can be added, or this one removed,
+  with `server.game.joinOptions.extraWelcomeMails` in `config.json`.
+
 ## v7.2.0-19 (2026-12-06)
 
 ### Fixed

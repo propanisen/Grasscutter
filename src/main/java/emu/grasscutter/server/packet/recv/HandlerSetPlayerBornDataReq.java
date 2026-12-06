@@ -85,15 +85,32 @@ public class HandlerSetPlayerBornDataReq extends PacketHandler {
                         req.getNickName(),
                         avatarId);
 
-        var welcomeMail = GAME_INFO.joinOptions.welcomeMail;
+        for (Mail mail : welcomeMails(GAME_INFO.joinOptions)) player.sendMail(mail);
+    }
+
+    /** The welcome mail, with a GitHub link, then each extra welcome mail. */
+    static java.util.List<Mail> welcomeMails(
+            emu.grasscutter.config.ConfigContainer.JoinOptions options) {
+        var mails = new java.util.ArrayList<Mail>();
+        var welcome = toMail(options.welcomeMail);
+        welcome.mailContent.content +=
+                "\n<type=\"browser\" text=\"GitHub\" href=\"https://github.com/propanisen/Grasscutter\"/>";
+        mails.add(welcome);
+        if (options.extraWelcomeMails != null) {
+            for (var extra : options.extraWelcomeMails) {
+                if (extra != null) mails.add(toMail(extra));
+            }
+        }
+        return mails;
+    }
+
+    private static Mail toMail(emu.grasscutter.config.ConfigContainer.JoinOptions.Mail config) {
         Mail mail = new Mail();
-        mail.mailContent.title = welcomeMail.title;
-        mail.mailContent.sender = welcomeMail.sender;
-        mail.mailContent.content =
-                welcomeMail.content
-                        + "\n<type=\"browser\" text=\"GitHub\" href=\"https://github.com/propanisen/Grasscutter\"/>";
-        mail.itemList.addAll(Arrays.asList(welcomeMail.items));
+        mail.mailContent.title = config.title;
+        mail.mailContent.sender = config.sender;
+        mail.mailContent.content = config.content;
+        if (config.items != null) mail.itemList.addAll(Arrays.asList(config.items));
         mail.importance = 1;
-        player.sendMail(mail);
+        return mail;
     }
 }

@@ -29,7 +29,7 @@ class BattlePassGameplayTest {
     @Test
     void configuredScheduleMissionIsShownAndCanEarnPoints() throws Exception {
         var definitions = GameData.getBattlePassMissionDataMap();
-        var current = seasonMission(40011, 6700);
+        var current = seasonMission(40011, SafeBattlePassSchedule.SCHEDULE_ID);
         var previous = seasonMission(49998, 2701);
         var originalCurrent = definitions.put(current.getId(), current);
         var originalPrevious = definitions.put(previous.getId(), previous);

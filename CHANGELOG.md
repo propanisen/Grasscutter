@@ -13,6 +13,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The Battle Pass no longer runs out. Its season was fixed to end on 2026-11-29, after which the
   game showed an empty pass. Seasons of six weeks now follow each other, and each new season
   starts the pass over from level 0, as in the game.
+- The Battle Pass sends the newest schedule of the 7.2 data (7100) and its reward plans with the
+  field numbers that LunaGC 7.2 uses, so that the client can draw the reward track.
+- Web pages in the game, such as the feedback page, no longer show "internal server error". The
+  server refused every request for a web page key.
 
 ### Added
 

@@ -17,7 +17,7 @@ message AttackResult {
   AttackHitEffectResult hit_eff_result = 3;
   string anim_event_id = 12;
   Vector DNMDKFFCNPJ = 20001;
-  repeated uint32 OHPEIAGBOIK = 20002;
+  repeated uint32 OHPEIAGBOIK = 636;
   _InterpolateMoveInfo _interpolate_move_info = 867;
   CIHENMDCMGJ EFBFOAOJADK = 20003;
   HIMBAGFLEHM PGPBACPJGNM = 20004;

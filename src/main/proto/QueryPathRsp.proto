@@ -12,9 +12,9 @@ message QueryPathRsp {
     PathStatusType_STATUS_PARTIAL = 2;
   }
   repeated Vector corners = 4;
-  repeated BEIKOGGHFHD INAAJKIFKIF = 20000;
+  repeated BEIKOGGHFHD INAAJKIFKIF = 10;
   int32 query_id = 8;
   int32 retcode = 15;
-  int32 FBLCJIHADLH = 20001;
+  int32 FBLCJIHADLH = 3;
   QueryPathRsp.PathStatusType query_status = 13;
 }

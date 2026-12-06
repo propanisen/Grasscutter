@@ -6,6 +6,6 @@ import "HEEIDHNNCDM.proto";
 import "LBGHHNDLACN.proto";
 
 message _RainbowPrinceDetailInfo {
-  repeated HEEIDHNNCDM NBALJIPCLAF = 20000;
+  repeated HEEIDHNNCDM NBALJIPCLAF = 1;
   repeated LBGHHNDLACN HGNLKDCGLBO = 2;
 }

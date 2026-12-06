@@ -11,5 +11,5 @@ message _AutochessLevelInfo {
   _AutochessRecordSocialBrief best_record = 9;
   repeated _AutochessRecordSocialBrief record_list = 10;
   Uint32Pair ONNMHEPKCIL = 20001;
-  uint32 JMGKOJGILKC = 20002;
+  uint32 JMGKOJGILKC = 11;
 }

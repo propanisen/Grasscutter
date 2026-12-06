@@ -6,7 +6,7 @@ import "CodexType.proto";
 
 message CodexDataUpdateNotify {
   uint32 id = 10;
-  bool OBEHJKBNDJG = 20000;
+  bool OBEHJKBNDJG = 2;
   CodexType type = 9;
   uint32 weapon_max_promote_level = 6;
 }

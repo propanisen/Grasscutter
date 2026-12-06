@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "LDFIMPJCMDI.proto";
 
 message _BubbleDramaPhotoLevelInfo {
-  repeated LDFIMPJCMDI target_list = 20000;
+  repeated LDFIMPJCMDI target_list = 9;
 }

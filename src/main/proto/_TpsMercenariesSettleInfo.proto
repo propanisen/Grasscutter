@@ -10,7 +10,7 @@ message _TpsMercenariesSettleInfo {
   uint32 level_id = 5;
   uint32 left_time = 3;
   uint32 difficulty = 10;
-  bool ICBLEOKBPAJ = 20004;
+  bool ICBLEOKBPAJ = 9;
   bool is_new_record = 11;
   uint32 score = 6;
   uint32 GADNKLEDPAK = 20005;

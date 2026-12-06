@@ -6,5 +6,5 @@ import "NOJCFCNEIMJ.proto";
 
 message _SumeruAdventureGoalFightingLevelInfo {
   NOJCFCNEIMJ MFJAFOAHPDA = 11;
-  uint32 LLGCHCADBJF = 20001;
+  uint32 LLGCHCADBJF = 14;
 }

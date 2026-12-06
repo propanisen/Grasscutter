@@ -6,7 +6,7 @@ import "KHFBAMPCPPF.proto";
 import "Uint32Pair.proto";
 
 message _AutochessRecordSocialBrief {
-  KHFBAMPCPPF DNBEJHIILMM = 20000;
+  KHFBAMPCPPF DNBEJHIILMM = 9;
   repeated uint32 HDKMGJJKEMA = 1;
   Uint32Pair progress = 3;
   repeated uint32 _artifact_id_list = 15;
@@ -16,7 +16,7 @@ message _AutochessRecordSocialBrief {
   uint32 timestamp = 7;
   uint32 HOAOJBKJFLE = 5;
   uint32 LKPNNFDCJLF = 10;
-  uint32 GBAIFJIKOON = 20006;
+  uint32 GBAIFJIKOON = 13;
   uint32 max_hp = 11;
   uint32 coin = 14;
 }

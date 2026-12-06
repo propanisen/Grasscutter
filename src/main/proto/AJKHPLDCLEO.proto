@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "EIHOFHPLHMH.proto";
 
 message AJKHPLDCLEO {
-  repeated EIHOFHPLHMH BMJDALKAMOO = 20000;
+  repeated EIHOFHPLHMH BMJDALKAMOO = 5;
   bool is_open = 2;
   bool is_finish = 3;
   uint32 score = 4;

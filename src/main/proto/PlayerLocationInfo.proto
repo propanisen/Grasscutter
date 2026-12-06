@@ -6,7 +6,7 @@ import "Vector.proto";
 
 message PlayerLocationInfo {
   Vector pos = 14;
-  repeated uint32 HPOIENCPHFN = 20000;
+  repeated uint32 HPOIENCPHFN = 4;
   Vector rot = 13;
   uint32 uid = 6;
 }

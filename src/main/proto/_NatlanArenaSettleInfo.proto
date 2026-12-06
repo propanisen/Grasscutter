@@ -8,7 +8,7 @@ message _NatlanArenaSettleInfo {
   uint32 EKLLGJEHJPA = 15;
   bool is_new_record = 7;
   bool DAGLJBFPHEK = 1;
-  bool LDMJHAPIDNA = 20002;
+  bool LDMJHAPIDNA = 9;
   uint32 cost_time = 8;
   uint32 JGLPDDIMNAC = 20003;
   uint32 MDFOCKGPHEN = 20004;

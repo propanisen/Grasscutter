@@ -6,7 +6,7 @@ import "_OfferingPariDetailData.proto";
 
 message PlayerOfferingData {
   repeated uint32 taken_level_reward_list = 15;
-  map<uint32, uint32> taken_random_level_reward_map = 20000;
+  map<uint32, uint32> taken_random_level_reward_map = 2;
   uint32 level = 11;
   uint32 offering_id = 7;
   bool is_first_interact = 5;

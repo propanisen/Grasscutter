@@ -11,5 +11,5 @@ message _WeaponSkinInfo {
 message _AvatarWeaponSkinDataNotify {
   repeated _WeaponSkinInfo info_list = 2;
   repeated uint32 record_id_list = 14;
-  uint64 timestamp = 20000;
+  uint64 timestamp = 7;
 }

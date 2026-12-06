@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ODFACIIAFJM.proto";
 
 message _TemplateText {
-  repeated ODFACIIAFJM AABINJFFLHE = 20000;
+  repeated ODFACIIAFJM AABINJFFLHE = 1;
 }

@@ -8,7 +8,7 @@ message PersonalLineAllDataRsp {
   repeated uint32 ongoing_personal_line_list = 13;
   repeated LockedPersonallineData locked_personal_line_list = 4;
   repeated uint32 can_be_unlocked_personal_line_list = 10;
-  repeated uint32 NIPKCPGAMKF = 20002;
+  repeated uint32 NIPKCPGAMKF = 11;
   uint32 cur_finished_daily_task_count = 7;
   uint32 legendary_key_count = 2;
   int32 retcode = 5;

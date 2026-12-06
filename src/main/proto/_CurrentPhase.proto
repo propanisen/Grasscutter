@@ -6,5 +6,5 @@ import "DEGDFAOEICK.proto";
 
 message _CurrentPhase {
   uint32 EMBJNKGJLFN = 2;
-  DEGDFAOEICK KKFBGJGDAJI = 20001;
+  DEGDFAOEICK KKFBGJGDAJI = 1;
 }

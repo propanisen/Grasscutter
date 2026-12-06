@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _ClientDetectorResult {
-  repeated uint32 DCGOIJMIJMG = 20000;
+  repeated uint32 DCGOIJMIJMG = 8;
   bool GJFFLCIHPIN = 6;
 }

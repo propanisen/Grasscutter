@@ -18,7 +18,7 @@ message SceneAvatarInfo {
   map<uint32, uint32> proud_skill_extra_level_map = 14;
   CurVehicleInfo cur_vehicle_info = 20;
   repeated uint32 inherent_proud_skill_list = 12;
-  repeated SceneWeaponInfo tps_weapon_list = 20000;
+  repeated SceneWeaponInfo tps_weapon_list = 31;
   _BeyondCostumeSetInfo _avatar_costume_set = 25;
   repeated _BeyondExpressionInfo _expression_list = 28;
   repeated uint32 _unlocked_skill_depot_id_list = 30;

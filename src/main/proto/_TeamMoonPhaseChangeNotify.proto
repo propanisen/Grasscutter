@@ -7,5 +7,5 @@ message _TeamMoonPhaseChangeNotify {
   uint32 _moon_phase_level = 20000;
   uint32 LIAGEGINEPH = 20001;
   bool _is_activate_damselette_free_moon_phase = 6;
-  uint64 LHLFHFACGNL = 20002;
+  uint64 LHLFHFACGNL = 9;
 }

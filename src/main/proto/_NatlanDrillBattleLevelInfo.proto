@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "IPHFKFLNBGH.proto";
 
 message _NatlanDrillBattleLevelInfo {
-  IPHFKFLNBGH IANMIFHGOMJ = 20000;
+  IPHFKFLNBGH IANMIFHGOMJ = 13;
   bool is_finished = 4;
   uint32 MOLLHFILBFO = 20001;
   uint32 DEADDOKKEHM = 7;

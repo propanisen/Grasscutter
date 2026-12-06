@@ -5,10 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "IKMNGJDGMEJ.proto";
 
 message BBCHHKCMIOJ {
-  repeated uint32 ODNNOLLINHB = 20000;
-  bool INGBIKNBFEH = 20001;
+  repeated uint32 ODNNOLLINHB = 10;
+  bool INGBIKNBFEH = 2;
   uint32 NIHKLACPEAC = 20002;
-  IKMNGJDGMEJ PLNEHJMGOGH = 20003;
+  IKMNGJDGMEJ PLNEHJMGOGH = 6;
   uint32 IOBMOJHECOE = 14;
   uint32 OKLJCACJAPL = 20005;
   uint32 LDIIGMAACGI = 20006;

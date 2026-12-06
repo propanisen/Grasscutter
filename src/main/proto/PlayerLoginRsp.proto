@@ -20,7 +20,7 @@ message PlayerLoginRsp {
   NGKOPBGLDJM LPFKKMMLFOP = 288;
   string birthday = 1363;
   string client_silence_md5 = 437;
-  map<uint64, MPGPEKAFHJG> KKNBKGBLHDM = 20002;
+  map<uint64, MPGPEKAFHJG> KKNBKGBLHDM = 265;
   string client_md5 = 1255;
   ResVersionConfig next_res_version_config = 1337;
   bytes sc_info = 1603;

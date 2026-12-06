@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "FAFBABHOIJO.proto";
 
 message _LunaRiteV2DetailInfo {
-  FAFBABHOIJO IAIIEDFOGOA = 20000;
+  FAFBABHOIJO IAIIEDFOGOA = 12;
 }

@@ -8,7 +8,7 @@ import "RoguelikeRuneRecord.proto";
 message RogueStageInfo {
   RogueShowAvatarTeamInfo avatar_team = 10;
   repeated RoguelikeRuneRecord rune_record_list = 13;
-  bool DHLBAPDOFMF = 20000;
+  bool DHLBAPDOFMF = 14;
   bool KAJLCAPNCFA = 5;
   bool is_passed = 6;
   uint32 KKJFEBAPLHL = 20002;

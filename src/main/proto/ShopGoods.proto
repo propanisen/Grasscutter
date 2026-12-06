@@ -31,7 +31,7 @@ message ShopGoods {
   uint32 LDCJFLOPNMP = 20010;
   repeated uint32 AIALJDFIEAI = 20011;
   uint32 EKBHAAKJINF = 20012;
-  repeated AOGBDADBNNH KAGKMENGAFH = 20013;
+  repeated AOGBDADBNNH KAGKMENGAFH = 1055;
   bool MBMIKDBJNAN = 20014;
   uint32 discount_end_time = 478;
   uint32 DCMBDJMCGGP = 20015;

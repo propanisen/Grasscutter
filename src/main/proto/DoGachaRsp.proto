@@ -26,6 +26,6 @@ message DoGachaRsp {
   uint32 cur_schedule_daily_gacha_times = 489;
   bool is_under_minors_restrict = 1317;
   bool is_under_general_restrict = 1715;
-  bool is_epitomized = 20002;
+  bool is_epitomized = 462;
   uint32 daily_gacha_times = 156;
 }

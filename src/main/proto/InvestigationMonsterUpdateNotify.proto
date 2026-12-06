@@ -6,5 +6,5 @@ import "InvestigationMonster.proto";
 
 message InvestigationMonsterUpdateNotify {
   InvestigationMonster investigation_monster = 12;
-  bool JDEPBCMJPOP = 20000;
+  bool JDEPBCMJPOP = 4;
 }

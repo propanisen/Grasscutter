@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "LanV5CardEntry.proto";
 
 message _UgcLanV5CardRecord {
-  repeated LanV5CardEntry card_list = 20000;
+  repeated LanV5CardEntry card_list = 2;
 }

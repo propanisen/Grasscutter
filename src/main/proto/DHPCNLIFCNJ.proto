@@ -26,5 +26,5 @@ message DHPCNLIFCNJ {
   bool is_finish = 8;
   uint32 cost_time = 4;
   uint32 level_id = 2;
-  uint32 EPDCAEBLLHA = 20005;
+  uint32 EPDCAEBLLHA = 12;
 }

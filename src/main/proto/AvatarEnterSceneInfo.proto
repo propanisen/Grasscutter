@@ -9,7 +9,7 @@ import "ServerBuff.proto";
 message AvatarEnterSceneInfo {
   AbilitySyncStateInfo avatar_ability_info = 5;
   repeated ServerBuff server_buff_list = 11;
-  repeated SceneWeaponInfo tps_weapon_list = 20000;
+  repeated SceneWeaponInfo tps_weapon_list = 12;
   AbilitySyncStateInfo weapon_ability_info = 8;
   repeated uint32 buff_id_list = 6;
   uint64 weapon_guid = 10;

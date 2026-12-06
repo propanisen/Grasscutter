@@ -6,7 +6,7 @@ import "Vector.proto";
 
 message PhotoPosData {
   Vector center = 5;
-  repeated uint32 MNLKHICGNNH = 20000;
+  repeated uint32 MNLKHICGNNH = 14;
   uint32 pos_id = 13;
   uint32 open_time = 11;
   bool is_open = 4;

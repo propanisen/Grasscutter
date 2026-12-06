@@ -8,5 +8,5 @@ message EchoShellDetailInfo {
   repeated uint32 FHIALFGIKKC = 2;
   repeated SummerTimeDungeonInfo summer_time_dungeon_list = 3;
   repeated uint32 taken_reward_list = 1;
-  repeated uint32 MBGIBFEEOLH = 20001;
+  repeated uint32 MBGIBFEEOLH = 4;
 }

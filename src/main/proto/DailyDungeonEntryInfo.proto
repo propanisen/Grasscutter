@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "DungeonEntryInfo.proto";
 
 message DailyDungeonEntryInfo {
-  repeated uint32 ODDLACNLJOF = 20000;
+  repeated uint32 ODDLACNLJOF = 1;
   DungeonEntryInfo recommend_dungeon_entry_info = 3;
   uint32 dungeon_entry_id = 15;
   bool is_quick_open = 7;

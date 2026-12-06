@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "EMMIEIAAMJM.proto";
 
 message _SubSwitchComp {
-  repeated EMMIEIAAMJM GFIDKBINAGH = 20000;
+  repeated EMMIEIAAMJM GFIDKBINAGH = 1;
 }

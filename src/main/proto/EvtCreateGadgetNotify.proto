@@ -25,7 +25,7 @@ message EvtCreateGadgetNotify {
   uint32 camp_type = 5;
   _LifeByOwnerType _life_by_owner_type = 126;
   uint32 owner_entity_id = 2;
-  uint32 AAMABJDMIFN = 20002;
+  uint32 AAMABJDMIFN = 6;
   uint32 config_id = 9;
   uint32 prop_owner_entity_id = 3;
   uint32 target_entity_id = 13;

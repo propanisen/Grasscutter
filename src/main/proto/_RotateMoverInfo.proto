@@ -7,6 +7,6 @@ import "Vector.proto";
 
 message _RotateMoverInfo {
   Vector IMFDIHLBFEN = 1;
-  MathQuaternion GMDLGOECLKP = 20001;
+  MathQuaternion GMDLGOECLKP = 3;
   float LAIKIBMMJKD = 2;
 }

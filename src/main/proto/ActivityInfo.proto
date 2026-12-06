@@ -191,8 +191,8 @@ message ActivityInfo {
   uint32 schedule_id = 2;
   uint32 activity_type = 8;
   uint32 score_limit = 1349;
-  uint64 OPPDJKGIKBJ = 20005;
-  uint32 DIEFHMGFNIJ = 20006;
+  uint64 OPPDJKGIKBJ = 1875;
+  uint32 DIEFHMGFNIJ = 1324;
   uint32 begin_time = 6;
   bool is_common_content_closed = 20007;
   bool is_play_open_anim = 10;

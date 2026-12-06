@@ -6,5 +6,5 @@ import "DHPCNLIFCNJ.proto";
 
 message _NatlanArenaDetailInfo {
   repeated DHPCNLIFCNJ level_info_list = 2;
-  uint32 POEJFFHKMGM = 20000;
+  uint32 POEJFFHKMGM = 7;
 }

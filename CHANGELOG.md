@@ -12,6 +12,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   response had its retcode on 4 instead of 12, and the paid flags, one schedule flag, the reward
   plan response and two product fields were on placeholder numbers. All other Battle Pass
   packets already matched.
+- 166 more fields that sat on placeholder numbers (20000 and up, never read by the client) now
+  use their 7.2 numbers from the same dump, where exactly one free field of the same type was
+  left in the message. Among them: the Epitomized Path flag of wishes, the finish time of
+  processing queues, avatar weapon lists in scene and team updates, the weapon skin timestamp,
+  daily domain entries, offering details and many event and domain settlement fields.
 
 ### Added
 - Test switch `battlepass planmode 0|1|2` for the reward plan options of the 7.2 Battle Pass:

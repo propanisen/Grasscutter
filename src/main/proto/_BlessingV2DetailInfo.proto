@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "ADMKLIPHAHG.proto";
 
 message _BlessingV2DetailInfo {
-  repeated ADMKLIPHAHG OIJEHCLCPFN = 20000;
+  repeated ADMKLIPHAHG OIJEHCLCPFN = 7;
   uint32 DKHOJDNIKGN = 20001;
   bool ELCGFJCJMNN = 8;
   bool is_activated = 1;

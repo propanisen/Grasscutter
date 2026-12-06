@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "IHPAJHCDDIF.proto";
 
 message _NormalSyncInfo {
-  IHPAJHCDDIF BFKACDGIBAI = 20000;
+  IHPAJHCDDIF BFKACDGIBAI = 1;
 }

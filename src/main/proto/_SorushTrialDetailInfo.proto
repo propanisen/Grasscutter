@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 message _SorushTrialDetailInfo {
   repeated uint32 IIDDBDAEPKC = 20000;
   repeated uint32 BBFEAFFLOBA = 20001;
-  map<uint32, uint32> KCGIACHFPOC = 20002;
+  map<uint32, uint32> KCGIACHFPOC = 4;
   repeated uint32 HOPCJHIJDDK = 20003;
 }

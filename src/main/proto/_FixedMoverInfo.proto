@@ -7,7 +7,7 @@ import "Vector.proto";
 
 message _FixedMoverInfo {
   Vector IMFDIHLBFEN = 2;
-  MathQuaternion MGIHDBMCCPK = 20001;
+  MathQuaternion MGIHDBMCCPK = 4;
   Vector OHMBANGLFIJ = 1;
   float LAIKIBMMJKD = 3;
 }

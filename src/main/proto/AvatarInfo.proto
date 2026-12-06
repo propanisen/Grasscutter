@@ -29,7 +29,7 @@ message AvatarInfo {
   repeated uint32 talent_id_list = 6;
   map<uint32, uint32> skill_level_map = 15;
   map<uint32, float> fight_prop_map = 7;
-  repeated SceneWeaponInfo tps_weapon_list = 20000;
+  repeated SceneWeaponInfo tps_weapon_list = 37;
   repeated uint32 _unlocked_skill_depot_id_list = 36;
   repeated uint64 equip_guid_list = 5;
   AvatarExcelInfo excel_info = 26;

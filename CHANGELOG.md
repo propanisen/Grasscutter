@@ -17,7 +17,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   request because the 7.2 number of the answer was unknown; it is taken from LunaGC 7.2, as is
   the answer to buying levels.
 - The Battle Pass sends the newest schedule of the 7.2 data (7100) and its reward plans with the
-  field numbers that LunaGC 7.2 uses.
+  field numbers that LunaGC 7.2 uses. Only the selected reward plan is flagged, and the cycle
+  points and paid flags use the two field numbers that are still free in 7.2 (7 and 14).
 - Web pages in the game, such as the feedback page, no longer show "internal server error". The
   server refused every request for a web page key.
 

@@ -106,6 +106,16 @@ class BattlePassGameplayTest {
     }
 
     @Test
+    void onlyTheSelectedRewardPlanIsFlagged() {
+        var options = SafeBattlePassSchedule.build(null, 0L).getRewardPlanOptionListList();
+
+        assertEquals(SafeBattlePassSchedule.REWARD_PLANS, options.size());
+        for (var option : options) {
+            assertEquals(option.getBattlePassPlan() == 1, option.getENGHPDCKACD());
+        }
+    }
+
+    @Test
     void thePaidTrackCanBeOpenForEveryone() {
         var pass = new BattlePassManager();
         boolean saved = GAME_OPTIONS.battlePassPaidForAll;

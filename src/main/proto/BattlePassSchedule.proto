@@ -17,11 +17,11 @@ message BattlePassSchedule {
   bool is_viewed = 12;
   bool JIPEKMKKHOI = 8;
   bool is_extra_paid_reward_taken = 11;
-  uint32 cur_cycle_points = 20001;
+  uint32 cur_cycle_points = 7;
   uint32 schedule_id = 15;
   uint32 point = 3;
   BattlePassUnlockStatus unlock_status = 13;
-  uint32 paid_platform_flags = 20002;
+  uint32 paid_platform_flags = 14;
   uint32 level = 5;
   uint32 end_time = 10;
 }

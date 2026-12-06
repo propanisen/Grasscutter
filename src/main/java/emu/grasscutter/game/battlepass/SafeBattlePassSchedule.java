@@ -87,12 +87,17 @@ public final class SafeBattlePassSchedule {
                         .setCurCyclePoints(cyclePoints)
                         .setPoint(point);
 
-        // Offer every reward plan, as LunaGC 7.2 does; the player picks one in the client.
+        // Offer every reward plan; only the selected one carries the flag, as the 7.1 code did
+        // with false for the plans that are not chosen.
+        int selected =
+                battlePassManager != null
+                        ? BattlePassCompatHelper.getSelectedPlan(battlePassManager.getPlayer())
+                        : 1;
         for (int option = 1; option <= REWARD_PLANS; option++) {
             builder.addRewardPlanOptionList(
                     _BattlePassRewardPlanOption.newBuilder()
                             .setBattlePassPlan(option)
-                            .setENGHPDCKACD(true)
+                            .setENGHPDCKACD(option == selected)
                             .build());
         }
 

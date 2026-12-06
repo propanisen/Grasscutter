@@ -11,6 +11,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   Step 101907 checks the requirements of the act and has no finish condition of its own, so the
   next step waited for it forever. Such a step now counts as done as soon as it starts.
 
+### Added
+
+- `server.dispatch.feedbackUrl` in `config.json`: the feedback page the game opens, by default
+  this project's GitHub issues instead of the official support page.
+
 ## v7.2.0-15 (2026-12-06)
 
 ### Added

@@ -545,12 +545,20 @@ public final class RegionHandler implements Router {
         if (configuredRegion != null) {
             regionInfo.setGateserverPort(baseQuery.getRegionInfo().getGateserverPort());
         }
+        // Point feedback at this server's project instead of the official support page.
+        String feedbackUrl = feedbackUrl();
+        if (feedbackUrl != null && !feedbackUrl.isBlank()) regionInfo.setFeedbackUrl(feedbackUrl);
 
         // Rebuilt per request so that a reloaded config reaches the next login.
         return baseQuery.toBuilder()
                 .setRegionInfo(regionInfo)
                 .setRegionCustomConfigEncrypted(buildRegionCustomConfigEncrypted())
                 .build();
+    }
+
+    private static String feedbackUrl() {
+        var dispatch = Grasscutter.getConfig().server.dispatch;
+        return dispatch == null ? null : dispatch.feedbackUrl;
     }
 
     public static void queryServerAddress(Context ctx) {

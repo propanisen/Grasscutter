@@ -362,6 +362,10 @@ public class ConfigContainer {
          * region request, so `reload config` applies it at the next login. */
         public int[] hiddenMenuIcons = {40, 41, 42};
 
+        /* The page the client opens for feedback, e.g. "Leave a comment" in the rating prompt.
+         * Replaces the official feedback page of a downloaded region file. Empty keeps it. */
+        public String feedbackUrl = "https://github.com/propanisen/Grasscutter/issues";
+
         /* Controls whether http requests should be logged in console or not */
         public ServerDebugMode logRequests = ServerDebugMode.NONE;
     }

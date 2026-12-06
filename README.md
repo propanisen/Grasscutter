@@ -171,6 +171,11 @@ This server has no shop to buy the paid Battle Pass track in. Set
 `server.game.gameOptions.battlePassPaidForAll` to `true` to give it to every player, or unlock it
 for one player with the command `battlepass paid on`.
 
+**Known issue:** the Battle Pass window does not work with the 7.2 client yet. The season, level
+and points show, but the reward track stays empty and no button in the window reacts, so the only
+way out is to close the game. Do not open it for now. The 7.2 field numbers the client needs for
+the track are not known.
+
 ### Running as a service
 
 To keep the server running in the background with its console reachable, run it in `tmux` from a

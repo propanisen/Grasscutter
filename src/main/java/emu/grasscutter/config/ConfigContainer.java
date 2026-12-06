@@ -433,6 +433,13 @@ public class ConfigContainer {
         public boolean watchGachaConfig = false;
         public boolean enableShopItems = false;
 
+        /**
+         * Every player has the paid Battle Pass track without buying it. This server has no real
+         * shop, so otherwise the paid track can only be unlocked with the {@code battlepass}
+         * command.
+         */
+        public boolean battlePassPaidForAll = false;
+
         /** Sandbox-only: unlock all supported OpenStates on login. Disabled by default. */
         public boolean unlockAllOpenStatesOnLogin = false;
 
@@ -577,6 +584,12 @@ public class ConfigContainer {
              * grow; quest items, keys, characters and equipment keep their count.
              */
             public float rewards = 1.0f;
+
+            /** Battle Pass rewards of the free track, e.g. 4; 0 uses {@code rewards}. */
+            public float battlePassFree = 0f;
+
+            /** Battle Pass rewards of the paid track, e.g. 8; 0 uses {@code rewards}. */
+            public float battlePassPaid = 0f;
         }
 
         /** Spiral Abyss. */

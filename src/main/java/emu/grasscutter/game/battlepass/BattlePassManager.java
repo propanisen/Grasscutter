@@ -2,6 +2,7 @@ package emu.grasscutter.game.battlepass;
 
 import dev.morphia.annotations.*;
 import emu.grasscutter.*;
+import emu.grasscutter.config.Configuration;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.*;
@@ -109,7 +110,7 @@ public class BattlePassManager extends BasePlayerDataManager {
     }
 
     public boolean isPaid() {
-        return this.paid;
+        return this.paid || Configuration.GAME_OPTIONS.battlePassPaidForAll;
     }
 
     public void setPaid(boolean paid) {

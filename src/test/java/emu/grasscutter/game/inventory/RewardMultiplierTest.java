@@ -84,6 +84,40 @@ class RewardMultiplierTest {
     }
 
     @Test
+    void battlePassTracksCanHaveTheirOwnFactor() {
+        var rates = GAME_OPTIONS.rates;
+        float free = rates.battlePassFree, paid = rates.battlePassPaid;
+        try {
+            rates.battlePassFree = 4f;
+            rates.battlePassPaid = 8f;
+            rates.rewards = 2f;
+            assertEquals(
+                    400,
+                    RewardMultiplier.scale(
+                                    new GameItem(MORA, 100), ActionReason.BattlePassLevelReward)
+                            .getCount());
+            assertEquals(
+                    800,
+                    RewardMultiplier.scale(
+                                    new GameItem(MORA, 100), ActionReason.BattlePassPaidReward)
+                            .getCount());
+            assertEquals(
+                    200,
+                    RewardMultiplier.scale(new GameItem(MORA, 100), ActionReason.QuestReward)
+                            .getCount());
+            rates.battlePassFree = 0f;
+            assertEquals(
+                    200,
+                    RewardMultiplier.scale(
+                                    new GameItem(MORA, 100), ActionReason.BattlePassLevelReward)
+                            .getCount());
+        } finally {
+            rates.battlePassFree = free;
+            rates.battlePassPaid = paid;
+        }
+    }
+
+    @Test
     void factorOneLeavesTheGrantUntouched() {
         GAME_OPTIONS.rates.rewards = 1f;
         var grant = List.of(new GameItem(MORA, 100));

@@ -16,6 +16,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ### Added
 
+- `rates.battlePassFree` and `rates.battlePassPaid` in `config.json`: their own reward
+  multiplier for the free and the paid Battle Pass track, e.g. 4 and 8. 0 uses `rates.rewards`.
+- `gameOptions.battlePassPaidForAll`: every player has the paid Battle Pass track without buying
+  it, since this server has no shop to buy it in.
 - `server.dispatch.feedbackUrl` in `config.json`: the feedback page the game opens, by default
   this project's GitHub issues instead of the official support page.
 

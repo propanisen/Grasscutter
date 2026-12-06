@@ -88,6 +88,17 @@ public final class RewardMultiplier {
         return Float.isFinite(f) && f > 1f ? f : 1f;
     }
 
+    /** The factor for one kind of reward: the Battle Pass tracks may have their own. */
+    public static float factor(ActionReason reason) {
+        var rates = GAME_OPTIONS.rates;
+        float own =
+                reason == ActionReason.BattlePassLevelReward
+                        ? rates.battlePassFree
+                        : reason == ActionReason.BattlePassPaidReward ? rates.battlePassPaid : 0f;
+        if (Float.isFinite(own) && own > 0f) return Math.max(1f, own);
+        return factor();
+    }
+
     public static boolean isReward(ActionReason reason) {
         return reason != null && REWARD_REASONS.contains(reason);
     }
@@ -113,7 +124,7 @@ public final class RewardMultiplier {
 
     /** Scale one grant; returns the same item when nothing changes. */
     public static GameItem scale(GameItem item, ActionReason reason) {
-        float factor = factor();
+        float factor = factor(reason);
         if (item == null || factor == 1f || !isReward(reason)) return item;
         ItemData data = item.getItemData();
         if (!isScalable(data)) return item;
@@ -123,7 +134,7 @@ public final class RewardMultiplier {
 
     /** Scale every grant in a reward. */
     public static Collection<GameItem> scale(Collection<GameItem> items, ActionReason reason) {
-        if (items == null || factor() == 1f || !isReward(reason)) return items;
+        if (items == null || factor(reason) == 1f || !isReward(reason)) return items;
         List<GameItem> out = new ArrayList<>(items.size());
         for (GameItem item : items) out.add(scale(item, reason));
         return out;

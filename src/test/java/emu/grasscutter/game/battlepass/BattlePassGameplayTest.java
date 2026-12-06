@@ -106,6 +106,25 @@ class BattlePassGameplayTest {
     }
 
     @Test
+    void thePaidTrackCanBeOpenForEveryone() {
+        var pass = new BattlePassManager();
+        boolean saved = GAME_OPTIONS.battlePassPaidForAll;
+        try {
+            GAME_OPTIONS.battlePassPaidForAll = false;
+            assertFalse(pass.isPaid());
+            GAME_OPTIONS.battlePassPaidForAll = true;
+            assertTrue(pass.isPaid());
+            // A new season resets the purchase, not the server setting.
+            long now = OffsetDateTime.parse("2026-12-06T12:00:00Z").toEpochSecond();
+            pass.startSeason(now);
+            pass.startSeason(now + SafeBattlePassSchedule.SEASON_SECONDS);
+            assertTrue(pass.isPaid());
+        } finally {
+            GAME_OPTIONS.battlePassPaidForAll = saved;
+        }
+    }
+
+    @Test
     void aNewSeasonStartsThePassOver() {
         var pass = new BattlePassManager();
         long now = OffsetDateTime.parse("2026-12-06T12:00:00Z").toEpochSecond();

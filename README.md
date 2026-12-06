@@ -164,6 +164,12 @@ quest log, check that `server.game.gameOptions.questing.enabled` and
 To get more from rewards, set `server.game.gameOptions.rates.rewards` to a factor such as `4` or
 `8`. Quest, chest, drop and Adventure Rank rewards then give that many times the Mora, Primogems,
 experience and materials. Quest items, keys, characters and equipment are not multiplied.
+The two Battle Pass tracks can have their own factor: `rates.battlePassFree` and
+`rates.battlePassPaid`, for example `4` and `8`.
+
+This server has no shop to buy the paid Battle Pass track in. Set
+`server.game.gameOptions.battlePassPaidForAll` to `true` to give it to every player, or unlock it
+for one player with the command `battlepass paid on`.
 
 ### Running as a service
 

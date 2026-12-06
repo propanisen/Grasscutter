@@ -173,7 +173,11 @@ for one player with the command `battlepass paid on`.
 
 **Known issue:** the Battle Pass window does not work with the 7.2 client yet. The season, level
 and points show, but the reward track stays empty and no button in the window reacts, so the only
-way out is to close the game. The 7.2 field numbers the client needs for the track are not known.
+way out is to close the game. Its packets match the 7.2 client protocol (checked against
+[capyb2222/genshin-protocol](https://github.com/capyb2222/genshin-protocol), OSRELWin7.2.0), and
+the client sends nothing after marking the pass as viewed, so the window breaks on a value the
+server does not know yet. The `battlepass planmode` and `battlepass planflags` switches help to
+test new ideas without a rebuild.
 Set `server.game.gameOptions.battlePassEnabled` to `false` to remove it from the Paimon menu; it
 takes effect at each player's next login. Hiding its icon (ID 3, below) also works.
 

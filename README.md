@@ -32,6 +32,17 @@ fix where possible.
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Every part in detail: [docs/status.md](docs/status.md).
 
+## Different from the official game
+
+On purpose, and mostly adjustable in `config.json`:
+
+- **Rewards** can be multiplied, e.g. 8× Mora, Primogems, experience and materials.
+- **Welcome mails** with 1,000,000 Primogems, 10,000,000 Mora and 100,000 Genesis Crystals.
+- **One permanent wish banner** on which every 5-star can be chosen, at 1 Mora per wish.
+- **Release notes** come by mail; feedback and community buttons lead to this project.
+
+All of it, with the settings: [docs/differences.md](docs/differences.md).
+
 ## Playing on Linux: GCLauncher
 
 [**GCLauncher**](https://github.com/propanisen/GCLauncher) is the launcher that goes with this
@@ -61,6 +72,7 @@ service and updating are in [docs/setup.md](docs/setup.md).
 
 - [docs/status.md](docs/status.md): what works and what does not, in detail.
 - [docs/story.md](docs/story.md): story progress, the automatic story walk, known data gaps.
+- [docs/differences.md](docs/differences.md): what is different from the official game on purpose.
 - [docs/setup.md](docs/setup.md): installation, settings, commands.
 - [docs/dev/](docs/dev/README.md): technical notes for developers.
 - [CHANGELOG.md](CHANGELOG.md): what changed in each release.

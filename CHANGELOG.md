@@ -9,6 +9,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - A second welcome mail with 100,000 Genesis Crystals, so new players can buy outfits in the
   shop, which has no other way to get them. More welcome mails can be added, or this one removed,
   with `server.game.joinOptions.extraWelcomeMails` in `config.json`.
+- [docs/differences.md](docs/differences.md): everything this server does differently from the
+  official game on purpose, such as the reward multiplier, the welcome mails and the wish banner,
+  with the setting for each.
 
 ## v7.2.0-19 (2026-12-06)
 

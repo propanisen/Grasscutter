@@ -175,7 +175,33 @@ for one player with the command `battlepass paid on`.
 and points show, but the reward track stays empty and no button in the window reacts, so the only
 way out is to close the game. The 7.2 field numbers the client needs for the track are not known.
 Set `server.game.gameOptions.battlePassEnabled` to `false` to remove it from the Paimon menu; it
-takes effect at each player's next login.
+takes effect at each player's next login. Hiding its icon (ID 3, below) also works.
+
+### Hiding Paimon menu icons
+
+`server.dispatch.hiddenMenuIcons` lists the Paimon menu icons the client hides. The default
+`[40, 41, 42]` hides the cloud gaming entry. `reload config` applies a change without a restart;
+players see it the next time they start the game (logging in again is not enough). The IDs in the
+7.2 client:
+
+| ID | Icon | ID | Icon |
+|---|---|---|---|
+| 1 | Wish | 13 | Friends |
+| 2 | Shop | 14 | Character Archive |
+| 3 | Battle Pass | 15 | Characters |
+| 4 | Notices (left bar) | 16 | Events |
+| 5 | Mail (left bar) | 17 | Co-Op Mode |
+| 6 | Time (left bar) | 24 | Achievements |
+| 7 | Community | 25 | Photo mode (left bar) |
+| 8 | Version highlights | 30 | Adventurer Handbook |
+| 9 | Feedback | 38 | Survey |
+| 10 | Quests | 40 | Cloud gaming |
+| 11 | Map | | |
+| 12 | Party Setup | | |
+
+Inventory, Adventurer License, Settings and the two Miliastra entries cannot be hidden this way. To
+hide the Battle Pass and the community, highlights, feedback and survey buttons, use
+`[3, 7, 8, 9, 38, 40, 41, 42]`.
 
 ### Running as a service
 

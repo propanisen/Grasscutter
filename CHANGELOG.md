@@ -8,6 +8,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 ### Added
 - `gameOptions.battlePassEnabled`: `false` keeps the Battle Pass locked, so it disappears from
   the Paimon menu at the next login. The 7.2 Battle Pass window cannot be closed again once open.
+- The README lists the Paimon menu icon IDs for `server.dispatch.hiddenMenuIcons` in the 7.2
+  client, e.g. 3 for the Battle Pass and 7, 8, 9 and 38 for the community, highlights, feedback
+  and survey buttons.
 
 ## v7.2.0-16 (2026-12-06)
 

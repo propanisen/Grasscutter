@@ -3,7 +3,7 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-22 (2026-12-06)
 
 ### Added
 - The oculus achievements of each region: they come with the Statue of The Seven's level 10, and

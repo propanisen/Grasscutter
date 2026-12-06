@@ -3,12 +3,32 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-15 (2026-12-06)
+
+### Added
+
+- Changes from [AstaPS](https://github.com/MeChen618/AstaPS) up to 2026-12-06:
+  - The 7.2 Stygian Onslaught challenge with its bosses and matchmaking.
+  - Quests that change the weather of an area and quests that count with daily-task values.
+  - Phlogiston in Natlan refills at unlocked Teleport Waypoints and Statues of The Seven.
+  - A larger inventory, and `give all` gives every item.
+
+### Fixed
+
+- Changes from AstaPS:
+  - Missing Teleport Waypoint icons are back, and the underground map of the Chasm is no
+    longer covered by fog.
+  - Leaving the Serenitea Pot, saving furniture and showing the first layout work again.
+  - Claiming Ley Line Blossoms with Condensed Resin uses the right multiplier.
+  - The ingredient processing queue works again.
+  - New characters no longer get a starting weapon they cannot use.
+  - Scene groups that reload themselves no longer loop.
 
 ### Changed
 
 - The reward multiplier also covers offering levels (Frostbearing Tree, Sacred Sakura and the
-  like), event rewards, tutorial rewards and Battle Pass rewards.
+  like), event rewards, tutorial rewards and Battle Pass rewards. It is no longer capped at the
+  stack limit of the game data, only at the inventory limit in `config.json`.
 
 ## v7.2.0-14 (2026-12-06)
 

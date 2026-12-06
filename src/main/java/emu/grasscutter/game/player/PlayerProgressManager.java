@@ -1078,7 +1078,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         }
 
         // Send packet.
-        this.player.sendPacket(new PacketScenePointUnlockNotify(sceneId, pointId));
+        this.player.sendPacket(new PacketScenePointUnlockNotify(this.player, sceneId, pointId));
         try {
             int total = 0;
             if (this.player.getUnlockedScenePoints() != null) {
@@ -1454,8 +1454,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /**
-     * Update the obtained-item history without writing the player. Bulk granters call this for every
-     * item and persist the whole grant with the single save they already perform.
+     * Update the obtained-item history without writing the player. Bulk granters call this for
+     * every item and persist the whole grant with the single save they already perform.
      */
     public void recordItemObtainedHistory(int id, int count) {
         var newCount = player.getPlayerProgress().addToItemHistory(id, count);

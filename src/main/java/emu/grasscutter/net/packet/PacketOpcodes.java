@@ -35,7 +35,7 @@ public final class PacketOpcodes {
     public static final int HomeGetBasicInfoReq =
             0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
     public static final int HomeGetOnlineStatusReq = 0; // 7.2 CmdId unknown (7.1: 6555)
-    public static final int HomeSceneInitFinishReq = 0; // 7.2 CmdId unknown (7.1: 27778)
+    public static final int HomeSceneInitFinishReq = 28172; // 7.2 native request
     public static final int MusicGameCreateBeatmapReq = 0;
     public static final int MusicGameGetBeatmapReq = 0;
     public static final int MusicGameSearchBeatmapReq = 0;
@@ -942,7 +942,7 @@ public final class PacketOpcodes {
     // public static final int EBKECFJMDEP = 704;
     public static final int ScenePlayerInfoNotify = 29039; // 7.1: 24809
     public static final int SceneEntityDisappearNotify = 1530; // 7.1: 6253
-    public static final int _GalleryInitNotify = 0; // 7.2 CmdId unknown (7.1: 25398)
+    public static final int _GalleryInitNotify = 21625; // 7.2 GalleryInitNotify (7.1: 25398)
     public static final int GCGInviteGuestBattleReq = 8032; // 7.1: 21044
     public static final int TowerSurrenderRsp = 2048;
     public static final int GadgetPlayUidOpNotify = 24520; // 7.1: 28806
@@ -1318,7 +1318,8 @@ public final class PacketOpcodes {
     public static final int _AvatarEscoffierSkillCookRsp = 2713; // 7.1: 1040
     public static final int SceneDataNotify = 3377; // 7.1: 29381
     public static final int WorldRoutineTypeRefreshNotify = 28291; // 7.1: 1471
-    public static final int WorldOwnerBlossomBriefInfoNotify = 0; // 7.1 CmdId unknown (7.0: 8462)
+    public static final int WorldOwnerBlossomBriefInfoNotify =
+            20409; // 7.1 CmdId unknown (7.0: 8462)
     public static final int PlayerGameTimeNotify = 2518; // 7.1: 21032
     public static final int _ExchangeItemReq = 0; // 7.1 CmdId unknown (7.0: 8480)
     public static final int PlayerEnterDungeonRsp = 20811; // 7.1: 24269
@@ -1536,7 +1537,7 @@ public final class PacketOpcodes {
     // public static final int GCGDSDeckSaveReq = 25609;
     // public static final int _TakeAquariumTaskRewardRsp = 23990;
     // public static final int CEOEBCGEIKF = 22523;
-    public static final int SceneEntityDrownReq = 0; // 7.2 CmdId unknown (7.1: 2178)
+    public static final int SceneEntityDrownReq = 1724; // 7.1: 2178
     public static final int PrivateChatReq = 2018; // 7.1: 4032
     public static final int FurnitureCurModuleArrangeCountNotify = 27587; // 7.1: 4138
     public static final int InBattleMechanicusSettleNotify = 0; // 7.2 CmdId unknown (7.1: 2432)
@@ -1637,7 +1638,8 @@ public final class PacketOpcodes {
     public static final int _CustomGalleryTargetNotify = 20284; // 7.1: 5247
     public static final int HomeUpdateFishFarmingInfoRsp = 0; // 7.1 CmdId unknown (7.0: 20797)
     public static final int UpgradeRoguelikeShikigamiReq = 0; // 7.2 CmdId unknown (7.1: 38)
-    public static final int WorldPlayerReviveReq = 21369; // 7.1: 5232; 7.2 seen after the die notice
+    public static final int WorldPlayerReviveReq =
+            21369; // 7.1: 5232; 7.2 seen after the die notice
     // public static final int APHHKODJAFE = 7692;
     // public static final int KJNLPDAOBIL = 26142;
     public static final int AnchorPointOpReq = 27029; // 7.1: 23302
@@ -2223,7 +2225,7 @@ public final class PacketOpcodes {
     public static final int ExitFishingRsp = 0; // 7.1 CmdId unknown (7.0: 24776)
     // public static final int FLLMDHCAEBE = 4209;
     public static final int SceneWeatherForcastRsp = 2833; // 7.1: 7949
-    public static final int SceneGalleryInfoNotify = 0; // 7.2 CmdId unknown (7.1: 3264)
+    public static final int SceneGalleryInfoNotify = 7446; // 7.2 LEPNLGLCACA (7.1: 3264)
     public static final int GCGBossChallengeUpdateNotify = 29369; // 7.1: 2269
     public static final int ServerBuffChangeNotify = 714; // 7.1: 20465
     public static final int GCGHintNotify = 27710; // 7.1: 27788
@@ -3206,4 +3208,35 @@ public final class PacketOpcodes {
     public static final int BMPEMFOICKA = 7342;
     public static final int JDPEKGBJFDA = 5664;
     public static final int BDIEPNMGNIB = 2835;
+
+    // 7.2 幽境危战 (LeyLineChallenge / Stygian Onslaught) & 匹配协议 (from go_proto/7.2.0).
+    public static final int LeyLineChallengeEnterReq = 20391; // BNMOAILPKCC
+    public static final int LeyLineChallengeEnterRsp = 26534; // HBABDAKOPED
+    public static final int LeyLineChallengeSetTeamReq = 27097; // DMIPHJIAHLO
+    public static final int LeyLineChallengeSetTeamRsp = 1139; // GNJFJBMEPFH
+    public static final int LeyLineChallengeSetRoundTeamReq = 21181; // GDOHIHDCLIO
+    public static final int LeyLineChallengeSetRoundTeamRsp = 25464; // CHMAEBPJPEI
+    public static final int LeyLineChallengeStartReq = 26138; // HCPCKNCIKPN
+    public static final int LeyLineChallengeStartRsp = 3376; // NIMHKICMKLI
+    public static final int LeyLineChallengeRetryReq = 6042; // KEDNMKDFBKC
+    public static final int LeyLineChallengeRetryRsp = 29973; // ILEKNHDFPDB
+    public static final int LeyLineChallengeTerminateReq = 158; // HFPCMAKICNO
+    public static final int LeyLineChallengeTerminateRsp = 26896; // ELOEHJBGENJ
+    public static final int LeyLineChallengeStageNotify = 21710; // KKMDHKONBFL
+    public static final int LeyLineChallengeSettleNotify = 26544; // FKBPPJMKPFM
+    public static final int LeyLineChallengeGetDataReq = 4986; // PHONHPLFIGG
+    public static final int LeyLineChallengeGetDataRsp = 21538; // JEPLODEKHCN
+    public static final int LeyLineChallengeDataUpdateNotify = 28464; // FIIGCHHMLHC
+    public static final int LeyLineChallengeDataNotify = 9644; // LLKAANBCDLN
+    public static final int LeyLineChallengeGetReliquaryListReq = 1516; // EKIONIHBGKA
+    public static final int LeyLineChallengeGetReliquaryListRsp = 5027; // KCGMPOCIJEA
+    public static final int LeyLineChallengeSelectReliquaryReq = 7624; // BDCCJKEDKCD
+    public static final int LeyLineChallengeSelectReliquaryRsp = 2624; // PIGNPEMAMLB
+    public static final int LeyLineChallengeSetFavoriteReliquaryReq = 22737; // KGHPKGHBFEL
+    public static final int LeyLineChallengeTakeRewardReq = 22026; // OJIHGNOBEJC
+    public static final int LeyLineChallengeTakeRewardRsp = 9785; // IOOBGELKNKL
+    public static final int PlayerConfirmMatchReq = 8928; // HBAOGGELKMM
+    public static final int PlayerConfirmMatchRsp = 26126; // CFBKHALGCIO
+    public static final int PlayerGuestConfirmMatchReq = 3994; // APGCIMBCFNE
+    public static final int PlayerGuestConfirmMatchRsp = 20355; // OOOGHDHDELC
 }

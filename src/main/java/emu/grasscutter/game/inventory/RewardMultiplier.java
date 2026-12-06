@@ -106,7 +106,7 @@ public final class RewardMultiplier {
     static int scaledCount(ItemData data, int count, float factor) {
         long scaled = Math.round((double) count * factor);
         if (data.getItemType() == ItemType.ITEM_MATERIAL) {
-            scaled = Math.min(scaled, data.getStackLimit());
+            scaled = Math.min(scaled, data.getInventoryStackLimit());
         }
         return (int) Math.max(count, Math.min(scaled, Integer.MAX_VALUE));
     }

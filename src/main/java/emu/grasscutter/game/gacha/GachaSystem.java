@@ -3,6 +3,7 @@ package emu.grasscutter.game.gacha;
 import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.config.ConfigContainer.BannerRotationOptions;
 import emu.grasscutter.data.*;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ItemData;
@@ -60,12 +61,22 @@ public class GachaSystem extends BaseGameSystem {
         return array[randomRange(0, array.length - 1)];
     }
 
+    /**
+     * The banner list: the permanent Chronicle banner, or with the rotation on the weekly event
+     * banners of every version, with the standard and beginner banners.
+     */
+    static String bannerTable(BannerRotationOptions rotation) {
+        return rotation != null && rotation.enabled ? "Banners.rotation.json" : "Banners";
+    }
+
     public synchronized void load() {
         getGachaBanners().clear();
         int autoScheduleId = 1000;
         int autoSortId = 9000;
         try {
-            var banners = DataLoader.loadBundledTableToList("Banners", GachaBanner.class);
+            var banners =
+                    DataLoader.loadBundledTableToList(
+                            bannerTable(GAME_OPTIONS.bannerRotation), GachaBanner.class);
             if (!banners.isEmpty()) {
                 for (var banner : banners) {
                     banner.onLoad();

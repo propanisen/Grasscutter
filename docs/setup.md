@@ -93,9 +93,11 @@ example `4` and `8`; `0` uses `rates.rewards`.
 
 ### Wish banners
 
-By default there is one permanent Chronicle banner (see [differences.md](differences.md#wishes)).
-With event banners of your own in `data/Banners.json`, each with a `beginTime`, the server can play
-them one after another, the same for every player:
+By default there is one permanent Chronicle banner on which every 5-star can be picked (see
+[differences.md](differences.md#wishes)). Instead, the server can play the event banners of every
+version from 1.0 on, one after another and the same for every player: a new one each week,
+starting with Venti, together with the standard and beginner banners. Switch it on under
+`server.game.gameOptions`:
 
 ```json
 "bannerRotation": {
@@ -106,14 +108,15 @@ them one after another, the same for every player:
 }
 ```
 
-This goes under `server.game.gameOptions`. Banners with the same `beginTime` form one phase, such
-as a character banner and its weapon banner. The phases keep the order of their `beginTime`; the
+The banners come from `Banners.rotation.json` in the server jar, which then replaces the
+Chronicle banner. Banners with the same `beginTime` form one phase, such as a character banner and
+its weapon banner. The phases keep the order of their `beginTime`; the
 dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. Leave
 `start` empty and the server fills in the day it first runs with the rotation on (04:00 UTC), so
 a new server always begins with the first banner; or set a time such as `2026-12-02T04:00:00Z`. After the
 last phase the rotation starts over, or with `loop: false` it stays on the last phase. The
-standard banner is always there. With `enabled: false` (the default) each banner runs from its
-`beginTime` to its `endTime`.
+standard banner is always there. With `enabled: false` (the default) the Chronicle banner of
+`Banners.json` is used.
 
 ### Battle Pass
 

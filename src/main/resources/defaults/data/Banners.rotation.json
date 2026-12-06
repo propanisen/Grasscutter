@@ -1,0 +1,4192 @@
+[
+  {
+    "comment": "Beginners Wish (Noelle, 20 Wuensche)",
+    "bannerType": "BEGINNER",
+    "scheduleId": 803,
+    "sortId": 9999,
+    "prefabPath": "GachaShowPanel_A016",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A016_TITLE",
+    "rateUpItems4": [
+      1034
+    ],
+    "costItemId": 224,
+    "costItemAmount10": 8,
+    "gachaTimesLimit": 20
+  },
+  {
+    "comment": "Wanderlust Invocation (Standard)",
+    "bannerType": "STANDARD",
+    "scheduleId": 893,
+    "sortId": 1000,
+    "prefabPath": "GachaShowPanel_A022",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A022_TITLE",
+    "costItemId": 224
+  },
+  {
+    "comment": "1.0 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7000,
+    "sortId": 2000,
+    "beginTime": 1796184000,
+    "endTime": 1796788799,
+    "rateUpItems5": [
+      1022
+    ],
+    "rateUpItems4": [
+      1014,
+      1031,
+      1023
+    ],
+    "prefabPath": "GachaShowPanel_A019",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A019_TITLE"
+  },
+  {
+    "comment": "1.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7001,
+    "sortId": 1990,
+    "beginTime": 1796184000,
+    "endTime": 1796788799,
+    "rateUpItems5": [
+      11501,
+      15502
+    ],
+    "rateUpItems4": [
+      11402,
+      12402,
+      14402,
+      15402,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A020",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A020_TITLE"
+  },
+  {
+    "comment": "1.0 Sparkling Steps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7002,
+    "sortId": 2000,
+    "beginTime": 1796788800,
+    "endTime": 1797393599,
+    "rateUpItems5": [
+      1029
+    ],
+    "rateUpItems4": [
+      1025,
+      1043,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A018",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A018_TITLE"
+  },
+  {
+    "comment": "1.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7003,
+    "sortId": 1990,
+    "beginTime": 1796788800,
+    "endTime": 1797393599,
+    "rateUpItems5": [
+      14502,
+      12502
+    ],
+    "rateUpItems4": [
+      11403,
+      15403,
+      12403,
+      14403,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A021",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "1.1 Farewell of Snezhnaya",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7004,
+    "sortId": 2000,
+    "beginTime": 1797393600,
+    "endTime": 1797998399,
+    "rateUpItems5": [
+      1033
+    ],
+    "rateUpItems4": [
+      1027,
+      1024,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A023",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A023_TITLE"
+  },
+  {
+    "comment": "1.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7005,
+    "sortId": 1990,
+    "beginTime": 1797393600,
+    "endTime": 1797998399,
+    "rateUpItems5": [
+      15501,
+      14504
+    ],
+    "rateUpItems4": [
+      11402,
+      12405,
+      14409,
+      15405,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A025",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A025_TITLE"
+  },
+  {
+    "comment": "1.1 Gentry of Hermitage",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7006,
+    "sortId": 2000,
+    "beginTime": 1797998400,
+    "endTime": 1798603199,
+    "rateUpItems5": [
+      1030
+    ],
+    "rateUpItems4": [
+      1044,
+      1020,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A024",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A024_TITLE"
+  },
+  {
+    "comment": "1.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7007,
+    "sortId": 1990,
+    "beginTime": 1797998400,
+    "endTime": 1798603199,
+    "rateUpItems5": [
+      13504,
+      12504
+    ],
+    "rateUpItems4": [
+      11405,
+      12402,
+      14401,
+      15401,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A026",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A026_TITLE"
+  },
+  {
+    "comment": "1.2 Secretum Secretorum",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7008,
+    "sortId": 2000,
+    "beginTime": 1798603200,
+    "endTime": 1799207999,
+    "rateUpItems5": [
+      1038
+    ],
+    "rateUpItems4": [
+      1031,
+      1032,
+      1043
+    ],
+    "prefabPath": "GachaShowPanel_A027",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A027_TITLE"
+  },
+  {
+    "comment": "1.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7009,
+    "sortId": 1990,
+    "beginTime": 1798603200,
+    "endTime": 1799207999,
+    "rateUpItems5": [
+      11504,
+      14501
+    ],
+    "rateUpItems4": [
+      11401,
+      12401,
+      13407,
+      14403,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A029",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A029_TITLE"
+  },
+  {
+    "comment": "1.2 Adrift in the Harbor",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7010,
+    "sortId": 2000,
+    "beginTime": 1799208000,
+    "endTime": 1799812799,
+    "rateUpItems5": [
+      1037
+    ],
+    "rateUpItems4": [
+      1025,
+      1023,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A028",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A028_TITLE"
+  },
+  {
+    "comment": "1.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7011,
+    "sortId": 1990,
+    "beginTime": 1799208000,
+    "endTime": 1799812799,
+    "rateUpItems5": [
+      15502,
+      12501
+    ],
+    "rateUpItems4": [
+      11403,
+      12402,
+      13401,
+      14409,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A030",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A030_TITLE"
+  },
+  {
+    "comment": "1.3 Invitation to Mundane Life",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7012,
+    "sortId": 2000,
+    "beginTime": 1799812800,
+    "endTime": 1800417599,
+    "rateUpItems5": [
+      1026
+    ],
+    "rateUpItems4": [
+      1039,
+      1044,
+      1024
+    ],
+    "prefabPath": "GachaShowPanel_A031",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A031_TITLE"
+  },
+  {
+    "comment": "1.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7013,
+    "sortId": 1990,
+    "beginTime": 1799812800,
+    "endTime": 1800417599,
+    "rateUpItems5": [
+      13505,
+      11505
+    ],
+    "rateUpItems4": [
+      11402,
+      12403,
+      15405,
+      14409,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A034",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A034_TITLE"
+  },
+  {
+    "comment": "1.3 Dance of Lanterns",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7014,
+    "sortId": 2000,
+    "beginTime": 1800417600,
+    "endTime": 1801022399,
+    "rateUpItems5": [
+      1042
+    ],
+    "rateUpItems4": [
+      1014,
+      1032,
+      1027
+    ],
+    "prefabPath": "GachaShowPanel_A032",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A032_TITLE"
+  },
+  {
+    "comment": "1.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7015,
+    "sortId": 1990,
+    "beginTime": 1800417600,
+    "endTime": 1801022399,
+    "rateUpItems5": [
+      12502,
+      13501
+    ],
+    "rateUpItems4": [
+      12410,
+      13406,
+      11405,
+      15403,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A035",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A035_TITLE"
+  },
+  {
+    "comment": "1.3 Moment of Bloom",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7016,
+    "sortId": 2000,
+    "beginTime": 1801022400,
+    "endTime": 1801627199,
+    "rateUpItems5": [
+      1046
+    ],
+    "rateUpItems4": [
+      1025,
+      1023,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A033",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A033_TITLE"
+  },
+  {
+    "comment": "1.4 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7017,
+    "sortId": 2000,
+    "beginTime": 1801627200,
+    "endTime": 1802231999,
+    "rateUpItems5": [
+      1022
+    ],
+    "rateUpItems4": [
+      1043,
+      1020,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A036",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A036_TITLE"
+  },
+  {
+    "comment": "1.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7018,
+    "sortId": 1990,
+    "beginTime": 1801627200,
+    "endTime": 1802231999,
+    "rateUpItems5": [
+      15503,
+      11502
+    ],
+    "rateUpItems4": [
+      11410,
+      14410,
+      12401,
+      15401,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A038",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A038_TITLE"
+  },
+  {
+    "comment": "1.4 Farewell of Snezhnaya",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7019,
+    "sortId": 2000,
+    "beginTime": 1802232000,
+    "endTime": 1802836799,
+    "rateUpItems5": [
+      1033
+    ],
+    "rateUpItems4": [
+      1045,
+      1031,
+      1014
+    ],
+    "prefabPath": "GachaShowPanel_A037",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A037_TITLE"
+  },
+  {
+    "comment": "1.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7020,
+    "sortId": 1990,
+    "beginTime": 1802232000,
+    "endTime": 1802836799,
+    "rateUpItems5": [
+      15501,
+      14502
+    ],
+    "rateUpItems4": [
+      15410,
+      14401,
+      13407,
+      12403,
+      11401
+    ],
+    "prefabPath": "GachaShowPanel_A039",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A039_TITLE"
+  },
+  {
+    "comment": "1.5 Gentry of Hermitage",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7021,
+    "sortId": 2000,
+    "beginTime": 1802836800,
+    "endTime": 1803441599,
+    "rateUpItems5": [
+      1030
+    ],
+    "rateUpItems4": [
+      1048,
+      1034,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A040",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A040_TITLE"
+  },
+  {
+    "comment": "1.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7022,
+    "sortId": 1990,
+    "beginTime": 1802836800,
+    "endTime": 1803441599,
+    "rateUpItems5": [
+      11504,
+      14504
+    ],
+    "rateUpItems4": [
+      12410,
+      13406,
+      15403,
+      14409,
+      11402
+    ],
+    "prefabPath": "GachaShowPanel_A042",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A042_TITLE"
+  },
+  {
+    "comment": "1.5 Born of Ocean Swell",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7023,
+    "sortId": 2000,
+    "beginTime": 1803441600,
+    "endTime": 1804046399,
+    "rateUpItems5": [
+      1051
+    ],
+    "rateUpItems4": [
+      1025,
+      1024,
+      1044
+    ],
+    "prefabPath": "GachaShowPanel_A041",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A041_TITLE"
+  },
+  {
+    "comment": "1.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7024,
+    "sortId": 1990,
+    "beginTime": 1803441600,
+    "endTime": 1804046399,
+    "rateUpItems5": [
+      12503,
+      11501
+    ],
+    "rateUpItems4": [
+      15405,
+      14403,
+      13401,
+      12405,
+      11403
+    ],
+    "prefabPath": "GachaShowPanel_A043",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A043_TITLE"
+  },
+  {
+    "comment": "1.6 Sparkling Steps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7025,
+    "sortId": 2000,
+    "beginTime": 1804046400,
+    "endTime": 1804651199,
+    "rateUpItems5": [
+      1029
+    ],
+    "rateUpItems4": [
+      1031,
+      1043,
+      1014
+    ],
+    "prefabPath": "GachaShowPanel_A044",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A018_TITLE"
+  },
+  {
+    "comment": "1.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7026,
+    "sortId": 1990,
+    "beginTime": 1804046400,
+    "endTime": 1804651199,
+    "rateUpItems5": [
+      14502,
+      12501
+    ],
+    "rateUpItems4": [
+      15412,
+      11405,
+      12402,
+      13407,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A046",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "1.6 Leaves in the Wind",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7027,
+    "sortId": 2000,
+    "beginTime": 1804651200,
+    "endTime": 1805255999,
+    "rateUpItems5": [
+      1047
+    ],
+    "rateUpItems4": [
+      1032,
+      1020,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A045",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A045_TITLE"
+  },
+  {
+    "comment": "1.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7028,
+    "sortId": 1990,
+    "beginTime": 1804651200,
+    "endTime": 1805255999,
+    "rateUpItems5": [
+      11503,
+      14501
+    ],
+    "rateUpItems4": [
+      11410,
+      14410,
+      15410,
+      12401,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A047",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.0 The Herons Court",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7029,
+    "sortId": 2000,
+    "beginTime": 1805256000,
+    "endTime": 1805860799,
+    "rateUpItems5": [
+      1002
+    ],
+    "rateUpItems4": [
+      1036,
+      1027,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A048",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A048_TITLE"
+  },
+  {
+    "comment": "2.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7030,
+    "sortId": 1990,
+    "beginTime": 1805256000,
+    "endTime": 1805860799,
+    "rateUpItems5": [
+      11509,
+      13502
+    ],
+    "rateUpItems4": [
+      11401,
+      12403,
+      13407,
+      14401,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A050",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.0 Tapestry of Golden Flames",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7031,
+    "sortId": 2000,
+    "beginTime": 1805860800,
+    "endTime": 1806465599,
+    "rateUpItems5": [
+      1049
+    ],
+    "rateUpItems4": [
+      1053,
+      1039,
+      1044
+    ],
+    "prefabPath": "GachaShowPanel_A049",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A049_TITLE"
+  },
+  {
+    "comment": "2.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7032,
+    "sortId": 1990,
+    "beginTime": 1805860800,
+    "endTime": 1806465599,
+    "rateUpItems5": [
+      15509,
+      11502
+    ],
+    "rateUpItems4": [
+      11403,
+      12405,
+      13401,
+      14403,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A051",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.1 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7033,
+    "sortId": 2000,
+    "beginTime": 1806465600,
+    "endTime": 1807070399,
+    "rateUpItems5": [
+      1052
+    ],
+    "rateUpItems4": [
+      1023,
+      1043,
+      1056
+    ],
+    "prefabPath": "GachaShowPanel_A052",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A052_TITLE"
+  },
+  {
+    "comment": "2.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7034,
+    "sortId": 1990,
+    "beginTime": 1806465600,
+    "endTime": 1807070399,
+    "rateUpItems5": [
+      13509,
+      12504
+    ],
+    "rateUpItems4": [
+      11405,
+      12402,
+      13407,
+      14402,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A054",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.1 Drifting Luminescence",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7035,
+    "sortId": 2000,
+    "beginTime": 1807070400,
+    "endTime": 1807675199,
+    "rateUpItems5": [
+      1054
+    ],
+    "rateUpItems4": [
+      1045,
+      1024,
+      1025
+    ],
+    "prefabPath": "GachaShowPanel_A053",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A053_TITLE"
+  },
+  {
+    "comment": "2.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7036,
+    "sortId": 1990,
+    "beginTime": 1807070400,
+    "endTime": 1807675199,
+    "rateUpItems5": [
+      11505,
+      14506
+    ],
+    "rateUpItems4": [
+      11402,
+      12401,
+      13401,
+      14401,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A055",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.2 Farewell of Snezhnaya",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7037,
+    "sortId": 2000,
+    "beginTime": 1807675200,
+    "endTime": 1808279999,
+    "rateUpItems5": [
+      1033
+    ],
+    "rateUpItems4": [
+      1027,
+      1036,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A056",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A037_TITLE"
+  },
+  {
+    "comment": "2.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7038,
+    "sortId": 1990,
+    "beginTime": 1807675200,
+    "endTime": 1808279999,
+    "rateUpItems5": [
+      15507,
+      14504
+    ],
+    "rateUpItems4": [
+      12416,
+      11401,
+      13407,
+      14409,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A058",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.2 Moment of Bloom",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7039,
+    "sortId": 2000,
+    "beginTime": 1808280000,
+    "endTime": 1808884799,
+    "rateUpItems5": [
+      1046
+    ],
+    "rateUpItems4": [
+      1050,
+      1039,
+      1053
+    ],
+    "prefabPath": "GachaShowPanel_A057",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A033_TITLE"
+  },
+  {
+    "comment": "2.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7040,
+    "sortId": 1990,
+    "beginTime": 1808280000,
+    "endTime": 1808884799,
+    "rateUpItems5": [
+      13501,
+      15503
+    ],
+    "rateUpItems4": [
+      13416,
+      15416,
+      11403,
+      12405,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A059",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.3 Secretum Secretorum",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7041,
+    "sortId": 2000,
+    "beginTime": 1808884800,
+    "endTime": 1809489599,
+    "rateUpItems5": [
+      1038,
+      1051
+    ],
+    "rateUpItems4": [
+      1045,
+      1034,
+      1032
+    ],
+    "prefabPath": "GachaShowPanel_A101",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A101_TITLE"
+  },
+  {
+    "comment": "2.3 Born of Ocean Swell",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7042,
+    "sortId": 1999,
+    "beginTime": 1808884800,
+    "endTime": 1809489599,
+    "rateUpItems5": [
+      1051
+    ],
+    "rateUpItems4": [
+      1045,
+      1034,
+      1032
+    ],
+    "prefabPath": "GachaShowPanel_A062",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A041_TITLE"
+  },
+  {
+    "comment": "2.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7043,
+    "sortId": 1990,
+    "beginTime": 1808884800,
+    "endTime": 1809489599,
+    "rateUpItems5": [
+      11503,
+      12503
+    ],
+    "rateUpItems4": [
+      14410,
+      15410,
+      11405,
+      12403,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A063",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.4 The Transcendent One Returns",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7044,
+    "sortId": 2000,
+    "beginTime": 1809489600,
+    "endTime": 1810094399,
+    "rateUpItems5": [
+      1063,
+      1026
+    ],
+    "rateUpItems4": [
+      1064,
+      1027,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A242",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A242_TITLE"
+  },
+  {
+    "comment": "2.4 Invitation to Mundane Life",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7045,
+    "sortId": 1999,
+    "beginTime": 1809489600,
+    "endTime": 1810094399,
+    "rateUpItems5": [
+      1063,
+      1026
+    ],
+    "rateUpItems4": [
+      1064,
+      1027,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A242",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A242_TITLE"
+  },
+  {
+    "comment": "2.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7046,
+    "sortId": 1990,
+    "beginTime": 1809489600,
+    "endTime": 1810094399,
+    "rateUpItems5": [
+      13507,
+      13505
+    ],
+    "rateUpItems4": [
+      13406,
+      11402,
+      12401,
+      14402,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A067",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.5 Adrift in the Harbor",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7047,
+    "sortId": 2000,
+    "beginTime": 1810094400,
+    "endTime": 1810699199,
+    "rateUpItems5": [
+      1030,
+      1037
+    ],
+    "rateUpItems4": [
+      1025,
+      1024,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A262",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A262_TITLE"
+  },
+  {
+    "comment": "2.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7048,
+    "sortId": 1990,
+    "beginTime": 1810094400,
+    "endTime": 1810699199,
+    "rateUpItems5": [
+      15502,
+      13504
+    ],
+    "rateUpItems4": [
+      12410,
+      11401,
+      13401,
+      14401,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A070",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.5 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7049,
+    "sortId": 2000,
+    "beginTime": 1810699200,
+    "endTime": 1811303999,
+    "rateUpItems5": [
+      1052,
+      1054
+    ],
+    "rateUpItems4": [
+      1032,
+      1044,
+      1056
+    ],
+    "prefabPath": "GachaShowPanel_A299",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A299_TITLE"
+  },
+  {
+    "comment": "2.5 Drifting Luminescence",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7050,
+    "sortId": 1999,
+    "beginTime": 1810699200,
+    "endTime": 1811303999,
+    "rateUpItems5": [
+      1052,
+      1054
+    ],
+    "rateUpItems4": [
+      1032,
+      1044,
+      1056
+    ],
+    "prefabPath": "GachaShowPanel_A299",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A299_TITLE"
+  },
+  {
+    "comment": "2.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7051,
+    "sortId": 1990,
+    "beginTime": 1810699200,
+    "endTime": 1811303999,
+    "rateUpItems5": [
+      13509,
+      14506
+    ],
+    "rateUpItems4": [
+      12416,
+      15416,
+      11405,
+      13407,
+      14403
+    ],
+    "prefabPath": "GachaShowPanel_A075",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.6 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7052,
+    "sortId": 2000,
+    "beginTime": 1811304000,
+    "endTime": 1811908799,
+    "rateUpItems5": [
+      1066,
+      1022
+    ],
+    "rateUpItems4": [
+      1064,
+      1023,
+      1043
+    ],
+    "prefabPath": "GachaShowPanel_A161",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A161_TITLE"
+  },
+  {
+    "comment": "2.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7053,
+    "sortId": 1990,
+    "beginTime": 1811304000,
+    "endTime": 1811908799,
+    "rateUpItems5": [
+      11510,
+      15503
+    ],
+    "rateUpItems4": [
+      11402,
+      12403,
+      13401,
+      14402,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A078",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.7 Discerner of Enigmas",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7054,
+    "sortId": 2000,
+    "beginTime": 1811908800,
+    "endTime": 1812513599,
+    "rateUpItems5": [
+      1060,
+      1026
+    ],
+    "rateUpItems4": [
+      1014,
+      1034,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A257",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A257_TITLE"
+  },
+  {
+    "comment": "2.7 Invitation to Mundane Life",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7055,
+    "sortId": 1999,
+    "beginTime": 1811908800,
+    "endTime": 1812513599,
+    "rateUpItems5": [
+      1060,
+      1026
+    ],
+    "rateUpItems4": [
+      1014,
+      1034,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A257",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A257_TITLE"
+  },
+  {
+    "comment": "2.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7056,
+    "sortId": 1990,
+    "beginTime": 1811908800,
+    "endTime": 1812513599,
+    "rateUpItems5": [
+      15508,
+      13505
+    ],
+    "rateUpItems4": [
+      13406,
+      11403,
+      12401,
+      14409,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A083",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "2.8 Leaves in the Wind",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7057,
+    "sortId": 2000,
+    "beginTime": 1812513600,
+    "endTime": 1813118399,
+    "rateUpItems5": [
+      1047,
+      1029
+    ],
+    "rateUpItems4": [
+      1027,
+      1050,
+      1059
+    ],
+    "prefabPath": "GachaShowPanel_A200",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A200_TITLE"
+  },
+  {
+    "comment": "2.8 Tapestry of Golden Flames",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7058,
+    "sortId": 1999,
+    "beginTime": 1812513600,
+    "endTime": 1813118399,
+    "rateUpItems5": [
+      1047,
+      1029
+    ],
+    "rateUpItems4": [
+      1027,
+      1050,
+      1059
+    ],
+    "prefabPath": "GachaShowPanel_A200",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A200_TITLE"
+  },
+  {
+    "comment": "2.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7059,
+    "sortId": 1990,
+    "beginTime": 1812513600,
+    "endTime": 1813118399,
+    "rateUpItems5": [
+      11503,
+      14502
+    ],
+    "rateUpItems4": [
+      11410,
+      15412,
+      12405,
+      13407,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A088",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.0 Viridescent Vigil",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7060,
+    "sortId": 2000,
+    "beginTime": 1813118400,
+    "endTime": 1813723199,
+    "rateUpItems5": [
+      1069,
+      1030
+    ],
+    "rateUpItems4": [
+      1067,
+      1031,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A091",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A091_TITLE"
+  },
+  {
+    "comment": "3.0 Gentry of Hermitage",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7061,
+    "sortId": 1999,
+    "beginTime": 1813118400,
+    "endTime": 1813723199,
+    "rateUpItems5": [
+      1069,
+      1030
+    ],
+    "rateUpItems4": [
+      1067,
+      1031,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A091",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A091_TITLE"
+  },
+  {
+    "comment": "3.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7062,
+    "sortId": 1990,
+    "beginTime": 1813118400,
+    "endTime": 1813723199,
+    "rateUpItems5": [
+      15511,
+      13504
+    ],
+    "rateUpItems4": [
+      11401,
+      12402,
+      13407,
+      14401,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A093",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.0 Drifting Luminescence",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7063,
+    "sortId": 2000,
+    "beginTime": 1813723200,
+    "endTime": 1814327999,
+    "rateUpItems5": [
+      1037,
+      1054
+    ],
+    "rateUpItems4": [
+      1025,
+      1043,
+      1068
+    ],
+    "prefabPath": "GachaShowPanel_A131",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A131_TITLE"
+  },
+  {
+    "comment": "3.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7064,
+    "sortId": 1990,
+    "beginTime": 1813723200,
+    "endTime": 1814327999,
+    "rateUpItems5": [
+      15502,
+      14506
+    ],
+    "rateUpItems4": [
+      11403,
+      12401,
+      13401,
+      14409,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A096",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.1 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7065,
+    "sortId": 2000,
+    "beginTime": 1814328000,
+    "endTime": 1814932799,
+    "rateUpItems5": [
+      1071,
+      1022
+    ],
+    "rateUpItems4": [
+      1053,
+      1072,
+      1065
+    ],
+    "prefabPath": "GachaShowPanel_A160",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A160_TITLE"
+  },
+  {
+    "comment": "3.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7066,
+    "sortId": 1990,
+    "beginTime": 1814328000,
+    "endTime": 1814932799,
+    "rateUpItems5": [
+      13511,
+      15503
+    ],
+    "rateUpItems4": [
+      12415,
+      11405,
+      13407,
+      14403,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A099",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.1 Secretum Secretorum",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7067,
+    "sortId": 2000,
+    "beginTime": 1814932800,
+    "endTime": 1815537599,
+    "rateUpItems5": [
+      1070,
+      1038
+    ],
+    "rateUpItems4": [
+      1014,
+      1023,
+      1024
+    ],
+    "prefabPath": "GachaShowPanel_A194",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A194_TITLE"
+  },
+  {
+    "comment": "3.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7068,
+    "sortId": 1990,
+    "beginTime": 1814932800,
+    "endTime": 1815537599,
+    "rateUpItems5": [
+      11511,
+      11505
+    ],
+    "rateUpItems4": [
+      11418,
+      14416,
+      12405,
+      13401,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A102",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.2 Everbloom Violet",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7069,
+    "sortId": 2000,
+    "beginTime": 1815537600,
+    "endTime": 1816142399,
+    "rateUpItems5": [
+      1073,
+      1049
+    ],
+    "rateUpItems4": [
+      1032,
+      1020,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A254",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A254_TITLE"
+  },
+  {
+    "comment": "3.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7070,
+    "sortId": 1990,
+    "beginTime": 1815537600,
+    "endTime": 1816142399,
+    "rateUpItems5": [
+      14511,
+      15509
+    ],
+    "rateUpItems4": [
+      11402,
+      12403,
+      13407,
+      14402,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A105",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.2 From Ashes Reborn",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7071,
+    "sortId": 2000,
+    "beginTime": 1816142400,
+    "endTime": 1816747199,
+    "rateUpItems5": [
+      1058,
+      1033
+    ],
+    "rateUpItems4": [
+      1050,
+      1059,
+      1074
+    ],
+    "prefabPath": "GachaShowPanel_A173",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A173_TITLE"
+  },
+  {
+    "comment": "3.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7072,
+    "sortId": 1990,
+    "beginTime": 1816142400,
+    "endTime": 1816747199,
+    "rateUpItems5": [
+      14509,
+      15507
+    ],
+    "rateUpItems4": [
+      11401,
+      12402,
+      13401,
+      14401,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A108",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "3.3 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7073,
+    "sortId": 2000,
+    "beginTime": 1816747200,
+    "endTime": 1817351999,
+    "rateUpItems5": [
+      1075,
+      1057
+    ],
+    "rateUpItems4": [
+      1076,
+      1048,
+      1055
+    ],
+    "prefabPath": "GachaShowPanel_A184",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A184_TITLE"
+  },
+  {
+    "comment": "3.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7074,
+    "sortId": 1990,
+    "beginTime": 1816747200,
+    "endTime": 1817351999,
+    "rateUpItems5": [
+      14512,
+      12510
+    ],
+    "rateUpItems4": [
+      13416,
+      11403,
+      12401,
+      14409,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A186",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A186_TITLE"
+  },
+  {
+    "comment": "3.3 Azure Excursion",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7075,
+    "sortId": 2000,
+    "beginTime": 1817352000,
+    "endTime": 1817956799,
+    "rateUpItems5": [
+      1052,
+      1066
+    ],
+    "rateUpItems4": [
+      1053,
+      1045,
+      1056
+    ],
+    "prefabPath": "GachaShowPanel_A299",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A299_TITLE"
+  },
+  {
+    "comment": "3.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7076,
+    "sortId": 1990,
+    "beginTime": 1817352000,
+    "endTime": 1817956799,
+    "rateUpItems5": [
+      13509,
+      11510
+    ],
+    "rateUpItems4": [
+      12416,
+      15416,
+      11405,
+      13407,
+      14403
+    ],
+    "prefabPath": "GachaShowPanel_A168",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A168_TITLE"
+  },
+  {
+    "comment": "3.4 Invitation to Mundane Life",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7077,
+    "sortId": 2000,
+    "beginTime": 1817956800,
+    "endTime": 1818561599,
+    "rateUpItems5": [
+      1078,
+      1026
+    ],
+    "rateUpItems4": [
+      1044,
+      1064,
+      1077
+    ],
+    "prefabPath": "GachaShowPanel_A188",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A188_TITLE"
+  },
+  {
+    "comment": "3.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7078,
+    "sortId": 1990,
+    "beginTime": 1817956800,
+    "endTime": 1818561599,
+    "rateUpItems5": [
+      11512,
+      13505
+    ],
+    "rateUpItems4": [
+      13406,
+      11402,
+      12405,
+      14402,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A189",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A189_TITLE"
+  },
+  {
+    "comment": "3.4 Discerner of Enigmas",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7079,
+    "sortId": 2000,
+    "beginTime": 1818561600,
+    "endTime": 1819166399,
+    "rateUpItems5": [
+      1046,
+      1060
+    ],
+    "rateUpItems4": [
+      1024,
+      1027,
+      1025
+    ],
+    "prefabPath": "GachaShowPanel_A209",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A209_TITLE"
+  },
+  {
+    "comment": "3.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7080,
+    "sortId": 1990,
+    "beginTime": 1818561600,
+    "endTime": 1819166399,
+    "rateUpItems5": [
+      13501,
+      15508
+    ],
+    "rateUpItems4": [
+      12410,
+      11401,
+      13401,
+      14401,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A210",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A210_TITLE"
+  },
+  {
+    "comment": "3.5 Twilight Arbiter",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7081,
+    "sortId": 2000,
+    "beginTime": 1819166400,
+    "endTime": 1819771199,
+    "rateUpItems5": [
+      1079,
+      1071
+    ],
+    "rateUpItems4": [
+      1032,
+      1067,
+      1014
+    ],
+    "prefabPath": "GachaShowPanel_A121",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A121_TITLE"
+  },
+  {
+    "comment": "3.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7082,
+    "sortId": 1990,
+    "beginTime": 1819166400,
+    "endTime": 1819771199,
+    "rateUpItems5": [
+      12511,
+      13511
+    ],
+    "rateUpItems4": [
+      11410,
+      15410,
+      12403,
+      13401,
+      14409
+    ],
+    "prefabPath": "GachaShowPanel_A123",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A123_TITLE"
+  },
+  {
+    "comment": "3.5 The Herons Court",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7083,
+    "sortId": 2000,
+    "beginTime": 1819771200,
+    "endTime": 1820375999,
+    "rateUpItems5": [
+      1063,
+      1002
+    ],
+    "rateUpItems4": [
+      1039,
+      1043,
+      1080
+    ],
+    "prefabPath": "GachaShowPanel_A242",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A242_TITLE"
+  },
+  {
+    "comment": "3.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7084,
+    "sortId": 1990,
+    "beginTime": 1819771200,
+    "endTime": 1820375999,
+    "rateUpItems5": [
+      13507,
+      11509
+    ],
+    "rateUpItems4": [
+      14410,
+      11403,
+      12402,
+      13407,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A243",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A243_TITLE"
+  },
+  {
+    "comment": "3.6 Immaculate Pulse",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7085,
+    "sortId": 2000,
+    "beginTime": 1820376000,
+    "endTime": 1820980799,
+    "rateUpItems5": [
+      1073,
+      1070
+    ],
+    "rateUpItems4": [
+      1065,
+      1068,
+      1074
+    ],
+    "prefabPath": "GachaShowPanel_A254",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A254_TITLE"
+  },
+  {
+    "comment": "3.6 Tapestry of Golden Flames",
+    "bannerType": "CHARACTER2",
+    "scheduleId": 7086,
+    "sortId": 1999,
+    "beginTime": 1820376000,
+    "endTime": 1820980799,
+    "rateUpItems5": [
+      1082,
+      1037
+    ],
+    "rateUpItems4": [
+      1081,
+      1072,
+      1031
+    ],
+    "prefabPath": "GachaShowPanel_A185",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A185_TITLE"
+  },
+  {
+    "comment": "3.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7087,
+    "sortId": 1990,
+    "beginTime": 1820376000,
+    "endTime": 1820980799,
+    "rateUpItems5": [
+      11511,
+      14511
+    ],
+    "rateUpItems4": [
+      11418,
+      12401,
+      13401,
+      14403,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A195",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A195_TITLE"
+  },
+  {
+    "comment": "3.7 Everbloom Violet",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7088,
+    "sortId": 2000,
+    "beginTime": 1820980800,
+    "endTime": 1821585599,
+    "rateUpItems5": [
+      1049,
+      1058
+    ],
+    "rateUpItems4": [
+      1061,
+      1064,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A167",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A167_TITLE"
+  },
+  {
+    "comment": "3.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7089,
+    "sortId": 1990,
+    "beginTime": 1820980800,
+    "endTime": 1821585599,
+    "rateUpItems5": [
+      15509,
+      14509
+    ],
+    "rateUpItems4": [
+      12416,
+      11402,
+      13401,
+      14402,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A168",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A168_TITLE"
+  },
+  {
+    "comment": "3.7 Leaves in the Wind",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7090,
+    "sortId": 2000,
+    "beginTime": 1821585600,
+    "endTime": 1822190399,
+    "rateUpItems5": [
+      1078,
+      1047
+    ],
+    "rateUpItems4": [
+      1077,
+      1059,
+      1023
+    ],
+    "prefabPath": "GachaShowPanel_A188",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A188_TITLE"
+  },
+  {
+    "comment": "3.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7091,
+    "sortId": 1990,
+    "beginTime": 1821585600,
+    "endTime": 1822190399,
+    "rateUpItems5": [
+      11503,
+      11512
+    ],
+    "rateUpItems4": [
+      13416,
+      15416,
+      11401,
+      12403,
+      14401
+    ],
+    "prefabPath": "GachaShowPanel_A201",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A201_TITLE"
+  },
+  {
+    "comment": "3.8 Sparkling Steps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7092,
+    "sortId": 2000,
+    "beginTime": 1822190400,
+    "endTime": 1822795199,
+    "rateUpItems5": [
+      1051,
+      1029
+    ],
+    "rateUpItems4": [
+      1080,
+      1020,
+      1050
+    ],
+    "prefabPath": "GachaShowPanel_A139",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A139_TITLE"
+  },
+  {
+    "comment": "3.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7093,
+    "sortId": 1990,
+    "beginTime": 1822190400,
+    "endTime": 1822795199,
+    "rateUpItems5": [
+      12503,
+      14502
+    ],
+    "rateUpItems4": [
+      11410,
+      15410,
+      12405,
+      13407,
+      14409
+    ],
+    "prefabPath": "GachaShowPanel_A141",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A141_TITLE"
+  },
+  {
+    "comment": "3.8 From Ashes Reborn",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7094,
+    "sortId": 2000,
+    "beginTime": 1822795200,
+    "endTime": 1823399999,
+    "rateUpItems5": [
+      1054,
+      1075
+    ],
+    "rateUpItems4": [
+      1048,
+      1076,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A142",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A142_TITLE"
+  },
+  {
+    "comment": "3.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7095,
+    "sortId": 1990,
+    "beginTime": 1822795200,
+    "endTime": 1823399999,
+    "rateUpItems5": [
+      14506,
+      14512
+    ],
+    "rateUpItems4": [
+      14410,
+      11405,
+      12402,
+      13401,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A144",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A144_TITLE"
+  },
+  {
+    "comment": "4.0 Discerner of Enigmas",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7096,
+    "sortId": 2000,
+    "beginTime": 1823400000,
+    "endTime": 1824004799,
+    "rateUpItems5": [
+      1084,
+      1060
+    ],
+    "rateUpItems4": [
+      1032,
+      1014,
+      1083
+    ],
+    "prefabPath": "GachaShowPanel_A212",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A212_TITLE"
+  },
+  {
+    "comment": "4.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7097,
+    "sortId": 1990,
+    "beginTime": 1823400000,
+    "endTime": 1824004799,
+    "rateUpItems5": [
+      15512,
+      15508
+    ],
+    "rateUpItems4": [
+      11403,
+      12401,
+      13407,
+      14403,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A213",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A213_TITLE"
+  },
+  {
+    "comment": "4.0 Farewell of Snezhnaya",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7098,
+    "sortId": 2000,
+    "beginTime": 1824004800,
+    "endTime": 1824609599,
+    "rateUpItems5": [
+      1033,
+      1030
+    ],
+    "rateUpItems4": [
+      1085,
+      1053,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A107",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A107_TITLE"
+  },
+  {
+    "comment": "4.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7099,
+    "sortId": 1990,
+    "beginTime": 1824004800,
+    "endTime": 1824609599,
+    "rateUpItems5": [
+      15507,
+      13504
+    ],
+    "rateUpItems4": [
+      11402,
+      12403,
+      13401,
+      14402,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A150",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A150_TITLE"
+  },
+  {
+    "comment": "4.1 Moment of Bloom",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7100,
+    "sortId": 2000,
+    "beginTime": 1824609600,
+    "endTime": 1825214399,
+    "rateUpItems5": [
+      1087,
+      1046
+    ],
+    "rateUpItems4": [
+      1031,
+      1025,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A275",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A275_TITLE"
+  },
+  {
+    "comment": "4.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7101,
+    "sortId": 1990,
+    "beginTime": 1824609600,
+    "endTime": 1825214399,
+    "rateUpItems5": [
+      14514,
+      13501
+    ],
+    "rateUpItems4": [
+      11427,
+      12427,
+      15412,
+      13407,
+      14401
+    ],
+    "prefabPath": "GachaShowPanel_A276",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A276_TITLE"
+  },
+  {
+    "comment": "4.1 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7102,
+    "sortId": 2000,
+    "beginTime": 1825214400,
+    "endTime": 1825819199,
+    "rateUpItems5": [
+      1086,
+      1022
+    ],
+    "rateUpItems4": [
+      1036,
+      1050,
+      1068
+    ],
+    "prefabPath": "GachaShowPanel_A227",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A227_TITLE"
+  },
+  {
+    "comment": "4.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7103,
+    "sortId": 1990,
+    "beginTime": 1825214400,
+    "endTime": 1825819199,
+    "rateUpItems5": [
+      14513,
+      15503
+    ],
+    "rateUpItems4": [
+      13427,
+      15427,
+      11401,
+      12405,
+      14409
+    ],
+    "prefabPath": "GachaShowPanel_A228",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A228_TITLE"
+  },
+  {
+    "comment": "4.2 Immaculate Pulse",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7104,
+    "sortId": 2000,
+    "beginTime": 1825819200,
+    "endTime": 1826423999,
+    "rateUpItems5": [
+      1089,
+      1082
+    ],
+    "rateUpItems4": [
+      1088,
+      1067,
+      1024
+    ],
+    "prefabPath": "GachaShowPanel_A260",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A260_TITLE"
+  },
+  {
+    "comment": "4.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7105,
+    "sortId": 1990,
+    "beginTime": 1825819200,
+    "endTime": 1826423999,
+    "rateUpItems5": [
+      11513,
+      14505
+    ],
+    "rateUpItems4": [
+      11403,
+      12402,
+      13401,
+      14403,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  },
+  {
+    "comment": "4.2 Azure Excursion",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7106,
+    "sortId": 2000,
+    "beginTime": 1826424000,
+    "endTime": 1827028799,
+    "rateUpItems5": [
+      1071,
+      1066
+    ],
+    "rateUpItems4": [
+      1065,
+      1023,
+      1061
+    ],
+    "prefabPath": "GachaShowPanel_A160",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A160_TITLE"
+  },
+  {
+    "comment": "4.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7107,
+    "sortId": 1990,
+    "beginTime": 1826424000,
+    "endTime": 1827028799,
+    "rateUpItems5": [
+      13511,
+      11510
+    ],
+    "rateUpItems4": [
+      11405,
+      14402,
+      15401,
+      12401,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A162",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A162_TITLE"
+  },
+  {
+    "comment": "4.3 The Heron",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7108,
+    "sortId": 2000,
+    "beginTime": 1827028800,
+    "endTime": 1827633599,
+    "rateUpItems5": [
+      1091,
+      1002
+    ],
+    "rateUpItems4": [
+      1043,
+      1072,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A236",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A236_TITLE"
+  },
+  {
+    "comment": "4.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7109,
+    "sortId": 1990,
+    "beginTime": 1827028800,
+    "endTime": 1827633599,
+    "rateUpItems5": [
+      12512,
+      11509
+    ],
+    "rateUpItems4": [
+      12416,
+      15416,
+      11402,
+      13401,
+      14401
+    ],
+    "prefabPath": "GachaShowPanel_A237",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A237_TITLE"
+  },
+  {
+    "comment": "4.3 Tapestry of Golden Flames",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7110,
+    "sortId": 2000,
+    "beginTime": 1827633600,
+    "endTime": 1828238399,
+    "rateUpItems5": [
+      1052,
+      1049
+    ],
+    "rateUpItems4": [
+      1032,
+      1056,
+      1090
+    ],
+    "prefabPath": "GachaShowPanel_A299",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A299_TITLE"
+  },
+  {
+    "comment": "4.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7111,
+    "sortId": 1990,
+    "beginTime": 1827633600,
+    "endTime": 1828238399,
+    "rateUpItems5": [
+      13509,
+      15509
+    ],
+    "rateUpItems4": [
+      13416,
+      11401,
+      12405,
+      14409,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A168",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A168_TITLE"
+  },
+  {
+    "comment": "4.4 Invitation to Mundane Life",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7112,
+    "sortId": 2000,
+    "beginTime": 1828238400,
+    "endTime": 1828843199,
+    "rateUpItems5": [
+      1093,
+      1073
+    ],
+    "rateUpItems4": [
+      1092,
+      1076,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A230",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A230_TITLE"
+  },
+  {
+    "comment": "4.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7113,
+    "sortId": 1990,
+    "beginTime": 1828238400,
+    "endTime": 1828843199,
+    "rateUpItems5": [
+      14515,
+      14511
+    ],
+    "rateUpItems4": [
+      13406,
+      11403,
+      12403,
+      14403,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A231",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A231_TITLE"
+  },
+  {
+    "comment": "4.4 Everbloom Violet",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7114,
+    "sortId": 2000,
+    "beginTime": 1828843200,
+    "endTime": 1829447999,
+    "rateUpItems5": [
+      1026,
+      1058
+    ],
+    "rateUpItems4": [
+      1077,
+      1044,
+      1027
+    ],
+    "prefabPath": "GachaShowPanel_A172",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A172_TITLE"
+  },
+  {
+    "comment": "4.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7115,
+    "sortId": 1990,
+    "beginTime": 1828843200,
+    "endTime": 1829447999,
+    "rateUpItems5": [
+      13505,
+      14509
+    ],
+    "rateUpItems4": [
+      12410,
+      11405,
+      13407,
+      14402,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A174",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A174_TITLE"
+  },
+  {
+    "comment": "4.5 Decree of the Deeps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7116,
+    "sortId": 2000,
+    "beginTime": 1829448000,
+    "endTime": 1830052799,
+    "rateUpItems5": [
+      1094,
+      1057
+    ],
+    "rateUpItems4": [
+      1064,
+      1055,
+      1068
+    ],
+    "prefabPath": "GachaShowPanel_A206",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A206_TITLE"
+  },
+  {
+    "comment": "4.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7117,
+    "sortId": 1990,
+    "beginTime": 1829448000,
+    "endTime": 1830052799,
+    "rateUpItems5": [
+      11514,
+      12510
+    ],
+    "rateUpItems4": [
+      11410,
+      15410,
+      12402,
+      13401,
+      14401
+    ],
+    "prefabPath": "GachaShowPanel_A207",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A207_TITLE"
+  },
+  {
+    "comment": "4.5 Leaves in the Wind",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7118,
+    "sortId": 2000,
+    "beginTime": 1830052800,
+    "endTime": 1830657599,
+    "rateUpItems5": [
+      1087,
+      1047
+    ],
+    "rateUpItems4": [
+      1014,
+      1025,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A275",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A275_TITLE"
+  },
+  {
+    "comment": "4.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7119,
+    "sortId": 1990,
+    "beginTime": 1830052800,
+    "endTime": 1830657599,
+    "rateUpItems5": [
+      14514,
+      11503
+    ],
+    "rateUpItems4": [
+      14410,
+      15412,
+      11402,
+      12401,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A276",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A276_TITLE"
+  },
+  {
+    "comment": "4.6 Conjuring Chiaroscuro",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7120,
+    "sortId": 2000,
+    "beginTime": 1830657600,
+    "endTime": 1831262399,
+    "rateUpItems5": [
+      1096,
+      1084
+    ],
+    "rateUpItems4": [
+      1085,
+      1083,
+      1023
+    ],
+    "prefabPath": "GachaShowPanel_A263",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A263_TITLE"
+  },
+  {
+    "comment": "4.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7121,
+    "sortId": 1990,
+    "beginTime": 1830657600,
+    "endTime": 1831262399,
+    "rateUpItems5": [
+      13512,
+      15512
+    ],
+    "rateUpItems4": [
+      11427,
+      12427,
+      13401,
+      14409,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A264",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A264_TITLE"
+  },
+  {
+    "comment": "4.6 Immaculate Pulse",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7122,
+    "sortId": 2000,
+    "beginTime": 1831262400,
+    "endTime": 1831867199,
+    "rateUpItems5": [
+      1075,
+      1082
+    ],
+    "rateUpItems4": [
+      1074,
+      1076,
+      1024
+    ],
+    "prefabPath": "GachaShowPanel_A184",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A184_TITLE"
+  },
+  {
+    "comment": "4.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7123,
+    "sortId": 1990,
+    "beginTime": 1831262400,
+    "endTime": 1831867199,
+    "rateUpItems5": [
+      14512,
+      14505
+    ],
+    "rateUpItems4": [
+      13427,
+      15427,
+      11401,
+      12405,
+      14403
+    ],
+    "prefabPath": "GachaShowPanel_A186",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A186_TITLE"
+  },
+  {
+    "comment": "4.7 Caution in Confidence",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7124,
+    "sortId": 2000,
+    "beginTime": 1831867200,
+    "endTime": 1832471999,
+    "rateUpItems5": [
+      1098,
+      1078
+    ],
+    "rateUpItems4": [
+      1097,
+      1032,
+      1050
+    ],
+    "prefabPath": "GachaShowPanel_A221",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A221_TITLE"
+  },
+  {
+    "comment": "4.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7125,
+    "sortId": 1990,
+    "beginTime": 1831867200,
+    "endTime": 1832471999,
+    "rateUpItems5": [
+      11515,
+      11512
+    ],
+    "rateUpItems4": [
+      13406,
+      11403,
+      12403,
+      14402,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A222",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A222_TITLE"
+  },
+  {
+    "comment": "4.7 Chanson of Many Waters",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7126,
+    "sortId": 2000,
+    "beginTime": 1832472000,
+    "endTime": 1833076799,
+    "rateUpItems5": [
+      1095,
+      1089
+    ],
+    "rateUpItems4": [
+      1034,
+      1092,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A224",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A224_TITLE"
+  },
+  {
+    "comment": "4.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7127,
+    "sortId": 1990,
+    "beginTime": 1832472000,
+    "endTime": 1833076799,
+    "rateUpItems5": [
+      15513,
+      11513
+    ],
+    "rateUpItems4": [
+      12410,
+      11405,
+      13407,
+      14401,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A225",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A225_TITLE"
+  },
+  {
+    "comment": "4.8 Twirling Lotus",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7128,
+    "sortId": 2000,
+    "beginTime": 1833076800,
+    "endTime": 1833681599,
+    "rateUpItems5": [
+      1091,
+      1070
+    ],
+    "rateUpItems4": [
+      1061,
+      1081,
+      1027
+    ],
+    "prefabPath": "GachaShowPanel_A236",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A236_TITLE"
+  },
+  {
+    "comment": "4.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7129,
+    "sortId": 1990,
+    "beginTime": 1833076800,
+    "endTime": 1833681599,
+    "rateUpItems5": [
+      12512,
+      11511
+    ],
+    "rateUpItems4": [
+      11418,
+      12402,
+      13401,
+      14409,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A237",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A237_TITLE"
+  },
+  {
+    "comment": "4.8 Discerner of Enigmas",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7130,
+    "sortId": 2000,
+    "beginTime": 1833681600,
+    "endTime": 1834286399,
+    "rateUpItems5": [
+      1099,
+      1060
+    ],
+    "rateUpItems4": [
+      1048,
+      1023,
+      1020
+    ],
+    "prefabPath": "GachaShowPanel_A245",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A245_TITLE"
+  },
+  {
+    "comment": "4.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7131,
+    "sortId": 1990,
+    "beginTime": 1833681600,
+    "endTime": 1834286399,
+    "rateUpItems5": [
+      13513,
+      15508
+    ],
+    "rateUpItems4": [
+      12415,
+      14416,
+      11402,
+      13407,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A246",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A246_TITLE"
+  },
+  {
+    "comment": "5.0 Leaves in the Wind",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7132,
+    "sortId": 2000,
+    "beginTime": 1834286400,
+    "endTime": 1834891199,
+    "rateUpItems5": [
+      4102,
+      1047
+    ],
+    "rateUpItems4": [
+      4100,
+      1044,
+      1032
+    ],
+    "prefabPath": "GachaShowPanel_A250",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A250_TITLE"
+  },
+  {
+    "comment": "5.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7133,
+    "sortId": 1990,
+    "beginTime": 1834286400,
+    "endTime": 1834891199,
+    "rateUpItems5": [
+      14516,
+      11503
+    ],
+    "rateUpItems4": [
+      11401,
+      12401,
+      13401,
+      14403,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A252",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A252_TITLE"
+  },
+  {
+    "comment": "5.0 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7134,
+    "sortId": 2000,
+    "beginTime": 1834891200,
+    "endTime": 1835495999,
+    "rateUpItems5": [
+      4101,
+      1052
+    ],
+    "rateUpItems4": [
+      1050,
+      1056,
+      1090
+    ],
+    "prefabPath": "GachaShowPanel_A238",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A238_TITLE"
+  },
+  {
+    "comment": "5.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7135,
+    "sortId": 1990,
+    "beginTime": 1834891200,
+    "endTime": 1835495999,
+    "rateUpItems5": [
+      12513,
+      13509
+    ],
+    "rateUpItems4": [
+      11403,
+      12405,
+      13407,
+      14402,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A240",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A240_TITLE"
+  },
+  {
+    "comment": "5.1 Of Silken Clouds Woven",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7136,
+    "sortId": 2000,
+    "beginTime": 1835496000,
+    "endTime": 1836100799,
+    "rateUpItems5": [
+      4103,
+      1094
+    ],
+    "rateUpItems4": [
+      1068,
+      1072,
+      1067
+    ],
+    "prefabPath": "GachaShowPanel_A269",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A269_TITLE"
+  },
+  {
+    "comment": "5.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7137,
+    "sortId": 1990,
+    "beginTime": 1835496000,
+    "endTime": 1836100799,
+    "rateUpItems5": [
+      11516,
+      11514
+    ],
+    "rateUpItems4": [
+      11430,
+      13430,
+      12403,
+      14401,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A270",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A270_TITLE"
+  },
+  {
+    "comment": "5.1 Moment of Bloom",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7138,
+    "sortId": 2000,
+    "beginTime": 1836100800,
+    "endTime": 1836705599,
+    "rateUpItems5": [
+      1073,
+      1046
+    ],
+    "rateUpItems4": [
+      1097,
+      1025,
+      1065
+    ],
+    "prefabPath": "GachaShowPanel_A254",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A254_TITLE"
+  },
+  {
+    "comment": "5.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7139,
+    "sortId": 1990,
+    "beginTime": 1836100800,
+    "endTime": 1836705599,
+    "rateUpItems5": [
+      14511,
+      13501
+    ],
+    "rateUpItems4": [
+      12430,
+      11405,
+      13401,
+      14409,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A210",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A210_TITLE"
+  },
+  {
+    "comment": "5.2 Decree of the Deeps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7140,
+    "sortId": 2000,
+    "beginTime": 1836705600,
+    "endTime": 1837310399,
+    "rateUpItems5": [
+      4104,
+      1084
+    ],
+    "rateUpItems4": [
+      4105,
+      1043,
+      1014
+    ],
+    "prefabPath": "GachaShowPanel_A284",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A284_TITLE"
+  },
+  {
+    "comment": "5.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7141,
+    "sortId": 1990,
+    "beginTime": 1836705600,
+    "endTime": 1837310399,
+    "rateUpItems5": [
+      15514,
+      15512
+    ],
+    "rateUpItems4": [
+      14430,
+      15430,
+      11402,
+      12402,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A285",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A285_TITLE"
+  },
+  {
+    "comment": "5.2 Ancient Flame Ablaze",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7142,
+    "sortId": 2000,
+    "beginTime": 1837310400,
+    "endTime": 1837915199,
+    "rateUpItems5": [
+      1087,
+      1030
+    ],
+    "rateUpItems4": [
+      1059,
+      1031,
+      1077
+    ],
+    "prefabPath": "GachaShowPanel_A275",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A275_TITLE"
+  },
+  {
+    "comment": "5.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7143,
+    "sortId": 1990,
+    "beginTime": 1837310400,
+    "endTime": 1837915199,
+    "rateUpItems5": [
+      14514,
+      13504
+    ],
+    "rateUpItems4": [
+      15412,
+      11401,
+      12401,
+      13401,
+      14403
+    ],
+    "prefabPath": "GachaShowPanel_A276",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A276_TITLE"
+  },
+  {
+    "comment": "5.3 Starry Night's Whispers",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7144,
+    "sortId": 2000,
+    "beginTime": 1837915200,
+    "endTime": 1838519999,
+    "rateUpItems5": [
+      4106,
+      4107
+    ],
+    "rateUpItems4": [
+      4100,
+      1032,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A293",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A293_TITLE"
+  },
+  {
+    "comment": "5.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7145,
+    "sortId": 1990,
+    "beginTime": 1837915200,
+    "endTime": 1838519999,
+    "rateUpItems5": [
+      12514,
+      14517
+    ],
+    "rateUpItems4": [
+      12410,
+      11403,
+      13407,
+      14401,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A294",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A294_TITLE"
+  },
+  {
+    "comment": "5.3 Illuminating Lightning",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7146,
+    "sortId": 2000,
+    "beginTime": 1838520000,
+    "endTime": 1839124799,
+    "rateUpItems5": [
+      1096,
+      1098
+    ],
+    "rateUpItems4": [
+      4108,
+      1090,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A263",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A263_TITLE"
+  },
+  {
+    "comment": "5.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7147,
+    "sortId": 1990,
+    "beginTime": 1838520000,
+    "endTime": 1839124799,
+    "rateUpItems5": [
+      13512,
+      11515
+    ],
+    "rateUpItems4": [
+      13406,
+      11405,
+      12405,
+      14402,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A264",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A264_TITLE"
+  },
+  {
+    "comment": "5.4 Tempestuous Destiny",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7148,
+    "sortId": 2000,
+    "beginTime": 1839124800,
+    "endTime": 1839729599,
+    "rateUpItems5": [
+      4109,
+      1095
+    ],
+    "rateUpItems4": [
+      1055,
+      1053,
+      1023
+    ],
+    "prefabPath": "GachaShowPanel_A223",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A223_TITLE"
+  },
+  {
+    "comment": "5.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7149,
+    "sortId": 1990,
+    "beginTime": 1839124800,
+    "endTime": 1839729599,
+    "rateUpItems5": [
+      14518,
+      15513
+    ],
+    "rateUpItems4": [
+      12416,
+      13416,
+      15416,
+      11402,
+      14409
+    ],
+    "prefabPath": "GachaShowPanel_A282",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A282_TITLE"
+  },
+  {
+    "comment": "5.4 Cornucopia of Contention",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7150,
+    "sortId": 2000,
+    "beginTime": 1839729600,
+    "endTime": 1840334399,
+    "rateUpItems5": [
+      1086,
+      1089
+    ],
+    "rateUpItems4": [
+      1088,
+      1036,
+      1080
+    ],
+    "prefabPath": "GachaShowPanel_A227",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A227_TITLE"
+  },
+  {
+    "comment": "5.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7151,
+    "sortId": 1990,
+    "beginTime": 1839729600,
+    "endTime": 1840334399,
+    "rateUpItems5": [
+      11513,
+      14513
+    ],
+    "rateUpItems4": [
+      11401,
+      12403,
+      13401,
+      14403,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  },
+  {
+    "comment": "5.5 The Crane Soars Skyward",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7152,
+    "sortId": 2000,
+    "beginTime": 1840334400,
+    "endTime": 1840939199,
+    "rateUpItems5": [
+      4111,
+      1093
+    ],
+    "rateUpItems4": [
+      4110,
+      1090,
+      1092
+    ],
+    "prefabPath": "GachaShowPanel_A268",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A268_TITLE"
+  },
+  {
+    "comment": "5.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7153,
+    "sortId": 1990,
+    "beginTime": 1840334400,
+    "endTime": 1840939199,
+    "rateUpItems5": [
+      14519,
+      14515
+    ],
+    "rateUpItems4": [
+      11430,
+      12430,
+      13430,
+      14430,
+      15430
+    ],
+    "prefabPath": "GachaShowPanel_A288",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A288_TITLE"
+  },
+  {
+    "comment": "5.5 La Chanson Cerise",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7154,
+    "sortId": 2000,
+    "beginTime": 1840939200,
+    "endTime": 1841543999,
+    "rateUpItems5": [
+      4103,
+      1022
+    ],
+    "rateUpItems4": [
+      1076,
+      1024,
+      1048
+    ],
+    "prefabPath": "GachaShowPanel_A269",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A269_TITLE"
+  },
+  {
+    "comment": "5.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7155,
+    "sortId": 1990,
+    "beginTime": 1840939200,
+    "endTime": 1841543999,
+    "rateUpItems5": [
+      11516,
+      15503
+    ],
+    "rateUpItems4": [
+      11403,
+      12402,
+      13407,
+      14401,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A270",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A270_TITLE"
+  },
+  {
+    "comment": "5.6 In the Name of the Rosula",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7156,
+    "sortId": 2000,
+    "beginTime": 1841544000,
+    "endTime": 1842148799,
+    "rateUpItems5": [
+      4112,
+      1091
+    ],
+    "rateUpItems4": [
+      4113,
+      4105,
+      1074
+    ],
+    "prefabPath": "GachaShowPanel_A281",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A281_TITLE"
+  },
+  {
+    "comment": "5.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7157,
+    "sortId": 1990,
+    "beginTime": 1841544000,
+    "endTime": 1842148799,
+    "rateUpItems5": [
+      13514,
+      12512
+    ],
+    "rateUpItems4": [
+      11427,
+      12427,
+      13427,
+      15427,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A282",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A282_TITLE"
+  },
+  {
+    "comment": "5.6 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7158,
+    "sortId": 2000,
+    "beginTime": 1842148800,
+    "endTime": 1842753599,
+    "rateUpItems5": [
+      4101,
+      1052
+    ],
+    "rateUpItems4": [
+      1050,
+      1056,
+      1083
+    ],
+    "prefabPath": "GachaShowPanel_A238",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A238_TITLE"
+  },
+  {
+    "comment": "5.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7159,
+    "sortId": 1990,
+    "beginTime": 1842148800,
+    "endTime": 1842753599,
+    "rateUpItems5": [
+      12513,
+      13509
+    ],
+    "rateUpItems4": [
+      11405,
+      12401,
+      13401,
+      14409,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A240",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A240_TITLE"
+  },
+  {
+    "comment": "5.7 Ancient Flame Ablaze",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7160,
+    "sortId": 2000,
+    "beginTime": 1842753600,
+    "endTime": 1843358399,
+    "rateUpItems5": [
+      4114,
+      1063
+    ],
+    "rateUpItems4": [
+      4115,
+      1072,
+      1039
+    ],
+    "prefabPath": "GachaShowPanel_A280",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A280_TITLE"
+  },
+  {
+    "comment": "5.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7161,
+    "sortId": 1990,
+    "beginTime": 1842753600,
+    "endTime": 1843358399,
+    "rateUpItems5": [
+      11517,
+      13507
+    ],
+    "rateUpItems4": [
+      11418,
+      12415,
+      14416,
+      13407,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  },
+  {
+    "comment": "5.7 Astral Actuation",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7162,
+    "sortId": 2000,
+    "beginTime": 1843358400,
+    "endTime": 1843963199,
+    "rateUpItems5": [
+      4106,
+      1099
+    ],
+    "rateUpItems4": [
+      4110,
+      1077,
+      1023
+    ],
+    "prefabPath": "GachaShowPanel_A293",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A293_TITLE"
+  },
+  {
+    "comment": "5.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7163,
+    "sortId": 1990,
+    "beginTime": 1843358400,
+    "endTime": 1843963199,
+    "rateUpItems5": [
+      12514,
+      13507
+    ],
+    "rateUpItems4": [
+      11402,
+      12405,
+      13401,
+      14403,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A294",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A294_TITLE"
+  },
+  {
+    "comment": "5.8 Sharktacular Surfari",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7164,
+    "sortId": 2000,
+    "beginTime": 1843963200,
+    "endTime": 1844567999,
+    "rateUpItems5": [
+      4116,
+      4107
+    ],
+    "rateUpItems4": [
+      1097,
+      1025,
+      1031
+    ],
+    "prefabPath": "GachaShowPanel_A272",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A272_TITLE"
+  },
+  {
+    "comment": "5.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7165,
+    "sortId": 1990,
+    "beginTime": 1843963200,
+    "endTime": 1844567999,
+    "rateUpItems5": [
+      13515,
+      14517
+    ],
+    "rateUpItems4": [
+      11430,
+      13430,
+      12403,
+      14401,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A273",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A273_TITLE"
+  },
+  {
+    "comment": "5.8 Piercing Shot",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7166,
+    "sortId": 2000,
+    "beginTime": 1844568000,
+    "endTime": 1845172799,
+    "rateUpItems5": [
+      4102,
+      4104
+    ],
+    "rateUpItems4": [
+      4113,
+      4105,
+      1032
+    ],
+    "prefabPath": "GachaShowPanel_A250",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A250_TITLE"
+  },
+  {
+    "comment": "5.8 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7167,
+    "sortId": 1990,
+    "beginTime": 1844568000,
+    "endTime": 1845172799,
+    "rateUpItems5": [
+      14516,
+      15514
+    ],
+    "rateUpItems4": [
+      12430,
+      14430,
+      15430,
+      11401,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A252",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A252_TITLE"
+  },
+  {
+    "comment": "6.0 The Lone Light Knocks at Night",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7168,
+    "sortId": 2000,
+    "beginTime": 1845172800,
+    "endTime": 1845777599,
+    "rateUpItems5": [
+      4119,
+      1073
+    ],
+    "rateUpItems4": [
+      1014,
+      1065,
+      1081
+    ],
+    "prefabPath": "GachaShowPanel_A286",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A286_TITLE"
+  },
+  {
+    "comment": "6.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7169,
+    "sortId": 1990,
+    "beginTime": 1845172800,
+    "endTime": 1845777599,
+    "rateUpItems5": [
+      14520,
+      14511
+    ],
+    "rateUpItems4": [
+      11402,
+      12403,
+      13401,
+      14403,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A288",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A288_TITLE"
+  },
+  {
+    "comment": "6.0 Discerner of Enigmas",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7170,
+    "sortId": 2000,
+    "beginTime": 1845777600,
+    "endTime": 1846382399,
+    "rateUpItems5": [
+      4120,
+      1060
+    ],
+    "rateUpItems4": [
+      4121,
+      1043,
+      1068
+    ],
+    "prefabPath": "GachaShowPanel_A278",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A278_TITLE"
+  },
+  {
+    "comment": "6.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7171,
+    "sortId": 1990,
+    "beginTime": 1845777600,
+    "endTime": 1846382399,
+    "rateUpItems5": [
+      13516,
+      15508
+    ],
+    "rateUpItems4": [
+      11405,
+      12401,
+      13407,
+      14401,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A279",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A279_TITLE"
+  },
+  {
+    "comment": "6.1 Chanson of Many Waters",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7172,
+    "sortId": 2000,
+    "beginTime": 1846382400,
+    "endTime": 1846987199,
+    "rateUpItems5": [
+      4122,
+      1089
+    ],
+    "rateUpItems4": [
+      1025,
+      1067,
+      1077
+    ],
+    "prefabPath": "GachaShowPanel_A287",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A287_TITLE"
+  },
+  {
+    "comment": "6.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7173,
+    "sortId": 1990,
+    "beginTime": 1846382400,
+    "endTime": 1846987199,
+    "rateUpItems5": [
+      14521,
+      11513
+    ],
+    "rateUpItems4": [
+      11434,
+      13434,
+      14434,
+      12402,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A291",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A291_TITLE"
+  },
+  {
+    "comment": "6.1 Gentry of Hermitage",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7174,
+    "sortId": 2000,
+    "beginTime": 1846987200,
+    "endTime": 1847591999,
+    "rateUpItems5": [
+      1096,
+      1030
+    ],
+    "rateUpItems4": [
+      4108,
+      1045,
+      1064
+    ],
+    "prefabPath": "GachaShowPanel_A263",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A263_TITLE"
+  },
+  {
+    "comment": "6.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7175,
+    "sortId": 1990,
+    "beginTime": 1846987200,
+    "endTime": 1847591999,
+    "rateUpItems5": [
+      13512,
+      13504
+    ],
+    "rateUpItems4": [
+      11427,
+      12427,
+      15427,
+      13401,
+      14403
+    ],
+    "prefabPath": "GachaShowPanel_A264",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A264_TITLE"
+  },
+  {
+    "comment": "6.2 Ballad in Goblets",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7176,
+    "sortId": 2000,
+    "beginTime": 1847592000,
+    "endTime": 1848196799,
+    "rateUpItems5": [
+      4123,
+      1022
+    ],
+    "rateUpItems4": [
+      1032,
+      1076,
+      4124
+    ],
+    "prefabPath": "GachaShowPanel_A290",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A290_TITLE"
+  },
+  {
+    "comment": "6.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7177,
+    "sortId": 1990,
+    "beginTime": 1847592000,
+    "endTime": 1848196799,
+    "rateUpItems5": [
+      11518,
+      15515
+    ],
+    "rateUpItems4": [
+      11410,
+      13427,
+      14410,
+      12405,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A291",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A291_TITLE"
+  },
+  {
+    "comment": "6.2 Somnias a Luna",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7178,
+    "sortId": 2000,
+    "beginTime": 1848196800,
+    "endTime": 1848801599,
+    "rateUpItems5": [
+      4111,
+      4103
+    ],
+    "rateUpItems4": [
+      4110,
+      1090,
+      1092
+    ],
+    "prefabPath": "GachaShowPanel_A268",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A268_TITLE"
+  },
+  {
+    "comment": "6.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7179,
+    "sortId": 1990,
+    "beginTime": 1848196800,
+    "endTime": 1848801599,
+    "rateUpItems5": [
+      14519,
+      11516
+    ],
+    "rateUpItems4": [
+      12430,
+      15410,
+      11401,
+      13407,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A288",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A288_TITLE"
+  },
+  {
+    "comment": "6.3 Astral Actuation",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7180,
+    "sortId": 2000,
+    "beginTime": 1848801600,
+    "endTime": 1849406399,
+    "rateUpItems5": [
+      4125,
+      4116
+    ],
+    "rateUpItems4": [
+      1031,
+      1097,
+      4113
+    ],
+    "prefabPath": "GachaShowPanel_A298",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A298_TITLE"
+  },
+  {
+    "comment": "6.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7181,
+    "sortId": 1990,
+    "beginTime": 1848801600,
+    "endTime": 1849406399,
+    "rateUpItems5": [
+      14522,
+      13515
+    ],
+    "rateUpItems4": [
+      13430,
+      14430,
+      15412,
+      11402,
+      12403
+    ],
+    "prefabPath": "GachaShowPanel_A273",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A273_TITLE"
+  },
+  {
+    "comment": "6.3 Decree of the Deeps",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7182,
+    "sortId": 2000,
+    "beginTime": 1849406400,
+    "endTime": 1850011199,
+    "rateUpItems5": [
+      4126,
+      1087
+    ],
+    "rateUpItems4": [
+      4127,
+      4121,
+      1055
+    ],
+    "prefabPath": "GachaShowPanel_A274",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A274_TITLE"
+  },
+  {
+    "comment": "6.3 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7183,
+    "sortId": 1990,
+    "beginTime": 1849406400,
+    "endTime": 1850011199,
+    "rateUpItems5": [
+      11519,
+      14514
+    ],
+    "rateUpItems4": [
+      11418,
+      12401,
+      13401,
+      14409,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A276",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A276_TITLE"
+  },
+  {
+    "comment": "6.4 The Lone Light Knocks at Night",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7184,
+    "sortId": 2000,
+    "beginTime": 1850011200,
+    "endTime": 1850615999,
+    "rateUpItems5": [
+      4128,
+      4120
+    ],
+    "rateUpItems4": [
+      1032,
+      1023,
+      1043
+    ],
+    "prefabPath": "GachaShowPanel_A277",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A277_TITLE"
+  },
+  {
+    "comment": "6.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7185,
+    "sortId": 1990,
+    "beginTime": 1850011200,
+    "endTime": 1850615999,
+    "rateUpItems5": [
+      12515,
+      13516
+    ],
+    "rateUpItems4": [
+      13434,
+      11401,
+      12401,
+      14403,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A264",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A264_TITLE"
+  },
+  {
+    "comment": "6.4 Ya-hoho! Compendium",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7186,
+    "sortId": 2000,
+    "beginTime": 1850616000,
+    "endTime": 1851220799,
+    "rateUpItems5": [
+      4114,
+      4112
+    ],
+    "rateUpItems4": [
+      4115,
+      1072,
+      1088
+    ],
+    "prefabPath": "GachaShowPanel_A280",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A280_TITLE"
+  },
+  {
+    "comment": "6.4 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7187,
+    "sortId": 1990,
+    "beginTime": 1850616000,
+    "endTime": 1851220799,
+    "rateUpItems5": [
+      11517,
+      13514
+    ],
+    "rateUpItems4": [
+      11402,
+      12402,
+      13407,
+      14401,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  },
+  {
+    "comment": "6.5 Moonsong of the Groves",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7188,
+    "sortId": 2000,
+    "beginTime": 1851220800,
+    "endTime": 1851825599,
+    "rateUpItems5": [
+      4130,
+      4104
+    ],
+    "rateUpItems4": [
+      4127,
+      4121,
+      1034
+    ],
+    "prefabPath": "GachaShowPanel_A283",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A283_TITLE"
+  },
+  {
+    "comment": "6.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7189,
+    "sortId": 1990,
+    "beginTime": 1851220800,
+    "endTime": 1851825599,
+    "rateUpItems5": [
+      15516,
+      15514
+    ],
+    "rateUpItems4": [
+      15430,
+      11405,
+      12403,
+      13401,
+      14409
+    ],
+    "prefabPath": "GachaShowPanel_A279",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A279_TITLE"
+  },
+  {
+    "comment": "6.5 Temptation of the Crimson Sands",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7190,
+    "sortId": 2000,
+    "beginTime": 1851825600,
+    "endTime": 1852430399,
+    "rateUpItems5": [
+      4119,
+      4122
+    ],
+    "rateUpItems4": [
+      1025,
+      1061,
+      4124
+    ],
+    "prefabPath": "GachaShowPanel_A286",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A286_TITLE"
+  },
+  {
+    "comment": "6.5 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7191,
+    "sortId": 1990,
+    "beginTime": 1851825600,
+    "endTime": 1852430399,
+    "rateUpItems5": [
+      14520,
+      14521
+    ],
+    "rateUpItems4": [
+      14434,
+      11403,
+      12405,
+      13407,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A288",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A288_TITLE"
+  },
+  {
+    "comment": "6.6 Frostedge Nocturne",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7192,
+    "sortId": 2000,
+    "beginTime": 1852430400,
+    "endTime": 1853035199,
+    "rateUpItems5": [
+      4131,
+      4123
+    ],
+    "rateUpItems4": [
+      4132,
+      1031,
+      1020
+    ],
+    "prefabPath": "GachaShowPanel_A289",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A289_TITLE"
+  },
+  {
+    "comment": "6.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7193,
+    "sortId": 1990,
+    "beginTime": 1852430400,
+    "endTime": 1853035199,
+    "rateUpItems5": [
+      14523,
+      11518
+    ],
+    "rateUpItems4": [
+      11434,
+      15412,
+      12402,
+      13401,
+      14402
+    ],
+    "prefabPath": "GachaShowPanel_A291",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A291_TITLE"
+  },
+  {
+    "comment": "6.6 Ancient Flame Ablaze",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7194,
+    "sortId": 2000,
+    "beginTime": 1853035200,
+    "endTime": 1853639999,
+    "rateUpItems5": [
+      4129,
+      4106
+    ],
+    "rateUpItems4": [
+      1080,
+      1023,
+      1032
+    ],
+    "prefabPath": "GachaShowPanel_A292",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A292_TITLE"
+  },
+  {
+    "comment": "6.6 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7195,
+    "sortId": 1990,
+    "beginTime": 1853035200,
+    "endTime": 1853639999,
+    "rateUpItems5": [
+      13517,
+      12514
+    ],
+    "rateUpItems4": [
+      11410,
+      14410,
+      15410,
+      12405,
+      13407
+    ],
+    "prefabPath": "GachaShowPanel_A294",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A294_TITLE"
+  },
+  {
+    "comment": "6.7 Somnias a Luna",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7196,
+    "sortId": 2000,
+    "beginTime": 1853640000,
+    "endTime": 1854244799,
+    "rateUpItems5": [
+      4133,
+      4107
+    ],
+    "rateUpItems4": [
+      1024,
+      1039,
+      1085
+    ],
+    "prefabPath": "GachaShowPanel_A295",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A295_TITLE"
+  },
+  {
+    "comment": "6.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7197,
+    "sortId": 1990,
+    "beginTime": 1853640000,
+    "endTime": 1854244799,
+    "rateUpItems5": [
+      12516,
+      14517
+    ],
+    "rateUpItems4": [
+      11401,
+      12405,
+      13401,
+      14403,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A291",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A291_TITLE"
+  },
+  {
+    "comment": "6.7 Reign of Serenity",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7198,
+    "sortId": 2000,
+    "beginTime": 1854244800,
+    "endTime": 1854849599,
+    "rateUpItems5": [
+      4125,
+      1052
+    ],
+    "rateUpItems4": [
+      4124,
+      4105,
+      1097
+    ],
+    "prefabPath": "GachaShowPanel_A298",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A298_TITLE"
+  },
+  {
+    "comment": "6.7 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7199,
+    "sortId": 1990,
+    "beginTime": 1854244800,
+    "endTime": 1854849599,
+    "rateUpItems5": [
+      14522,
+      13509
+    ],
+    "rateUpItems4": [
+      14430,
+      11403,
+      12402,
+      13407,
+      15401
+    ],
+    "prefabPath": "GachaShowPanel_A273",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A273_TITLE"
+  },
+  {
+    "comment": "7.0 The Lone Light Knocks at Night",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7200,
+    "sortId": 2000,
+    "beginTime": 1854849600,
+    "endTime": 1855454399,
+    "rateUpItems5": [
+      4150,
+      1096
+    ],
+    "rateUpItems4": [
+      4148,
+      1043,
+      1083
+    ],
+    "prefabPath": "GachaShowPanel_A301",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A0301_TITLE"
+  },
+  {
+    "comment": "7.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7201,
+    "sortId": 1990,
+    "beginTime": 1854849600,
+    "endTime": 1855454399,
+    "rateUpItems5": [
+      11520,
+      13512
+    ],
+    "rateUpItems4": [
+      11401,
+      12402,
+      13401,
+      14403,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A303",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A021_TITLE"
+  },
+  {
+    "comment": "7.0 Astral Actuation",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7202,
+    "sortId": 2000,
+    "beginTime": 1855454400,
+    "endTime": 1856059199,
+    "rateUpItems5": [
+      4120,
+      4116
+    ],
+    "rateUpItems4": [
+      4121,
+      4110,
+      4108
+    ],
+    "prefabPath": "GachaShowPanel_A278",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A278_TITLE"
+  },
+  {
+    "comment": "7.0 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7203,
+    "sortId": 1990,
+    "beginTime": 1855454400,
+    "endTime": 1856059199,
+    "rateUpItems5": [
+      13516,
+      13515
+    ],
+    "rateUpItems4": [
+      11402,
+      12401,
+      13407,
+      14409,
+      15402
+    ],
+    "prefabPath": "GachaShowPanel_A279",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A279_TITLE"
+  },
+  {
+    "comment": "7.1 Surging Ballad",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7204,
+    "sortId": 2000,
+    "beginTime": 1856059200,
+    "endTime": 1856663999,
+    "rateUpItems5": [
+      4143,
+      4140
+    ],
+    "rateUpItems4": [
+      1039,
+      1076,
+      1036
+    ],
+    "prefabPath": "GachaShowPanel_A022",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A022_TITLE"
+  },
+  {
+    "comment": "7.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7205,
+    "sortId": 1990,
+    "beginTime": 1856059200,
+    "endTime": 1856663999,
+    "rateUpItems5": [
+      11522,
+      14524
+    ],
+    "rateUpItems4": [
+      11437,
+      14437,
+      15437,
+      12401,
+      13401
+    ],
+    "prefabPath": "GachaShowPanel_A022",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A022_TITLE"
+  },
+  {
+    "comment": "7.1 La Chanson Cerise",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7206,
+    "sortId": 2000,
+    "beginTime": 1856664000,
+    "endTime": 1857268799,
+    "rateUpItems5": [
+      4114,
+      4112
+    ],
+    "rateUpItems4": [
+      4115,
+      1072,
+      1080
+    ],
+    "prefabPath": "GachaShowPanel_A280",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A280_TITLE"
+  },
+  {
+    "comment": "7.1 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7207,
+    "sortId": 1990,
+    "beginTime": 1856664000,
+    "endTime": 1857268799,
+    "rateUpItems5": [
+      11517,
+      13514
+    ],
+    "rateUpItems4": [
+      11430,
+      12403,
+      13407,
+      14402,
+      15403
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  },
+  {
+    "comment": "7.2 Chanson of Many Waters",
+    "bannerType": "CHARACTER",
+    "scheduleId": 7208,
+    "sortId": 2000,
+    "beginTime": 1857268800,
+    "endTime": 1857873599,
+    "rateUpItems5": [
+      1089
+    ],
+    "rateUpItems4": [
+      1088,
+      1045
+    ],
+    "prefabPath": "GachaShowPanel_A022",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A022_TITLE"
+  },
+  {
+    "comment": "7.2 Epitome Invocation",
+    "bannerType": "WEAPON",
+    "scheduleId": 7209,
+    "sortId": 1990,
+    "beginTime": 1857268800,
+    "endTime": 1857873599,
+    "rateUpItems5": [
+      11513
+    ],
+    "rateUpItems4": [
+      11427,
+      13427,
+      14434,
+      12405,
+      15405
+    ],
+    "prefabPath": "GachaShowPanel_A261",
+    "titlePath": "UI_GACHA_SHOW_PANEL_A261_TITLE"
+  }
+]

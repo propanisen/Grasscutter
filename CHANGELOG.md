@@ -12,8 +12,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   the map, do not come back, and go into the bag. The server's chat message at login and the
   first welcome mail point to `/gm help`.
 - Banner rotation: with `server.game.gameOptions.bannerRotation.enabled`, the event banners of
-  `data/Banners.json` run one after another, a new one every `weeks` weeks from `start`, the same
-  for every player, and start over after the last. With `start` left empty it begins on the day
+  every version from 1.0 on (`Banners.rotation.json`) replace the Chronicle banner and run one
+  after another, a new one every `weeks` weeks from `start`, starting with Venti, the same for
+  every player, and start over after the last. The standard and beginner banners stay. The
+  Chronicle banner remains the default. With `start` left empty it begins on the day
   the server first runs with it, so a server set up later still starts with the first banner. See
   [docs/setup.md](docs/setup.md#wish-banners).
 

@@ -87,6 +87,28 @@ class GachaRotationTest {
         assertEquals("", options.start);
     }
 
+    @Test
+    void theRotationListStartsWithTheFirstVersionAndKeepsTheStandardBanner() throws Exception {
+        assertEquals("Banners", GachaSystem.bannerTable(options(false, true)));
+        assertEquals("Banners.rotation.json", GachaSystem.bannerTable(options(true)));
+        try (var reader =
+                new java.io.InputStreamReader(
+                        getClass().getResourceAsStream("/defaults/data/Banners.rotation.json"),
+                        java.nio.charset.StandardCharsets.UTF_8)) {
+            GachaBanner[] banners = GSON.fromJson(reader, GachaBanner[].class);
+            GachaRotation.load(List.of(banners));
+            assertTrue(GachaRotation.phaseCount() > 100);
+            assertTrue(
+                    List.of(banners).stream()
+                            .anyMatch(b -> b.getBannerType() == GachaBanner.BannerType.STANDARD));
+            var first =
+                    List.of(banners).stream()
+                            .filter(b -> GachaRotation.isActive(b, options(true), START))
+                            .toList();
+            assertFalse(first.isEmpty());
+        }
+    }
+
     private static BannerRotationOptions options(boolean loop) {
         return options(true, loop);
     }

@@ -15,7 +15,7 @@ message BattlePassSchedule {
   repeated BattlePassRewardTag reward_taken_list = 1;
   uint32 begin_time = 9;
   bool is_viewed = 12;
-  bool JIPEKMKKHOI = 8;
+  bool JIPEKMKKHOI = 20000;
   bool is_extra_paid_reward_taken = 11;
   uint32 cur_cycle_points = 20001;
   uint32 schedule_id = 15;

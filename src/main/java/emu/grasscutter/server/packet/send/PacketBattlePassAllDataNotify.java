@@ -12,12 +12,7 @@ public class PacketBattlePassAllDataNotify extends BasePacket {
         var proto = BattlePassAllDataNotify.newBuilder();
 
         proto.setHaveCurSchedule(true)
-                .setCurSchedule(player.getBattlePassManager().getScheduleProto())
-                .setBattlePassPlan(
-                        Math.max(
-                                1,
-                                emu.grasscutter.game.battlepass.BattlePassCompatHelper
-                                        .getSelectedPlan(player)));
+                .setCurSchedule(player.getBattlePassManager().getScheduleProto());
 
         for (var missionData : GameData.getBattlePassMissionDataMap().values()) {
             // Dont send invalid refresh types

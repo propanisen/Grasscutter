@@ -10,6 +10,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   the server now grants them on the level-up and catches up on the next login for statues
   levelled before.
 
+### Fixed
+- A level-up showed a huge Adventure EXP gain such as +4294963571 once; the real EXP was right.
+  The notice now shows the EXP actually gained.
+
 ### Changed
 - The Chronicle banner costs Intertwined Fates, bought with Primogems, as event banners do in the
   game, instead of 1 Mora per wish.

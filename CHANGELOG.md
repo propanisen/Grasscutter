@@ -9,10 +9,12 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - `/gm` for every player, no permission needed: `/gm help` lists what a player can do on the
   server, `/gm oculus status` shows the oculi collected per region, and
   `/gm oculus collect <region|all>` collects every oculus of a region at once. They disappear from
-  the map, do not come back, and go into the bag.
+  the map, do not come back, and go into the bag. The server's chat message at login and the
+  first welcome mail point to `/gm help`.
 - Banner rotation: with `server.game.gameOptions.bannerRotation.enabled`, the event banners of
   `data/Banners.json` run one after another, a new one every `weeks` weeks from `start`, the same
-  for every player, and start over after the last. See
+  for every player, and start over after the last. With `start` left empty it begins on the day
+  the server first runs with it, so a server set up later still starts with the first banner. See
   [docs/setup.md](docs/setup.md#wish-banners).
 
 ### Fixed

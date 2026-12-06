@@ -79,7 +79,12 @@ public final class GmCommand implements CommandHandler {
         @Override
         public void run() {
             CommandOutput.sendMessage(sender, String.join("\n", SUBCOMMANDS.subList(1, 3)));
-            CommandOutput.sendMessage(sender, "Regions: " + String.join(", ", regionNames()));
+            var regions = new ArrayList<String>();
+            tally(OculusIndex.all(), Set.of())
+                    .forEach((name, count) -> regions.add(name + " (" + count[1] + ")"));
+            CommandOutput.sendMessage(
+                    sender,
+                    "Regions, with the oculi the game data has: " + String.join(", ", regions));
         }
     }
 

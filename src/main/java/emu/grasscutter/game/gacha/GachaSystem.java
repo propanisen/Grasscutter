@@ -86,6 +86,12 @@ public class GachaSystem extends BaseGameSystem {
                     banner.ensureFallback4Pools();
                 }
                 GachaRotation.load(getGachaBanners().values());
+                var rotation = GAME_OPTIONS.bannerRotation;
+                if (Grasscutter.getConfig() != null
+                        && GachaRotation.fixStart(rotation, System.currentTimeMillis() / 1000L)) {
+                    Grasscutter.saveConfig(Grasscutter.getConfig());
+                    Grasscutter.getLogger().info("Banner rotation starts at {}.", rotation.start);
+                }
                 Grasscutter.getLogger().debug("Banners successfully loaded.");
             } else {
                 Grasscutter.getLogger().error("Unable to load banners. Banners size is 0.");

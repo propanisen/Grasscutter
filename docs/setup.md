@@ -100,7 +100,7 @@ them one after another, the same for every player:
 ```json
 "bannerRotation": {
   "enabled": true,
-  "start": "2026-12-02T04:00:00Z",
+  "start": "",
   "weeks": 1,
   "loop": true
 }
@@ -108,7 +108,9 @@ them one after another, the same for every player:
 
 This goes under `server.game.gameOptions`. Banners with the same `beginTime` form one phase, such
 as a character banner and its weapon banner. The phases keep the order of their `beginTime`; the
-dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. After the
+dates themselves no longer matter. From `start` on, each phase runs for `weeks` weeks. Leave
+`start` empty and the server fills in the day it first runs with the rotation on (04:00 UTC), so
+a new server always begins with the first banner; or set a time such as `2026-12-02T04:00:00Z`. After the
 last phase the rotation starts over, or with `loop: false` it stays on the last phase. The
 standard banner is always there. With `enabled: false` (the default) each banner runs from its
 `beginTime` to its `endTime`.
@@ -215,7 +217,8 @@ shows the matching syntax for invalid arguments.
 
 Player selectors: `@UID`, `username@`, or `username@UID`. Account management is console-only.
 
-Players without permissions can use `/gm`:
+Players without permissions can use `/gm`. The server's chat message at every login
+(`joinOptions.welcomeMessage`) and the first welcome mail point to `/gm help`.
 
 | Command | What it does |
 | --- | --- |

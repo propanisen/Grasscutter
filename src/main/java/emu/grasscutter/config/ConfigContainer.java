@@ -749,8 +749,11 @@ public class ConfigContainer {
         /** Off shows each banner between its own beginTime and endTime. */
         public boolean enabled = false;
 
-        /** When the first banner starts, as an ISO time such as 2026-12-02T04:00:00Z. */
-        public String start = "2026-12-02T04:00:00Z";
+        /**
+         * When the first banner starts, as an ISO time such as 2026-12-02T04:00:00Z. Empty: the
+         * first server start with the rotation on, which is then written here.
+         */
+        public String start = "";
 
         /** How many weeks each banner runs. */
         public int weeks = 1;
@@ -761,7 +764,8 @@ public class ConfigContainer {
 
     public static class JoinOptions {
         public int[] welcomeEmotes = {2007, 1002, 4010};
-        public String welcomeMessage = "Welcome to Grasscutter 7.2.0!";
+        public String welcomeMessage =
+                "Welcome to Grasscutter 7.2.0! Type /gm help here to see what you can do.";
         public JoinOptions.Mail welcomeMail = new JoinOptions.Mail();
 
         /** More mails a new player gets after the welcome mail, each on its own. */
@@ -801,6 +805,9 @@ public class ConfigContainer {
                     update arrives as a mail like this one, telling you what changed.
 
                     A small gift to start with is attached: 1,000,000 Primogems and 10,000,000 Mora.
+
+                    Type /gm help in the chat with the server to see what you can do here, for \
+                    example collecting all oculi of a region with /gm oculus collect.
 
                     Have fun!
                     propani\

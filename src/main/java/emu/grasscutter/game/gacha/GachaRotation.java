@@ -45,6 +45,19 @@ final class GachaRotation {
         phases = begins.stream().mapToLong(Long::longValue).toArray();
     }
 
+    /**
+     * Give an empty {@code start} the current day, 04:00 UTC, so a new server begins with the first
+     * banner. Returns whether it changed and should be saved.
+     */
+    static boolean fixStart(BannerRotationOptions options, long now) {
+        if (options == null || !options.enabled) return false;
+        if (options.start != null && !options.start.isBlank()) return false;
+        long day = 24L * 3600;
+        long begin = Math.floorDiv(now - 4 * 3600, day) * day + 4 * 3600;
+        options.start = Instant.ofEpochSecond(begin).toString();
+        return true;
+    }
+
     static int phaseCount() {
         return phases.length;
     }

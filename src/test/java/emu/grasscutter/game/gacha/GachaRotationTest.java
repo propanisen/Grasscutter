@@ -64,6 +64,29 @@ class GachaRotationTest {
         assertFalse(GachaRotation.rotates(venti, null));
     }
 
+    @Test
+    void anEmptyStartBecomesTheFirstServerDay() {
+        var options = new BannerRotationOptions();
+        options.enabled = true;
+        assertEquals("", options.start);
+        long now = Instant.parse("2027-05-10T02:30:00Z").getEpochSecond();
+        assertTrue(GachaRotation.fixStart(options, now));
+        // Before 04:00 UTC the day has not turned over yet.
+        assertEquals("2027-05-09T04:00:00Z", options.start);
+        assertFalse(GachaRotation.fixStart(options, now + WEEK));
+        assertEquals("2027-05-09T04:00:00Z", options.start);
+
+        GachaRotation.load(List.of(venti, klee));
+        assertTrue(GachaRotation.isActive(venti, options, now));
+    }
+
+    @Test
+    void aSwitchedOffRotationKeepsAnEmptyStart() {
+        var options = new BannerRotationOptions();
+        assertFalse(GachaRotation.fixStart(options, START));
+        assertEquals("", options.start);
+    }
+
     private static BannerRotationOptions options(boolean loop) {
         return options(true, loop);
     }
@@ -72,6 +95,7 @@ class GachaRotationTest {
         var options = new BannerRotationOptions();
         options.enabled = enabled;
         options.loop = loop;
+        options.start = "2026-12-02T04:00:00Z";
         return options;
     }
 

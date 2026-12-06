@@ -19,4 +19,14 @@ final class SceneScriptGadgetSpawnTest {
         assertTrue(SceneScriptManager.shouldSpawnGadget(false, false, true, true, false));
         assertFalse(SceneScriptManager.shouldSpawnGadget(true, false, false, false, false));
     }
+
+    @Test
+    void aDefeatedQuestBossInABanRefreshSuiteStaysDead() {
+        // Quest 373's Eye of the Storm (group 133001305, suite 2 with ban_refresh).
+        assertFalse(SceneScriptManager.shouldSpawnMonster(false, true, true));
+        assertTrue(SceneScriptManager.shouldSpawnMonster(false, true, false));
+        // Ordinary monsters still come back when their group loads again.
+        assertTrue(SceneScriptManager.shouldSpawnMonster(false, false, true));
+        assertFalse(SceneScriptManager.shouldSpawnMonster(true, false, false));
+    }
 }

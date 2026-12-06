@@ -14,6 +14,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   as the statue's menu does. The 7.2 statue menu shows only the healing, without the offering.
 
 ### Fixed
+- A defeated quest boss came back when its group loaded again, such as the Eye of the Storm next
+  to the Statue of The Seven near Mondstadt after quest 373. Monsters of a suite marked
+  `ban_refresh` now stay defeated.
 - A level-up showed a huge Adventure EXP gain such as +4294963571 once; the real EXP was right.
   The notice now shows the EXP actually gained.
 

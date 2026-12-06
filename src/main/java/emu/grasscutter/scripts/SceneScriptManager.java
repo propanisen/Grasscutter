@@ -960,6 +960,14 @@ public class SceneScriptManager {
         RegionMembershipTick.check(this, this.regions, this.regionLastPositions);
     }
 
+    /**
+     * A suite with {@code ban_refresh} does not bring its defeated monsters back, such as a quest
+     * boss that stays in its suite after the quest. Other monsters respawn when the group loads.
+     */
+    static boolean shouldSpawnMonster(boolean alreadySpawned, boolean banRefresh, boolean dead) {
+        return !alreadySpawned && !(banRefresh && dead);
+    }
+
     /** A script-requested permanent kill is independent of ordinary oneoff death rules. */
     static boolean shouldSpawnGadget(
             boolean alreadySpawned,
@@ -1006,11 +1014,11 @@ public class SceneScriptManager {
         return suite.sceneMonsters.stream()
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
-                    return (entity == null
-                            || entity.getGroupId()
-                                    != group.id); /*&& !groupInstance.getDeadEntities().contains(entity); */ // TODO:
-                    // Investigate the usage of deadEntities
-                }) // TODO: Add persistent monster cached data
+                    return shouldSpawnMonster(
+                            entity != null && entity.getGroupId() == group.id,
+                            suite.ban_refresh,
+                            groupInstance.getDeadEntities().contains(m.config_id));
+                })
                 .map(mob -> createMonster(group.id, group.block_id, mob))
                 .filter(Objects::nonNull)
                 .toList();

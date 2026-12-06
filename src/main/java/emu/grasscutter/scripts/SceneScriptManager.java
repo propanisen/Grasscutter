@@ -73,6 +73,11 @@ public class SceneScriptManager {
 
     private final Map<String, AtomicInteger> triggerInvocations;
     private final Map<Integer, EntityRegion> regions; // <EntityId-Region>
+
+    /** Avatar positions at the last region check, to catch regions crossed in between. */
+    private final Map<Integer, emu.grasscutter.game.world.Position> regionLastPositions =
+            new HashMap<>();
+
     private final Map<Integer, SceneGroup> sceneGroups;
     private final Map<Integer, SceneGroupInstance> sceneGroupsInstances;
     private final Map<Integer, SceneGroupInstance> cachedSceneGroupsInstances;
@@ -952,7 +957,7 @@ public class SceneScriptManager {
     }
 
     public void checkRegions() {
-        RegionMembershipTick.check(this, this.regions);
+        RegionMembershipTick.check(this, this.regions, this.regionLastPositions);
     }
 
     /** A script-requested permanent kill is independent of ordinary oneoff death rules. */

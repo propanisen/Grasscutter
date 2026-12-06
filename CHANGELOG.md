@@ -3,6 +3,14 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+- Regions now also count a player who flew through them between two position updates. A fast
+  glide through wind rings crossed the 5 m checkpoints of Amber's flight exam ("Der Flugschein")
+  between updates, so only the first checkpoint registered and the exam timed out. Jumps over
+  80 m, such as teleports, are not counted.
+
 ## v7.2.0-17 (2026-12-06)
 
 ### Fixed

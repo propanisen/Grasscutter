@@ -545,6 +545,13 @@ public final class RegionHandler implements Router {
         if (configuredRegion != null) {
             regionInfo.setGateserverPort(baseQuery.getRegionInfo().getGateserverPort());
         }
+        // Region files may name the download mirror as {mirror}; it becomes this server's address.
+        String mirrorBase = mirrorBase(ctx);
+        regionInfo.setResourceUrl(withMirror(regionInfo.getResourceUrl(), mirrorBase));
+        regionInfo.setNextResourceUrl(withMirror(regionInfo.getNextResourceUrl(), mirrorBase));
+        regionInfo.setDataUrl(withMirror(regionInfo.getDataUrl(), mirrorBase));
+        regionInfo.setResourceUrlBak(withMirror(regionInfo.getResourceUrlBak(), mirrorBase));
+        regionInfo.setDataUrlBak(withMirror(regionInfo.getDataUrlBak(), mirrorBase));
         // Point feedback at this server's project instead of the official support page.
         // Feedback opens this server's own page in the game's browser.
         String feedbackUrl = feedbackUrl();
@@ -565,6 +572,22 @@ public final class RegionHandler implements Router {
                 .setRegionInfo(regionInfo)
                 .setRegionCustomConfigEncrypted(buildRegionCustomConfigEncrypted())
                 .build();
+    }
+
+    /** Placeholder in region files for the download mirror. */
+    static final String MIRROR_PLACEHOLDER = "{mirror}";
+
+    /** Without a mirror, graphics still come from the official server; game data does not. */
+    static final String OFFICIAL_DOWNLOAD_BASE = "https://autopatchhk.yuanshen.com";
+
+    private static String mirrorBase(Context ctx) {
+        var path = HTTP_INFO.mirrorPath;
+        if (path == null || path.isBlank()) return OFFICIAL_DOWNLOAD_BASE;
+        return getEffectiveDispatchDomain(ctx) + emu.grasscutter.server.http.HttpServer.MIRROR_PATH;
+    }
+
+    static String withMirror(String url, String mirrorBase) {
+        return url == null ? null : url.replace(MIRROR_PLACEHOLDER, mirrorBase);
     }
 
     private static String feedbackUrl() {

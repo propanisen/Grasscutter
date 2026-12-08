@@ -11,10 +11,14 @@ import javax.crypto.Cipher;
 public class RSADecryptionUtil {
     private static PrivateKey sdkPrivateKey;
     private static PrivateKey authPrivateKey;
+    // The Android 7.2 client (YuukiPS clone) encrypts the login with the public half of the
+    // dispatch signing key.
+    private static PrivateKey signingPrivateKey;
 
     static {
         sdkPrivateKey = loadKey("/keys/private_key.der", "private_key.der");
         authPrivateKey = loadKey("/keys/auth_private-key.der", "auth_private-key.der");
+        signingPrivateKey = loadKey("/keys/SigningKey.der", "SigningKey.der");
     }
 
     private static PrivateKey loadKey(String resourcePath, String name) {
@@ -84,6 +88,22 @@ public class RSADecryptionUtil {
             if (result != null) return result;
         }
 
+        if (signingPrivateKey != null) {
+            String result =
+                    tryDecrypt(
+                            encryptedBytes,
+                            signingPrivateKey,
+                            "RSA/ECB/PKCS1Padding",
+                            "signing+PKCS1");
+            if (result != null) return result;
+            result =
+                    tryDecrypt(
+                            encryptedBytes,
+                            signingPrivateKey,
+                            "RSA/ECB/OAEPWithSHA-1AndMGF1Padding",
+                            "signing+OAEP");
+            if (result != null) return result;
+        }
         String plaintext = new String(encryptedBytes, StandardCharsets.UTF_8);
         if (isPrintable(plaintext)) {
             Grasscutter.getLogger().debug("RSA decrypt: using plaintext fallback.");

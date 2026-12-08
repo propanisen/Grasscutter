@@ -1,0 +1,39 @@
+{
+  "RegionInfo": {
+    "ResourceUrl": "{mirror}/client_game_res/7.2_live",
+    "NextResourceUrl": "{mirror}/client_game_res/7.2_live",
+    "ResourceUrlBak": "7.2_live",
+    "ResourceUrlBackup": "",
+    "DataUrl": "{mirror}/client_design_data/7.2_live",
+    "DataUrlBackup": "",
+    "NextResVersionConfig": {
+      "Branch": "7.2_live",
+      "Md5": "0",
+      "ReleaseTotalSize": "0",
+      "Relogin": false,
+      "Version": 0
+    },
+    "ResVersionConfig": {
+      "Branch": "7.2_live",
+      "VersionSuffix": "644b3d946e",
+      "Version": 49008628,
+      "ReleaseTotalSize": "0",
+      "Relogin": false,
+      "Md5": "{\"remoteName\": \"res_versions_remote\", \"md5\": \"0a7519d34d6adbf4f5fe74dee63de14e\", \"hash\": \"2b4c9935ab5b6ee5\", \"fileSize\": 257718}\n{\"remoteName\": \"res_versions_external\", \"md5\": \"0a7519d34d6adbf4f5fe74dee63de14e\", \"hash\": \"2b4c9935ab5b6ee5\", \"fileSize\": 257718}\n{\"remoteName\": \"base_revision\", \"md5\": \"403247d78dc495d3bf57c7133d01978a\", \"hash\": \"cb86f266266031bf\", \"fileSize\": 19}\n{\"remoteName\": \"res_versions_medium\", \"md5\": \"cd1d164b99489a1a4a2d3556104e970e\", \"hash\": \"bb5c8f43c320f7df\", \"fileSize\": 13675}\n{\"remoteName\": \"res_versions_streaming\", \"md5\": \"57ecec88628b0cc49efbfeb76067b10d\", \"hash\": \"e9ec29dfef113525\", \"fileSize\": 1090}\n{\"remoteName\": \"patch_node_versions\", \"md5\": \"03230ae935e8d5b8c1efb4d20d76a7bf\", \"hash\": \"a7c1ae8da959f00f\", \"fileSize\": 7211}"
+    },
+    "GameBiz": "hk4e_global",
+    "AreaType": "OVERSEAS",
+    "ClientDataVersion": 49008628,
+    "ClientDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"09f2c36615dc806f67f55e3d2c8a0c8d\", \"hash\": \"a5c0e5e8d7899cd3\", \"fileSize\": 71416}",
+    "ClientSilenceDataVersion": 48722240,
+    "ClientSilenceDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"3b3b38e5e0ca0d9fc3b6858f48229243\", \"hash\": \"a6d241f3fa6fee99\", \"fileSize\": 523}",
+    "ClientVersionSuffix": "0000000000",
+    "ClientSilenceVersionSuffix": "0000000000",
+    "UseGateserverDomainName": false,
+    "GateserverIp": "127.0.0.1",
+    "GateserverPort": 22102,
+    "PrivacyPolicyUrl": "",
+    "CdkeyUrl": ""
+  },
+  "Retcode": 0
+}

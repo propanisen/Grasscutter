@@ -9,6 +9,7 @@ import emu.grasscutter.utils.FileUtils;
 import io.javalin.Javalin;
 import io.javalin.config.RoutesConfig;
 import io.javalin.http.ContentType;
+import io.javalin.http.staticfiles.Location;
 import io.javalin.json.JavalinGson;
 import java.io.*;
 import java.util.Arrays;
@@ -54,6 +55,20 @@ public final class HttpServer {
                                 }));
                     }
 
+                    var mirror = mirrorDirectory();
+                    if (mirror != null) {
+                        config.staticFiles.add(files -> {
+                            files.hostedPath = MIRROR_PATH;
+                            files.directory = mirror.getAbsolutePath();
+                            files.location = Location.EXTERNAL;
+                        });
+                        Grasscutter.getLogger()
+                                .info(
+                                        "[HTTP] Serving the download mirror {} at {}",
+                                        mirror,
+                                        MIRROR_PATH);
+                    }
+
                     if (DISPATCH_INFO.logRequests == ServerDebugMode.ALL)
                         config.bundledPlugins.enableDevLogging();
 
@@ -72,6 +87,21 @@ public final class HttpServer {
 
                     config.jsonMapper(new JavalinGson());
                 });
+    }
+
+    /** URL path of the Android download mirror. */
+    public static final String MIRROR_PATH = "/mirror";
+
+    /** The configured mirror folder, or null when it is turned off or missing. */
+    public static File mirrorDirectory() {
+        var path = HTTP_INFO.mirrorPath;
+        if (path == null || path.isBlank()) return null;
+        var dir = new File(path);
+        if (!dir.isDirectory()) {
+            Grasscutter.getLogger().warn("[HTTP] Download mirror folder {} does not exist", path);
+            return null;
+        }
+        return dir;
     }
 
     private static ServerConnector createConnector(Server server) {
@@ -187,6 +217,14 @@ public final class HttpServer {
             routes.error(
                     404,
                     ctx -> {
+                        // A missing mirror file must stay a 404: the client would store the
+                        // JSON below as the file and fail its md5 check.
+                        if (ctx.path().startsWith(MIRROR_PATH + "/")) {
+                            Grasscutter.getLogger()
+                                    .warn("[HTTP] Download mirror has no file {}", ctx.path());
+                            ctx.result("");
+                            return;
+                        }
                         ctx.status(200);
                         ctx.contentType(ContentType.APPLICATION_JSON);
                         ctx.result("{\"retcode\":0,\"message\":\"OK\",\"data\":{}}");

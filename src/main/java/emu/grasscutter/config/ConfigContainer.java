@@ -254,6 +254,9 @@ public class ConfigContainer {
         /* This is the port used in URLs. */
         public int accessPort = 0;
 
+        /* Folder of the Android download mirror, served at /mirror. Empty turns it off. */
+        public String mirrorPath = "";
+
         public Encryption encryption = new Encryption();
         public Policies policies = new Policies();
         public Files files = new Files();

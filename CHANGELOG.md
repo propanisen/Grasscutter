@@ -3,6 +3,20 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- `tools/android-mirror-7.2.0`: a guide and scripts for a local download mirror of the Android 7.2
+  client. Graphics, voices and videos (76.3 GB) are downloaded from the official server and
+  checked file by file; the game data is copied from a Waydroid client. The guide shows which
+  file goes into which folder when setting up a new container.
+- `http.mirrorPath` in config.json serves that mirror at `/mirror`, and the Android 7.2 region
+  file points the client's downloads there.
+
+### Fixed
+- Login from the Android 7.2 client: the password it encrypts with the public half of
+  `SigningKey.der` is now decrypted instead of failing with "RSA decryption failed".
+
 ## v7.2.0-22 (2026-12-06)
 
 ### Added

@@ -178,6 +178,15 @@ Inventory, Adventurer License, Settings and the two Miliastra entries cannot be 
 hide the Battle Pass and the community, highlights, feedback and survey buttons, use
 `[3, 7, 8, 9, 38, 40, 41, 42]`.
 
+### Android download mirror
+
+The Android 7.2 client downloads about 78 GB of game files after the first login. With
+`server.http.mirrorPath` set to a folder (for example `"/opt/gc-mirror"`), the server serves that
+folder at `/mirror`, and the Android region file sends the client there instead of to the
+official download server. Left empty, the client downloads from the official server. How to fill
+the folder is in [tools/android-mirror-7.2.0](../tools/android-mirror-7.2.0/README.md); the app
+itself is built with [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
+
 ## Running as a service
 
 To keep the server running in the background with its console reachable, run it in `tmux` from a

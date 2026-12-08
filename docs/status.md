@@ -13,7 +13,7 @@ every fix. For the story and quests, see [story.md](story.md).
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-06 (v7.2.0-22).
+Last updated: 2026-12-08 (after v7.2.0-22).
 
 ## Account and menus
 
@@ -27,6 +27,14 @@ Last updated: 2026-12-06 (v7.2.0-22).
 | Reviving after death | ✅ | Fixed in v7.2.0-3: pressing OK on the revive notice did nothing. |
 | Welcome mails | ✅ | A new account gets 1,000,000 Primogems and 10,000,000 Mora, and in a second mail 100,000 Genesis Crystals for the outfit shop. |
 | Birthday letters | ❔ | Added in v7.2.0-6. |
+
+## Android
+
+| Part | State | Notes |
+| --- | --- | --- |
+| Login with the Android 7.2 app | ✅ | Tested 2026-12-08. The app is built with [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
+| Game download from the server's mirror | 🟡 | The download starts and runs from the server (about 100 MB/s on the LAN). Not yet played to the end. One silence data file is an older version, see [tools/android-mirror-7.2.0](../tools/android-mirror-7.2.0/README.md). |
+| Playing on Android | ❔ | Not tested in the game yet. |
 
 ## Story and quests
 

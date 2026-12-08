@@ -27,6 +27,7 @@ fix where possible.
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
 | ❌ | Announcements board | Does not load; release notes come by mail. |
 | ❌ | Story from Sumeru Act VI on (Fontaine and later) | Does not start: the start conditions are missing from the game data. |
+| 🟡 | Android 7.2 | Login and the game download from the server work; playing is not tested yet. [More](docs/status.md#android) |
 | ❔ | Domains, Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
@@ -56,6 +57,13 @@ the client patch, and starts the game through Proton, with one **Launch** button
 
 On Windows, use the client patch
 [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) directly.
+
+## Playing on Android
+
+[**Grasscutter-Android**](https://github.com/propanisen/Grasscutter-Android) is a guide and build
+script for an Android 7.2 app that asks for the server's address at every start and sends all
+game traffic there. The game's 78 GB download can come from the server too, see
+[Android download mirror](docs/setup.md#android-download-mirror).
 
 ## Quick start
 

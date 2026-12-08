@@ -27,7 +27,7 @@ fix where possible.
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
 | ❌ | Announcements board | Does not load; release notes come by mail. |
 | ❌ | Story from Sumeru Act VI on (Fontaine and later) | Does not start: the start conditions are missing from the game data. |
-| 🟡 | Android 7.2 | Login and the whole game download from the server work; playing is not tested yet. [More](docs/status.md#android) |
+| ✅ | Android 7.2 | Login, the whole game download from the server and playing work. [More](docs/status.md#android) |
 | ❔ | Domains, Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.

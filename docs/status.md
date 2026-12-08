@@ -34,7 +34,7 @@ Last updated: 2026-12-08 (after v7.2.0-22).
 | --- | --- | --- |
 | Login with the Android 7.2 app | ✅ | Tested 2026-12-08. The app is built with [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
 | Game download from the server's mirror | ✅ | Tested 2026-12-08: the whole download (about 54 GB with one voice language) comes from the server, about 100 MB/s on the LAN. One silence data file is the older APK version, see [tools/android-mirror-7.2.0](../tools/android-mirror-7.2.0/README.md). |
-| Playing on Android | ❔ | Not tested in the game yet. |
+| Playing on Android | ✅ | Tested 2026-12-08: into the game after the download. Single parts of the game are listed in the sections below. |
 
 ## Story and quests
 

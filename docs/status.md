@@ -13,7 +13,7 @@ every fix. For the story and quests, see [story.md](story.md).
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-08 (after v7.2.0-22).
+Last updated: 2026-12-08 (v7.2.0-23).
 
 ## Account and menus
 

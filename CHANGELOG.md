@@ -3,9 +3,12 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-23 (2026-12-08)
 
 ### Added
+- Android 7.2 support: the `OSRELAndroid7.2.0` region file with the client's real resource and data
+  versions. Login, the game download and playing were tested on a phone with an app built by
+  [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
 - `tools/android-mirror-7.2.0`: a guide and scripts for a local download mirror of the Android 7.2
   client. Graphics, voices and videos (76.3 GB) are downloaded from the official server and
   checked file by file; the game data is copied from a Waydroid client. The guide shows which

@@ -57,6 +57,15 @@ The mirror is a separate volume mounted at `/opt/gc-mirror`. It holds no data th
 
 The game data paths are the ones the 7.2 client asked for on the first phone test. `0000000000` is our own suffix from the region file; the official one is not known.
 
+**One silence file is older.** `blocks/00/29342328.blk` of the silence data exists only in the
+version that comes with the APK (752 bytes); the newer one (15 784 bytes) was never downloaded
+by the Waydroid client. The mirror's silence `data_versions` therefore lists the APK version
+(md5 `46a28b059aa8017751409eda49ebb32d`, hash `bf9ec4f324e5c0b6`, 752 bytes), and the region file
+names that list (md5 `9919a2ed2aa58aaeaa2b1e1671b0e26a`, hash `56c0b4d5cd98a2e0`, 521 bytes).
+The unchanged list is kept next to it as `data_versions.official-15784`. With the official list
+the client stops with error -9011, because the file size never matches. The `hash` field is
+xxHash64 of the file.
+
 The sub-folders for listed files follow these rules:
 
 | Listed name | Folder below `client/Android/` |

@@ -16,6 +16,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 ### Fixed
 - Login from the Android 7.2 client: the password it encrypts with the public half of
   `SigningKey.der` is now decrypted instead of failing with "RSA decryption failed".
+- Android download stopping with error -9011: the region file now names the mirror's silence data
+  list, which lists the silence file the APK ships instead of a newer one the mirror does not have.
 
 ## v7.2.0-22 (2026-12-06)
 

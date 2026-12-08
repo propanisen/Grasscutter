@@ -26,7 +26,7 @@
     "ClientDataVersion": 49008628,
     "ClientDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"09f2c36615dc806f67f55e3d2c8a0c8d\", \"hash\": \"a5c0e5e8d7899cd3\", \"fileSize\": 71416}",
     "ClientSilenceDataVersion": 48722240,
-    "ClientSilenceDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"3b3b38e5e0ca0d9fc3b6858f48229243\", \"hash\": \"a6d241f3fa6fee99\", \"fileSize\": 523}",
+    "ClientSilenceDataMd5": "{\"remoteName\": \"data_versions\", \"md5\": \"9919a2ed2aa58aaeaa2b1e1671b0e26a\", \"hash\": \"56c0b4d5cd98a2e0\", \"fileSize\": 521}",
     "ClientVersionSuffix": "0000000000",
     "ClientSilenceVersionSuffix": "0000000000",
     "UseGateserverDomainName": false,

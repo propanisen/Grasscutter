@@ -17,6 +17,30 @@ public final class GenericHandler implements Router {
     static final String SHIELD_CONFIG =
             "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"id\":6,\"game_key\":\"hk4e_global\",\"client\":\"PC\",\"identity\":\"I_IDENTITY\",\"guest\":false,\"ignore_versions\":\"\",\"scene\":\"S_NORMAL\",\"name\":\"\u539f\u795e\u6d77\u5916\",\"disable_regist\":false,\"enable_email_captcha\":false,\"thirdparty\":[],\"disable_mmt\":false,\"server_guest\":false,\"thirdparty_ignore\":{},\"enable_ps_bind_account\":false,\"thirdparty_login_configs\":{}}}";
 
+    private static final java.util.Set<String> SEEN_CONFIG_REQUESTS =
+            java.util.concurrent.ConcurrentHashMap.newKeySet();
+
+    /**
+     * Logs each distinct login-config request once with its query and client, so the requests of
+     * the PC and the Android client can be told apart.
+     */
+    static io.javalin.http.Handler logged(io.javalin.http.Handler handler) {
+        return ctx -> {
+            String query = ctx.queryString();
+            String line =
+                    ctx.method()
+                            + " "
+                            + ctx.path()
+                            + (query == null ? "" : "?" + query)
+                            + " | "
+                            + ctx.userAgent();
+            if (SEEN_CONFIG_REQUESTS.size() < 200 && SEEN_CONFIG_REQUESTS.add(line)) {
+                Grasscutter.getLogger().info("[Login config] {}", line);
+            }
+            handler.handle(ctx);
+        };
+    }
+
     private static void serverStatus(Context ctx) {
         // A dispatch-only node has no game server, and this used to throw there rather than
         // answer with zero.
@@ -64,10 +88,13 @@ public final class GenericHandler implements Router {
         // hk4e-sdk-os-static.hoyoverse.com
         routes.get(
                 "/hk4e_global/combo/granter/api/getConfig",
-                new HttpJsonResponse(
-                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"protocol\":true,\"qr_enabled\":false,\"log_level\":\"INFO\",\"announce_url\":\"https://webstatic-sea.hoyoverse.com/hk4e/announcement/index.html?sdk_presentation_style=fullscreen\\u0026sdk_screen_transparent=true\\u0026game_biz=hk4e_global\\u0026auth_appid=announcement\\u0026game=hk4e#/\",\"push_alias_type\":2,\"disable_ysdk_guard\":false,\"enable_announce_pic_popup\":true}}"));
+                logged(
+                        new HttpJsonResponse(
+                                "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"protocol\":true,\"qr_enabled\":false,\"log_level\":\"INFO\",\"announce_url\":\"https://webstatic-sea.hoyoverse.com/hk4e/announcement/index.html?sdk_presentation_style=fullscreen\\u0026sdk_screen_transparent=true\\u0026game_biz=hk4e_global\\u0026auth_appid=announcement\\u0026game=hk4e#/\",\"push_alias_type\":2,\"disable_ysdk_guard\":false,\"enable_announce_pic_popup\":true}}")));
         // hk4e-sdk-os-static.hoyoverse.com
-        routes.get("/hk4e_global/mdk/shield/api/loadConfig", new HttpJsonResponse(SHIELD_CONFIG));
+        routes.get(
+                "/hk4e_global/mdk/shield/api/loadConfig",
+                logged(new HttpJsonResponse(SHIELD_CONFIG)));
         // Test api?
         // abtest-api-data-sg.hoyoverse.com
         routes.post(
@@ -96,8 +123,9 @@ public final class GenericHandler implements Router {
         this.allRoutes(
                 routes,
                 "/hk4e_global/account/ma-passport/api/getConfig",
-                new HttpJsonResponse(
-                        "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"support_reactivate_account\":false,\"enable_ps_bind_account\":false,\"login_mode\":\"account_login\",\"guest_mode\":\"close\",\"realperson_mode\":\"none\",\"safeguard_type\":\"none\",\"apple_login_enabled\":false,\"facebook_login_enabled\":false,\"google_login_enabled\":false,\"twitter_login_enabled\":false}}"));
+                logged(
+                        new HttpJsonResponse(
+                                "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"support_reactivate_account\":false,\"enable_ps_bind_account\":false,\"login_mode\":\"account_login\",\"guest_mode\":\"close\",\"realperson_mode\":\"none\",\"safeguard_type\":\"none\",\"apple_login_enabled\":false,\"facebook_login_enabled\":false,\"google_login_enabled\":false,\"twitter_login_enabled\":false}}")));
         this.allRoutes(
                 routes,
                 "/hk4e_cn/account/ma-passport/api/getConfig",

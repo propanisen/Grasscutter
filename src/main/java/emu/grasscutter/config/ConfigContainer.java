@@ -236,6 +236,12 @@ public class ConfigContainer {
          */
         public boolean useIntegrationPassword = false;
 
+        /**
+         * Lets players create an account and change its password on the page /account, so nobody
+         * needs the server console for it.
+         */
+        public boolean webRegistration = true;
+
         public String[] defaultPermissions = {};
         public int maxPlayer = -1;
     }

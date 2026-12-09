@@ -166,6 +166,7 @@ public final class Grasscutter {
             httpServer.addRouter(GenericHandler.class);
             httpServer.addRouter(AnnouncementsHandler.class);
             httpServer.addRouter(FeedbackPageHandler.class);
+            httpServer.addRouter(AccountPageHandler.class);
             httpServer.addRouter(AuthenticationHandler.class);
             httpServer.addRouter(GachaHandler.class);
             httpServer.addRouter(DocumentationServerHandler.class);

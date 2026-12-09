@@ -20,6 +20,7 @@ Last updated: 2026-12-08 (v7.2.0-23).
 | Part | State | Notes |
 | --- | --- | --- |
 | Login, logging in again | ✅ | Fixed in v7.2.0-1: logging in a second time failed on saved quest data. |
+| Account page `/account` (create an account, change the password) | ❔ | Added after v7.2.0-23. Not tested on the server yet. |
 | Mail | ✅ | Fixed in v7.2.0-4: the mailbox kept "receiving mail". Every release sends its notes as a mail. |
 | Announcements board | ❌ | Does not load with the 7.2 client. Release notes come by mail instead. Hide the icon with ID 4, see [setup.md](setup.md#hiding-paimon-menu-icons). |
 | Paimon menu icons | ✅ | Any icon in the list can be hidden through `config.json`, see [setup.md](setup.md#hiding-paimon-menu-icons). |

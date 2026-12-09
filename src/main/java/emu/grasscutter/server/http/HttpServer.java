@@ -212,6 +212,9 @@ public final class HttpServer {
     }
 
     public static class UnhandledRequestRouter implements Router {
+        private static final java.util.Set<String> UNKNOWN =
+                java.util.concurrent.ConcurrentHashMap.newKeySet();
+
         @Override
         public void applyRoutes(RoutesConfig routes) {
             routes.error(
@@ -224,6 +227,11 @@ public final class HttpServer {
                                     .warn("[HTTP] Download mirror has no file {}", ctx.path());
                             ctx.result("");
                             return;
+                        }
+                        // Each unknown path once, so new client requests show up in the log.
+                        if (UNKNOWN.size() < 500 && UNKNOWN.add(ctx.method() + " " + ctx.path())) {
+                            Grasscutter.getLogger()
+                                    .info("[HTTP] No handler for {} {}", ctx.method(), ctx.path());
                         }
                         ctx.status(200);
                         ctx.contentType(ContentType.APPLICATION_JSON);

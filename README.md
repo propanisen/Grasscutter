@@ -76,7 +76,8 @@ You need Java 21, MongoDB, the 7.2.0 resource pack and a patched 7.2.0 game clie
 3. Start the server once with `./start.sh` (Windows: `ServerStart.cmd`). It writes `config.json`.
 4. Set `server.http.accessAddress` and `server.game.accessAddress` in `config.json` to the
    server's LAN IP, start it again, and open TCP `8088` and UDP `22101`.
-5. In the server console: `account create <name>`. Log in with that name and any password.
+5. Create an account at `http://<server>:8088/account` in a browser, or with `account create <name>`
+   in the server console. Log in with that name and password.
 
 The full guide, all settings (reward multiplier, Battle Pass, hiding menu icons), running it as a
 service and updating are in [docs/setup.md](docs/setup.md).

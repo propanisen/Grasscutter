@@ -5,6 +5,12 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Added
+- Account page at `http://<server>:8088/account`: players create their account and change its
+  password in the browser, on PC or phone, without the server console. In English and German.
+  An address can create at most three accounts per hour. `account.webRegistration` turns it off.
+- The log names every unknown web request path once, so new client requests are easy to find.
+
 ### Changed
 - The login window no longer offers Facebook and Twitter sign-in on PC and Android: they cannot
   work on a private server.

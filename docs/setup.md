@@ -60,13 +60,16 @@ played on a Debian 13 container.
 6. Start it again. The dispatch server listens on TCP `8088`, the game server on UDP `22101`.
    Open both in your firewall.
 
-7. Create an account in the server console. Accounts are not created automatically:
+7. Create an account. Players can do this themselves in a browser, on PC or phone:
 
    ```text
-   account create <name>
+   http://<server>:8088/account
    ```
 
-   In the game, log in with that name and any password.
+   The page also changes the password. In the game, log in with that name and password.
+   The server console still works too: `account create <name>`, then log in with any password;
+   on PC, the first password you enter becomes the account's password.
+   To turn the page off, set `account.webRegistration` to `false`.
 
 ## Settings
 

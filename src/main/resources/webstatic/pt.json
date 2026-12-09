@@ -20,6 +20,7 @@
   "captcha_success": "Código de verificação obtido com sucesso, verifique-o.",
   "change_password_success": "Senha alterada com sucesso",
   "check_network": "Verifique a conexão de rede ou atualize para tentar novamente.",
+  "combo_account_ensure_logout": "Confirmar logout",
   "combo_download_downloading": "Baixando recursos...",
   "combo_download_failed_title": "Falha ao baixar",
   "combo_download_finish_content": "Download concluído",

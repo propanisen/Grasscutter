@@ -20,6 +20,7 @@
   "captcha_success": "Code de vérification envoyé",
   "change_password_success": "Modification du mot de passe réussie",
   "check_network": "Vérifiez votre connexion internet et veuillez recommencer ultérieurement.",
+  "combo_account_ensure_logout": "Êtes-vous sûr(e) de vouloir vous déconnecter ?",
   "combo_download_downloading": "Téléchargement en cours...",
   "combo_download_failed_title": "Échec du téléchargement",
   "combo_download_finish_content": "Téléchargement terminé",

@@ -20,6 +20,7 @@
   "captcha_success": "發送驗證碼成功，請注意查收。",
   "change_password_success": "修改密碼成功",
   "check_network": "請檢查網路狀態或重新整理",
+  "combo_account_ensure_logout": "確認登出帳號？",
   "combo_download_downloading": "下載中…",
   "combo_download_failed_title": "下載失敗",
   "combo_download_finish_content": "下載完成",

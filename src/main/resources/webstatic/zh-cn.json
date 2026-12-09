@@ -20,6 +20,7 @@
   "captcha_success": "获取验证码成功，请注意查收。",
   "change_password_success": "修改密码成功",
   "check_network": "请检查网网络超时络状态或刷新重试",
+  "combo_account_ensure_logout": "确认登出账号",
   "combo_download_downloading": "下载中…",
   "combo_download_failed_title": "下载失败",
   "combo_download_finish_content": "下载完成",

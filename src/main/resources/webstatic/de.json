@@ -20,6 +20,7 @@
   "captcha_success": "Der Bestätigungscode wurde verschickt.",
   "change_password_success": "Passwortänderung erfolgreich",
   "check_network": "Überprüfe deine Internetverbindung oder lade die Seite erneut.",
+  "combo_account_ensure_logout": "Abmelden?",
   "combo_download_downloading": "Wird heruntergeladen ...",
   "combo_download_failed_title": "Herunterladen fehlgeschlagen",
   "combo_download_finish_content": "Herunterladen abgeschlossen.",

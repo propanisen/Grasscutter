@@ -20,6 +20,7 @@
   "captcha_success": "認証コードを送信しました。ご確認ください。",
   "change_password_success": "パスワード変更成功",
   "check_network": "インターネット接続をご確認ください",
+  "combo_account_ensure_logout": "ログアウトしますか？",
   "combo_download_downloading": "ダウンロード中…",
   "combo_download_failed_title": "Download failed",
   "combo_download_finish_content": "ダウンロード完了",

@@ -12,8 +12,7 @@ public class WebStaticVersionResponse implements Handler {
     private static void getPageResources(String path, Context ctx) {
         try (InputStream filestream = FileUtils.readResourceAsStream(path)) {
             ContentType fromExtension =
-                    ContentType.contentTypeByExtension(
-                            path.substring(path.lastIndexOf(".") + 1));
+                    ContentType.contentTypeByExtension(path.substring(path.lastIndexOf(".") + 1));
             ctx.contentType(
                     fromExtension != null ? fromExtension : ContentType.APPLICATION_OCTET_STREAM);
             ctx.result(filestream.readAllBytes());
@@ -33,6 +32,18 @@ public class WebStaticVersionResponse implements Handler {
         String file = ctx.path().substring(ctx.path().lastIndexOf("/") + 1);
         String requestFor = file.substring(file.indexOf("-") + 1);
 
-        getPageResources("/webstatic/" + requestFor, ctx);
+        getPageResources("/webstatic/" + bundledFile(requestFor), ctx);
+    }
+
+    /**
+     * The newer SDK of the Android client asks for region-qualified names such as de-de.json or
+     * ja-jp.json. Only zh-cn and zh-tw are bundled with a region; the others fall back to the
+     * language alone, otherwise the login window shows its raw keys.
+     */
+    static String bundledFile(String requestFor) {
+        if (Grasscutter.class.getResource("/webstatic/" + requestFor) != null) return requestFor;
+        int dash = requestFor.indexOf('-');
+        if (dash < 0 || requestFor.startsWith("zh-")) return requestFor;
+        return requestFor.substring(0, dash) + ".json";
     }
 }

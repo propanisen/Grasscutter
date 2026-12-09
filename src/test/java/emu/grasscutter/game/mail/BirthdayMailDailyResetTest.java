@@ -38,6 +38,8 @@ final class BirthdayMailDailyResetTest {
     void configureMail() {
         originalOptions = GAME_OPTIONS.birthdayMail;
         GAME_OPTIONS.birthdayMail = new BirthdayMailOptions();
+        // A character's birthday on the day the tests run would add a second mail.
+        GAME_OPTIONS.birthdayMail.characterLetters = false;
         today = GameDay.date(Utils.getCurrentSeconds());
     }
 

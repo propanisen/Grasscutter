@@ -9,6 +9,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The login window no longer offers Facebook and Twitter sign-in on PC and Android: they cannot
   work on a private server.
 
+### Fixed
+- Android login window showing raw text keys such as `combo_account_ensure_logout`: its newer SDK
+  asks for language files like `de-de.json`, which now fall back to the bundled `de.json`.
+
 ## v7.2.0-23 (2026-12-08)
 
 ### Added

@@ -20,6 +20,7 @@
   "captcha_success": "Verification code sent",
   "change_password_success": "Password successfully changed",
   "check_network": "Please check your Internet connection or refresh the page and try again",
+  "combo_account_ensure_logout": "Select \"OK\" to log out",
   "combo_download_downloading": "Downloading...",
   "combo_download_failed_title": "Download Failed",
   "combo_download_finish_content": "Download complete",

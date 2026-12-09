@@ -20,6 +20,7 @@
   "captcha_success": "Kode verifikasi terkirim.",
   "change_password_success": "Kata sandi berhasil diubah",
   "check_network": "Silakan periksa kembali jaringan, atau refresh dan coba kembali.",
+  "combo_account_ensure_logout": "Tekan \"OK\" untuk log out",
   "combo_download_downloading": "Mengunduh...",
   "combo_download_failed_title": "Gagal Mengunduh",
   "combo_download_finish_content": "Mengunduh selesai",

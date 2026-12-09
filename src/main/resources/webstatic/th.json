@@ -20,6 +20,7 @@
   "captcha_success": "รับรหัสยืนยันสำเร็จ โปรดตรวจสอบ",
   "change_password_success": "เปลี่ยนรหัสผ่านสำเร็จ",
   "check_network": "โปรดตรวจสอบสถานะการเชื่อมต่อของเครือข่ายหรือรีเฟรชแล้วลองอีกครั้ง",
+  "combo_account_ensure_logout": "ยืนยันการออกจากระบบ?",
   "combo_download_downloading": "กำลังดาวน์โหลด",
   "combo_download_failed_title": "การดาวน์โหลดล้มเหลว",
   "combo_download_finish_content": "ดาวน์โหลดเสร็จสิ้น",

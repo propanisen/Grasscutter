@@ -20,6 +20,7 @@
   "captcha_success": "Nhận mã xác nhận thành công, vui lòng chú ý kiểm tra.",
   "change_password_success": "Thay đổi mật khẩu thành công",
   "check_network": "Vui lòng kiểm tra đường truyền mạng hoặc thử lại",
+  "combo_account_ensure_logout": "Xác nhận đăng xuất tài khoản",
   "combo_download_downloading": "Đang tải...",
   "combo_download_failed_title": "Tải thất bại",
   "combo_download_finish_content": "Tải Xong",

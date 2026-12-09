@@ -20,6 +20,7 @@
   "captcha_success": "Код подтверждения отправлен",
   "change_password_success": "Пароль изменён успешно",
   "check_network": "Пожалуйста, проверьте своё соединение или обновите страницу и попробуйте снова",
+  "combo_account_ensure_logout": "Выйти из учётной записи?",
   "combo_download_downloading": "Загрузка...",
   "combo_download_failed_title": "Загрузка не удалась",
   "combo_download_finish_content": "Загрузка завершена",

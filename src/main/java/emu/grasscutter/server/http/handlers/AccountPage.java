@@ -15,72 +15,82 @@ final class AccountPage {
             <style>
               * { box-sizing: border-box; }
               body {
-                margin: 0; min-height: 100vh; display: flex; align-items: center;
-                justify-content: center; background: #ece5d8; color: #3b4255;
+                margin: 0; background: #ece5d8; color: #3b4255;
                 font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
               }
-              .wrap { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center;
-                      margin: 1.5rem; }
-              section {
-                width: 22rem; max-width: 100%; padding: 1.6rem 1.8rem;
-                background: #f8f4ec; border: 2px solid #d3bc8e; border-radius: 1rem;
+              /* Room below the form, so a field can scroll up above the on-screen keyboard. */
+              main { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem 70vh; }
+              .tabs { display: flex; gap: 0.5rem; margin-bottom: 0.8rem; }
+              .tabs button {
+                flex: 1; margin: 0; padding: 0.55rem; font-size: 1rem; font-weight: 600;
+                color: #6b7385; background: #f8f4ec; border: 2px solid #d3bc8e;
+                border-radius: 2rem;
               }
-              h1 { margin: 0 0 0.3rem; font-size: 1.6rem; color: #4a5366; }
-              p.note { margin: 0 0 1rem; font-size: 0.95rem; color: #6b7385; }
-              label { display: block; margin: 0.7rem 0 0.25rem; font-size: 0.95rem; }
+              .tabs button.on { color: #3b4255; background: #d3bc8e; }
+              section {
+                padding: 0.9rem 1.2rem; background: #f8f4ec; border: 2px solid #d3bc8e;
+                border-radius: 1rem;
+              }
+              section[hidden] { display: none; }
+              p.note { margin: 0 0 0.6rem; font-size: 0.9rem; color: #6b7385; }
+              .row { display: flex; align-items: center; gap: 0.8rem; margin: 0.45rem 0; }
+              label { flex: 0 0 38%; font-size: 0.95rem; }
               input {
-                width: 100%; padding: 0.6rem 0.8rem; font-size: 1rem; color: #3b4255;
+                flex: 1; min-width: 0; padding: 0.5rem 0.7rem; font-size: 1rem; color: #3b4255;
                 background: #fff; border: 1.5px solid #d3bc8e; border-radius: 0.5rem;
               }
-              button {
-                width: 100%; margin-top: 1.2rem; padding: 0.75rem; font-size: 1.05rem;
+              .send {
+                width: 100%; margin-top: 0.7rem; padding: 0.65rem; font-size: 1.05rem;
                 font-weight: 600; color: #3b4255; border: 0; border-radius: 2rem;
                 background: linear-gradient(#ffd780, #f2b134); cursor: pointer;
               }
-              button:disabled { opacity: 0.6; }
-              .msg { min-height: 1.4rem; margin-top: 0.8rem; font-size: 0.95rem; }
+              .send:disabled { opacity: 0.6; }
+              .msg { min-height: 1.3rem; margin-top: 0.5rem; font-size: 0.95rem; }
               .ok { color: #4e7a3a; } .err { color: #b5523b; }
             </style>
             </head>
             <body>
-            <div class="wrap">
-              <section>
-                <h1 data-t="regTitle">Create account</h1>
+            <main>
+              <div class="tabs">
+                <button type="button" data-tab="register" data-t="regTitle">Create account</button>
+                <button type="button" data-tab="password" data-t="pwTitle">Change password</button>
+              </div>
+              <section id="tab-register">
                 <p class="note" data-t="regNote">Then sign in with this name and password in the
                   game.</p>
                 <form id="register" action="/account/register">
-                  <label for="r-name" data-t="name">Account name</label>
-                  <input id="r-name" name="username" autocomplete="username" required>
-                  <label for="r-pass" data-t="password">Password</label>
-                  <input id="r-pass" name="password" type="password"
-                         autocomplete="new-password" required>
-                  <label for="r-rep" data-t="repeat">Repeat password</label>
-                  <input id="r-rep" name="repeat" type="password"
-                         autocomplete="new-password" required>
-                  <button data-t="regButton">Create account</button>
+                  <div class="row"><label for="r-name" data-t="name">Account name</label>
+                    <input id="r-name" name="username" autocomplete="username" required></div>
+                  <div class="row"><label for="r-pass" data-t="password">Password</label>
+                    <input id="r-pass" name="password" type="password"
+                           autocomplete="new-password" required></div>
+                  <div class="row"><label for="r-rep" data-t="repeat">Repeat password</label>
+                    <input id="r-rep" name="repeat" type="password"
+                           autocomplete="new-password" required></div>
+                  <button class="send" data-t="regButton">Create account</button>
                   <div class="msg" role="status"></div>
                 </form>
               </section>
-              <section>
-                <h1 data-t="pwTitle">Change password</h1>
+              <section id="tab-password" hidden>
                 <p class="note" data-t="pwNote">Forgot your password? Ask the person who runs
                   this server to reset it.</p>
                 <form id="password" action="/account/password">
-                  <label for="p-name" data-t="name">Account name</label>
-                  <input id="p-name" name="username" autocomplete="username" required>
-                  <label for="p-old" data-t="old">Current password</label>
-                  <input id="p-old" name="old" type="password" autocomplete="current-password">
-                  <label for="p-pass" data-t="newPassword">New password</label>
-                  <input id="p-pass" name="password" type="password"
-                         autocomplete="new-password" required>
-                  <label for="p-rep" data-t="repeat">Repeat password</label>
-                  <input id="p-rep" name="repeat" type="password"
-                         autocomplete="new-password" required>
-                  <button data-t="pwButton">Change password</button>
+                  <div class="row"><label for="p-name" data-t="name">Account name</label>
+                    <input id="p-name" name="username" autocomplete="username" required></div>
+                  <div class="row"><label for="p-old" data-t="old">Current password</label>
+                    <input id="p-old" name="old" type="password"
+                           autocomplete="current-password"></div>
+                  <div class="row"><label for="p-pass" data-t="newPassword">New password</label>
+                    <input id="p-pass" name="password" type="password"
+                           autocomplete="new-password" required></div>
+                  <div class="row"><label for="p-rep" data-t="repeat">Repeat password</label>
+                    <input id="p-rep" name="repeat" type="password"
+                           autocomplete="new-password" required></div>
+                  <button class="send" data-t="pwButton">Change password</button>
                   <div class="msg" role="status"></div>
                 </form>
               </section>
-            </div>
+            </main>
             <script>
             const T = {
               en: {
@@ -132,16 +142,24 @@ final class AccountPage {
             const t = T[lang];
             document.documentElement.lang = lang;
             document.querySelectorAll("[data-t]").forEach(e => { e.textContent = t[e.dataset.t]; });
-            // The Android login window opens this page with #/...forgot... or #/...register...
-            if (/forgot|password/i.test(location.hash)) {
-              const pw = document.getElementById("password").closest("section");
-              pw.parentNode.prepend(pw);
+            function show(tab) {
+              for (const b of document.querySelectorAll(".tabs button")) {
+                b.classList.toggle("on", b.dataset.tab === tab);
+                document.getElementById("tab-" + b.dataset.tab).hidden = b.dataset.tab !== tab;
+              }
             }
+            document.querySelectorAll(".tabs button")
+                .forEach(b => b.addEventListener("click", () => show(b.dataset.tab)));
+            // The Android login window opens this page with #/...forgot... or #/...register...
+            show(/forgot|password/i.test(location.hash) ? "password" : "register");
+            // On a phone the keyboard covers the lower half: move the field to the top.
+            document.querySelectorAll("input").forEach(i => i.addEventListener("focus", () =>
+              setTimeout(() => i.scrollIntoView({ block: "start", behavior: "smooth" }), 300)));
             for (const form of document.querySelectorAll("form")) {
               form.addEventListener("submit", async ev => {
                 ev.preventDefault();
                 const msg = form.querySelector(".msg");
-                const button = form.querySelector("button");
+                const button = form.querySelector(".send");
                 button.disabled = true;
                 let text, ok = false;
                 try {
@@ -158,6 +176,9 @@ final class AccountPage {
                 msg.textContent = text;
                 msg.className = "msg " + (ok ? "ok" : "err");
                 button.disabled = false;
+                // Close the on-screen keyboard so the answer is visible.
+                if (document.activeElement) document.activeElement.blur();
+                msg.scrollIntoView({ block: "center", behavior: "smooth" });
               });
             }
             </script>

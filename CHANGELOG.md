@@ -9,6 +9,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - On Android, "Register now" and "Forgot password" in the login window open the account page
   instead of an empty answer.
 
+### Changed
+- The PC login window no longer shows "Register now": it opened HoYoverse's own page, which
+  cannot create an account here. Android keeps the button, it opens the account page.
+- The log names each login-config request once with its query and client.
+
 ## v7.2.0-24 (2026-12-09)
 
 ### Added

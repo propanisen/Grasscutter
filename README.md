@@ -73,8 +73,13 @@ Players create their account themselves:
   page inside the game. **Forgot password** opens the same page, where the password can be
   changed.
 - **PC:** open `http://<server>:8088/account` in a browser. The PC login window shows no
-  **Register now** button, because it would open HoYoverse's own page. Its **Forgot password**
-  link still opens HoYoverse's page and does nothing for this server.
+  **Register now** button, because it would open HoYoverse's own page.
+
+> [!NOTE]
+> **Forgot password** in the PC login window cannot be turned off at the moment. It opens
+> HoYoverse's official page, which does nothing for this server. The game asks HoYoverse
+> directly whether to show the link, so the server cannot hide it. Use the account page's
+> *Change password* tab instead; a forgotten password is reset by the server owner.
 
 The page has two tabs, *Create account* and *Change password*. It is in 15 languages (English,
 German, French, Spanish, Portuguese, Italian, Russian, Turkish, Japanese, Korean, Simplified and

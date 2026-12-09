@@ -45,4 +45,10 @@ class AccountPageHandlerTest {
         for (int i = text.indexOf(part); i >= 0; i = text.indexOf(part, i + 1)) n++;
         return n;
     }
+
+    @Test
+    void theAndroidLoginWindowLinksLandOnThePage() {
+        assertEquals("/login-platform/mobile.html", AccountPageHandler.ANDROID_LOGIN_PLATFORM);
+        assertTrue(AccountPage.HTML.contains("location.hash"));
+    }
 }

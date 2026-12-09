@@ -132,6 +132,11 @@ final class AccountPage {
             const t = T[lang];
             document.documentElement.lang = lang;
             document.querySelectorAll("[data-t]").forEach(e => { e.textContent = t[e.dataset.t]; });
+            // The Android login window opens this page with #/...forgot... or #/...register...
+            if (/forgot|password/i.test(location.hash)) {
+              const pw = document.getElementById("password").closest("section");
+              pw.parentNode.prepend(pw);
+            }
             for (const form of document.querySelectorAll("form")) {
               form.addEventListener("submit", async ev => {
                 ev.preventDefault();

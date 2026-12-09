@@ -3,6 +3,12 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Changed
+- The login window no longer offers Facebook and Twitter sign-in on PC and Android: they cannot
+  work on a private server.
+
 ## v7.2.0-23 (2026-12-08)
 
 ### Added

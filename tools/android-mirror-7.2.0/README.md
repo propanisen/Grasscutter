@@ -6,9 +6,12 @@ This mirror lets Android clients download the 7.2 game files from your own serve
 - The server serves them with the region file, so phones on the same network fetch them locally.
 - Once the official servers move on to the next version, the mirror is the only remaining source of the 7.2 files.
 
-**Status:** ❔ Not tested with a phone yet.
-- Verified: the folder layout and the downloader. Each file is checked against the md5 of the official list.
-- Not done yet: serving the mirror from Grasscutter and the matching `OSRELAndroid7.2.0.json`.
+**Status:** ✅ Tested 2026-12-08 with a phone: the whole download came from the mirror at LAN speed.
+
+The mirror works with any server that runs Grasscutter: Linux or Windows, a normal PC, a VM or a
+container. The examples use `/opt/gc-mirror` as the folder; any folder with about 100 GB free
+space works, e.g. `D:\gc-mirror` on Windows. Tested so far only on Linux (a Debian container);
+on Windows the steps are written down but not tried yet.
 
 ## What the client downloads
 
@@ -26,13 +29,13 @@ This mirror lets Android clients download the 7.2 game files from your own serve
   - Each line carries an md5 and an xxHash64 (`hash`) of the file.
 - **Data and silence suffixes:** not stored on the device. This is why those files are copied from Waydroid instead of being downloaded.
 
-## Folder layout in the container
+## Folder layout
 
-The mirror is a separate volume mounted at `/opt/gc-mirror`. It holds no data that cannot be fetched again, so it is left out of backups.
+The mirror folder (here `/opt/gc-mirror`) can be a plain folder or a disk of its own. Only the game
+data cannot be fetched again (see step 3 below); everything else can be left out of backups.
 
 ```text
 /opt/gc-mirror/
-├── mirror_res.py, versions.json        copy of this folder
 ├── done.txt                            files mirror_res.py has finished
 ├── mirror.log
 ├── client_game_res/7.2_live/output_49008628_644b3d946e/client/Android/
@@ -77,38 +80,51 @@ The sub-folders for listed files follow these rules:
 
 The official server confirmed each rule, and `mirror_res.py` checks every file's md5.
 
-## Setting up a new container
+## Setting up the mirror
 
-1. **Add a volume of at least 100 GB** on the Proxmox host. It is mounted right away, without a restart:
+1. **Make a folder with at least 100 GB free**, on the server or a disk the server can read.
+   - On Proxmox, a volume for a container is mounted right away, without a restart:
+     `pct set <ct> -mp0 local-lvm:100,mp=/opt/gc-mirror,backup=0`
+
+2. **Download the resources.** This needs Python 3 and takes one to two hours. Stopping and
+   starting it again resumes where it stopped. Run it on the server, or on any PC and copy the
+   folder over afterwards.
+
+   Linux:
 
    ```sh
-   pct set <ct> -mp0 local-lvm:100,mp=/opt/gc-mirror,backup=0
+   python3 tools/android-mirror-7.2.0/mirror_res.py 4 /opt/gc-mirror
    ```
 
-2. **Download the resources** in the container. This takes one to two hours. Stopping and starting it again resumes where it stopped.
+   Windows (PowerShell):
 
-   ```sh
-   cp tools/android-mirror-7.2.0/{mirror_res.py,versions.json} /opt/gc-mirror/
-   tmux new -d -s gc-mirror 'python3 /opt/gc-mirror/mirror_res.py 4 2>&1 | tee -a /opt/gc-mirror/mirror.log'
+   ```powershell
+   py tools\android-mirror-7.2.0\mirror_res.py 4 D:\gc-mirror
    ```
 
-3. **Copy the game data.** Install the official game in Waydroid, let its download finish, then run on the PC:
+   The `4` is the number of parallel downloads.
+
+3. **Copy the game data.** It cannot be downloaded, so it comes from a client that downloaded
+   it. Install the official game in Waydroid (Linux), let its download finish, then run:
 
    ```sh
    sudo -v
-   tools/android-mirror-7.2.0/copy_data_from_waydroid.sh <backup-folder> root@<proxmox-host> <ct>
+   tools/android-mirror-7.2.0/copy_data_from_waydroid.sh <backup-folder> <mirror-folder>
    ```
 
-   - The script first copies the files into `<backup-folder>`, already sorted into the mirror's folders, then sends them to the container.
+   - `<mirror-folder>` is a folder on this PC (`/opt/gc-mirror`) or one on a Linux server over
+     SSH (`user@192.168.1.30:/opt/gc-mirror`). For a Windows server, leave it out and copy
+     `<backup-folder>` into `<mirror folder>\client_design_data\7.2_live\` yourself.
+   - The script first copies the files into `<backup-folder>`, already sorted into the mirror's
+     folders, then into the mirror.
    - Keep the backup. It is the only part of the mirror that cannot be downloaded again.
-   - A new container needs no Waydroid. Send the backup there:
+   - A new server needs no Waydroid: copy the backup into
+     `<mirror folder>/client_design_data/7.2_live/`.
 
-     ```sh
-     tar -C <backup-folder> -cf - . | ssh root@<proxmox-host> \
-         "pct exec <ct> -- bash -c 'mkdir -p /opt/gc-mirror/client_design_data/7.2_live && tar -C /opt/gc-mirror/client_design_data/7.2_live -xf -'"
-     ```
+4. **Point Grasscutter at the mirror.** In `config.json`, set `server.http.mirrorPath` to the
+   folder, e.g. `"/opt/gc-mirror"` or `"D:/gc-mirror"`, then restart Grasscutter.
 
-4. **Waydroid with an NVIDIA card** (Bazzite) needs a few extra steps:
+5. **Waydroid with an NVIDIA card** (Bazzite) needs a few extra steps:
    - `waydroid init` needs `-c https://ota.waydro.id/system -v https://ota.waydro.id/vendor`.
    - Run `waydroid-nvidia-setup` after `waydroid init`.
    - Enable `wd-venus` as a user service with `systemctl --user enable --now wd-venus`.

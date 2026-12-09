@@ -6,7 +6,8 @@ official res_versions lists and checks it against the md5 from the list.
 Finished files are recorded in <mirrorRoot>/done.txt, so the script can be
 stopped and started again at any time.
 
-Usage: python3 mirror_res.py [parallel downloads, default 4]
+Usage: python3 mirror_res.py [parallel downloads, default 4] [mirror folder]
+The mirror folder defaults to "mirrorRoot" in versions.json. Runs on Linux, Windows and macOS.
 """
 import hashlib
 import json
@@ -18,6 +19,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "versions.json")))
+if len(sys.argv) > 2:
+    CFG["mirrorRoot"] = sys.argv[2]
 OUTPUT = f"output_{CFG['res']['version']}_{CFG['res']['suffix']}/client/Android"
 BASE = f"{CFG['res']['officialBase']}/{CFG['branch']}/{OUTPUT}"
 ROOT = os.path.join(CFG["mirrorRoot"], "client_game_res", CFG["branch"], OUTPUT)

@@ -3,7 +3,7 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-24 (2026-12-09)
 
 ### Added
 - Account page at `http://<server>:8088/account`: players create their account and change its
@@ -12,6 +12,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - The log names every unknown web request path once, so new client requests are easy to find.
 
 ### Changed
+- The Android download mirror guide and scripts work with any server, Linux or Windows, not only
+  a Proxmox container. `mirror_res.py` takes the mirror folder as second argument.
 - The login window no longer offers Facebook and Twitter sign-in on PC and Android: they cannot
   work on a private server.
 

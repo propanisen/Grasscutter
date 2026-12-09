@@ -8,19 +8,18 @@
 # once the official servers move on, it is the only copy.
 #
 # The backup already has the mirror's layout: its content goes to
-# /opt/gc-mirror/client_design_data/7.2_live/ as it is.
+# <mirror folder>/client_design_data/7.2_live/ as it is.
 #
 # Usage:
 #   sudo -v
-#   copy_data_from_waydroid.sh <backup-folder> [root@<proxmox-host> <container-id>]
-# Without the last two arguments only the backup is made.
+#   copy_data_from_waydroid.sh <backup-folder> [<mirror-folder>]
+# <mirror-folder> is a folder on this PC (e.g. /opt/gc-mirror) or one on the server over SSH
+# (e.g. user@192.168.1.30:/opt/gc-mirror). Without it only the backup is made.
 set -euo pipefail
 
 BACKUP=${1:?backup folder, e.g. ~/Grasscutter-Android/server-mirror/client_design_data/7.2_live}
-HOST=${2:-}
-CT=${3:-}
+MIRROR=${2:-}
 SRC=${WAYDROID_FILES:-$HOME/.local/share/waydroid/data/media/0/Android/data/com.miHoYo.GenshinImpact/files}
-DEST=/opt/gc-mirror/client_design_data/7.2_live
 # Paths the client asks the mirror for; the versions come from the region file.
 DATA_DIR=output_49008628_0000000000/client/General/AssetBundles
 SILENCE_DIR=output_48722240_0000000000/client_silence/General/AssetBundles
@@ -54,8 +53,19 @@ for line in sys.stdin:
 copy_set data_versions "$DATA_DIR"
 copy_set silence_data_versions "$SILENCE_DIR"
 
-if [ -n "$HOST" ]; then
-  tar -C "$BACKUP" -cf - . |
-    ssh "$HOST" "pct exec $CT -- bash -c 'mkdir -p $DEST && tar -C $DEST -xf -'"
-  echo "Copied them to $DEST in container $CT."
+if [ -n "$MIRROR" ]; then
+  SUB=client_design_data/7.2_live
+  case "$MIRROR" in
+    *:*)
+      HOST=${MIRROR%%:*}
+      DEST="${MIRROR#*:}/$SUB"
+      tar -C "$BACKUP" -cf - . | ssh "$HOST" "mkdir -p '$DEST' && tar -C '$DEST' -xf -"
+      ;;
+    *)
+      DEST="$MIRROR/$SUB"
+      mkdir -p "$DEST"
+      tar -C "$BACKUP" -cf - . | tar -C "$DEST" -xf -
+      ;;
+  esac
+  echo "Copied them to $DEST."
 fi

@@ -76,7 +76,10 @@ Players create their account themselves:
   **Register now** button, because it would open HoYoverse's own page. Its **Forgot password**
   link still opens HoYoverse's page and does nothing for this server.
 
-The page has two tabs, *Create account* and *Change password*, in English and German.
+The page has two tabs, *Create account* and *Change password*. It is in 15 languages (English,
+German, French, Spanish, Portuguese, Italian, Russian, Turkish, Japanese, Korean, Simplified and
+Traditional Chinese, Thai, Vietnamese, Indonesian) and follows the device language; `?lang=fr`
+in the address picks one. Other languages fall back to English.
 A forgotten password can only be reset by the server owner. `account.webRegistration` in
 `config.json` turns the page off.
 

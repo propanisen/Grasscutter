@@ -30,13 +30,16 @@ class AccountPageHandlerTest {
     }
 
     @Test
-    void thePageHasBothFormsInEnglishAndGerman() {
+    void thePageHasBothFormsInEveryLanguage() {
         String html = AccountPage.HTML;
         assertTrue(html.contains("action=\"/account/register\""));
         assertTrue(html.contains("action=\"/account/password\""));
         for (Result r : Result.values()) {
             if (r == Result.OK) continue;
-            assertEquals(2, count(html, r.name() + ":"), r.name() + " needs en and de text");
+            assertEquals(
+                    15,
+                    count(html, r.name() + ":"),
+                    r.name() + " needs a text in all 15 languages");
         }
     }
 

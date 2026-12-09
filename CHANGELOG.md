@@ -8,6 +8,8 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 ### Added
 - On Android, "Register now" and "Forgot password" in the login window open the account page
   instead of an empty answer.
+- The account page is in 15 languages. It follows the device language, `?lang=` in the address
+  picks one, other languages fall back to English.
 
 ### Changed
 - The PC login window no longer shows "Register now": it opened HoYoverse's own page, which

@@ -65,6 +65,21 @@ script for an Android 7.2 app that asks for the server's address at every start 
 game traffic there. The game's 78 GB download can come from the server too, see
 [Android download mirror](docs/setup.md#android-download-mirror).
 
+## Accounts without the server console
+
+Players create their account themselves:
+
+- **Android:** tap **Register now** in the game's login window. It opens the server's account
+  page inside the game. **Forgot password** opens the same page, where the password can be
+  changed.
+- **PC:** open `http://<server>:8088/account` in a browser. The PC login window shows no
+  **Register now** button, because it would open HoYoverse's own page. Its **Forgot password**
+  link still opens HoYoverse's page and does nothing for this server.
+
+The page has two tabs, *Create account* and *Change password*, in English and German.
+A forgotten password can only be reset by the server owner. `account.webRegistration` in
+`config.json` turns the page off.
+
 ## Quick start
 
 You need Java 21, MongoDB, the 7.2.0 resource pack and a patched 7.2.0 game client.

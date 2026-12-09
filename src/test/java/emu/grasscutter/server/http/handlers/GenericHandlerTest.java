@@ -16,4 +16,11 @@ class GenericHandlerTest {
         assertTrue(data.getAsJsonObject("thirdparty_login_configs").isEmpty());
         assertFalse(data.get("guest").getAsBoolean());
     }
+
+    @Test
+    void registeringIsOffOnlyOutsideAndroid() {
+        assertTrue(GenericHandler.shieldConfig("2").contains("\"disable_regist\":false"));
+        assertTrue(GenericHandler.shieldConfig("3").contains("\"disable_regist\":true"));
+        assertTrue(GenericHandler.shieldConfig(null).contains("\"disable_regist\":true"));
+    }
 }

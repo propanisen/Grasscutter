@@ -41,6 +41,22 @@ public final class GenericHandler implements Router {
         };
     }
 
+    /**
+     * Android ({@code client=2}) opens "Register now" and "Forgot password" through the proxy, so
+     * they reach the server's account page. The PC login window opens HoYoverse's own pages, which
+     * cannot work here, so registering is switched off for every other client.
+     */
+    static String shieldConfig(String client) {
+        return "2".equals(client)
+                ? SHIELD_CONFIG
+                : SHIELD_CONFIG.replace("\"disable_regist\":false", "\"disable_regist\":true");
+    }
+
+    private static void shieldConfig(Context ctx) {
+        ctx.contentType(io.javalin.http.ContentType.APPLICATION_JSON);
+        ctx.result(shieldConfig(ctx.queryParam("client")));
+    }
+
     private static void serverStatus(Context ctx) {
         // A dispatch-only node has no game server, and this used to throw there rather than
         // answer with zero.
@@ -92,9 +108,7 @@ public final class GenericHandler implements Router {
                         new HttpJsonResponse(
                                 "{\"retcode\":0,\"message\":\"OK\",\"data\":{\"protocol\":true,\"qr_enabled\":false,\"log_level\":\"INFO\",\"announce_url\":\"https://webstatic-sea.hoyoverse.com/hk4e/announcement/index.html?sdk_presentation_style=fullscreen\\u0026sdk_screen_transparent=true\\u0026game_biz=hk4e_global\\u0026auth_appid=announcement\\u0026game=hk4e#/\",\"push_alias_type\":2,\"disable_ysdk_guard\":false,\"enable_announce_pic_popup\":true}}")));
         // hk4e-sdk-os-static.hoyoverse.com
-        routes.get(
-                "/hk4e_global/mdk/shield/api/loadConfig",
-                logged(new HttpJsonResponse(SHIELD_CONFIG)));
+        routes.get("/hk4e_global/mdk/shield/api/loadConfig", logged(GenericHandler::shieldConfig));
         // Test api?
         // abtest-api-data-sg.hoyoverse.com
         routes.post(

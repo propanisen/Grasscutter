@@ -3,7 +3,7 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-26 (2026-12-10)
 
 ### Added
 - On PC, "Register now" and "Forgot password" open the account page when the game is started

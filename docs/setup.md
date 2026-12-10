@@ -73,6 +73,11 @@ played on a Debian 13 container.
    on PC, the first password you enter becomes the account's password.
    To turn the page off, set `account.webRegistration` to `false`.
 
+8. Log in. The first login on a new server is slower than later ones, which is normal: the first
+   time a player enters the world, the server loads the world's scripts (about half a minute) and
+   saves a map of the world to `cache/`, which later logins reuse. The game's own loading screen
+   can also take about a minute when the game is on a hard disk.
+
 ## Settings
 
 All settings are in `config.json` next to the jar. Restart the server after editing it, unless

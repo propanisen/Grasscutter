@@ -28,14 +28,14 @@ Found while playing, and fixed:
 | Amber's flight exam | Fast gliding skipped the ring checkpoints, so the exam timed out. | v7.2.0-18 |
 | Viewpoints | Looking at one did nothing. | after v7.2.0-18 |
 | Achievements | None were granted for quests, regions, waypoints or chests. | after v7.2.0-18 |
-| "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | Unreleased (not yet tested in the game) |
+| "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | Unreleased (tested in the game 2026-12-10) |
 
 Still open:
 
 - The door of the Knights of Favonius headquarters shows no way in.
-- "Chasing Shadows" (Fatui hideout): after two talks and one fight, the fourth room with the
-  chest did not go on (2026-12-10). Leaving the hideout resets the quest, so the cause is not
-  known yet.
+- "Chasing Shadows" (Fatui hideout): with the marker fix, the three rooms needed for the key
+  were done (2026-12-10). Whether the chest with the key and the rest of the quest work is not
+  checked yet.
 
 If a quest gets stuck for you, please open an issue with the quest name and the step it shows.
 

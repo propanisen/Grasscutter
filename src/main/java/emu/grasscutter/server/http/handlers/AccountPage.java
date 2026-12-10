@@ -14,6 +14,8 @@ final class AccountPage {
             <title>Grasscutter 7.2.0 - Account</title>
             <style>
               * { box-sizing: border-box; }
+              /* Phones keep 16px; the wide in-game browser on PC scales the page up. */
+              html { font-size: clamp(16px, 1.3vw, 26px); }
               body {
                 margin: 0; background: #ece5d8; color: #3b4255;
                 font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;

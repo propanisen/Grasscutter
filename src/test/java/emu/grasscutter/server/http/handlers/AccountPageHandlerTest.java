@@ -50,8 +50,9 @@ class AccountPageHandlerTest {
     }
 
     @Test
-    void theAndroidLoginWindowLinksLandOnThePage() {
+    void theLoginWindowLinksLandOnThePage() {
         assertEquals("/login-platform/mobile.html", AccountPageHandler.ANDROID_LOGIN_PLATFORM);
+        assertEquals("/login-platform/index.html", AccountPageHandler.PC_LOGIN_PLATFORM);
         assertTrue(AccountPage.HTML.contains("location.hash"));
     }
 }

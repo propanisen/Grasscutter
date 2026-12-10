@@ -18,9 +18,7 @@ class GenericHandlerTest {
     }
 
     @Test
-    void registeringIsOffOnlyOutsideAndroid() {
-        assertTrue(GenericHandler.shieldConfig("2").contains("\"disable_regist\":false"));
-        assertTrue(GenericHandler.shieldConfig("3").contains("\"disable_regist\":true"));
-        assertTrue(GenericHandler.shieldConfig(null).contains("\"disable_regist\":true"));
+    void registeringIsOnForEveryClient() {
+        assertTrue(GenericHandler.SHIELD_CONFIG.contains("\"disable_regist\":false"));
     }
 }

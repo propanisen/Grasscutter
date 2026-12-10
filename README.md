@@ -72,14 +72,13 @@ Players create their account themselves:
 - **Android:** tap **Register now** in the game's login window. It opens the server's account
   page inside the game. **Forgot password** opens the same page, where the password can be
   changed.
-- **PC:** open `http://<server>:8088/account` in a browser. The PC login window shows no
-  **Register now** button, because it would open HoYoverse's own page.
-
-> [!NOTE]
-> **Forgot password** in the PC login window cannot be turned off at the moment. It opens
-> HoYoverse's official page, which does nothing for this server. The game asks HoYoverse
-> directly whether to show the link, so the server cannot hide it. Use the account page's
-> *Change password* tab instead; a forgotten password is reset by the server owner.
+- **PC with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.0 or newer:** click
+  **Register now** or **Forgot password** in the login window. The launcher routes the game's
+  built-in browser to the server, so both open the server's account page and nothing goes to
+  HoYoverse. This is on by default.
+- **PC with another launcher:** open `http://<server>:8088/account` in a browser. **Register
+  now** and **Forgot password** in the login window open HoYoverse's own pages there, which do
+  nothing for this server.
 
 The page has two tabs, *Create account* and *Change password*. It is in 15 languages (English,
 German, French, Spanish, Portuguese, Italian, Russian, Turkish, Japanese, Korean, Simplified and

@@ -42,19 +42,13 @@ public final class GenericHandler implements Router {
     }
 
     /**
-     * Android ({@code client=2}) opens "Register now" and "Forgot password" through the proxy, so
-     * they reach the server's account page. The PC login window opens HoYoverse's own pages, which
-     * cannot work here, so registering is switched off for every other client.
+     * The login window's "Register now" and "Forgot password" open the server's account page: on
+     * Android through AnimeGamesProxy, on PC when GCLauncher routes the in-game browser to the
+     * server. So registering stays on for every client.
      */
-    static String shieldConfig(String client) {
-        return "2".equals(client)
-                ? SHIELD_CONFIG
-                : SHIELD_CONFIG.replace("\"disable_regist\":false", "\"disable_regist\":true");
-    }
-
     private static void shieldConfig(Context ctx) {
         ctx.contentType(io.javalin.http.ContentType.APPLICATION_JSON);
-        ctx.result(shieldConfig(ctx.queryParam("client")));
+        ctx.result(SHIELD_CONFIG);
     }
 
     private static void serverStatus(Context ctx) {

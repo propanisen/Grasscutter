@@ -24,11 +24,15 @@ import java.util.Map;
 public final class AccountPageHandler implements Router {
     public static final String PATH = "/account";
 
-    /**
-     * The page the Android login window opens for "Register now" and "Forgot password". On PC
-     * the login window loads these pages from HoYoverse directly, so they never reach the server.
-     */
+    /** The page the Android login window opens for "Register now" and "Forgot password". */
     static final String ANDROID_LOGIN_PLATFORM = "/login-platform/mobile.html";
+
+    /**
+     * The same for the PC login window. Its browser reaches the server only when GCLauncher routes
+     * it here; otherwise it loads HoYoverse's page.
+     */
+    static final String PC_LOGIN_PLATFORM = "/login-platform/index.html";
+
     static final int MIN_PASSWORD = 6;
 
     /** BCrypt reads at most 72 bytes; longer passwords would be cut without telling anyone. */
@@ -61,6 +65,7 @@ public final class AccountPageHandler implements Router {
     public void applyRoutes(RoutesConfig routes) {
         routes.get(PATH, AccountPageHandler::page);
         routes.get(ANDROID_LOGIN_PLATFORM, AccountPageHandler::page);
+        routes.get(PC_LOGIN_PLATFORM, AccountPageHandler::page);
         routes.post(PATH + "/register", AccountPageHandler::register);
         routes.post(PATH + "/password", AccountPageHandler::changePassword);
     }

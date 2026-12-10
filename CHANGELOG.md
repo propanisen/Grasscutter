@@ -3,6 +3,18 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Added
+- On PC, "Register now" and "Forgot password" open the account page when the game is started
+  with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.0 or newer. The launcher routes
+  the game's built-in browser to the server; the server answers `/login-platform/index.html`
+  with the account page.
+
+### Changed
+- "Register now" is shown on PC again.
+- The account page scales up its text in wide windows such as the PC game's browser.
+
 ## v7.2.0-25 (2026-12-10)
 
 ### Added

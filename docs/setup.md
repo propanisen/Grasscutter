@@ -67,6 +67,8 @@ played on a Debian 13 container.
    ```
 
    The page also changes the password. In the game, log in with that name and password.
+   Inside the game, **Register now** opens the same page on Android, and on PC when the game
+   is started with GCLauncher 0.5.0 or newer.
    The server console still works too: `account create <name>`, then log in with any password;
    on PC, the first password you enter becomes the account's password.
    To turn the page off, set `account.webRegistration` to `false`.

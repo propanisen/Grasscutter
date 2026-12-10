@@ -6,10 +6,13 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 ## Played in the game
 
-Last updated: 2026-12-06.
+Last updated: 2026-12-10.
 
 The game is being played from a new account. Progress so far: **Adventure Rank 27, World
 Level 2, in Mondstadt.** Logging out and back in continues where it stopped.
+
+Main story works up to: **The Exiled Heavy Knight Knows How to Game the System** (played in
+the game on 2026-12-10, everything on the way worked).
 
 Found while playing, and fixed:
 

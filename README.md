@@ -21,7 +21,7 @@ fix where possible.
 | ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
 | ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level in the menu does not work. |
 | ✅ | Wishes, shops | Genesis Crystals for outfits come by welcome mail. |
-| 🟡 | Story | Server-side up to Sumeru Act V; played in the game through the start of Mondstadt. [More](docs/story.md) |
+| 🟡 | Story | Server-side up to Sumeru Act V; played in the game up to “Behind the Scenes” in Mondstadt. [More](docs/story.md) |
 | 🟡 | Achievements | Quests, regions, waypoints and chests are granted; many other kinds are not checked yet. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items work; levels, tasks and rewards do not. |
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |

@@ -6,10 +6,14 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 ## Played in the game
 
-Last updated: 2026-12-06.
+Last updated: 2026-12-10.
 
 The game is being played from a new account. Progress so far: **Adventure Rank 27, World
 Level 2, in Mondstadt.** Logging out and back in continues where it stopped.
+
+Main story works up to: **Behind the Scenes** (the last Archon Quest finished on the played
+account, read from the server's database on 2026-12-10; the next one, "State of the Holy Lyre
+der Himmel", is not started yet).
 
 Found while playing, and fixed:
 

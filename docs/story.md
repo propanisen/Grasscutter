@@ -8,12 +8,12 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 Last updated: 2026-12-10.
 
-The game is being played from a new account. Progress so far: **Adventure Rank 27, World
-Level 2, in Mondstadt.** Logging out and back in continues where it stopped.
+The game is being played from a new account. Progress so far: **Adventure Rank 41, in
+Mondstadt.** Logging out and back in continues where it stopped.
 
 Main story works up to: **Behind the Scenes** (the last Archon Quest finished on the played
-account, read from the server's database on 2026-12-10; the next one, "State of the Holy Lyre
-der Himmel", is not started yet).
+account, read from the server's database on 2026-12-10). The next one, "Chasing Shadows", is
+being played; it stops in the Fatui hideout (see *Still open* below).
 
 Found while playing, and fixed:
 

@@ -222,6 +222,7 @@ public final class GameServerPacketHandler {
                 };
                 logger.debug(line, args);
             }
+            UnhandledPacketLog.note(session, opcode, payload);
             if (session.getPlayer() != null) {
                 emu.grasscutter.game.systems.ReliquaryDustSystem.noteRecvOpcode(
                         session.getPlayer(), opcode);

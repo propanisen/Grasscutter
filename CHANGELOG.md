@@ -5,6 +5,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Added
+- `logs/unhandled-packets.log`: requests from the client that the server has no handler for,
+  each opcode once per login, with player, scene and the first bytes. When the game hangs
+  waiting for an answer, the missing request is listed there.
+
 ### Fixed
 - Scripts can remove monsters and gadgets of another group with `KillGroupEntity` again. In
   the Fatui hideout ("Chasing Shadows") the waypoint markers of finished rooms stayed and kept

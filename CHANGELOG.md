@@ -3,6 +3,13 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+- Scripts can remove monsters and gadgets of another group with `KillGroupEntity` again. In
+  the Fatui hideout ("Chasing Shadows") the waypoint markers of finished rooms stayed and kept
+  pointing at them.
+
 ## v7.2.0-26 (2026-12-10)
 
 ### Added

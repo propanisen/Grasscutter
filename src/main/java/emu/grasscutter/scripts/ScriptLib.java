@@ -32,6 +32,7 @@ import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.server.packet.send.PacketScenePlayerLocationNotify;
 import io.netty.util.concurrent.FastThreadLocal;
 import java.util.*;
+import java.util.function.BiFunction;
 import java.util.function.Supplier;
 import javax.annotation.Nullable;
 import lombok.val;
@@ -184,7 +185,7 @@ public class ScriptLib {
             var entity =
                     getSceneScriptManager()
                             .getScene()
-                            .getEntityByConfigId(o.config_id, getCurrentGroup().get().id);
+                            .getEntityByConfigId(o.config_id, group.id);
             if (entity == null) {
                 return;
             }
@@ -193,6 +194,10 @@ public class ScriptLib {
         return 0;
     }
 
+    /**
+     * Kills the listed entities of {@code group}, which need not be the calling group: in the
+     * Fatui hideout (scene 20023) each room removes its waypoint marker from group 220023012.
+     */
     private int killGroupEntityWithTable(
             SceneScriptManager sceneScriptManager, SceneGroup group, LuaTable lists) {
 
@@ -208,17 +213,23 @@ public class ScriptLib {
             targets[targetsIndex] = gadgetList.get(i).optint(-1);
         }
 
-        for (int cfgId : targets) {
-            var entity =
-                    getSceneScriptManager()
-                            .getScene()
-                            .getEntityByConfigId(cfgId, getCurrentGroup().get().id);
-            if (entity == null || cfgId == 0) {
-                continue;
-            }
-            getSceneScriptManager().getScene().killEntity(entity, 0);
+        var scene = getSceneScriptManager().getScene();
+        for (var entity : groupEntitiesToKill(group.id, targets, scene::getEntityByConfigId)) {
+            scene.killEntity(entity, 0);
         }
         return 0;
+    }
+
+    /** The entities with these config ids in group {@code groupId}; ids not found are skipped. */
+    static <E> List<E> groupEntitiesToKill(
+            int groupId, int[] configIds, BiFunction<Integer, Integer, E> lookup) {
+        var found = new ArrayList<E>();
+        for (int cfgId : configIds) {
+            if (cfgId <= 0) continue;
+            var entity = lookup.apply(cfgId, groupId);
+            if (entity != null) found.add(entity);
+        }
+        return found;
     }
 
     private void printLog(String source, String msg) {

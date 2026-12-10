@@ -72,7 +72,7 @@ Players create their account themselves:
 - **Android:** tap **Register now** in the game's login window. It opens the server's account
   page inside the game. **Forgot password** opens the same page, where the password can be
   changed.
-- **PC with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.0 or newer:** click
+- **PC with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.1 or newer:** click
   **Register now** or **Forgot password** in the login window. The launcher routes the game's
   built-in browser to the server, so both open the server's account page and nothing goes to
   HoYoverse. This is on by default.

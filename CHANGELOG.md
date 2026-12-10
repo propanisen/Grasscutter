@@ -7,7 +7,7 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ### Added
 - On PC, "Register now" and "Forgot password" open the account page when the game is started
-  with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.0 or newer. The launcher routes
+  with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.1 or newer. The launcher routes
   the game's built-in browser to the server; the server answers `/login-platform/index.html`
   with the account page.
 

@@ -32,6 +32,13 @@ Found while playing, and fixed:
 
 Still open:
 
+- *Caribert*, *Destined Encounter* (tested 2026-12-11 on a test account set up with
+  `quest chapters`): the act shows up in the quest log after Sumeru Act V and its first steps
+  work. Step 800907 waits for a scene that never plays, and the house it leads to (scene 20180)
+  is empty. The scene scripts of group 133302739 and of scene 20180 are missing from every
+  resource pack the server has; without them the people to talk to are not there. Getting past
+  this needs `quest finish`.
+
 - The door of the Knights of Favonius headquarters showed no way in. Probably expected: at the time the player was early in a quest that had not opened it yet. Not checked again.
 - "Chasing Shadows" (Fatui hideout): with the marker fix, the three rooms needed for the key
   were done (2026-12-10). Whether the chest with the key and the rest of the quest work is not
@@ -74,7 +81,7 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter III Act III, *Like a Triumphant Hero* to *The Four at Loggerheads* | complete |
 | Chapter III Act IV, *The Missing Village Keepers* to *Secret of the Scorching Desert* | complete |
 | Chapter III Act V, *Through the Predawn Night* to *A Toast to Victory* | complete |
-| Chapter III Act VI *Caribert*, *Destined Encounter* to *Portended Fate* | complete; started by the act start rules |
+| Chapter III Act VI *Caribert*, *Destined Encounter* to *Portended Fate* | complete; started by the act start rules. In the game it starts (tested 2026-12-11) but stops in *Destined Encounter*: see below |
 | *Inversion of Genesis* (chapter 1307), *The Night-Bird Falls at the Curtain's Call* to *The Kabukimono's Finale* | stops at step 303125 in *The Kabukimono's Finale* |
 | Chapter IV Act I (Fontaine), *Soloist's Prologue* to *The City of Rains and Remembrance* | stops at step 400518 in *The City of Rains and Remembrance* |
 | Chapter IV Act II and later | not reached |

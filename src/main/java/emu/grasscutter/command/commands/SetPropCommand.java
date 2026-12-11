@@ -172,7 +172,7 @@ public final class SetPropCommand implements CommandHandler {
                     CommandOutput.sendTranslatedMessage(
                             sender, "commands.generic.set_to", prop.name, requestedValue.text());
                 } else {
-                    String uidStr = targetPlayer.getAccount().getId();
+                    String uidStr = Integer.toString(targetPlayer.getUid());
                     CommandOutput.sendTranslatedMessage(
                             sender,
                             "commands.generic.set_for_to",

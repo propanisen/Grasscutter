@@ -19,9 +19,11 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   chapters whose main quests are marked finished first (`StoryChapterSeed`).
 - `quest chapters <list>` (e.g. `quest chapters 1001-1306,2031 @4`) does the same for a test
   account: every main quest of the chapters is marked finished, without rewards, items or map
-  unlocks. Not for a player's own account.
+  unlocks. Not for a player's own account. It also opens Paimon, quest navigation and the
+  tutorial hints, which the client opens itself during the prologue, and turns on gliding.
 
 ### Fixed
+- `prop … @uid` named the account id instead of the player's UID in its answer.
 - Start conditions from the 5.0 and 6.5 data that are only a filler (`QUEST_COND_UNKNOWN [0, 0]`)
   are no longer put in. Nothing fulfils them, so *Caribert* stopped after its first step; the
   steps keep their 7.2 condition now.

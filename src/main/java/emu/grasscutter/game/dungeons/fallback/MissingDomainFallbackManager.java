@@ -904,6 +904,11 @@ public final class MissingDomainFallbackManager {
         };
     }
 
+    /** Whether this domain scene has a built-in stand-in for its missing scripts. */
+    public static boolean hasFallback(int sceneId) {
+        return CONFIGS_BY_SCENE.containsKey(sceneId);
+    }
+
     public static void install(Scene scene, DungeonData dungeonData) {
         if (scene == null || dungeonData == null) {
             return;

@@ -36,8 +36,9 @@ Still open:
   `quest chapters`): the act shows up in the quest log after Sumeru Act V and its first steps
   work. Step 800907 waits for a scene that never plays, and the house it leads to (scene 20180)
   is empty. The scene scripts of group 133302739 and of scene 20180 are missing from every
-  resource pack the server has; without them the people to talk to are not there. Getting past
-  this needs `quest finish`.
+  resource pack the server has; without them the people to talk to are not there. Since then the
+  server skips such steps (see [Missing scene scripts](#missing-scene-scripts)); not yet tested
+  in the game.
 
 - The door of the Knights of Favonius headquarters showed no way in. Probably expected: at the time the player was early in a quest that had not opened it yet. Not checked again.
 - "Chasing Shadows" (Fatui hideout): with the marker fix, the three rooms needed for the key
@@ -109,6 +110,76 @@ Two more gaps come from the same data loss:
 - **Missing quest actions.** The 7.2 data lost the actions of about 4500 steps that spawn
   chests, monsters or NPCs. They are put back from the 6.5 data (`restored_execs_6_5.json`).
   A step that was already running before an update does not run them again.
+
+### Missing scene scripts
+
+The biggest gap after Sumeru Act V cannot be fixed from data. A game server needs a script for
+every scene and every group of people, monsters, gadgets and triggers in it (`Scripts/Scene/`).
+These scripts run only on the official servers and never ship with the game client. All community
+resource packs carry scripts that leaked from older server builds; for newer content there are
+none. A scene without its block scripts loads empty, a group without its script never appears.
+The quest then waits for a person, a sphere or a domain that is not there. *Caribert* stopped
+this way in the game (2026-12-11): the sphere of step 800911 belongs to group 133302739, which
+has no script.
+
+The server counts a quest step as unplayable when it must enter or finish a domain whose scene
+has no block script, when its guide points into a scene other than the open world without block
+scripts, when it must clear the monsters of a group without a script, or when its actions address
+a group without a script. Numbers for the 7.2 data with the scripts of the resource pack this
+server runs with:
+
+| Quest type | Main quests | with unplayable steps | unplayable steps |
+| --- | --- | --- | --- |
+| Archon Quests | 303 | 105 | 1083 |
+| Story Quests | 467 | 99 | 665 |
+| World quests | 3114 | 466 | 1765 |
+| Event quests | 274 | 74 | 477 |
+
+Archon Quests by act (main quests with unplayable steps, unplayable steps of all steps):
+
+| Archon Quests | Main quests | Steps |
+| --- | --- | --- |
+| The acts of the walk table above, up to Sumeru Act V | 0 | 0 |
+| *Inversion of Genesis* | 1 of 5 | 3 of 69 |
+| *Caribert* | 4 of 4 | 59 of 101 |
+| Fontaine (from *Soloist's Prologue*) | 20 of 29 | 135 of 458 |
+| Natlan (from *Natlan! A New Adventure*) | 23 of 33 | 236 of 531 |
+| *Where the Moon Rises* and after | 26 of 39 | 300 of 863 |
+| *Into the Wind, Into the Frigid North* and after | 15 of 22 | 197 of 365 |
+| *Where Flowers Awaken*, *Ancient Shadows Re-Emerge* | 4 of 4 | 62 of 82 |
+| *The Key That Unlocks Fate*, *A Space and Time Without You* | 2 of 3 | 12 of 46 |
+| *Memories That Should Not Exist*, *World-Order Narration* | 2 of 2 | 17 of 30 |
+| Chapter 1004 (Mondstadt, from AR 40): *Crimes One and Two*, *The Hunger of Many*, *The Gardener* | 8 of 9 | 62 of 97 |
+
+What the server does with them (`UnplayableQuests`):
+
+- **Archon Quests, Story Quests and world quests that matter** skip an unplayable step as soon
+  as it starts, as if the player had just done it, and the chat says which step was skipped and
+  why. The story goes on, but the skipped parts (talks, cutscenes, fights, domains) are not
+  played. Steps that were already running are skipped at the next login.
+- **World quests that matter to nothing else are not offered.** A broken world quest stays if
+  another quest waits for it, if it unlocks something (an area, a waypoint, an open state,
+  gliding) or if its reward holds a weapon, namecard, gadget, furnishing blueprint, outfit or
+  character. Of the 466 broken world quests, 125 stay and 341 are not offered. `quest add` still
+  adds them.
+- **Domains without scene scripts cannot be entered.** The chat says why. Of 2050 domain scenes,
+  778 have block scripts and 1220 cannot be entered. 60 Artifact, Talent and Weapon domains
+  have a built-in stand-in (`MissingDomainFallbackManager`) and stay open.
+
+| Domains | Scenes | with scripts | stand-in | cannot be entered |
+| --- | --- | --- | --- | --- |
+| Trounce domains | 16 | 16 | 0 | 0 |
+| Artifact domains | 98 | 62 | 32 | 4 |
+| Talent domains | 32 | 16 | 12 | 4 |
+| Weapon domains | 32 | 20 | 8 | 4 |
+| Story domains | 219 | 95 | 0 | 124 |
+| Combat domains | 148 | 110 | 0 | 38 |
+| Event domains | 161 | 76 | 0 | 85 |
+
+The Spiral Abyss uses its own entry and is not blocked; 166 of its 429 chamber scenes have
+scripts. All numbers come from a scan of the resources and are not checked in the game one by
+one. With newer scripts in `Scripts/Scene/` the server picks them up after a restart, and the
+steps and domains become playable again.
 
 The walk fires talks directly and does not check when the game would offer them, so it cannot
 find talks that never appear. Steps that need a quest item the player picks up in the world

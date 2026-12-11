@@ -112,6 +112,7 @@ public class GameQuest {
         RazorWolfQuestSupport.ensure(this);
         QuestTraceLog.started(this);
         RequiredStoryChapterSupport.onQuestStarted(this);
+        UnplayableQuests.onQuestStarted(this);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
 

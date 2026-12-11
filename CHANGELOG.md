@@ -21,6 +21,14 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   account: every main quest of the chapters is marked finished, without rewards, items or map
   unlocks. Not for a player's own account. It also opens Paimon, quest navigation and the
   tutorial hints, which the client opens itself during the prologue, and turns on gliding.
+- Quests and domains whose server scene scripts are missing (`UnplayableQuests`,
+  `SceneScriptIndex`). The scripts of newer scenes and groups are in no resource pack, so their
+  people, gadgets and monsters never appear. Archon Quests, Story Quests and world quests that
+  matter skip such a step as if it was done, with a chat message (1083 Archon Quest steps in 105
+  main quests). 341 world quests that matter to nothing else are not offered. Domains without
+  scene scripts cannot be entered (1220 of 2050 domain scenes; the 60 Artifact, Talent and
+  Weapon domains with a built-in stand-in stay open). Rules and numbers in
+  [story.md](docs/story.md#missing-scene-scripts). Not yet tested in the game.
 
 ### Fixed
 - `prop … @uid` named the account id instead of the player's UID in its answer.

@@ -19,6 +19,7 @@ import emu.grasscutter.game.world.TestWorld.TestPlayer;
 import emu.grasscutter.game.world.TestWorld.TestScene;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.net.proto.GadgetInteractReqOuterClass.GadgetInteractReq;
+import emu.grasscutter.scripts.SceneScriptIndexTestAccess;
 import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
 import emu.grasscutter.utils.JsonUtils;
@@ -41,6 +42,7 @@ final class WorldQuestFixesTest {
     @BeforeAll
     static void addResources() throws Exception {
         ScriptLoader.init();
+        SceneScriptIndexTestAccess.allowScenes(DUNGEON_SCENE);
         bigWorldScripts = Grasscutter.getConfig().server.game.enableScriptInBigWorld;
         Grasscutter.getConfig().server.game.enableScriptInBigWorld = false;
         GameData.getDungeonDataMap()
@@ -65,6 +67,7 @@ final class WorldQuestFixesTest {
     @AfterAll
     static void removeResources() {
         Grasscutter.getConfig().server.game.enableScriptInBigWorld = bigWorldScripts;
+        SceneScriptIndexTestAccess.reset();
         GameData.getDungeonDataMap().remove(DUNGEON);
         GameData.getGadgetDataMap().remove(GADGET);
         GameData.getEnvAnimalGatherConfigDataMap().remove(ANIMAL);

@@ -11,8 +11,10 @@ import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.game.world.TestWorld.TestScene;
+import emu.grasscutter.scripts.SceneScriptIndexTestAccess;
 import emu.grasscutter.scripts.ScriptLoader;
 import java.util.List;
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -25,6 +27,12 @@ final class DungeonSharedEntryTest {
     @BeforeAll
     static void initScripts() throws Exception {
         ScriptLoader.init();
+        SceneScriptIndexTestAccess.allowScenes(SCENE);
+    }
+
+    @AfterAll
+    static void resetScripts() {
+        SceneScriptIndexTestAccess.reset();
     }
 
     @Test

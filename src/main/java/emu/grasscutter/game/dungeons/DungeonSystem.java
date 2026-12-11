@@ -13,6 +13,7 @@ import emu.grasscutter.game.tower.TowerAbyssFix;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
+import emu.grasscutter.scripts.SceneScriptIndex;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.PacketDungeonEntryInfoRsp;
 import it.unimi.dsi.fastutil.ints.*;
@@ -109,6 +110,19 @@ public final class DungeonSystem extends BaseGameSystem {
                         dungeonId);
 
         var sceneId = data.getSceneId();
+        if (!SceneScriptIndex.get().canPlayScene(sceneId)) {
+            Grasscutter.getLogger()
+                    .info(
+                            "Refused domain {} for uid {}: scene {} has no scene scripts.",
+                            dungeonId,
+                            player.getUid(),
+                            sceneId);
+            player.dropMessage(
+                    "This domain cannot be played on this server: the scene scripts of scene "
+                            + sceneId
+                            + " are missing from the server resources.");
+            return false;
+        }
         var origin = player.getScene();
         var originPos = new Position(player.getPosition());
         if (!player.getWorld().transferPlayerToScene(player, sceneId, data)) {

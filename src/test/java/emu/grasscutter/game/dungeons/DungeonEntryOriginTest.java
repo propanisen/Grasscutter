@@ -15,12 +15,14 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.scripts.SceneScriptIndexTestAccess;
 import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.utils.JsonUtils;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMaps;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.util.HashMap;
 import java.util.Map;
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
@@ -48,6 +50,12 @@ final class DungeonEntryOriginTest {
     @BeforeAll
     static void initScripts() throws Exception {
         ScriptLoader.init();
+        SceneScriptIndexTestAccess.allowScenes(CHAMBER);
+    }
+
+    @AfterAll
+    static void resetScripts() {
+        SceneScriptIndexTestAccess.reset();
     }
 
     @BeforeEach

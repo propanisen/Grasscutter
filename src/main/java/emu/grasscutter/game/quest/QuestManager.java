@@ -481,6 +481,7 @@ public final class QuestManager extends BasePlayerManager {
             eventExecutor.submit(() -> MondstadtStoryQuestSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> RequiredStoryChapterSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> ArchonActStartSupport.resumeOnLogin(this));
+            eventExecutor.submit(() -> UnplayableQuests.resumeOnLogin(this));
             // The next chapter after Liyue Act IV waits for onActivitiesReady.
         }
 
@@ -760,6 +761,13 @@ public final class QuestManager extends BasePlayerManager {
 
         // Create main quest if it doesnt exist
         if (mainQuest == null) {
+            if (!byCommand && UnplayableQuests.get().isBlocked(questConfig.getMainId())) {
+                Grasscutter.getLogger()
+                        .debug(
+                                "World quest {} is not offered: its scene scripts are missing.",
+                                questConfig.getMainId());
+                return null;
+            }
             var parentData = GameData.getMainQuestDataMap().get(questConfig.getMainId());
             if (parentData == null
                     || parentData.getSubQuests() == null

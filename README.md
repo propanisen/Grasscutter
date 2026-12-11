@@ -26,7 +26,7 @@ fix where possible.
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items work; levels, tasks and rewards do not. |
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
 | ❌ | Announcements board | Does not load; release notes come by mail. |
-| ❌ | Story after Sumeru Act V | Server-side: *Caribert* gets through; *Inversion of Genesis* and Fontaine Act I start but stop partway. Not tested in the game yet. [More](docs/story.md) |
+| ❌ | Story after Sumeru Act V | Server-side: *Caribert* gets through; *Inversion of Genesis* and Fontaine Act I get further but stop partway. Not tested in the game yet. [More](docs/story.md) |
 | ✅ | Android 7.2 | Login, the whole game download from the server and playing work. [More](docs/status.md#android) |
 | ❔ | Domains, Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
 

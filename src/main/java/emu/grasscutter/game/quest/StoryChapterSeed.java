@@ -24,6 +24,26 @@ public final class StoryChapterSeed {
 
     private StoryChapterSeed() {}
 
+    /** Chapter ids from a list such as {@code 1001-1306,2031}. */
+    public static Set<Integer> parseChapters(String spec) {
+        var chapters = new TreeSet<Integer>();
+        if (spec == null || spec.isBlank()) return chapters;
+        for (var part : spec.split(",")) {
+            part = part.trim();
+            if (part.isEmpty()) continue;
+            int dash = part.indexOf('-');
+            if (dash < 0) {
+                chapters.add(Integer.parseInt(part));
+                continue;
+            }
+            int first = Integer.parseInt(part.substring(0, dash).trim());
+            int last = Integer.parseInt(part.substring(dash + 1).trim());
+            if (last - first > 10_000) throw new NumberFormatException("range too long: " + part);
+            for (int id = first; id <= last; id++) chapters.add(id);
+        }
+        return chapters;
+    }
+
     /** The main quests of each chapter, from MainQuestExcelConfigData. */
     static Map<Integer, List<Integer>> mainQuestsByChapter() throws IOException {
         var rows =
@@ -62,6 +82,8 @@ public final class StoryChapterSeed {
                 changed++;
             }
         }
+        // An act whose chapters before it are finished now can start.
+        ArchonActStartSupport.check(manager);
         Grasscutter.getLogger()
                 .info(
                         "Story seed: uid={} chapters={} main quests finished={}",

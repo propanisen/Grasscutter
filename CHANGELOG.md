@@ -17,6 +17,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   only waited for a lost condition, so the story stopped after Act V. Not yet tested in the game.
 - `StoryWalkFromChapterTest`: the story walk from a later point. `GRASSCUTTER_STORY_FROM` names
   chapters whose main quests are marked finished first (`StoryChapterSeed`).
+- `quest chapters <list>` (e.g. `quest chapters 1001-1306,2031 @4`) does the same for a test
+  account: every main quest of the chapters is marked finished, without rewards, items or map
+  unlocks. Not for a player's own account.
 
 ### Fixed
 - Start conditions from the 5.0 and 6.5 data that are only a filler (`QUEST_COND_UNKNOWN [0, 0]`)
@@ -25,6 +28,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - Steps that finish when a later step runs, while that later step waits for them to finish, start
   together (`quests/state_deadlock_derived.json`, 15 steps). *Inversion of Genesis* stopped at its
   first step this way. Derived from the data, not yet tested in the game.
+- Where the 7.2 data leaves out steps in the middle of a quest, the step after the gap waits for
+  the step before it (`quests/order_gap_derived.json`, 589 steps in 302 main quests). Fontaine
+  Act I stopped after step 400428 this way. Derived from the order of the steps, not yet tested
+  in the game.
 - Scripts can remove monsters and gadgets of another group with `KillGroupEntity` again. In
   the Fatui hideout ("Chasing Shadows") the waypoint markers of finished rooms stayed and kept
   pointing at them.

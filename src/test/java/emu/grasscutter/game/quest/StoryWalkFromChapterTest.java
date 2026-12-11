@@ -128,7 +128,7 @@ final class StoryWalkFromChapterTest {
 
         // The main quests of the chapters in GRASSCUTTER_STORY_FROM are marked finished first,
         // as on a test account.
-        var from = startChapters(System.getenv("GRASSCUTTER_STORY_FROM"));
+        var from = StoryChapterSeed.parseChapters(System.getenv("GRASSCUTTER_STORY_FROM"));
         if (!from.isEmpty()) {
             quests.getMainQuestById(PROLOGUE).markFinishedQuietly(0);
             StoryChapterSeed.finishChapters(player, from);
@@ -355,25 +355,6 @@ final class StoryWalkFromChapterTest {
                 "reporting a player action failed, see build/story-walk-from.txt");
 
         assertFalse(from.isEmpty(), "GRASSCUTTER_STORY_FROM names no chapter");
-    }
-
-    /** Chapter ids from a list such as {@code 1001-1306,2031}. */
-    static Set<Integer> startChapters(String spec) {
-        var chapters = new TreeSet<Integer>();
-        if (spec == null || spec.isBlank()) return chapters;
-        for (var part : spec.split(",")) {
-            part = part.trim();
-            if (part.isEmpty()) continue;
-            int dash = part.indexOf('-');
-            if (dash < 0) {
-                chapters.add(Integer.parseInt(part));
-                continue;
-            }
-            int first = Integer.parseInt(part.substring(0, dash).trim());
-            int last = Integer.parseInt(part.substring(dash + 1).trim());
-            for (int id = first; id <= last; id++) chapters.add(id);
-        }
-        return chapters;
     }
 
     /**

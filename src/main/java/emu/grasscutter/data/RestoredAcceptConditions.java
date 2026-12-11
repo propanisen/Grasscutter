@@ -38,6 +38,13 @@ import java.util.List;
  * out to be the filler {@code QUEST_COND_UNKNOWN [0, 0]}, as are part of the 5.0 table and of the
  * 6.5 talk table; {@link #names} skips those, so the steps keep their 7.2 condition.
  *
+ * <p>{@code /quests/order_gap_derived.json} is applied last and is derived, not taken from game
+ * data. Where the 7.2 data leaves out steps in the middle of a quest, the step after the gap waits
+ * for quest 0, while every other step waits for the one before it in order. The table makes the
+ * step after the gap wait for the step before the gap, so the quest goes on: Fontaine Act I stopped
+ * after step 400428 this way. Steps numbered from 99 on, which follow a separate branch, are left
+ * out. Whether the game plays these steps in this order is not yet tested.
+ *
  * <p>The 3.7 table is applied first. A condition is replaced only while it is still the quest 0
  * placeholder, so newer data that fixes a step wins.
  */
@@ -49,6 +56,7 @@ public final class RestoredAcceptConditions {
     static final String TALK_DEADLOCK = "/quests/talk_deadlock_6_5.json";
     static final String TALK_DEADLOCK_DERIVED = "/quests/talk_deadlock_derived.json";
     static final String STATE_DEADLOCK_DERIVED = "/quests/state_deadlock_derived.json";
+    static final String ORDER_GAP_DERIVED = "/quests/order_gap_derived.json";
 
     private RestoredAcceptConditions() {}
 
@@ -60,7 +68,8 @@ public final class RestoredAcceptConditions {
                 + applyBypass(read(DEAD_STEP_BYPASS))
                 + applyBypass(read(TALK_DEADLOCK))
                 + applyBypass(read(TALK_DEADLOCK_DERIVED))
-                + applyBypass(read(STATE_DEADLOCK_DERIVED));
+                + applyBypass(read(STATE_DEADLOCK_DERIVED))
+                + apply(read(ORDER_GAP_DERIVED));
     }
 
     /**

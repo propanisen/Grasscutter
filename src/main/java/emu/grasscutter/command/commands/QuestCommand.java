@@ -35,6 +35,7 @@ public final class QuestCommand implements CommandHandler {
         commandLine.setExpandAtFiles(false);
 
         commandLine.addSubcommand("forcefinish", new ForceFinish(sender, targetPlayer));
+        commandLine.addSubcommand("chapters", new Chapters(sender, targetPlayer));
         commandLine.addSubcommand("add", new Add(sender, targetPlayer));
         commandLine.addSubcommand("finish", new Finish(sender, targetPlayer));
         commandLine.addSubcommand("running", new Running(sender, targetPlayer));
@@ -126,6 +127,49 @@ public final class QuestCommand implements CommandHandler {
                             + added
                             + " newly."
                             + " This is saved and re-sent on every login.");
+        }
+    }
+
+    /**
+     * Marks every main quest of the given chapters finished, as on a test account that starts later
+     * in the story. No rewards, items or map unlocks of those quests are given.
+     */
+    @picocli.CommandLine.Command(name = "chapters")
+    private final class Chapters implements Runnable {
+        private final Player sender;
+        private final Player targetPlayer;
+
+        @Parameters(index = "0", paramLabel = "<chapters, e.g. 1001-1306,2031>")
+        private String spec;
+
+        private Chapters(Player sender, Player targetPlayer) {
+            this.sender = sender;
+            this.targetPlayer = targetPlayer;
+        }
+
+        @Override
+        public void run() {
+            try {
+                var chapters = emu.grasscutter.game.quest.StoryChapterSeed.parseChapters(spec);
+                if (chapters.isEmpty()) {
+                    CommandOutput.sendMessage(sender, "No chapter given.");
+                    return;
+                }
+                int changed =
+                        emu.grasscutter.game.quest.StoryChapterSeed.finishChapters(
+                                targetPlayer, chapters);
+                CommandOutput.sendMessage(
+                        sender,
+                        "Marked "
+                                + changed
+                                + " main quest(s) of "
+                                + chapters.size()
+                                + " chapter id(s) finished. Log in again to see them.");
+            } catch (NumberFormatException e) {
+                CommandOutput.sendMessage(sender, "Invalid chapter list: " + spec);
+            } catch (java.io.IOException e) {
+                CommandOutput.sendMessage(sender, "Cannot read the chapter table: " + e);
+            }
         }
     }
 

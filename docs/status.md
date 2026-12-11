@@ -42,7 +42,7 @@ Last updated: 2026-12-08 (v7.2.0-23).
 | Part | State | Notes |
 | --- | --- | --- |
 | Archon Quests up to Sumeru Act V | 🟡 | The server-side story walk gets through. In the game, played through the start of Mondstadt so far. See [story.md](story.md). |
-| Acts after Sumeru Act V | 🟡 | Started by public unlock rules ([archon_act_starts.json](../src/main/resources/quests/archon_act_starts.json)). The story walk, started after Sumeru Act V, gets through *Caribert*; *Inversion of Genesis* and Fontaine Act I stop partway at a step whose start condition is lost. Not tested in the game yet. |
+| Acts after Sumeru Act V | 🟡 | Started by public unlock rules ([archon_act_starts.json](../src/main/resources/quests/archon_act_starts.json)). The story walk, started after Sumeru Act V, gets through *Caribert*; *Inversion of Genesis* stops in *The Kabukimono's Finale*, Fontaine Act I in its second quest. Not tested in the game yet. |
 | Story Quests | 🟡 | The story walk gets through Amber, Razor, Yoimiya and Ayaka. Amber's flight exam works in the game since the swept region check. |
 | World quests | 🟡 | Many steps get their lost start conditions and actions back from older data. "Kaeya's Problem" and "Secret Pirate Treasure" were fixed after playing. |
 | Commissions | ❔ | |
@@ -57,7 +57,7 @@ Last updated: 2026-12-08 (v7.2.0-23).
 | Viewpoints | ✅ | Fixed after v7.2.0-18: the server ignored them. They now go into the archive and disappear once seen. |
 | Gliding challenges with rings | ✅ | Fixed in v7.2.0-18: fast gliding skipped checkpoints. |
 | Oculi | 🟡 | `/gm oculus collect mondstadt` played in the game: the oculi are gone from the map. After v7.2.0-20: collected oculi from the later regions could come back when their group loaded again, and each one counted 8 times with the reward multiplier. `/gm oculus collect <region\|all>` collects a whole region. Offering at the Mondstadt statue up to level 10 played in the game. If a statue's menu shows no offering (only healing), `/gm oculus offer` offers them instead; whether the map's oculus counter follows is not tested yet. |
-| Door of the Knights of Favonius headquarters | ❌ | Shows no way in. Not solved yet. |
+| Door of the Knights of Favonius headquarters | ❔ | Showed no way in, probably because the quest that opens it was not reached yet. Not checked again. |
 | Map fog, the Chasm underground map | ❔ | Fixed in AstaPS, taken over in v7.2.0-15. |
 | Phlogiston in Natlan | ❔ | Added in v7.2.0-15. |
 

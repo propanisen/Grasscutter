@@ -43,7 +43,7 @@ Last updated: 2026-12-11 (Unreleased).
 | --- | --- | --- |
 | Archon Quests up to Sumeru Act V | 🟡 | The server-side story walk gets through. In the game, played through the start of Mondstadt so far. See [story.md](story.md). |
 | Acts after Sumeru Act V | 🟡 | Started by public unlock rules ([archon_act_starts.json](../src/main/resources/quests/archon_act_starts.json)). The story walk, started after Sumeru Act V, gets through *Caribert*; *Inversion of Genesis* stops in *The Kabukimono's Finale*, Fontaine Act I in its second quest. In the game, *Caribert* starts but stopped at a sphere whose scene script is missing. Steps like that are now skipped (see the next row); not tested in the game yet. |
-| Quests in scenes without scripts | ❔ | The server scene scripts of newer content are missing from all resource packs (they never ship with the client). 1083 Archon Quest steps in 105 main quests, 665 Story Quest steps and 1765 world quest steps cannot work. Archon Quests, Story Quests and world quests that matter skip such steps with a chat message; 341 world quests that matter to nothing else are not offered. Numbers and rules in [story.md](story.md#missing-scene-scripts). Not tested in the game yet. |
+| Quests in scenes without scripts | 🟡 | The server scene scripts of newer content are missing from all resource packs (they never ship with the client). 1114 Archon Quest steps in 106 main quests, 684 Story Quest steps and 1826 world quest steps cannot work. Archon Quests, Story Quests and world quests that matter skip such steps with a chat message; 345 world quests that matter to nothing else are not offered. Numbers and rules in [story.md](story.md#missing-scene-scripts), every step with id and reason in [unplayable-quests.md](unplayable-quests.md). Tested in the game through *Caribert* (2026-12-11): steps are skipped with a chat message. |
 | Story Quests | 🟡 | The story walk gets through Amber, Razor, Yoimiya and Ayaka. Amber's flight exam works in the game since the swept region check. |
 | World quests | 🟡 | Many steps get their lost start conditions and actions back from older data. "Kaeya's Problem" and "Secret Pirate Treasure" were fixed after playing. |
 | Commissions | ❔ | |
@@ -86,7 +86,7 @@ Last updated: 2026-12-11 (Unreleased).
 | Part | State | Notes |
 | --- | --- | --- |
 | Miliastra Wonderland | 🟡 | The lobby, costumes and items work. Popular Wonderlands, creating levels, tasks and rewards do not. The shop is not tested. Its buttons cannot be hidden. |
-| Domains | ❔ | 1220 of 2050 domain scenes have no scene scripts and cannot be entered; the chat says why. Trounce domains all have scripts; of the Artifact, Talent and Weapon domains 12 cannot be entered, 52 run on a built-in stand-in. Numbers in [story.md](story.md#missing-scene-scripts). Playing the domains that have scripts is not tested yet. |
+| Domains | 🟡 | 1220 of 2050 domain scenes have no scene scripts and cannot be entered; the chat says why (tested 2026-12-11 with an Artifact domain and the *Caribert* domain). Trounce domains all have scripts; of the Artifact, Talent and Weapon domains 12 cannot be entered, 52 run on a built-in stand-in. Numbers in [story.md](story.md#missing-scene-scripts). Playing the domains that have scripts is not tested yet. |
 | Ley Line Outcrops | ❔ | Claiming with Condensed Resin was fixed in AstaPS (v7.2.0-15). |
 | Stygian Onslaught | ❔ | Taken over from AstaPS in v7.2.0-15. |
 | Serenitea Pot | ❔ | Leaving, saving furniture and the first layout were fixed in AstaPS (v7.2.0-15). |

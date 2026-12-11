@@ -26,9 +26,9 @@ fix where possible.
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items work; levels, tasks and rewards do not. |
 | ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
 | ❌ | Announcements board | Does not load; release notes come by mail. |
-| ❌ | Story after Sumeru Act V | Server-side: *Caribert* gets through; *Inversion of Genesis* and Fontaine Act I get further but stop partway. In the game, *Caribert* stopped at a missing scene script; such steps are now skipped (1083 Archon Quest steps), not tested in the game yet. [More](docs/story.md#missing-scene-scripts) |
+| ❌ | Story after Sumeru Act V | Server-side: *Caribert* gets through; *Inversion of Genesis* and Fontaine Act I get further but stop partway. In the game, *Caribert* stopped at a missing scene script; such steps are now skipped (1114 Archon Quest steps); tested through *Caribert*. [More](docs/story.md#missing-scene-scripts) |
 | ✅ | Android 7.2 | Login, the whole game download from the server and playing work. [More](docs/status.md#android) |
-| ❔ | Domains | Domains without server scene scripts (newer story and event domains, 12 Artifact, Talent and Weapon domains) cannot be entered; the scripts are missing from all resource packs. The others are not tested in the game yet. [More](docs/story.md#missing-scene-scripts) |
+| 🟡 | Domains | Domains without server scene scripts (newer story and event domains, 12 Artifact, Talent and Weapon domains) cannot be entered; the scripts are missing from all resource packs. The others are not tested in the game yet. [More](docs/story.md#missing-scene-scripts) |
 | ❔ | Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.

@@ -25,11 +25,18 @@ import java.util.List;
 public final class RestoredQuestExecs {
     static final String RESOURCE = "/quests/restored_execs_6_5.json";
 
+    /**
+     * Actions that no data set has but the scripts show. Caribert 800921 waits for "13330272801",
+     * which only the script of the dynamic group 133302728 sends; nothing loads that group, and
+     * 800918 drops it again, so 800921 loads it.
+     */
+    static final String MANUAL = "/quests/restored_execs_manual.json";
+
     private RestoredQuestExecs() {}
 
     /** Applies the table to the loaded quest data; returns how many lists were restored. */
     public static int apply() {
-        int restored = apply(read(RESOURCE));
+        int restored = apply(read(RESOURCE)) + apply(read(MANUAL));
         Grasscutter.getLogger().debug("Restored actions of {} quest step lists.", restored);
         return restored;
     }

@@ -10,6 +10,7 @@ import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.scripts.SceneScriptIndex;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
+import java.util.function.IntFunction;
 import java.util.function.IntPredicate;
 import java.util.function.IntUnaryOperator;
 
@@ -23,10 +24,19 @@ import java.util.function.IntUnaryOperator;
  * <ul>
  *   <li>it must enter or finish a domain whose scene has no block script,
  *   <li>its guide points into a scene other than the open world that has no block script,
- *   <li>it must clear the monsters of a group without a script, or
+ *   <li>it must clear the monsters of a group without a script,
+ *   <li>it waits for a Lua notify named after a group of its own quest that has no script, or that
+ *       no script sends at all (Caribert 800922 waits for "13330272802", which the older script of
+ *       group 133302728 does not have), or
  *   <li>its begin or finish actions address a group without a script (the talk partner or gadget of
  *       the step lives in that group, as with Caribert's sphere step 800911).
  * </ul>
+ *
+ * <p>A step that only waits for a cutscene also counts when every step after it is set in a scene
+ * or domain without scripts: the cutscene leads there.
+ *
+ * <p>Finish conditions count together: when one of several is enough, the step is only unplayable
+ * if none can be met.
  *
  * <p>Archon, story and world quests that matter skip such a step as if the player had just done it,
  * so the story goes on. A world quest that is broken and matters to nothing else is not offered at
@@ -66,11 +76,17 @@ public final class UnplayableQuests {
     private final Int2ObjectMap<String> stepReasons;
     private final IntSet brokenMains;
     private final IntSet blockedMains;
+    private final Int2ObjectMap<String> keepReasons;
 
-    UnplayableQuests(Int2ObjectMap<String> stepReasons, IntSet brokenMains, IntSet blockedMains) {
+    UnplayableQuests(
+            Int2ObjectMap<String> stepReasons,
+            IntSet brokenMains,
+            IntSet blockedMains,
+            Int2ObjectMap<String> keepReasons) {
         this.stepReasons = stepReasons;
         this.brokenMains = brokenMains;
         this.blockedMains = blockedMains;
+        this.keepReasons = keepReasons;
     }
 
     /** The table for the loaded resources, built on first use. */
@@ -96,10 +112,7 @@ public final class UnplayableQuests {
     private static UnplayableQuests fromGameData() {
         var index = SceneScriptIndex.get();
         var types = new Int2ObjectOpenHashMap<QuestType>();
-        GameData.getMainQuestDataMap()
-                .forEach((id, main) -> {
-                    if (main.getType() != null) types.put((int) id, main.getType());
-                });
+        GameData.getMainQuestDataMap().forEach((id, main) -> types.put((int) id, typeOf(main)));
         var table =
                 build(
                         index,
@@ -115,6 +128,14 @@ public final class UnplayableQuests {
                         table.brokenMains.size(),
                         table.blockedMains.size());
         return table;
+    }
+
+    /**
+     * The quest type; Archon Quests carry none in the data, because AQ is the enum's zero value and
+     * the export leaves zero values out.
+     */
+    static QuestType typeOf(MainQuestData main) {
+        return main.getType() == null ? QuestType.AQ : main.getType();
     }
 
     private static int dungeonScene(int dungeonId) {
@@ -155,12 +176,26 @@ public final class UnplayableQuests {
         var broken = new IntOpenHashSet();
         var unlocks = new IntOpenHashSet();
         var subToMain = new Int2IntOpenHashMap();
-        for (var quest : quests) subToMain.put(quest.getSubId(), quest.getMainId());
+        var groupsByMain = new Int2ObjectOpenHashMap<IntSet>();
+        var steps = new Int2ObjectOpenHashMap<QuestData>();
+        for (var quest : quests) {
+            subToMain.put(quest.getSubId(), quest.getMainId());
+            steps.put(quest.getSubId(), quest);
+            groupsByMain
+                    .computeIfAbsent(quest.getMainId(), k -> new IntOpenHashSet())
+                    .addAll(namedGroups(quest));
+        }
 
         // dependents.get(m): other main quests whose steps wait on main quest m
         var dependents = new Int2ObjectOpenHashMap<IntSet>();
         for (var quest : quests) {
-            var reason = whyUnplayable(quest, index, dungeonScene);
+            var reason =
+                    whyUnplayable(
+                            quest,
+                            index,
+                            dungeonScene,
+                            groupsByMain.getOrDefault(quest.getMainId(), IntSets.EMPTY_SET),
+                            steps::get);
             if (reason != null) {
                 reasons.put(quest.getSubId(), reason);
                 broken.add(quest.getMainId());
@@ -174,53 +209,103 @@ public final class UnplayableQuests {
             }
         }
 
+        // A step that only waits for a cutscene, when every step after it is set in a scene without
+        // scripts or in a domain without them: the cutscene leads there, and the client asks to
+        // enter it as a domain, which is refused (Caribert 800909 and 801018 lead into the empty
+        // house, scene 20180; 801214 into the cavern, domain 1176).
+        var followers = new Int2ObjectOpenHashMap<IntList>();
+        for (var quest : quests) {
+            for (var accept : nonNull(quest.getAcceptCond())) {
+                if (accept != null
+                        && accept.getType() == QuestCond.QUEST_COND_STATE_EQUAL
+                        && accept.getParam() != null
+                        && accept.getParam().length >= 2
+                        && accept.getParam()[1] == QuestState.QUEST_STATE_FINISHED.getValue())
+                    followers
+                            .computeIfAbsent(accept.getParam()[0], k -> new IntArrayList())
+                            .add(quest.getSubId());
+            }
+        }
+        for (var quest : quests) {
+            if (reasons.containsKey(quest.getSubId()) || !onlyWaitsForCutscene(quest)) continue;
+            var next = followers.get(quest.getSubId());
+            if (next == null || next.isEmpty()) continue;
+            String place = null;
+            for (int follower : next) {
+                var reason = reasons.get(follower);
+                var where = reason == null ? null : placeOf(reason);
+                if (where == null) {
+                    place = null;
+                    break;
+                }
+                if (place == null) place = where;
+            }
+            if (place != null) {
+                reasons.put(
+                        quest.getSubId(),
+                        "its cutscene leads into " + place + ", which has no scene scripts");
+                broken.add(quest.getMainId());
+            }
+        }
+
         var blocked = new IntOpenHashSet();
-        var memo = new Int2BooleanOpenHashMap();
+        var keep = new Int2ObjectOpenHashMap<String>();
+        var memo = new Int2ObjectOpenHashMap<String>();
         for (int main : broken) {
             if (types.get(main) != QuestType.WQ) continue;
-            if (!matters(
-                    main,
-                    broken,
-                    types,
-                    unlocks,
-                    dependents,
-                    specialReward,
-                    memo,
-                    new IntOpenHashSet())) blocked.add(main);
+            var why =
+                    matters(
+                            main,
+                            broken,
+                            types,
+                            unlocks,
+                            dependents,
+                            specialReward,
+                            memo,
+                            new IntOpenHashSet());
+            if (why.isEmpty()) blocked.add(main);
+            else keep.put(main, why);
         }
-        return new UnplayableQuests(reasons, broken, blocked);
+        return new UnplayableQuests(reasons, broken, blocked, keep);
     }
 
     /**
-     * Whether a broken world quest must stay: it unlocks something, has a special reward, or a
-     * quest that is not itself a dropped world quest waits for it.
+     * Why a broken world quest must stay, or "" if it need not: it unlocks something, has a special
+     * reward, or a quest that is not itself a dropped world quest waits for it.
      */
-    private static boolean matters(
+    private static String matters(
             int main,
             IntSet broken,
             Int2ObjectMap<QuestType> types,
             IntSet unlocks,
             Int2ObjectMap<IntSet> dependents,
             IntPredicate specialReward,
-            Int2BooleanMap memo,
+            Int2ObjectMap<String> memo,
             IntSet visiting) {
         if (memo.containsKey(main)) return memo.get(main);
-        if (!visiting.add(main)) return false;
-        boolean result = unlocks.contains(main) || specialReward.test(main);
-        if (!result) {
-            for (int next : dependents.getOrDefault(main, IntSets.EMPTY_SET)) {
-                if (types.get(next) != QuestType.WQ
-                        || !broken.contains(next)
-                        || matters(
-                                next,
+        if (!visiting.add(main)) return "";
+        String result = "";
+        if (unlocks.contains(main)) result = "unlocks an area, waypoint, open state or gliding";
+        else if (specialReward.test(main)) result = "its reward cannot be had elsewhere";
+        else {
+            var next = new IntArrayList(dependents.getOrDefault(main, IntSets.EMPTY_SET));
+            next.sort(null);
+            for (int other : next) {
+                if (types.get(other) != QuestType.WQ || !broken.contains(other)) {
+                    result = "main quest " + other + " waits for it";
+                    break;
+                }
+                if (!matters(
+                                other,
                                 broken,
                                 types,
                                 unlocks,
                                 dependents,
                                 specialReward,
                                 memo,
-                                visiting)) {
-                    result = true;
+                                visiting)
+                        .isEmpty()) {
+                    result = "main quest " + other + " waits for it";
                     break;
                 }
             }
@@ -268,22 +353,61 @@ public final class UnplayableQuests {
     /** Why a step cannot work with the loaded scripts, or null if it can. */
     static String whyUnplayable(
             QuestData quest, SceneScriptIndex index, IntUnaryOperator dungeonScene) {
-        for (var cond : nonNull(quest.getFinishCond())) {
-            if (cond == null || cond.getType() == null || cond.getParam() == null) continue;
-            if (cond.getParam().length == 0) continue;
-            int param = cond.getParam()[0];
-            switch (cond.getType()) {
-                case QUEST_CONTENT_ENTER_DUNGEON, QUEST_CONTENT_FINISH_DUNGEON -> {
-                    int scene = dungeonScene.applyAsInt(param);
-                    if (scene > 0 && !index.canPlayScene(scene))
-                        return "domain " + param + " (scene " + scene + ") has no scene scripts";
+        return whyUnplayable(quest, index, dungeonScene, namedGroups(quest), id -> null);
+    }
+
+    /** Groups that a step's actions name, by any group action, also ones that only drop a group. */
+    static IntSet namedGroups(QuestData quest) {
+        var out = new IntOpenHashSet();
+        for (var list :
+                List.of(
+                        nonNull(quest.getBeginExec()),
+                        nonNull(quest.getFinishExec()),
+                        nonNull(quest.getFailExec()))) {
+            for (var exec : list) {
+                if (exec == null || exec.getType() == null || exec.getParam() == null) continue;
+                if (!exec.getType().name().contains("GROUP")) continue;
+                for (var param : exec.getParam()) {
+                    if (param == null) continue;
+                    for (var token : param.split("[,;]")) {
+                        var value = token.trim();
+                        if (value.length() == 9 && value.chars().allMatch(Character::isDigit))
+                            out.add(Integer.parseInt(value));
+                    }
                 }
-                case QUEST_CONTENT_CLEAR_GROUP_MONSTER -> {
-                    if (isGroupId(param) && !index.hasGroup(param))
-                        return "group " + param + " has no script";
-                }
-                default -> {}
             }
+        }
+        return out;
+    }
+
+    /**
+     * @param questGroups groups that the actions of the step's main quest name; a Lua notify whose
+     *     name starts with one of them comes from that group's script
+     * @param steps step data by id, to see which steps only start after this one
+     */
+    static String whyUnplayable(
+            QuestData quest,
+            SceneScriptIndex index,
+            IntUnaryOperator dungeonScene,
+            IntSet questGroups,
+            IntFunction<QuestData> steps) {
+        var conds = nonNull(quest.getFinishCond());
+        if (!conds.isEmpty()) {
+            // A condition that can never be met counts 0, every other one 1; the step cannot
+            // finish when its combinator fails even with all the others met.
+            var possible = new int[conds.size()];
+            String first = null;
+            for (int i = 0; i < conds.size(); i++) {
+                var reason = whyImpossible(conds.get(i), index, dungeonScene, questGroups);
+                // Waiting for a step that only starts after this one never helps (Caribert 800917
+                // waits for 800922, which waits for 800917); it alone does not make a step
+                // unplayable, only together with a missing script.
+                boolean loop = waitsForLaterStep(quest, conds.get(i), steps);
+                possible[i] = reason == null && !loop ? 1 : 0;
+                if (first == null) first = reason;
+            }
+            if (first != null && !LogicType.calculate(quest.getFinishCondComb(), possible))
+                return first;
         }
         var guide = quest.getGuide();
         if (guide != null) {
@@ -311,6 +435,82 @@ public final class UnplayableQuests {
         return null;
     }
 
+    /** "scene 20180" or "domain 1176" when a step's reason is an empty scene or domain. */
+    private static String placeOf(String reason) {
+        var words = reason.split(" ");
+        if (words.length < 2) return null;
+        if (reason.startsWith("scene ") || reason.startsWith("domain "))
+            return words[0] + " " + words[1];
+        return null;
+    }
+
+    private static boolean onlyWaitsForCutscene(QuestData quest) {
+        var conds = nonNull(quest.getFinishCond());
+        if (conds.isEmpty()) return false;
+        for (var cond : conds) {
+            if (cond == null || cond.getType() != QuestContent.QUEST_CONTENT_FINISH_PLOT)
+                return false;
+        }
+        return true;
+    }
+
+    /** Whether the condition waits for a step that is only started once this step is finished. */
+    private static boolean waitsForLaterStep(
+            QuestData quest, QuestData.QuestContentCondition cond, IntFunction<QuestData> steps) {
+        if (cond == null
+                || cond.getType() != QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
+                || cond.getParam() == null
+                || cond.getParam().length < 2
+                || cond.getParam()[1] != QuestState.QUEST_STATE_FINISHED.getValue()) return false;
+        var other = steps.apply(cond.getParam()[0]);
+        if (other == null || other.getAcceptCond() == null) return false;
+        for (var accept : other.getAcceptCond()) {
+            if (accept != null
+                    && accept.getType() == QuestCond.QUEST_COND_STATE_EQUAL
+                    && accept.getParam() != null
+                    && accept.getParam().length >= 2
+                    && accept.getParam()[0] == quest.getSubId()
+                    && accept.getParam()[1] == QuestState.QUEST_STATE_FINISHED.getValue())
+                return true;
+        }
+        return false;
+    }
+
+    /** Why one finish condition can never be met, or null. */
+    private static String whyImpossible(
+            QuestData.QuestContentCondition cond,
+            SceneScriptIndex index,
+            IntUnaryOperator dungeonScene,
+            IntSet questGroups) {
+        if (cond == null || cond.getType() == null || cond.getParam() == null) return null;
+        if (cond.getType() == QuestContent.QUEST_CONTENT_LUA_NOTIFY) {
+            var name = cond.getParamStr() == null ? "" : cond.getParamStr();
+            if (name.length() <= 9 || !name.chars().allMatch(Character::isDigit)) return null;
+            int group = Integer.parseInt(name.substring(0, 9));
+            if (!questGroups.contains(group)) return null;
+            if (!index.hasGroup(group))
+                return "group " + group + " has no script (notify " + name + ")";
+            if (!index.buildsNotifyNames(group) && Boolean.FALSE.equals(index.sendsNotify(name)))
+                return "no script sends notify " + name;
+            return null;
+        }
+        if (cond.getParam().length == 0) return null;
+        int param = cond.getParam()[0];
+        switch (cond.getType()) {
+            case QUEST_CONTENT_ENTER_DUNGEON, QUEST_CONTENT_FINISH_DUNGEON -> {
+                int scene = dungeonScene.applyAsInt(param);
+                if (scene > 0 && !index.canPlayScene(scene))
+                    return "domain " + param + " (scene " + scene + ") has no scene scripts";
+            }
+            case QUEST_CONTENT_CLEAR_GROUP_MONSTER -> {
+                if (isGroupId(param) && !index.hasGroup(param))
+                    return "group " + param + " has no script";
+            }
+            default -> {}
+        }
+        return null;
+    }
+
     private static boolean isGroupId(int value) {
         return value >= 100_000_000 && value <= 999_999_999;
     }
@@ -323,6 +523,16 @@ public final class UnplayableQuests {
     /** Whether the main quest is a broken world quest that nothing needs, and is not offered. */
     public boolean isBlocked(int mainId) {
         return this.blockedMains.contains(mainId);
+    }
+
+    /** Why a broken world quest is still offered, or null. */
+    public String keepReason(int mainId) {
+        return this.keepReasons.get(mainId);
+    }
+
+    /** Steps that cannot work, by step id. */
+    public Int2ObjectMap<String> stepReasons() {
+        return Int2ObjectMaps.unmodifiable(this.stepReasons);
     }
 
     /** Whether any step of the main quest cannot work. */
@@ -340,7 +550,7 @@ public final class UnplayableQuests {
         var reason = get().reason(quest.getSubQuestId());
         if (reason == null) return;
         var main = GameData.getMainQuestDataMap().get(quest.getMainQuestId());
-        if (main == null || !skipsSteps(main.getType())) return;
+        if (main == null || !skipsSteps(typeOf(main))) return;
         QuestManager.eventExecutor.submit(() -> skip(quest, reason));
     }
 

@@ -3,11 +3,16 @@ package emu.grasscutter.scripts;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.game.dungeons.fallback.MissingDomainFallbackManager;
 import emu.grasscutter.utils.FileUtils;
+import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
+import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.ints.IntOpenHashSet;
 import it.unimi.dsi.fastutil.ints.IntSet;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
@@ -23,15 +28,33 @@ import java.util.stream.Stream;
 public final class SceneScriptIndex {
     private static final Pattern BLOCK = Pattern.compile("scene(\\d+)_block\\d+\\.lua");
     private static final Pattern GROUP = Pattern.compile("scene\\d+_group(\\d+)\\.lua");
+    private static final Pattern NUMERIC_LITERAL = Pattern.compile("\"(\\d{10,})\"");
+    // Signs that a script makes notify names at run time: string concatenation, shared code, or a
+    // notify sent from a variable.
+    private static final Pattern BUILT_NAMES =
+            Pattern.compile("\\.\\.|\\brequire\\b|AddQuestProgress\\(\\s*context\\s*,\\s*[^\"\\s]");
 
     private final IntSet scenesWithBlocks;
     private final IntSet groups;
+    private final Path scriptRoot;
+    private final Int2ObjectMap<Path> groupFiles;
+    private volatile Set<String> numericLiterals;
 
     private static volatile SceneScriptIndex current;
 
     SceneScriptIndex(IntSet scenesWithBlocks, IntSet groups) {
+        this(scenesWithBlocks, groups, null, new Int2ObjectOpenHashMap<>());
+    }
+
+    SceneScriptIndex(
+            IntSet scenesWithBlocks,
+            IntSet groups,
+            Path scriptRoot,
+            Int2ObjectMap<Path> groupFiles) {
         this.scenesWithBlocks = scenesWithBlocks;
         this.groups = groups;
+        this.scriptRoot = scriptRoot;
+        this.groupFiles = groupFiles;
     }
 
     /** The index of the loaded scripts, built on first use. */
@@ -58,9 +81,15 @@ public final class SceneScriptIndex {
     static SceneScriptIndex scan(Path sceneRoot) {
         var scenes = new IntOpenHashSet();
         var groups = new IntOpenHashSet();
+        var groupFiles = new Int2ObjectOpenHashMap<Path>();
         if (Files.isDirectory(sceneRoot)) {
             try (Stream<Path> files = Files.walk(sceneRoot, 2)) {
-                files.forEach(file -> add(file.getFileName().toString(), scenes, groups));
+                files.forEach(file -> {
+                    var name = file.getFileName().toString();
+                    add(name, scenes, groups);
+                    var group = GROUP.matcher(name);
+                    if (group.matches()) groupFiles.put(Integer.parseInt(group.group(1)), file);
+                });
             } catch (IOException | RuntimeException e) {
                 Grasscutter.getLogger().warn("Cannot list scene scripts: {}", e.toString());
             }
@@ -70,7 +99,7 @@ public final class SceneScriptIndex {
                         "Scene scripts: {} scenes with blocks, {} groups",
                         scenes.size(),
                         groups.size());
-        return new SceneScriptIndex(scenes, groups);
+        return new SceneScriptIndex(scenes, groups, sceneRoot.getParent(), groupFiles);
     }
 
     static void add(String name, IntSet scenes, IntSet groups) {
@@ -99,5 +128,63 @@ public final class SceneScriptIndex {
     /** Whether the group has a script in any scene. */
     public boolean hasGroup(int groupId) {
         return this.groups.contains(groupId);
+    }
+
+    /**
+     * Whether the named group's script may make notify names at run time (concatenation, shared
+     * code, a notify from a variable); {@code true} too when the script cannot be read.
+     */
+    public boolean buildsNotifyNames(int groupId) {
+        var file = this.groupFiles.get(groupId);
+        if (file == null) return true;
+        try {
+            return BUILT_NAMES.matcher(Files.readString(file, StandardCharsets.ISO_8859_1)).find();
+        } catch (IOException | RuntimeException e) {
+            return true;
+        }
+    }
+
+    /**
+     * Whether any script can send this numeric quest notify: {@code TRUE} if some script under
+     * {@code Scripts/} writes the name, {@code FALSE} if none does, {@code null} if the scripts
+     * cannot be read. Only meaningful with {@link #buildsNotifyNames} false for the sending group.
+     * Read once, on first use.
+     */
+    public Boolean sendsNotify(String name) {
+        var literals = this.numericLiterals;
+        if (literals == null) {
+            synchronized (this) {
+                literals = this.numericLiterals;
+                if (literals == null) {
+                    literals = readNumericLiterals(this.scriptRoot);
+                    this.numericLiterals = literals;
+                }
+            }
+        }
+        if (literals.isEmpty()) return null;
+        return literals.contains(name);
+    }
+
+    private static Set<String> readNumericLiterals(Path root) {
+        var out = new HashSet<String>();
+        if (root == null || !Files.isDirectory(root)) return out;
+        try (Stream<Path> files = Files.walk(root)) {
+            files.filter(file -> file.getFileName().toString().endsWith(".lua"))
+                    .forEach(file -> addNumericLiterals(file, out));
+        } catch (IOException | RuntimeException e) {
+            Grasscutter.getLogger().warn("Cannot read scripts: {}", e.toString());
+            return new HashSet<>();
+        }
+        return out;
+    }
+
+    private static void addNumericLiterals(Path file, Set<String> out) {
+        try {
+            var literal =
+                    NUMERIC_LITERAL.matcher(Files.readString(file, StandardCharsets.ISO_8859_1));
+            while (literal.find()) out.add(literal.group(1));
+        } catch (IOException | RuntimeException ignored) {
+            // An unreadable script names nothing.
+        }
     }
 }

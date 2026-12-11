@@ -37,8 +37,14 @@ Still open:
   work. Step 800907 waits for a scene that never plays, and the house it leads to (scene 20180)
   is empty. The scene scripts of group 133302739 and of scene 20180 are missing from every
   resource pack the server has; without them the people to talk to are not there. Since then the
-  server skips such steps (see [Missing scene scripts](#missing-scene-scripts)); not yet tested
-  in the game.
+  server skips such steps (see [Missing scene scripts](#missing-scene-scripts)). Tested
+  2026-12-11: the sphere steps are skipped with a chat message, the two Hilichurls of
+  "Check out the situation outside" (group 133302728, loaded by the server now) can be fought,
+  and the quest goes on to "Talk to Dain" (800918). From there the server skipped the house and
+  cavern steps of *Fortune-Mocking Pedigree* and *A Lamenter at Fate's End* by itself, up to
+  "Enter the cavern again" in *Portended Fate* (801214), which the rule for cutscenes into
+  empty domains now skips too (not yet played). Two steps were finished by `quest finish` while
+  their rules were being added (800909, 800917).
 
 - The door of the Knights of Favonius headquarters showed no way in. Probably expected: at the time the player was early in a quest that had not opened it yet. Not checked again.
 - "Chasing Shadows" (Fatui hideout): with the marker fix, the three rooms needed for the key
@@ -124,32 +130,40 @@ has no script.
 
 The server counts a quest step as unplayable when it must enter or finish a domain whose scene
 has no block script, when its guide points into a scene other than the open world without block
-scripts, when it must clear the monsters of a group without a script, or when its actions address
-a group without a script. Numbers for the 7.2 data with the scripts of the resource pack this
+scripts, when it must clear the monsters of a group without a script, when it waits for a signal
+from a group of its own quest that has no script or that no script sends at all, or when its
+actions address a group without a script. When one of several finish conditions is enough, the
+step only counts if none of them can be met; waiting for a step that only starts after this one
+does not count as a way to finish. A step that only waits for a cutscene counts too when every
+step after it is set in a scene or domain without scripts: the cutscene leads there (Caribert
+800909 and 801018 lead into the empty house, 801214 into the cavern). Numbers for the 7.2 data with the scripts of the resource pack this
 server runs with:
 
 | Quest type | Main quests | with unplayable steps | unplayable steps |
 | --- | --- | --- | --- |
-| Archon Quests | 303 | 105 | 1083 |
-| Story Quests | 467 | 99 | 665 |
-| World quests | 3114 | 466 | 1765 |
-| Event quests | 274 | 74 | 477 |
+| Archon Quests | 303 | 106 | 1114 |
+| Story Quests | 467 | 102 | 684 |
+| World quests | 3118 | 470 | 1826 |
+| Event quests | 274 | 75 | 490 |
 
 Archon Quests by act (main quests with unplayable steps, unplayable steps of all steps):
 
 | Archon Quests | Main quests | Steps |
 | --- | --- | --- |
-| The acts of the walk table above, up to Sumeru Act V | 0 | 0 |
+| The acts of the walk table above, up to Sumeru Act V | 1 (*Jnagarbha Day*: one hidden step) | 1 |
 | *Inversion of Genesis* | 1 of 5 | 3 of 69 |
-| *Caribert* | 4 of 4 | 59 of 101 |
-| Fontaine (from *Soloist's Prologue*) | 20 of 29 | 135 of 458 |
-| Natlan (from *Natlan! A New Adventure*) | 23 of 33 | 236 of 531 |
-| *Where the Moon Rises* and after | 26 of 39 | 300 of 863 |
-| *Into the Wind, Into the Frigid North* and after | 15 of 22 | 197 of 365 |
-| *Where Flowers Awaken*, *Ancient Shadows Re-Emerge* | 4 of 4 | 62 of 82 |
+| *Caribert* | 4 of 4 | 83 of 101 |
+| Fontaine (from *Soloist's Prologue*) | 20 of 29 | 137 of 458 |
+| Natlan (from *Natlan! A New Adventure*) | 23 of 33 | 234 of 531 |
+| *Where the Moon Rises* and after | 26 of 39 | 304 of 863 |
+| *Into the Wind, Into the Frigid North* and after | 15 of 22 | 198 of 365 |
+| *Where Flowers Awaken*, *Ancient Shadows Re-Emerge* | 4 of 4 | 61 of 82 |
 | *The Key That Unlocks Fate*, *A Space and Time Without You* | 2 of 3 | 12 of 46 |
 | *Memories That Should Not Exist*, *World-Order Narration* | 2 of 2 | 17 of 30 |
-| Chapter 1004 (Mondstadt, from AR 40): *Crimes One and Two*, *The Hunger of Many*, *The Gardener* | 8 of 9 | 62 of 97 |
+| Chapter 1004 (Mondstadt, from AR 40): *Crimes One and Two*, *The Hunger of Many*, *The Gardener* | 8 of 9 | 64 of 97 |
+
+Every skipped step, every world quest that is not offered and every domain that cannot be
+entered, with ids, names and reasons: [unplayable-quests.md](unplayable-quests.md).
 
 What the server does with them (`UnplayableQuests`):
 
@@ -160,7 +174,7 @@ What the server does with them (`UnplayableQuests`):
 - **World quests that matter to nothing else are not offered.** A broken world quest stays if
   another quest waits for it, if it unlocks something (an area, a waypoint, an open state,
   gliding) or if its reward holds a weapon, namecard, gadget, furnishing blueprint, outfit or
-  character. Of the 466 broken world quests, 125 stay and 341 are not offered. `quest add` still
+  character. Of the 470 broken world quests, 125 stay and 345 are not offered. `quest add` still
   adds them.
 - **Domains without scene scripts cannot be entered.** The chat says why. Of 2050 domain scenes,
   778 have block scripts and 1220 cannot be entered. 60 Artifact, Talent and Weapon domains

@@ -199,6 +199,10 @@ public final class Grasscutter {
             CookingManager.initialize();
             CookingCompoundManager.initialize();
 
+            // Which quest steps and domains lack scene scripts; reads every script once, so do it
+            // now rather than when the first player starts a quest.
+            emu.grasscutter.game.quest.UnplayableQuests.get();
+
             // GachaSystem is constructed before resources load as well. Build its item-derived
             // 4-star pools and resolve the banner fallback pools now that item data exists.
             emu.grasscutter.game.gacha.GachaEpitomizedCompanionHelper.loadGlobalPools();

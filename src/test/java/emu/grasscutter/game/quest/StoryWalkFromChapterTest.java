@@ -52,13 +52,26 @@ import org.junit.jupiter.api.extension.ExtendWith;
  * <p>A new player is born as in {@link StoryWalkTest}; then every main quest of the chapters in
  * {@code GRASSCUTTER_STORY_FROM} is marked finished with {@link StoryChapterSeed}, the Adventure
  * Rank is set to 40 and the walk starts from there. This finds where the story stops after a given
- * point without walking all the chapters before it. Quests the skipped chapters would have given
- * on the way (map unlocks, items, characters) are missing, so a stop here can also come from the
- * seed; check such a stop in the full walk. Report in {@code build/story-walk-from.txt}. Run with:
+ * point without walking all the chapters before it. Quests the skipped chapters would have given on
+ * the way (map unlocks, items, characters) are missing, so a stop here can also come from the seed;
+ * check such a stop in the full walk. Report in {@code build/story-walk-from.txt}. Run with:
  *
  * <pre>
  * GRASSCUTTER_STORY_FROM=1001-1306,2031 ./gradlew test -PskipHandbook=1 \
  *     --tests '*StoryWalkFromChapterTest'
+ * </pre>
+ *
+ * <p>The walk can also be saved and resumed, so a long story does not have to be played again from
+ * the start after every change. {@code GRASSCUTTER_STORY_SAVE=<name>} saves the player at the end
+ * of the walk as snapshot {@code <name>} (see {@link StoryWalkSnapshot}); {@code
+ * GRASSCUTTER_STORY_FROM=snapshot:<name>} loads it, as a login would, and goes on from there.
+ * Resuming and saving under the same name moves the snapshot forward. {@code
+ * GRASSCUTTER_STORY_FROM=prologue} walks from a new account, like {@link StoryWalkTest}, which is
+ * how a first snapshot is made:
+ *
+ * <pre>
+ * GRASSCUTTER_STORY_FROM=prologue GRASSCUTTER_STORY_SAVE=story ./gradlew test ...
+ * GRASSCUTTER_STORY_FROM=snapshot:story GRASSCUTTER_STORY_SAVE=story ./gradlew test ...
  * </pre>
  */
 @Tag("integration")
@@ -68,13 +81,18 @@ final class StoryWalkFromChapterTest {
     private static final int PROLOGUE = 351;
     private static final int MAX_ROUNDS = 6000;
 
+    private static final int UID = 990_000_001;
+
     private static String database;
+    private static StoryWalkSnapshot.Meta resumed;
 
     @BeforeAll
     static void setUp() {
         database = "grasscutter_storywalk_" + UUID.randomUUID().toString().replace("-", "");
         Configuration.DATABASE.game.collection = database;
         Configuration.DATABASE.server.collection = database;
+        var snapshot = snapshotName(System.getenv("GRASSCUTTER_STORY_FROM"));
+        if (snapshot != null) resumed = StoryWalkSnapshot.restore(snapshot, database);
         Grasscutter.getConfig().server.game.enableScriptInBigWorld = true;
         Grasscutter.getConfig().server.game.gameOptions.questing.enabled = true;
         DatabaseManager.initialize();
@@ -100,7 +118,7 @@ final class StoryWalkFromChapterTest {
         var inventorySystem = GameServer.class.getDeclaredField("inventorySystem");
         inventorySystem.setAccessible(true);
         inventorySystem.set(server, new InventorySystem(server));
-        var player = new StoryPlayer(server, 990_000_001);
+        var player = new StoryPlayer(server, UID);
         var world = TestWorld.create(player);
         world.transferResult = true; // Teleports are recorded; there is no client to load scenes.
         // The test world is built without a server; give it the real scene registry so quests can
@@ -114,21 +132,47 @@ final class StoryWalkFromChapterTest {
         var quests = player.getQuestManager();
         var errors = new ArrayList<String>();
 
-        // Pick the Traveler, as SetPlayerBornDataReq does for a new account.
-        var traveler = new Avatar(GameConstants.MAIN_CHARACTER_FEMALE);
-        player.addAvatar(traveler, false);
-        player.setMainCharacterId(traveler.getAvatarId());
-        var team = player.getTeamManager().getCurrentSinglePlayerTeamInfo().getAvatars();
-        team.clear();
-        team.add(traveler.getAvatarId());
+        var fromSpec = System.getenv("GRASSCUTTER_STORY_FROM").trim();
+        Set<Integer> from = Set.of();
+        String startedFrom;
+        if (resumed != null) {
+            // Go on from a saved walk: load the player as a login does.
+            StoryWalkSnapshot.load(player);
+            quests.onLogin();
+            drain();
+            startedFrom =
+                    "snapshot "
+                            + resumed.name()
+                            + " (saved "
+                            + resumed.savedAt()
+                            + " after "
+                            + resumed.steps()
+                            + " steps, AR "
+                            + resumed.rank()
+                            + ", first started from "
+                            + resumed.startedFrom()
+                            + ")";
+        } else {
+            // Pick the Traveler, as SetPlayerBornDataReq does for a new account.
+            var traveler = new Avatar(GameConstants.MAIN_CHARACTER_FEMALE);
+            player.addAvatar(traveler, false);
+            player.setMainCharacterId(traveler.getAvatarId());
+            var team = player.getTeamManager().getCurrentSinglePlayerTeamInfo().getAvatars();
+            team.clear();
+            team.add(traveler.getAvatarId());
 
-        quests.onPlayerBorn();
-        drain();
-        assertNotNull(quests.getMainQuestById(PROLOGUE), "the prologue does not start");
+            quests.onPlayerBorn();
+            drain();
+            assertNotNull(quests.getMainQuestById(PROLOGUE), "the prologue does not start");
+            if (!fromSpec.equalsIgnoreCase("prologue")) {
+                from = StoryChapterSeed.parseChapters(fromSpec);
+                assertFalse(from.isEmpty(), "GRASSCUTTER_STORY_FROM names no chapter");
+            }
+            startedFrom = from.isEmpty() ? "the prologue" : "chapters " + fromSpec;
+        }
 
         // The main quests of the chapters in GRASSCUTTER_STORY_FROM are marked finished first,
         // as on a test account.
-        var from = StoryChapterSeed.parseChapters(System.getenv("GRASSCUTTER_STORY_FROM"));
         if (!from.isEmpty()) {
             quests.getMainQuestById(PROLOGUE).markFinishedQuietly(0);
             StoryChapterSeed.finishChapters(player, from);
@@ -137,11 +181,18 @@ final class StoryWalkFromChapterTest {
             drain();
         }
 
+        // Every finished step in the order it finished and how, over all walks of a snapshot.
+        var journal =
+                resumed == null
+                        ? new LinkedHashMap<Integer, String>()
+                        : StoryWalkSnapshot.journal(resumed.name());
+        var skipped = new TreeMap<Integer, String>();
+        record(quests, journal, skipped, from.isEmpty() ? "done" : "seeded");
+
         var finishedOrder = new ArrayList<Integer>();
         var finished = new HashSet<Integer>();
         var stuck = new TreeMap<Integer, String>();
         var tried = new HashSet<Integer>();
-        var skipped = new TreeMap<Integer, String>();
         var rankUps = new ArrayList<String>();
         var storyKeys = new ArrayList<String>();
         var startTalks = new ArrayList<String>();
@@ -151,6 +202,7 @@ final class StoryWalkFromChapterTest {
         var unfinishable = new TreeMap<Integer, String>();
         String endReason = "the walk ran out of rounds";
         for (int round = 0; round < MAX_ROUNDS; round++) {
+            record(quests, journal, skipped, "done");
             var waiting = waitingSteps(quests);
             // Some steps are started with a delay; give them time before skipping or stopping.
             for (int wait = 0;
@@ -302,9 +354,12 @@ final class StoryWalkFromChapterTest {
             if (finished.add(step.getSubQuestId())) finishedOrder.add(step.getSubQuestId());
         }
 
+        record(quests, journal, skipped, "done");
         for (var step : waitingSteps(quests)) stuck.put(step.getSubQuestId(), describe(step));
+        writeJournal(quests, journal, stuck, unfinishable, startedFrom, player.getLevel());
 
         var report = new StringBuilder();
+        report.append("Walk started from ").append(startedFrom).append('\n');
         var mains = new TreeMap<Integer, GameMainQuest>(quests.getMainQuests());
         report.append("Main quests started: ").append(mains.size()).append('\n');
         mains.forEach((id, main) ->
@@ -350,11 +405,109 @@ final class StoryWalkFromChapterTest {
         System.out.println(report);
         System.out.println("Report written to " + file);
 
+        var save = System.getenv("GRASSCUTTER_STORY_SAVE");
+        if (save != null && !save.isBlank()) {
+            var meta =
+                    new StoryWalkSnapshot.Meta(
+                            save.trim(),
+                            java.time.LocalDateTime.now().withNano(0).toString(),
+                            resumed == null ? startedFrom : resumed.startedFrom(),
+                            journal.size(),
+                            player.getLevel());
+            StoryWalkSnapshot.save(player, database, meta, journal);
+            System.out.println(
+                    "Snapshot "
+                            + meta.name()
+                            + " saved: "
+                            + meta.steps()
+                            + " steps in all, AR "
+                            + meta.rank());
+        }
+
         assertTrue(
                 errors.isEmpty(),
                 "reporting a player action failed, see build/story-walk-from.txt");
+    }
 
-        assertFalse(from.isEmpty(), "GRASSCUTTER_STORY_FROM names no chapter");
+    /**
+     * Adds the steps that finished since the last call to the journal: {@code seeded} for steps the
+     * chapter seed marked finished, {@code forced} for steps the walk finished like the {@code
+     * quest finish} command, {@code unplayable} for steps the server skipped because their scene
+     * scripts are missing, and {@code done} for the rest. Steps that finished together are listed
+     * by finish time, then id.
+     */
+    static void record(
+            QuestManager quests,
+            Map<Integer, String> journal,
+            Map<Integer, String> forced,
+            String how) {
+        var fresh = new ArrayList<GameQuest>();
+        for (var main : quests.getMainQuests().values()) {
+            for (var step : main.getChildQuests().values()) {
+                if (step.getState() == QuestState.QUEST_STATE_FINISHED
+                        && !journal.containsKey(step.getSubQuestId())) fresh.add(step);
+            }
+        }
+        fresh.sort(
+                Comparator.comparingInt(GameQuest::getFinishTime)
+                        .thenComparingInt(GameQuest::getSubQuestId));
+        for (var step : fresh) {
+            int id = step.getSubQuestId();
+            String kind;
+            if (forced.containsKey(id)) kind = "forced";
+            else if (!how.equals("seeded") && UnplayableQuests.get().reason(id) != null)
+                kind = "unplayable";
+            else kind = how;
+            journal.put(id, kind);
+        }
+    }
+
+    /**
+     * Writes {@code build/story-walk-from.json} for {@code tools/storywalk-md.py}: the journal, the
+     * state of every step of every started main quest, and the steps still waiting.
+     */
+    private static void writeJournal(
+            QuestManager quests,
+            Map<Integer, String> journal,
+            Map<Integer, String> waiting,
+            Map<Integer, String> unfinishable,
+            String startedFrom,
+            int rank)
+            throws java.io.IOException {
+        var steps = new ArrayList<Map<String, Object>>();
+        journal.forEach((id, how) -> steps.add(Map.of("sub", id, "how", how)));
+        var states = new TreeMap<Integer, Map<Integer, Integer>>();
+        quests.getMainQuests()
+                .forEach((id, main) -> {
+                    var children = new TreeMap<Integer, Integer>();
+                    main.getChildQuests()
+                            .forEach((sub, step) -> children.put(sub, step.getState().getValue()));
+                    states.put(id, children);
+                });
+        var out = new LinkedHashMap<String, Object>();
+        out.put("savedAt", java.time.LocalDateTime.now().withNano(0).toString());
+        out.put("startedFrom", resumed == null ? startedFrom : resumed.startedFrom());
+        out.put("rank", rank);
+        out.put("steps", steps);
+        out.put("states", states);
+        out.put(
+                "finishedMains",
+                quests.getMainQuests().values().stream()
+                        .filter(GameMainQuest::isFinished)
+                        .map(GameMainQuest::getParentQuestId)
+                        .sorted()
+                        .toList());
+        out.put("waiting", waiting);
+        out.put("unfinishable", unfinishable);
+        var file = Path.of("build", "story-walk-from.json").toAbsolutePath();
+        Files.writeString(file, emu.grasscutter.utils.JsonUtils.encode(out));
+    }
+
+    /** The snapshot named by {@code snapshot:<name>}, or {@code null} for any other start. */
+    static String snapshotName(String from) {
+        if (from == null) return null;
+        from = from.trim();
+        return from.startsWith("snapshot:") ? from.substring("snapshot:".length()).trim() : null;
     }
 
     /**

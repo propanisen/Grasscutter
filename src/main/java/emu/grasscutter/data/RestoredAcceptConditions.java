@@ -98,7 +98,13 @@ public final class RestoredAcceptConditions {
      * when a later step of the same quest runs, while that later step only starts once the first
      * one is finished. Neither can ever move: "Inversion of Genesis" stopped at its first step
      * 302921, which waits for 302901 to run. The later step starts as soon as the first one runs.
-     * Steps the 6.5 table already covers are left out.
+     * The same holds when the later step is reached through a chain of steps that each wait for the
+     * one before, back to a step that waits for the first one to finish: "The Kabukimono's Finale"
+     * stopped at 303125, which finishes with 303103, behind 303102, 303123 and 303124, and 303102
+     * waited for 303125 to finish; Fontaine stopped at 400518 the same way. There the first step of
+     * the chain starts as soon as the waiting step runs. A chain of one step counts too: 400517
+     * finishes with 400503, which waited for 400517 to finish. Only steps that cannot finish any
+     * other way are listed. Steps the 6.5 table already covers with a real condition are left out.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;

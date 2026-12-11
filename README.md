@@ -15,24 +15,22 @@ fix where possible.
 
 ## What works
 
-| | Part | Notes |
+| | Part | In short |
 | --- | --- | --- |
 | ✅ | Login, mail, Paimon menu, reviving | |
 | ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
-| ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level in the menu does not work. |
-| ✅ | Wishes, shops | Genesis Crystals for outfits come by welcome mail. |
-| 🟡 | Story | Server-side up to Sumeru Act V; played in the game up to “Behind the Scenes” in Mondstadt. [More](docs/story.md) |
-| 🟡 | Achievements | Quests, regions, waypoints and chests are granted; many other kinds are not checked yet. |
-| 🟡 | Miliastra Wonderland | Lobby, costumes and items work; levels, tasks and rewards do not. |
-| ❌ | Battle Pass | The reward track stays empty and the window does not react. Hidden by default. |
-| ❌ | Announcements board | Does not load; release notes come by mail. |
-| ❌ | Story after Sumeru Act V | Server-side: *Caribert* gets through; *Inversion of Genesis* and Fontaine Act I get further but stop partway. In the game, *Caribert* stopped at a missing scene script; such steps are now skipped (1114 Archon Quest steps); tested through *Caribert*. [More](docs/story.md#missing-scene-scripts) |
-| ✅ | Android 7.2 | Login, the whole game download from the server and playing work. [More](docs/status.md#android) |
-| 🟡 | Domains | Domains without server scene scripts (newer story and event domains, 12 Artifact, Talent and Weapon domains) cannot be entered; the scripts are missing from all resource packs. The others are not tested in the game yet. [More](docs/story.md#missing-scene-scripts) |
-| ❔ | Ley Lines, Serenitea Pot, Spiral Abyss, co-op | Not tested in the game yet. |
+| ✅ | Wishes, shops | |
+| ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level does not work. |
+| ✅ | Android 7.2 | Including the game download from the server. |
+| 🟡 | Story | Server-side into Fontaine Act II; in the game parts of Mondstadt and *Caribert*. [Story](docs/story.md) |
+| 🟡 | Achievements | Only some kinds are granted. |
+| 🟡 | Domains | Many newer ones and 12 Artifact, Talent and Weapon domains cannot be entered. |
+| 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |
+| ❌ | Battle Pass, announcements board | |
+| ❔ | Ley Lines, Serenitea Pot, Spiral Abyss, co-op | |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
-Every part in detail: [docs/status.md](docs/status.md).
+Why, since when and what exactly: [docs/status.md](docs/status.md).
 
 ## Different from the official game
 
@@ -68,25 +66,9 @@ game traffic there. The game's 78 GB download can come from the server too, see
 
 ## Accounts without the server console
 
-Players create their account themselves:
-
-- **Android:** tap **Register now** in the game's login window. It opens the server's account
-  page inside the game. **Forgot password** opens the same page, where the password can be
-  changed.
-- **PC with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.1 or newer:** click
-  **Register now** or **Forgot password** in the login window. The launcher routes the game's
-  built-in browser to the server, so both open the server's account page and nothing goes to
-  HoYoverse. This is on by default.
-- **PC with another launcher:** open `http://<server>:8088/account` in a browser. **Register
-  now** and **Forgot password** in the login window open HoYoverse's own pages there, which do
-  nothing for this server.
-
-The page has two tabs, *Create account* and *Change password*. It is in 15 languages (English,
-German, French, Spanish, Portuguese, Italian, Russian, Turkish, Japanese, Korean, Simplified and
-Traditional Chinese, Thai, Vietnamese, Indonesian) and follows the device language; `?lang=fr`
-in the address picks one. Other languages fall back to English.
-A forgotten password can only be reset by the server owner. `account.webRegistration` in
-`config.json` turns the page off.
+Players create their account and change their password themselves on the server's account page,
+`http://<server>:8088/account`, in 15 languages. **Register now** in the game's login window opens
+it on Android and with GCLauncher 0.5.1 or newer. Details: [docs/setup.md](docs/setup.md#player-accounts).
 
 ## Quick start
 
@@ -111,6 +93,9 @@ service and updating are in [docs/setup.md](docs/setup.md).
 
 - [docs/status.md](docs/status.md): what works and what does not, in detail.
 - [docs/story.md](docs/story.md): story progress, the automatic story walk, known data gaps.
+- [docs/storywalk-archon.md](docs/storywalk-archon.md), [storywalk-story.md](docs/storywalk-story.md),
+  [storywalk-world.md](docs/storywalk-world.md): every quest with every step id as the story walk
+  played it, and where it stops.
 - [docs/differences.md](docs/differences.md): what is different from the official game on purpose.
 - [docs/setup.md](docs/setup.md): installation, settings, commands.
 - [docs/dev/](docs/dev/README.md): technical notes for developers.

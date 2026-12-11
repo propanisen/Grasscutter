@@ -5,6 +5,7 @@ it as a service and updating it. The short version is in the [README](../README.
 
 - [Requirements](#requirements)
 - [Install](#install)
+- [Player accounts](#player-accounts)
 - [Settings](#settings)
   - [Quests](#quests)
   - [Rewards](#rewards)
@@ -77,6 +78,28 @@ played on a Debian 13 container.
    time a player enters the world, the server loads the world's scripts (about half a minute) and
    saves a map of the world to `cache/`, which later logins reuse. The game's own loading screen
    can also take about a minute when the game is on a hard disk.
+
+## Player accounts
+
+Players create their account themselves:
+
+- **Android:** tap **Register now** in the game's login window. It opens the server's account
+  page inside the game. **Forgot password** opens the same page, where the password can be
+  changed.
+- **PC with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.1 or newer:** click
+  **Register now** or **Forgot password** in the login window. The launcher routes the game's
+  built-in browser to the server, so both open the server's account page and nothing goes to
+  HoYoverse. This is on by default.
+- **PC with another launcher:** open `http://<server>:8088/account` in a browser. **Register
+  now** and **Forgot password** in the login window open HoYoverse's own pages there, which do
+  nothing for this server.
+
+The page has two tabs, *Create account* and *Change password*. It is in 15 languages (English,
+German, French, Spanish, Portuguese, Italian, Russian, Turkish, Japanese, Korean, Simplified and
+Traditional Chinese, Thai, Vietnamese, Indonesian) and follows the device language; `?lang=fr`
+in the address picks one. Other languages fall back to English.
+A forgotten password can only be reset by the server owner. `account.webRegistration` in
+`config.json` turns the page off.
 
 ## Settings
 

@@ -10,7 +10,8 @@ import org.junit.jupiter.api.Test;
 class StateDeadlockTableTest {
     @Test
     void everyEntryStartsWhenTheStepItWaitedForRuns() {
-        var entries = RestoredAcceptConditions.read(RestoredAcceptConditions.STATE_DEADLOCK_DERIVED);
+        var entries =
+                RestoredAcceptConditions.read(RestoredAcceptConditions.STATE_DEADLOCK_DERIVED);
         assertFalse(entries.isEmpty());
         var seen = new HashSet<Integer>();
         for (var entry : entries) {
@@ -22,6 +23,13 @@ class StateDeadlockTableTest {
             assertArrayEquals(new int[] {entry.after, 2}, cond.getParam());
         }
         assertTrue(seen.contains(302901), "Interlude Act III is missing");
+        // Chains back to a waiting step: The Kabukimono's Finale and Fontaine Act I.
+        var after = new java.util.HashMap<Integer, Integer>();
+        entries.forEach(e -> after.put(e.subId, e.after));
+        assertEquals(303125, after.get(303102));
+        assertEquals(400518, after.get(400517));
+        assertEquals(400517, after.get(400503));
+        assertEquals(400618, after.get(400621));
     }
 
     @Test
@@ -48,6 +56,8 @@ class StateDeadlockTableTest {
         RestoredAcceptConditions.read(RestoredAcceptConditions.STATE_DEADLOCK_DERIVED)
                 .forEach(e -> derived.add(e.subId));
         for (var entry : RestoredAcceptConditions.read(RestoredAcceptConditions.TALK_DEADLOCK)) {
+            // A 6.5 entry without a real condition is skipped and covers nothing (400621).
+            if (!RestoredAcceptConditions.names(entry)) continue;
             assertFalse(derived.contains(entry.subId), "also in the 6.5 table: " + entry.subId);
         }
     }

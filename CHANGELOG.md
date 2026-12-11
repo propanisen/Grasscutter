@@ -3,6 +3,29 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Fixed
+- *The Kabukimono's Finale* (*Inversion of Genesis*) stopped at step 303125, Fontaine Act I at
+  400518 and 400618: a step waiting in the background for a later step, which only started once
+  the waiting step was finished. The first step behind such a waiting step now starts as soon
+  as it runs (`state_deadlock_derived.json`, 160 more steps). Existing saves pick it up at the
+  next login. Server-side, the story walk now gets through *Inversion of Genesis* and Fontaine
+  Act I. Not yet tested in the game.
+
+### Added
+- The story walk can save its player and go on from there later (`GRASSCUTTER_STORY_SAVE`,
+  `GRASSCUTTER_STORY_FROM=snapshot:<name>` and `prologue`; `StoryWalkSnapshot`). It keeps a
+  journal of every finished step, in order and with how it finished.
+- `docs/storywalk-archon.md`, `docs/storywalk-story.md`, `docs/storywalk-world.md`: every main
+  quest with every step id in the order the walk played them, each marked as played, skipped
+  (missing scene scripts), forced, repaired start condition or where the walk stops. Generated
+  by `tools/storywalk-md.py`.
+
+### Changed
+- The README is shorter: the status table only says what works in a few words, details stay in
+  `docs/status.md`. The account page details moved to `docs/setup.md` (Player accounts).
+
 ## v7.2.0-27 (2026-12-11)
 
 ### Added

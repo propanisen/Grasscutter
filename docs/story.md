@@ -79,8 +79,8 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter IV Act I (Fontaine), *Soloist's Prologue* | starts; stops at step 400426, whose start condition is lost |
 | Chapter IV Act II and later | not reached |
 
-In total the walk finishes about 4690 quest steps and 735 main quests (story, Story Quests and
-world quests), and ends at Adventure Rank 47.
+In total the walk finishes about 4830 quest steps and 740 main quests (story, Story Quests and
+world quests), and ends at Adventure Rank 48.
 
 ## Known gaps in the game data
 

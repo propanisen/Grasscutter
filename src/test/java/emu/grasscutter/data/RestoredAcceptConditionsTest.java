@@ -85,6 +85,29 @@ class RestoredAcceptConditionsTest {
     }
 
     @Test
+    void fillerFromTheOlderDataIsNotACondition() {
+        // The 5.0 and 6.5 data hold QUEST_COND_UNKNOWN [0, 0] where they could not name a
+        // condition; nothing fulfils it, so Caribert stopped after its first step.
+        var filler =
+                List.of(
+                        JsonUtils.decode(
+                                """
+                                {"subId":%d,"after":1200999,"acceptCondComb":"LOGIC_NONE",
+                                 "acceptCond":[{"type":"QUEST_COND_UNKNOWN","param":[0,0]}]}
+                                """
+                                        .formatted(STEP),
+                                RestoredAcceptConditions.Entry.class));
+
+        var lost = install("[0, 3]");
+        assertEquals(0, RestoredAcceptConditions.apply(filler));
+        assertEquals(QuestCond.QUEST_COND_STATE_EQUAL, lost.getAcceptCond().get(0).getType());
+
+        var ordered = install("[1200999, 3]");
+        assertEquals(0, RestoredAcceptConditions.applyBypass(filler));
+        assertArrayEquals(new int[] {1200999, 3}, ordered.getAcceptCond().get(0).getParam());
+    }
+
+    @Test
     void orderConditionBehindUnusedStepIsBypassed() {
         var quest = install("[1200999, 3]");
 

@@ -110,6 +110,7 @@ public class GameQuest {
         MondstadtStoryQuestSupport.enableDungeonEntry(this);
         AmberFlightExamSupport.ensure(this);
         RazorWolfQuestSupport.ensure(this);
+        QuestTraceLog.started(this);
         RequiredStoryChapterSupport.onQuestStarted(this);
         if (this.mainQuestId == 1012 && this.subQuestId == 101210)
             LiyuePerfumeQuestSupport.sendFormulas(getOwner());
@@ -352,6 +353,9 @@ public class GameQuest {
                 .forEach(item ->
                         this.getOwner().getInventory().addItem(item, ActionReason.QuestItem));
 
+        QuestTraceLog.finished(this);
+        ArchonActStartSupport.onQuestFinished(this);
+
         this.save();
         Grasscutter.getLogger().debug("Quest {} was completed.", subQuestId);
     }
@@ -369,6 +373,7 @@ public class GameQuest {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFailExec())) return;
         this.state = QuestState.QUEST_STATE_FAILED;
         this.finishTime = Utils.getCurrentSeconds();
+        QuestTraceLog.failed(this);
         AmberFlightExamSupport.stopWithQuest(this);
 
         this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));

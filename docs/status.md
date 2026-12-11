@@ -42,7 +42,7 @@ Last updated: 2026-12-08 (v7.2.0-23).
 | Part | State | Notes |
 | --- | --- | --- |
 | Archon Quests up to Sumeru Act V | 🟡 | The server-side story walk gets through. In the game, played through the start of Mondstadt so far. See [story.md](story.md). |
-| Chapter III Act VI and Fontaine on | ❌ | They do not start: their first steps have no start condition in any data the server has. |
+| Acts after Sumeru Act V | 🟡 | Started by public unlock rules ([archon_act_starts.json](../src/main/resources/quests/archon_act_starts.json)). The story walk, started after Sumeru Act V, gets through *Caribert*; *Inversion of Genesis* and Fontaine Act I stop partway at a step whose start condition is lost. Not tested in the game yet. |
 | Story Quests | 🟡 | The story walk gets through Amber, Razor, Yoimiya and Ayaka. Amber's flight exam works in the game since the swept region check. |
 | World quests | 🟡 | Many steps get their lost start conditions and actions back from older data. "Kaeya's Problem" and "Secret Pirate Treasure" were fixed after playing. |
 | Commissions | ❔ | |

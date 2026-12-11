@@ -282,6 +282,22 @@ public class GameMainQuest {
         this.tryStartFollowingQuests();
     }
 
+    /**
+     * Marks this quest and all its steps finished as if they were played long ago: no actions,
+     * rewards, notifications or follow-up quests. Used to set up a player at a later story point.
+     */
+    synchronized void markFinishedQuietly(int time) {
+        for (var quest : this.childQuests.values()) {
+            if (quest.getState() == QuestState.QUEST_STATE_FINISHED) continue;
+            quest.setState(QuestState.QUEST_STATE_FINISHED);
+            if (quest.getAcceptTime() == 0) quest.setAcceptTime(time);
+            quest.setFinishTime(time);
+        }
+        this.isFinished = true;
+        this.state = ParentQuestState.PARENT_QUEST_STATE_FINISHED;
+        this.completionRewardGranted = true;
+    }
+
     public synchronized boolean updateRewardIndex(String... params) {
         Integer index = parseRewardIndex(params);
         if (index == null) return false;

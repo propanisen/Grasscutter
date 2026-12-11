@@ -1,0 +1,42 @@
+[
+  {
+    "chapter": 1308,
+    "head": 8009,
+    "rank": 35,
+    "after": [1305],
+    "name": "Chapter III Act VI \"Caribert\"",
+    "source": "Unlock: Adventure Rank 35 and Chapter III Act V completed (HoYoLAB notice https://www.hoyolab.com/article/16631470). Rank matches needPlayerLevel of chapter 1308."
+  },
+  {
+    "chapter": 1307,
+    "head": 3029,
+    "rank": 40,
+    "after": [1305, 2031],
+    "name": "Interlude Chapter Act III \"Inversion of Genesis\"",
+    "source": "Unlock: Adventure Rank 40, Chapter III Act V and Kaedehara Kazuha's Story Quest Act I (chapter 2031) completed (Game8, Gaming on Phone). Rank matches needPlayerLevel of chapter 1307."
+  },
+  {
+    "chapter": 1401,
+    "head": 4004,
+    "rank": 40,
+    "after": [1308],
+    "name": "Chapter IV Act I \"Prelude of Blancheur and Noirceur\"",
+    "source": "Unlock: Adventure Rank 40 and Chapter III Act VI \"Caribert\" completed (HoYoLAB 4.0 notes https://www.hoyolab.com/article/20856330). Rank matches needPlayerLevel of chapter 1401."
+  },
+  {
+    "chapter": 1402,
+    "head": 4000,
+    "rank": 40,
+    "after": [1401],
+    "name": "Chapter IV Act II \"As Light Rain Falls Without Reason\"",
+    "source": "Unlock: Adventure Rank 40 and Chapter IV Act I completed (HoYoLAB 4.0 notes). Rank matches needPlayerLevel of chapter 1402."
+  },
+  {
+    "chapter": 1403,
+    "head": 4011,
+    "rank": 40,
+    "after": [1402],
+    "name": "Chapter IV Act III",
+    "source": "Unlock: Adventure Rank 40 and Chapter IV Act II completed (guides for 4.1). Rank matches needPlayerLevel of chapter 1403."
+  }
+]

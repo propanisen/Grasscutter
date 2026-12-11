@@ -9,8 +9,22 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 - `logs/unhandled-packets.log`: requests from the client that the server has no handler for,
   each opcode once per login, with player, scene and the first bytes. When the game hangs
   waiting for an answer, the missing request is listed there.
+- `logs/quest-trace.log`: every quest step that starts, finishes or fails, with player, main
+  quest and step, in the order it happened. Leaving a dungeon rewinds steps in the database;
+  this file keeps them.
+- Archon Quest acts after Sumeru Act V start by the public unlock rules: the act before them
+  finished and the Adventure Rank reached (`quests/archon_act_starts.json`). Their first step
+  only waited for a lost condition, so the story stopped after Act V. Not yet tested in the game.
+- `StoryWalkFromChapterTest`: the story walk from a later point. `GRASSCUTTER_STORY_FROM` names
+  chapters whose main quests are marked finished first (`StoryChapterSeed`).
 
 ### Fixed
+- Start conditions from the 5.0 and 6.5 data that are only a filler (`QUEST_COND_UNKNOWN [0, 0]`)
+  are no longer put in. Nothing fulfils them, so *Caribert* stopped after its first step; the
+  steps keep their 7.2 condition now.
+- Steps that finish when a later step runs, while that later step waits for them to finish, start
+  together (`quests/state_deadlock_derived.json`, 15 steps). *Inversion of Genesis* stopped at its
+  first step this way. Derived from the data, not yet tested in the game.
 - Scripts can remove monsters and gadgets of another group with `KillGroupEntity` again. In
   the Fatui hideout ("Chasing Shadows") the waypoint markers of finished rooms stayed and kept
   pointing at them.

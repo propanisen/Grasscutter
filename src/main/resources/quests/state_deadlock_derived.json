@@ -1,0 +1,17 @@
+[
+{"subId":302901,"after":302921,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[302921,2],"param_str":""}]},
+{"subId":7105505,"after":7105518,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7105518,2],"param_str":""}]},
+{"subId":7152503,"after":7152502,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7152502,2],"param_str":""}]},
+{"subId":7152603,"after":7152602,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7152602,2],"param_str":""}]},
+{"subId":7152703,"after":7152702,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7152702,2],"param_str":""}]},
+{"subId":7152803,"after":7152802,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7152802,2],"param_str":""}]},
+{"subId":7152903,"after":7152902,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7152902,2],"param_str":""}]},
+{"subId":7309802,"after":7309801,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7309801,2],"param_str":""}]},
+{"subId":7330702,"after":7330706,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7330706,2],"param_str":""}]},
+{"subId":7404422,"after":7404404,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7404404,2],"param_str":""}]},
+{"subId":7404403,"after":7404423,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7404423,2],"param_str":""}]},
+{"subId":7513206,"after":7513205,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7513205,2],"param_str":""}]},
+{"subId":7614733,"after":7614712,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7614712,2],"param_str":""}]},
+{"subId":7713104,"after":7713103,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7713103,2],"param_str":""}]},
+{"subId":7903105,"after":7903102,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[7903102,2],"param_str":""}]}
+]

@@ -74,7 +74,10 @@ does not prove that a chapter plays well. The latest walk:
 | Chapter III Act III, *Like a Triumphant Hero* to *The Four at Loggerheads* | complete |
 | Chapter III Act IV, *The Missing Village Keepers* to *Secret of the Scorching Desert* | complete |
 | Chapter III Act V, *Through the Predawn Night* to *A Toast to Victory* | complete |
-| Chapter III Act VI, *The Night-Bird Falls at the Curtain's Call*, and Chapter IV (Fontaine) | do not start: their first steps have no start condition in any data the server has |
+| Chapter III Act VI *Caribert*, *Destined Encounter* to *Portended Fate* | complete; started by the act start rules |
+| *Inversion of Genesis* (chapter 1307), *The Night-Bird Falls at the Curtain's Call* | starts; stops at step 302919, whose start condition is lost |
+| Chapter IV Act I (Fontaine), *Soloist's Prologue* | starts; stops at step 400426, whose start condition is lost |
+| Chapter IV Act II and later | not reached |
 
 In total the walk finishes about 4690 quest steps and 735 main quests (story, Story Quests and
 world quests), and ends at Adventure Rank 47.

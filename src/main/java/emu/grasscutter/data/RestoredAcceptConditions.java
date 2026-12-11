@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.data.excels.quest.QuestData.QuestAcceptCondition;
 import emu.grasscutter.game.quest.enums.LogicType;
+import emu.grasscutter.game.quest.enums.QuestCond;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
 import java.io.StringReader;
@@ -33,7 +34,9 @@ import java.util.List;
  *
  * <p>{@code /quests/restored_accept_conditions_6_5.json} adds the steps that the quest table of the
  * "6.5.0 GC" resource pack (guyuqaq/LunaGC-Resources) still has with a real condition and that the
- * other two tables do not cover, under the same rules as the 5.0 table.
+ * other two tables do not cover, under the same rules as the 5.0 table. Every entry of it turned
+ * out to be the filler {@code QUEST_COND_UNKNOWN [0, 0]}, as are part of the 5.0 table and of the
+ * 6.5 talk table; {@link #names} skips those, so the steps keep their 7.2 condition.
  *
  * <p>The 3.7 table is applied first. A condition is replaced only while it is still the quest 0
  * placeholder, so newer data that fixes a step wins.
@@ -45,6 +48,7 @@ public final class RestoredAcceptConditions {
     static final String DEAD_STEP_BYPASS = "/quests/dead_step_bypass_5_0.json";
     static final String TALK_DEADLOCK = "/quests/talk_deadlock_6_5.json";
     static final String TALK_DEADLOCK_DERIVED = "/quests/talk_deadlock_derived.json";
+    static final String STATE_DEADLOCK_DERIVED = "/quests/state_deadlock_derived.json";
 
     private RestoredAcceptConditions() {}
 
@@ -55,7 +59,8 @@ public final class RestoredAcceptConditions {
                 + apply(read(RESOURCE_6_5))
                 + applyBypass(read(DEAD_STEP_BYPASS))
                 + applyBypass(read(TALK_DEADLOCK))
-                + applyBypass(read(TALK_DEADLOCK_DERIVED));
+                + applyBypass(read(TALK_DEADLOCK_DERIVED))
+                + applyBypass(read(STATE_DEADLOCK_DERIVED));
     }
 
     /**
@@ -79,11 +84,18 @@ public final class RestoredAcceptConditions {
      * data: a step whose talk the client only offers while the step runs, and that talk is needed
      * by, or only offered before the end of, an earlier step, starts as soon as that earlier step
      * runs. Where the 6.5 data has such steps, they start together with the earlier step too.
+     *
+     * <p>{@code /quests/state_deadlock_derived.json} is derived the same way for steps that finish
+     * when a later step of the same quest runs, while that later step only starts once the first
+     * one is finished. Neither can ever move: "Inversion of Genesis" stopped at its first step
+     * 302921, which waits for 302901 to run. The later step starts as soon as the first one runs.
+     * Steps the 6.5 table already covers are left out.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;
         if (entries == null) return 0;
         for (var entry : entries) {
+            if (!names(entry)) continue;
             QuestData quest = GameData.getQuestDataMap().get(entry.subId);
             if (quest != null
                     && entry.after > 0
@@ -109,6 +121,7 @@ public final class RestoredAcceptConditions {
         int restored = 0;
         if (entries == null) return 0;
         for (var entry : entries) {
+            if (!names(entry)) continue;
             QuestData quest = GameData.getQuestDataMap().get(entry.subId);
             if (quest != null
                     && quest.restoreAcceptConditions(entry.acceptCond, entry.acceptCondComb))
@@ -116,6 +129,23 @@ public final class RestoredAcceptConditions {
         }
         Grasscutter.getLogger().debug("Restored the start conditions of {} quest steps.", restored);
         return restored;
+    }
+
+    /**
+     * Whether the entry names a real condition. Where the 5.0 and 6.5 data could not name one, it
+     * holds {@code QUEST_COND_UNKNOWN [0, 0]}, also in place of finish conditions; that is a
+     * filler, not a condition, and nothing can ever fulfil it. Such entries are skipped and the
+     * step keeps its 7.2 condition: Caribert stopped after its first step.
+     */
+    static boolean names(Entry entry) {
+        if (entry == null || entry.acceptCond == null || entry.acceptCond.isEmpty()) return false;
+        for (var cond : entry.acceptCond) {
+            if (cond == null
+                    || cond.getType() == null
+                    || cond.getType() == QuestCond.QUEST_COND_UNKNOWN
+                    || cond.getType() == QuestCond.QUEST_COND_NONE) return false;
+        }
+        return true;
     }
 
     static final class Entry {

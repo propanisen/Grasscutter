@@ -232,6 +232,29 @@ public final class TowerScheduleAvailabilityTest {
     }
 
     @Test
+    void anAccountWithoutEntranceRecordsStartsOnFloorOne() throws Exception {
+        GAME_OPTIONS.tower.skipEntranceFloors = false;
+        var system = system(schedule("schedules"));
+        var player = player(system);
+        var data = player.getTowerData();
+        data.lastScheduleId = SCHEDULE_ID;
+        data.recordMap = new HashMap<>();
+        var manager = new TowerManager(player);
+
+        var records = manager.getRecordMap();
+        assertTrue(records.containsKey(1001));
+        assertEquals(0, records.get(1001).getStarCount());
+        assertFalse(records.containsKey(1002));
+        assertFalse(manager.canEnterScheduleFloor());
+
+        // A cleared floor 1 is not re-seeded or touched again.
+        records.get(1001).setLevelStars(101, 3);
+        records.put(1002, new TowerLevelRecord(1002));
+        manager.getRecordMap();
+        assertEquals(3, records.get(1001).getStarCount());
+    }
+
+    @Test
     void scriptedEntranceFloorsDoNotMakeAnEmptyMoonSchedulePlayable() throws Exception {
         var empty =
                 JsonUtils.decode(

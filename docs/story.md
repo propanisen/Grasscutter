@@ -33,7 +33,8 @@ Found while playing, and fixed:
 | "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | v7.2.0-27 (tested in the game 2026-12-10) |
 | City reputation (Hertha) | Opening it showed a blank page and the client froze. | v7.2.0-28 (tested in the game 2026-12-11: no freeze; the chat message added afterwards is not yet tested) |
 | "Collector of Anemo Sigils" (Marjorie) | The quest started before Paimon's remark about the stall. | v7.2.0-28 (not yet tested in the game) |
-| Spiral Abyss portal | Teleporting to it gave a server error. | v7.2.0-28 (not yet tested in the game) |
+| Stormterror's Lair portal (listed as "Spiral Abyss portal" in v7.2.0-28) | Teleporting to it gave a server error. | v7.2.0-28 (tested in the game 2026-12-12); rule corrected after v7.2.0-28 |
+| Stormterror's Lair wind current | After the three Seelies, the wind current up to the portal was gone after logging out. | after v7.2.0-28 (tested 2026-12-12) |
 
 Still open:
 

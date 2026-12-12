@@ -346,7 +346,22 @@ public class TowerManager extends BasePlayerManager {
         }
         syncScheduleProgress(recordMap);
         grantEntranceFloors(recordMap);
+        openFirstEntranceFloor(recordMap);
         return recordMap;
+    }
+
+    /**
+     * Gives floor 1 an empty record when the account has no entrance floor record yet, the state a
+     * new account starts in. Clearing a floor opens the next one the same way, so without this a
+     * save with {@code skipEntranceFloors} off would show floor 1 locked.
+     */
+    private void openFirstEntranceFloor(Map<Integer, TowerLevelRecord> recordMap) {
+        var schedule = player.getServer().getTowerSystem().getCurrentTowerScheduleData();
+        if (schedule == null) return;
+        var entranceFloors = schedule.getEntranceFloorId();
+        if (entranceFloors == null || entranceFloors.isEmpty()) return;
+        if (entranceFloors.stream().anyMatch(recordMap::containsKey)) return;
+        recordMap.computeIfAbsent(entranceFloors.get(0), TowerLevelRecord::new);
     }
 
     /**

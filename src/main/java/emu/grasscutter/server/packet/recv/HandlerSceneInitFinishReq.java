@@ -32,7 +32,12 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
         session.send(new PacketWorldPlayerInfoNotify(world));
         session.send(new PacketWorldDataNotify(world));
         session.send(new PacketPlayerWorldSceneInfoListNotify(player));
-        session.send(new PacketSceneForceUnlockNotify(1, true));
+        session.send(
+                new PacketSceneForceUnlockNotify(
+                        player.getScene() != null
+                                ? player.getScene().getForcesToSend()
+                                : java.util.Set.of(1),
+                        true));
         session.send(new PacketHostPlayerNotify(world));
         session.send(new PacketSceneDataNotify(player));
         if (world instanceof HomeWorld homeWorld) {

@@ -9,20 +9,15 @@ import emu.grasscutter.server.packet.send.PacketSceneTransToPointRsp;
 
 @Opcodes(PacketOpcodes.SceneTransToPointReq)
 public class HandlerSceneTransToPointReq extends PacketHandler {
-    /** The Spiral Abyss portal on the map (scene 3, point 25, Musk Reef). */
-    static final int ABYSS_SCENE = 3;
-
-    static final int ABYSS_PORTAL_POINT = 25;
-    /** Open state of the Spiral Abyss (systemOpenUiId 10, Adventure Rank 20). */
-    static final int OPEN_STATE_TOWER = 1301;
-
     /**
-     * The map offers the Spiral Abyss portal as soon as the Abyss is open; the player never walks
-     * up to it to unlock it like a waypoint. The server only knew walked-up points and refused the
-     * teleport, which the client showed as a server error.
+     * A portal that the game data marks as open from the start ({@code "type": "PORTAL"},
+     * {@code "unlocked": true}), such as the one at Stormterror's Lair (scene 3, point 25). The
+     * player never walks up to unlock it like a waypoint, and the map offers it right away. The
+     * server only knew walked-up points and refused the teleport, which the client showed as a
+     * server error.
      */
-    static boolean isOpenAbyssPortal(int sceneId, int pointId, int towerOpenState) {
-        return sceneId == ABYSS_SCENE && pointId == ABYSS_PORTAL_POINT && towerOpenState > 0;
+    static boolean isOpenPortal(emu.grasscutter.data.common.PointData point) {
+        return point != null && point.isUnlocked() && "PORTAL".equals(point.getPointType());
     }
 
     @Override
@@ -48,10 +43,7 @@ public class HandlerSceneTransToPointReq extends PacketHandler {
                         && dungeonManager.isWayPointActive(req.getPointId());
         boolean unlocked =
                 player.getUnlockedScenePoints(req.getSceneId()).contains(req.getPointId())
-                        || isOpenAbyssPortal(
-                                req.getSceneId(),
-                                req.getPointId(),
-                                player.getOpenStates().getOrDefault(OPEN_STATE_TOWER, 0));
+                        || isOpenPortal(point);
         if (destination != null
                 && player.getWorld() != null
                 && !player.isScenePointHidden(req.getSceneId(), req.getPointId())

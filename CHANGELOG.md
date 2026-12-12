@@ -3,6 +3,30 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Changed
+- Spiral Abyss: floors 1-8 are no longer handed over as cleared. `game.tower.skipEntranceFloors`
+  now defaults to `false`, so the corridor is played once, as on the live game; an account
+  without any record for floors 1-8 gets floor 1 opened. Servers that keep `true` in their
+  `config.json` keep the old behaviour. Not yet tested in the game.
+
+### Fixed
+- The teleport fix of v7.2.0-28 was described wrongly: scene 3, point 25 is the portal at
+  Stormterror's Lair in Mondstadt, not the Spiral Abyss portal, and it worked only because the
+  Abyss happened to be open on the tested account. The rule is now what the game data says:
+  portals marked as open from the start (`"type": "PORTAL"`, `"unlocked": true`, four in
+  scene 3) can always be used. Teleporting to the Stormterror's Lair portal was tested in the game
+  on 2026-12-12 (with the old rule).
+- Stormterror's Lair: the wind current up to the portal never came back. When the three Seelies
+  reach their courts, the script unlocks it as a scene "force" (`UnlockForce(37)`). The server
+  kept forces only in the scene's memory and sent nothing but force 1 at login, so after logging
+  out the wind current was gone, and the solved puzzle never unlocks it again (found on Android
+  on 2026-12-12). Open-world forces are now saved for the world's owner and sent when the scene
+  loads. For players who solved the puzzle before, `scene/force_unlock_by_variable.json` restores
+  the force from the group's saved variable. Tested in the game on 2026-12-12: the wind current
+  was back after the restart without solving the puzzle again.
+
 ## v7.2.0-28 (2026-12-12)
 
 ### Changed

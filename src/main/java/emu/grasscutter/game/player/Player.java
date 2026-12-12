@@ -200,6 +200,12 @@ public class Player implements PlayerHook, FieldFetch {
 
     @Getter @Setter private Map<Integer, Set<Integer>> unlockedScenePoints;
 
+    /**
+     * Scene forces (wind currents and the like) that open-world scripts unlocked, by scene id.
+     * The scene only kept them in memory, so they were gone after the next login.
+     */
+    private Map<Integer, Set<Integer>> unlockedForces;
+
     /** Separate first-entry reward receipts; handbook unlocks do not establish discovery. */
     private Map<Integer, Set<Integer>> rewardedDungeonEntries;
 
@@ -718,6 +724,11 @@ public class Player implements PlayerHook, FieldFetch {
     public Map<Integer, Boolean> getMapAreaStates() {
         if (this.mapAreaStates == null) this.mapAreaStates = new HashMap<>();
         return this.mapAreaStates;
+    }
+
+    public Set<Integer> getUnlockedForces(int sceneId) {
+        if (this.unlockedForces == null) this.unlockedForces = new HashMap<>();
+        return this.unlockedForces.computeIfAbsent(sceneId, i -> new CopyOnWriteArraySet<>());
     }
 
     public Set<Integer> getUnlockedScenePoints(int sceneId) {

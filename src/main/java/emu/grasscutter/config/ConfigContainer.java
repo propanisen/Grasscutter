@@ -635,8 +635,11 @@ public class ConfigContainer {
             /** How many of the newest playable rotations to cycle through. 0 uses every one. */
             public int rotationPool = 12;
 
-            /** Hand floors 1-8 over already cleared. Off plays the corridor for real. */
-            public boolean skipEntranceFloors = true;
+            /**
+             * Hand floors 1-8 over already cleared. Off (the default) plays the corridor for real,
+             * as on the live game.
+             */
+            public boolean skipEntranceFloors = false;
         }
 
         public static class ResinOptions {

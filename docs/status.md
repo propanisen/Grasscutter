@@ -91,7 +91,7 @@ Last updated: 2026-12-12 (v7.2.0-28).
 | Ley Line Outcrops | ❔ | Claiming with Condensed Resin was fixed in AstaPS (v7.2.0-15). |
 | Stygian Onslaught | ❔ | Taken over from AstaPS in v7.2.0-15. |
 | Serenitea Pot | ❔ | Leaving, saving furniture and the first layout were fixed in AstaPS (v7.2.0-15). |
-| Spiral Abyss, Imaginarium Theater | ❔ | Teleporting to the Abyss portal works server-side once the Abyss is open (not yet tested in the game). The Abyss itself is not tested. |
+| Spiral Abyss, Imaginarium Theater | ❔ | |
 | Fishing, cooking, crafting, forging | ❔ | |
 
 ## Multiplayer

@@ -1769,12 +1769,39 @@ public class Scene {
 
     public void unlockForce(int force) {
         this.unlockedForces.add(force);
+        var owner = this.forceOwner();
+        if (owner != null) owner.getUnlockedForces(this.getId()).add(force);
         this.broadcastPacket(new PacketSceneForceUnlockNotify(force, true));
     }
 
     public void lockForce(int force) {
         this.unlockedForces.remove(force);
+        var owner = this.forceOwner();
+        if (owner != null) owner.getUnlockedForces(this.getId()).remove(force);
         this.broadcastPacket(new PacketSceneForceLockNotify(force));
+    }
+
+    /**
+     * The forces to send when a player enters this scene: force 1, which every scene has, the
+     * ones unlocked since the scene was loaded and, in the open world, the ones saved for the
+     * world's owner (see {@link emu.grasscutter.game.world.ForceUnlockRepair}).
+     */
+    public Set<Integer> getForcesToSend() {
+        var forces = new java.util.TreeSet<Integer>();
+        forces.add(1);
+        forces.addAll(this.unlockedForces);
+        var owner = this.forceOwner();
+        if (owner != null) {
+            ForceUnlockRepair.apply(this, owner);
+            forces.addAll(owner.getUnlockedForces(this.getId()));
+        }
+        return forces;
+    }
+
+    /** Whose saved forces this scene uses: the world owner's, in the open world only. */
+    private Player forceOwner() {
+        if (this.getSceneType() != SceneType.SCENE_WORLD || this.getWorld() == null) return null;
+        return this.getWorld().getHost();
     }
 
     public void selectWorktopOptionWith(

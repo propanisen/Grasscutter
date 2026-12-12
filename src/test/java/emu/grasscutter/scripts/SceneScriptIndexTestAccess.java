@@ -24,6 +24,11 @@ public final class SceneScriptIndexTestAccess {
         return new SceneScriptIndex(scenes, groups);
     }
 
+    /** Scans a test scene folder (laid out like {@code resources/Scripts/Scene}). */
+    public static SceneScriptIndex scan(java.nio.file.Path sceneRoot) {
+        return SceneScriptIndex.scan(sceneRoot);
+    }
+
     /** Lets made-up test scenes count as scenes with block scripts. */
     public static void allowScenes(int... sceneIds) {
         var scenes = new IntOpenHashSet(sceneIds);

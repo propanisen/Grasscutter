@@ -56,6 +56,8 @@ public final class RestoredAcceptConditions {
     static final String TALK_DEADLOCK = "/quests/talk_deadlock_6_5.json";
     static final String TALK_DEADLOCK_DERIVED = "/quests/talk_deadlock_derived.json";
     static final String STATE_DEADLOCK_DERIVED = "/quests/state_deadlock_derived.json";
+    static final String ROLLBACK_BRANCH_DERIVED = "/quests/rollback_branch_derived.json";
+    static final String ORDER_CHAIN_3_7 = "/quests/order_chain_3_7.json";
     static final String ORDER_GAP_DERIVED = "/quests/order_gap_derived.json";
 
     private RestoredAcceptConditions() {}
@@ -69,6 +71,8 @@ public final class RestoredAcceptConditions {
                 + applyBypass(read(TALK_DEADLOCK))
                 + applyBypass(read(TALK_DEADLOCK_DERIVED))
                 + applyBypass(read(STATE_DEADLOCK_DERIVED))
+                + applyBypass(read(ROLLBACK_BRANCH_DERIVED))
+                + applyBypass(read(ORDER_CHAIN_3_7))
                 + apply(read(ORDER_GAP_DERIVED));
     }
 
@@ -107,6 +111,21 @@ public final class RestoredAcceptConditions {
      * the chain starts as soon as the waiting step runs. A chain of one step counts too: 400517
      * finishes with 400503, which waited for 400517 to finish. Only steps that cannot finish any
      * other way are listed. Steps the 6.5 table already covers with a real condition are left out.
+     *
+     * <p>{@code /quests/rollback_branch_derived.json} (made by {@code
+     * tools/rollback-branch-derive.py}) takes retry branches out of the main chain. A step that
+     * rolls its quest back when it finishes is played when the step before it fails, and in the
+     * 3.7 data the step after it never waits for it. The 7.2 data chains it like any other step,
+     * so the quest went back each time it got there: Snezhnaya Act I looped at 701139. Where the
+     * 3.7 data has both steps with conditions the server knows, those are used; otherwise the next
+     * step waits for the step before the branch to finish, and the branch for it to fail.
+     *
+     * <p>{@code /quests/order_chain_3_7.json} gives single steps their 3.7 start condition back
+     * where the 7.2 data chained them to the step before, while the game starts them together with
+     * it. "Collector of Anemo Sigils": Paimon's remark at Marjorie's shop (2050402, enter region
+     * 324) waited for the first talk with Marjorie, so it came after the talk or not at all; in
+     * the 3.7 data both steps start once the quest is open. About 4500 steps differ like this; only
+     * steps checked in the game are listed.
      */
     static int applyBypass(List<Entry> entries) {
         int replaced = 0;

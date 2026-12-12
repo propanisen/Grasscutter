@@ -15,7 +15,8 @@ import java.io.IOException;
  * the same city-id field name as the request. City reputation is not implemented and the fields
  * inside the reputation info are still obfuscated. Without any response the client waited for one;
  * with an empty reputation info it opened a blank reputation page that could not be closed. The
- * response now carries RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN, so the page should not open.
+ * response now carries RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN: the page does not open (tested
+ * 2026-12-12), but the client shows no message either, so the server says why in the chat.
  */
 @Opcodes(PacketOpcodes.GetCityReputationInfoReq)
 public class HandlerGetCityReputationInfoReq extends PacketHandler {
@@ -23,12 +24,16 @@ public class HandlerGetCityReputationInfoReq extends PacketHandler {
     static final int RSP_CITY_ID = 8;
     static final int RSP_RETCODE = 5;
     static final int RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN = 7109;
+    static final String NOT_OPEN_MESSAGE =
+            "City reputation is not available on this server yet.";
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         var rsp = new BasePacket(PacketOpcodes.GetCityReputationInfoRsp);
         rsp.setData(response(cityId(payload)));
         session.send(rsp);
+        var player = session.getPlayer();
+        if (player != null) player.dropMessage(NOT_OPEN_MESSAGE);
     }
 
     static int cityId(byte[] payload) throws IOException {

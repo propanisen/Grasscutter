@@ -6,14 +6,16 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 ## Played in the game
 
-Last updated: 2026-12-10.
+Last updated: 2026-12-12.
 
-The game is being played from a new account. Progress so far: **Adventure Rank 41, in
+The game is being played from a new account. Progress so far: **Adventure Rank 42, in
 Mondstadt.** Logging out and back in continues where it stopped.
 
-Main story works up to: **Behind the Scenes** (the last Archon Quest finished on the played
-account, read from the server's database on 2026-12-10). The next one, "Chasing Shadows", is
-being played; it stops in the Fatui hideout (see *Still open* below).
+Main story works up to: **Reunion With the Dragon**, the end of Prologue Act III (read from the
+server's database on 2026-12-12). "Chasing Shadows" was played to the end, including the chest
+with the key. Story Quests and side quests finished on the same account: Kaeya's Troubles,
+Mystery of the Arcadian Ruins, Kaeya's Gain, License to Glide, Glide With the Wind, They Call Him
+Raptor, Outrider Style and Mondstadt Glider.
 
 Found while playing, and fixed:
 
@@ -28,7 +30,10 @@ Found while playing, and fixed:
 | Amber's flight exam | Fast gliding skipped the ring checkpoints, so the exam timed out. | v7.2.0-18 |
 | Viewpoints | Looking at one did nothing. | after v7.2.0-18 |
 | Achievements | None were granted for quests, regions, waypoints or chests. | after v7.2.0-18 |
-| "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | Unreleased (tested in the game 2026-12-10) |
+| "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | v7.2.0-27 (tested in the game 2026-12-10) |
+| City reputation (Hertha) | Opening it showed a blank page and the client froze. | after v7.2.0-27 (tested in the game 2026-12-11: no freeze; the chat message added afterwards is not yet tested) |
+| "Collector of Anemo Sigils" (Marjorie) | The quest started before Paimon's remark about the stall. | after v7.2.0-27 (not yet tested in the game) |
+| Spiral Abyss portal | Teleporting to it gave a server error. | after v7.2.0-27 (not yet tested in the game) |
 
 Still open:
 
@@ -47,9 +52,6 @@ Still open:
   their rules were being added (800909, 800917).
 
 - The door of the Knights of Favonius headquarters showed no way in. Probably expected: at the time the player was early in a quest that had not opened it yet. Not checked again.
-- "Chasing Shadows" (Fatui hideout): with the marker fix, the three rooms needed for the key
-  were done (2026-12-10). Whether the chest with the key and the rest of the quest work is not
-  checked yet.
 
 If a quest gets stuck for you, please open an issue with the quest name and the step it shows.
 
@@ -107,8 +109,7 @@ each walk. The latest walk in short:
 | Nod-Krai Prelude to Act V (chapters 1602, 1600, 1601, 1603 to 1605), *Flamelets* to *Ripples That Will Never Reach* | complete; the Prelude, Acts I, III and V started by the act start rules, *Smoldering* after *Flamelets* by a hand-off rule (`main_quest_handoffs.json`), the rest on their own |
 | Nod-Krai Act VI (chapter 1606), *Where Does Her Name Rest?* to *Return to the Moon* | stops at step 602731 in *The Night the Moon Returns Home*: it waits for a quest variable that the client sets, which the walk cannot do |
 | Nod-Krai Acts VII to X (chapters 1607 to 1611) | start rules are in place (Acts VII and IX); not reached by the walk yet |
-| Snezhnaya Act I (chapter 1700), *Into the Wind, Into the Frigid North* | starts by the act start rules (AR 18 and Prologue Act III); stops at step 701139, which rolls the quest back to 701103 when it finishes, so the walk loops there. The 7.2 data puts it in the main chain; whether the game plays it there or only after a failure is not known |
-| Snezhnaya Acts II to IV (chapters 1701 to 1703) | start rule for Act III is in place; not reached by the walk yet |
+| Snezhnaya (chapters 1700 to 1703), *Into the Wind, Into the Frigid North* to *Black Feathers Scattered at Parting* | complete; Acts I and III started by the act start rules (AR 18 and Prologue Act III; after *Mistilteinn*). Act I looped at step 701139 until 2026-12-12, see "Retry branches" below. Freeing Paimon in Act I (step 701104) needs a scene script that is only a stub in the resource pack; since 2026-12-12 the server skips that step with a chat message (not yet tested in the game) |
 
 In total about 6900 quest steps finish on the walk (story, Story Quests and world quests; most
 of them by the walk's own actions, the rest on their own or skipped), and it ends at Adventure
@@ -140,6 +141,15 @@ Two more gaps come from the same data loss:
   (`state_deadlock_derived.json`, 175 steps, derived from the data, not taken from game data).
   Tested in the game for *The Kabukimono's Finale* (2026-12-11): 303102 starts and its talk
   with the merchant plays.
+- **Retry branches.** Some steps roll their quest back to an earlier step when they finish:
+  they are played when the step before them fails, for example when the player leaves the area.
+  The 7.2 data chains them like every other step, so the next step waited for them and the quest
+  went back each time it got there. Snezhnaya Act I looped at 701139 "Go with Paimon" this way
+  (seen in the game on 2026-12-12). In the 3.7 data the next step never waits for such a branch.
+  The next step now waits for the step before the branch, and the branch starts when that step
+  fails; where the 3.7 data has both steps, its conditions are used
+  (`rollback_branch_derived.json`, 255 steps, made by `tools/rollback-branch-derive.py`). Not yet
+  tested in the game.
 - **Diving in Fontaine.** *When All Return to the Waters* waits at 400223 "Find a way to get
   underwater" for the hidden world quest 74668, which sets the player able to dive. Its first
   step has only the "quest 0" placeholder as start condition and never started. Public guides

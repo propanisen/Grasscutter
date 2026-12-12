@@ -15,18 +15,38 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   `docs/status.md`. The account page details moved to `docs/setup.md` (Player accounts).
 
 ### Fixed
+- Steps that roll their quest back when they finish (retry branches, 288 in the 7.2 data) sat in
+  the main chain: the next step waited for them, so the quest went back each time it got there.
+  Snezhnaya Act I looped at 701139 this way (tested in the game on 2026-12-12). In the 3.7 data
+  the next step never waits for such a branch, and the branch usually starts when the step
+  before it fails. `quests/rollback_branch_derived.json` (made by
+  `tools/rollback-branch-derive.py`, 255 steps) now does the same, with the 3.7 conditions where
+  they exist. Server-side, the story walk now gets through all of Snezhnaya (Acts I to IV). Not
+  yet tested in the game.
 - *Collector of Anemo Sigils*: when a step waits for the player to enter an area, the player
   already stands inside it, and nothing happened until they walked out and back in: after
   talking to Marjorie the quest did not go on. Players already inside now count as entering.
   Not yet tested in the game.
+- *Collector of Anemo Sigils*: the quest started at once, before Paimon pointed out Marjorie's
+  stall. In 7.2 step 2050402 waits only for the step before it; the 3.7 data also waits for
+  Paimon's remark (quest 31101). `quests/order_chain_3_7.json` restores that condition for this
+  step only. Not yet tested in the game.
+- Teleporting to the Spiral Abyss portal gave a server error: the portal point is not in the
+  player's list of unlocked points, but the client offers it once the Abyss is open (open state
+  1301). The server now allows that point when the Abyss is open. Not yet tested in the game.
+- Snezhnaya Act I, 701104 "Help Paimon out of trouble": the step waits for a notify that no scene script
+  sends, because the groups it uses are only generated spawn stubs. Such steps are now skipped
+  with a chat message, like steps with missing scene scripts. Not yet tested in the game.
 - Nod-Krai Act V stopped in *Ripples That Will Never Reach*: a derived rule started step 602633
   together with 602637, whose closing talk makes 602633 fail at once. The rule is gone, and the
   step starts after 602632 again, as in the 7.2 data.
 - Talking to Hertha about the city reputation asked the server for the city's reputation with a
   request it did not know (26100 in 7.2), and the client waited for an answer. An empty
   reputation opened a blank page that could not be closed (tested 2026-12-12). The server now
-  answers that the reputation is not open yet (retcode 7109); city reputation itself is still not
-  implemented. Not yet tested in the game.
+  answers that the reputation is not open yet (retcode 7109): the page no longer opens and
+  nothing freezes (tested 2026-12-12). The client shows no message for it, so the server writes
+  "City reputation is not available on this server yet." in the chat. City reputation itself is
+  still not implemented.
 - Fontaine Act II stopped at 400223 "Find a way to get underwater": the hidden quest that
   unlocks diving (74668) never started, its start condition is lost in every data source. It now
   starts once the player has unlocked any Statue of The Seven in Fontaine, as public guides
@@ -52,8 +72,7 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   step 602731, which waits for a quest variable the client sets. Not yet tested in the game.
 - Snezhnaya: start rules for Act I (Adventure Rank 18 and Prologue Act III) and Act III (after
   *Mistilteinn*), from public unlock requirements. The other acts start on their own.
-  Server-side, Act I stops at step 701139, which rolls the quest back when it finishes. Not yet
-  tested in the game.
+  Not yet tested in the game.
 - Start rules for Chapter IV Act VI (*Cold Case Commission*), Chapter V Act I (*Natlan! A New
   Adventure*) and chapter 1506 (*The Key That Unlocks Fate*), from public unlock requirements
   (`archon_act_starts.json`). The Natlan acts in between start on their own. Server-side, the

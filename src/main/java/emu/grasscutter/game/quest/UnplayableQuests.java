@@ -399,6 +399,7 @@ public final class UnplayableQuests {
             String first = null;
             for (int i = 0; i < conds.size(); i++) {
                 var reason = whyImpossible(conds.get(i), index, dungeonScene, questGroups);
+                if (reason == null) reason = notifyFromStubOnly(quest, conds.get(i), index);
                 // Waiting for a step that only starts after this one never helps (Caribert 800917
                 // waits for 800922, which waits for 800917); it alone does not make a step
                 // unplayable, only together with a missing script.
@@ -474,6 +475,37 @@ public final class UnplayableQuests {
                 return true;
         }
         return false;
+    }
+
+    /**
+     * A Lua notify that no script writes, while every group the step's own actions name has only a
+     * generated stub script (or none): nothing can ever send it. Snezhnaya Act I waited at 701104
+     * for "Q70110401", and the groups 133700006 and 133704009 of that step are stubs.
+     */
+    static String notifyFromStubOnly(
+            QuestData quest, QuestData.QuestContentCondition cond, SceneScriptIndex index) {
+        if (cond == null || cond.getType() != QuestContent.QUEST_CONTENT_LUA_NOTIFY) return null;
+        var name = cond.getParamStr();
+        if (name == null || name.isBlank() || !Boolean.FALSE.equals(index.mentions(name)))
+            return null;
+        var groups = new IntOpenHashSet();
+        for (var list : List.of(nonNull(quest.getBeginExec()), nonNull(quest.getFinishExec()))) {
+            for (var exec : list) {
+                if (exec == null || exec.getParam() == null) continue;
+                for (var param : exec.getParam()) {
+                    if (param == null) continue;
+                    for (var token : param.split("[,;]")) {
+                        var value = token.trim();
+                        if (value.length() == 9 && value.chars().allMatch(Character::isDigit))
+                            groups.add(Integer.parseInt(value));
+                    }
+                }
+            }
+        }
+        if (groups.isEmpty()) return null;
+        for (int group : groups)
+            if (index.hasGroup(group) && !index.isStub(group)) return null;
+        return "no script sends notify " + name + " (groups " + groups + " are only stubs)";
     }
 
     /** Why one finish condition can never be met, or null. */

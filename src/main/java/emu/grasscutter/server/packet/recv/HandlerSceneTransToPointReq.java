@@ -9,6 +9,21 @@ import emu.grasscutter.server.packet.send.PacketSceneTransToPointRsp;
 
 @Opcodes(PacketOpcodes.SceneTransToPointReq)
 public class HandlerSceneTransToPointReq extends PacketHandler {
+    /** The Spiral Abyss portal on the map (scene 3, point 25, Musk Reef). */
+    static final int ABYSS_SCENE = 3;
+
+    static final int ABYSS_PORTAL_POINT = 25;
+    /** Open state of the Spiral Abyss (systemOpenUiId 10, Adventure Rank 20). */
+    static final int OPEN_STATE_TOWER = 1301;
+
+    /**
+     * The map offers the Spiral Abyss portal as soon as the Abyss is open; the player never walks
+     * up to it to unlock it like a waypoint. The server only knew walked-up points and refused the
+     * teleport, which the client showed as a server error.
+     */
+    static boolean isOpenAbyssPortal(int sceneId, int pointId, int towerOpenState) {
+        return sceneId == ABYSS_SCENE && pointId == ABYSS_PORTAL_POINT && towerOpenState > 0;
+    }
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
@@ -32,7 +47,11 @@ public class HandlerSceneTransToPointReq extends PacketHandler {
                         && player.getSceneId() == req.getSceneId()
                         && dungeonManager.isWayPointActive(req.getPointId());
         boolean unlocked =
-                player.getUnlockedScenePoints(req.getSceneId()).contains(req.getPointId());
+                player.getUnlockedScenePoints(req.getSceneId()).contains(req.getPointId())
+                        || isOpenAbyssPortal(
+                                req.getSceneId(),
+                                req.getPointId(),
+                                player.getOpenStates().getOrDefault(OPEN_STATE_TOWER, 0));
         if (destination != null
                 && player.getWorld() != null
                 && !player.isScenePointHidden(req.getSceneId(), req.getPointId())

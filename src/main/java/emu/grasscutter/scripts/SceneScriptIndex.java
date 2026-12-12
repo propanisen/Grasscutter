@@ -29,6 +29,9 @@ public final class SceneScriptIndex {
     private static final Pattern BLOCK = Pattern.compile("scene(\\d+)_block\\d+\\.lua");
     private static final Pattern GROUP = Pattern.compile("scene\\d+_group(\\d+)\\.lua");
     private static final Pattern NUMERIC_LITERAL = Pattern.compile("\"(\\d{10,})\"");
+    private static final Pattern STRING_LITERAL = Pattern.compile("\"([^\"\\r\\n]{1,64})\"");
+    // Groups the resource pack only rebuilt from spawn data: entities, but no triggers or code.
+    private static final String STUB_HEADER = "-- Auto-generated spawn data";
     // Signs that a script makes notify names at run time: string concatenation, shared code, or a
     // notify sent from a variable.
     private static final Pattern BUILT_NAMES =
@@ -39,6 +42,7 @@ public final class SceneScriptIndex {
     private final Path scriptRoot;
     private final Int2ObjectMap<Path> groupFiles;
     private volatile Set<String> numericLiterals;
+    private volatile Set<String> stringLiterals;
 
     private static volatile SceneScriptIndex current;
 
@@ -165,12 +169,51 @@ public final class SceneScriptIndex {
         return literals.contains(name);
     }
 
+    /**
+     * Whether the group's script is only a stub that the resource pack generated from spawn data:
+     * it places entities but has no triggers or functions, so it never sends a notify or reacts to
+     * anything. False when the group has no script or it cannot be read.
+     */
+    public boolean isStub(int groupId) {
+        var file = this.groupFiles.get(groupId);
+        if (file == null) return false;
+        try {
+            var text = Files.readString(file, StandardCharsets.ISO_8859_1);
+            return text.startsWith(STUB_HEADER) && !text.contains("function ");
+        } catch (IOException | RuntimeException e) {
+            return false;
+        }
+    }
+
+    /**
+     * Whether any script under {@code Scripts/} writes this string as a literal: {@code TRUE} or
+     * {@code FALSE}, {@code null} if the scripts cannot be read. Read once, on first use.
+     */
+    public Boolean mentions(String text) {
+        var literals = this.stringLiterals;
+        if (literals == null) {
+            synchronized (this) {
+                literals = this.stringLiterals;
+                if (literals == null) {
+                    literals = readLiterals(this.scriptRoot, STRING_LITERAL);
+                    this.stringLiterals = literals;
+                }
+            }
+        }
+        if (literals.isEmpty()) return null;
+        return literals.contains(text);
+    }
+
     private static Set<String> readNumericLiterals(Path root) {
+        return readLiterals(root, NUMERIC_LITERAL);
+    }
+
+    private static Set<String> readLiterals(Path root, Pattern pattern) {
         var out = new HashSet<String>();
         if (root == null || !Files.isDirectory(root)) return out;
         try (Stream<Path> files = Files.walk(root)) {
             files.filter(file -> file.getFileName().toString().endsWith(".lua"))
-                    .forEach(file -> addNumericLiterals(file, out));
+                    .forEach(file -> addLiterals(file, pattern, out));
         } catch (IOException | RuntimeException e) {
             Grasscutter.getLogger().warn("Cannot read scripts: {}", e.toString());
             return new HashSet<>();
@@ -178,10 +221,9 @@ public final class SceneScriptIndex {
         return out;
     }
 
-    private static void addNumericLiterals(Path file, Set<String> out) {
+    private static void addLiterals(Path file, Pattern pattern, Set<String> out) {
         try {
-            var literal =
-                    NUMERIC_LITERAL.matcher(Files.readString(file, StandardCharsets.ISO_8859_1));
+            var literal = pattern.matcher(Files.readString(file, StandardCharsets.ISO_8859_1));
             while (literal.find()) out.add(literal.group(1));
         } catch (IOException | RuntimeException ignored) {
             // An unreadable script names nothing.

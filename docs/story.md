@@ -31,9 +31,9 @@ Found while playing, and fixed:
 | Viewpoints | Looking at one did nothing. | after v7.2.0-18 |
 | Achievements | None were granted for quests, regions, waypoints or chests. | after v7.2.0-18 |
 | "Chasing Shadows" (Fatui hideout) | The markers of finished rooms stayed and kept pointing at them. | v7.2.0-27 (tested in the game 2026-12-10) |
-| City reputation (Hertha) | Opening it showed a blank page and the client froze. | after v7.2.0-27 (tested in the game 2026-12-11: no freeze; the chat message added afterwards is not yet tested) |
-| "Collector of Anemo Sigils" (Marjorie) | The quest started before Paimon's remark about the stall. | after v7.2.0-27 (not yet tested in the game) |
-| Spiral Abyss portal | Teleporting to it gave a server error. | after v7.2.0-27 (not yet tested in the game) |
+| City reputation (Hertha) | Opening it showed a blank page and the client froze. | v7.2.0-28 (tested in the game 2026-12-11: no freeze; the chat message added afterwards is not yet tested) |
+| "Collector of Anemo Sigils" (Marjorie) | The quest started before Paimon's remark about the stall. | v7.2.0-28 (not yet tested in the game) |
+| Spiral Abyss portal | Teleporting to it gave a server error. | v7.2.0-28 (not yet tested in the game) |
 
 Still open:
 

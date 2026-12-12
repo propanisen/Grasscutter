@@ -48,14 +48,21 @@ On purpose, and mostly adjustable in `config.json`:
 
 All of it, with the settings: [docs/differences.md](docs/differences.md).
 
-## Playing on Linux: GCLauncher
+## Playing on PC: GCLauncher
 
 [**GCLauncher**](https://github.com/propanisen/GCLauncher) is the launcher that goes with this
-server. It keeps a list of your servers and shows whether they are online, downloads and applies
-the client patch, and starts the game through Proton, with one **Launch** button.
+server, for Linux (AppImage) and Windows (exe). It keeps a list of your servers and shows whether
+they are online, downloads and applies the client patch, and starts the game with one **Launch**
+button: through Proton on Linux, directly on Windows.
 
-On Windows, use the client patch
-[hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) directly.
+On Windows there are two ways:
+
+- **GCLauncher** (installer `GCLauncher-Setup-x64.exe` or the portable exe, new in 0.8.0, not
+  yet tested on a real Windows PC). If the game is in a folder like `C:\Program Files`, it offers to copy the game to a folder
+  of your own, or asks for admin rights at every game start.
+- **The client patch alone:** put
+  [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) into the game
+  yourself, as its README describes.
 
 ## Playing on Android
 

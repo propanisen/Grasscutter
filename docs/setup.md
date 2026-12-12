@@ -25,7 +25,7 @@ it as a service and updating it. The short version is in the [README](../README.
 | Java | **Java 21** to run, **JDK 21** to build. |
 | MongoDB | Community Server, running before the server starts. |
 | Resources | The 7.2.0 resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
-| Game client | Genshin Impact 7.2.0 with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). On Linux, [GCLauncher](https://github.com/propanisen/GCLauncher) applies the patch and starts the game through Proton. |
+| Game client | Genshin Impact 7.2.0 with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). [GCLauncher](https://github.com/propanisen/GCLauncher) applies the patch and starts the game: through Proton on Linux, directly on Windows (Windows exe since 0.8.0, not yet tested on a real Windows PC). |
 
 The server runs anywhere Java 21 does. These instructions use Debian/Ubuntu; it is developed and
 played on a Debian 13 container.

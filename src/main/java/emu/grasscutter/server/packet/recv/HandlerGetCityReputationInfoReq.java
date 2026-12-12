@@ -13,14 +13,16 @@ import java.io.IOException;
  * <p>In the 7.2 protocol dump the request (26100) carries the city id in field 4, and the response
  * (21262) carries retcode in field 5, the city id in field 8 and the reputation info in field 12,
  * the same city-id field name as the request. City reputation is not implemented and the fields
- * inside the reputation info are still obfuscated, so the response sends the city id and an empty
- * reputation info. Without any response the client waited for one.
+ * inside the reputation info are still obfuscated. Without any response the client waited for one;
+ * with an empty reputation info it opened a blank reputation page that could not be closed. The
+ * response now carries RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN, so the page should not open.
  */
 @Opcodes(PacketOpcodes.GetCityReputationInfoReq)
 public class HandlerGetCityReputationInfoReq extends PacketHandler {
     static final int REQ_CITY_ID = 4;
     static final int RSP_CITY_ID = 8;
-    static final int RSP_INFO = 12;
+    static final int RSP_RETCODE = 5;
+    static final int RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN = 7109;
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
@@ -45,9 +47,8 @@ public class HandlerGetCityReputationInfoReq extends PacketHandler {
     static byte[] response(int cityId) throws IOException {
         var bytes = new ByteArrayOutputStream();
         var out = CodedOutputStream.newInstance(bytes);
+        out.writeInt32(RSP_RETCODE, RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN);
         if (cityId != 0) out.writeUInt32(RSP_CITY_ID, cityId);
-        out.writeTag(RSP_INFO, 2);
-        out.writeUInt32NoTag(0);
         out.flush();
         return bytes.toByteArray();
     }

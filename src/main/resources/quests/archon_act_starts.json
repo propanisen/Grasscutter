@@ -110,5 +110,21 @@
     "after": [1608],
     "name": "Song of the Welkin Moon Act IX \"As All Falls to Emptiness\" (Nod-Krai)",
     "source": "Unlock: Adventure Rank 28 and Act VIII \"True Moon\" completed (Fandom event page https://genshin-impact.fandom.com/wiki/As_All_Falls_to_Emptiness_(Event); wotpack guide https://wotpack.ru/en/i-vse-vozvratitsya-v-prah-v-genshin-impact-prohozhdenie-9-glavy-pesni-poloy-luny/). The Fandom act page says AR 40; needPlayerLevel of chapter 1609 is 28, which is used."
+  },
+  {
+    "chapter": 1700,
+    "head": 7011,
+    "rank": 18,
+    "after": [1003],
+    "name": "Snezhnaya Act I (\"Into the Wind, Into the Frigid North\")",
+    "source": "Unlock: Adventure Rank 18 and Prologue Act III \"Song of the Dragon and Freedom\" completed; earlier nations such as Nod-Krai are not needed (Fandom https://genshin-impact.fandom.com/wiki/Everwinter_Without_Mercy; DailyRespawn https://dailyrespawn.com/article/how-to-unlock-snezhnaya-in-genshin-impact-requirements-and-every-archon-quest-to; Game8 https://game8.co/games/Genshin-Impact/archives/615049). Rank matches needPlayerLevel of chapter 1700; the chapter icon says Act 1."
+  },
+  {
+    "chapter": 1702,
+    "head": 7015,
+    "rank": 18,
+    "after": [1701],
+    "name": "Snezhnaya Act III (\"Light and Shadow, Intertwined\")",
+    "source": "Unlock: \"Mistilteinn\", the last part of Act II \"Wraith's Nocturne\", completed (Game8 https://game8.co/games/Genshin-Impact/archives/405036; allthings.how 7.1 walkthrough https://allthings.how/genshin-impact-7-1-archon-quest-walkthrough-snezhnaya-act-3-and-act-4/, also Adventure Rank 18). Chapter 1701 ends with 7009, which names no next quest. Rank matches needPlayerLevel of chapter 1702."
   }
 ]

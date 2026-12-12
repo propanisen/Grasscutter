@@ -13,8 +13,10 @@ class HandlerGetCityReputationInfoReqTest {
     }
 
     @Test
-    void answersWithTheCityAndAnEmptyReputationInfo() throws Exception {
+    void answersThatTheReputationIsNotOpen() throws Exception {
+        // retcode 7109 (RET_CITY_REPUTATION_ENTRANCE_NOT_OPEN) in field 5, city 1 in field 8
         assertArrayEquals(
-                new byte[] {0x40, 0x01, 0x62, 0x00}, HandlerGetCityReputationInfoReq.response(1));
+                new byte[] {0x28, (byte) 0xC5, 0x37, 0x40, 0x01},
+                HandlerGetCityReputationInfoReq.response(1));
     }
 }

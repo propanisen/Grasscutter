@@ -107,7 +107,8 @@ each walk. The latest walk in short:
 | Nod-Krai Prelude to Act V (chapters 1602, 1600, 1601, 1603 to 1605), *Flamelets* to *Ripples That Will Never Reach* | complete; the Prelude, Acts I, III and V started by the act start rules, *Smoldering* after *Flamelets* by a hand-off rule (`main_quest_handoffs.json`), the rest on their own |
 | Nod-Krai Act VI (chapter 1606), *Where Does Her Name Rest?* to *Return to the Moon* | stops at step 602731 in *The Night the Moon Returns Home*: it waits for a quest variable that the client sets, which the walk cannot do |
 | Nod-Krai Acts VII to X (chapters 1607 to 1611) | start rules are in place (Acts VII and IX); not reached by the walk yet |
-| Snezhnaya (chapters 1700 and later) | not started: no start rule yet |
+| Snezhnaya Act I (chapter 1700), *Into the Wind, Into the Frigid North* | starts by the act start rules (AR 18 and Prologue Act III); stops at step 701139, which rolls the quest back to 701103 when it finishes, so the walk loops there. The 7.2 data puts it in the main chain; whether the game plays it there or only after a failure is not known |
+| Snezhnaya Acts II to IV (chapters 1701 to 1703) | start rule for Act III is in place; not reached by the walk yet |
 
 In total about 6900 quest steps finish on the walk (story, Story Quests and world quests; most
 of them by the walk's own actions, the rest on their own or skipped), and it ends at Adventure

@@ -23,9 +23,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   together with 602637, whose closing talk makes 602633 fail at once. The rule is gone, and the
   step starts after 602632 again, as in the 7.2 data.
 - Talking to Hertha about the city reputation asked the server for the city's reputation with a
-  request it did not know (26100 in 7.2), and the client waited for an answer. It now gets one
-  with an empty reputation; city reputation itself is still not implemented. Not yet tested in
-  the game.
+  request it did not know (26100 in 7.2), and the client waited for an answer. An empty
+  reputation opened a blank page that could not be closed (tested 2026-12-12). The server now
+  answers that the reputation is not open yet (retcode 7109); city reputation itself is still not
+  implemented. Not yet tested in the game.
 - Fontaine Act II stopped at 400223 "Find a way to get underwater": the hidden quest that
   unlocks diving (74668) never started, its start condition is lost in every data source. It now
   starts once the player has unlocked any Statue of The Seven in Fontaine, as public guides
@@ -49,6 +50,10 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   *Flamelets* (`main_quest_handoffs.json`; the data names no next quest there). The other acts
   start on their own. Server-side, the story walk now gets through Act V and stops in Act VI at
   step 602731, which waits for a quest variable the client sets. Not yet tested in the game.
+- Snezhnaya: start rules for Act I (Adventure Rank 18 and Prologue Act III) and Act III (after
+  *Mistilteinn*), from public unlock requirements. The other acts start on their own.
+  Server-side, Act I stops at step 701139, which rolls the quest back when it finishes. Not yet
+  tested in the game.
 - Start rules for Chapter IV Act VI (*Cold Case Commission*), Chapter V Act I (*Natlan! A New
   Adventure*) and chapter 1506 (*The Key That Unlocks Fate*), from public unlock requirements
   (`archon_act_starts.json`). The Natlan acts in between start on their own. Server-side, the

@@ -1458,6 +1458,36 @@ public class Scene {
     }
 
     /** Registers a quest's region trigger; one already registered is not added again. */
+    /**
+     * Loads a quest step's region trigger, and lets the player's avatars enter the region again if
+     * they already stand inside it.
+     *
+     * <p>Region enter events only fire on entering. A step that waits for a region the player is
+     * already in when it starts never saw one: "Das Mädchen mit den Anemo-Siegeln" (20504) talks
+     * to Marjorie, and the next step waits for ENTER_REGION_324 right where she stands.
+     */
+    public void loadTriggerFromGroup(SceneGroup group, String triggerName, Player player) {
+        this.loadTriggerFromGroup(group, triggerName);
+        if (player == null || triggerName == null || !triggerName.startsWith("ENTER_REGION_"))
+            return;
+        int configId;
+        try {
+            configId = Integer.parseInt(triggerName.substring("ENTER_REGION_".length()));
+        } catch (NumberFormatException e) {
+            return;
+        }
+        var avatars = new ArrayList<Integer>();
+        for (var avatar : player.getTeamManager().getActiveTeam()) avatars.add(avatar.getId());
+        int dropped = this.getScriptManager().forgetRegionMembers(group.id, configId, avatars);
+        if (dropped > 0)
+            Grasscutter.getLogger()
+                    .info(
+                            "Quest region {} of group {}: uid {} already inside, entering again",
+                            configId,
+                            group.id,
+                            player.getUid());
+    }
+
     public void loadTriggerFromGroup(SceneGroup group, String triggerName) {
         var manager = this.getScriptManager();
         int configId = Integer.parseInt(triggerName.substring(13));

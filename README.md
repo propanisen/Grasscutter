@@ -22,7 +22,7 @@ fix where possible.
 | ✅ | Wishes, shops | |
 | ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level does not work. |
 | ✅ | Android 7.2 | Including the game download from the server. |
-| 🟡 | Story | Server-side into Fontaine Act II; in the game parts of Mondstadt and *Caribert*. [Story](docs/story.md) |
+| 🟡 | Story | Server-side through Natlan and Nod-Krai Act V; in the game parts of Mondstadt and *Caribert*. [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones and 12 Artifact, Talent and Weapon domains cannot be entered. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |

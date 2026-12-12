@@ -33,12 +33,15 @@ import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.common.PointData;
 import emu.grasscutter.data.excels.dungeon.DungeonData;
 import emu.grasscutter.data.excels.dungeon.DungeonEntryData;
+import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.avatar.AvatarExtraLevelHelper;
 import emu.grasscutter.game.battlepass.BattlePassBuyHelper;
 import emu.grasscutter.game.dungeons.enums.DungeonSubType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ClimateType;
 import emu.grasscutter.game.props.SceneType;
+import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.data.TeleportProperties;
@@ -350,6 +353,32 @@ public final class DomainDungeonHelper {
         }
     }
 
+    /** Whether a running quest step waits for the player to enter this dungeon at this point. */
+    static boolean questEntersDungeon(Player player, int pointId, int dungeonId) {
+        var manager = player.getQuestManager();
+        if (manager == null) return false;
+        for (var main : manager.getActiveMainQuests()) {
+            if (main.getChildQuests() == null) continue;
+            for (var quest : main.getChildQuests().values()) {
+                if (quest.getState() != QuestState.QUEST_STATE_UNFINISHED
+                        || quest.getQuestData() == null
+                        || quest.getQuestData().getFinishCond() == null) continue;
+                for (var cond : quest.getQuestData().getFinishCond())
+                    if (entersDungeon(cond, pointId, dungeonId)) return true;
+            }
+        }
+        return false;
+    }
+
+    static boolean entersDungeon(QuestData.QuestContentCondition cond, int pointId, int dungeonId) {
+        if (cond == null
+                || cond.getType() != QuestContent.QUEST_CONTENT_ENTER_DUNGEON
+                || cond.getParam() == null
+                || cond.getParam().length < 2) return false;
+        return cond.getParam()[0] == dungeonId
+                && (cond.getParam()[1] == 0 || cond.getParam()[1] == pointId);
+    }
+
     public static boolean canEnterDungeonFromOpenWorld(Player player, int n, int n2) {
         if (player == null || n <= 0 || n2 <= 0) {
             return false;
@@ -377,6 +406,17 @@ public final class DomainDungeonHelper {
             return manager != null
                     && manager.getDungeonData().getId() == n2
                     && scene.getPrevScenePoint() == n;
+        }
+        // A quest can lead from one dungeon straight into the next: The Kabukimono's Finale goes
+        // from dungeon 1170 into 1171 through point 16 of scene 1075, and the client asks for it
+        // while still inside 1170. Allow it only for the dungeon and point a running step waits
+        // for.
+        if (scene.getSceneType() == SceneType.SCENE_DUNGEON && questEntersDungeon(player, n, n2)) {
+            Grasscutter.getLogger()
+                    .info(
+                            "Quest dungeon enter uid={} dungeon={} point={} from dungeon scene {}",
+                            new Object[] {player.getUid(), n2, n, scene.getId()});
+            return true;
         }
         // Event dungeons have entry points in activity scenes, and some in rooms; the point below
         // still has to offer the dungeon and the player has to stand at it.

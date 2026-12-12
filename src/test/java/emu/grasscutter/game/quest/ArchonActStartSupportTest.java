@@ -19,9 +19,13 @@ class ArchonActStartSupportTest {
     @Test
     void rulesFileLoads() {
         var rules = ArchonActStartSupport.read();
-        assertEquals(5, rules.size());
+        assertEquals(14, rules.size());
         var heads = rules.stream().map(r -> r.head).toList();
-        assertEquals(List.of(8009, 3029, 4004, 4000, 4011), heads);
+        assertEquals(
+                List.of(
+                        8009, 3029, 4004, 4000, 4011, 8019, 5000, 8016, 6004, 6000, 6012, 6025,
+                        6003, 3034),
+                heads);
         for (var r : rules) {
             assertTrue(r.after.length > 0, "chapter " + r.chapter + " has no prerequisite");
             assertNotNull(r.source);
@@ -55,7 +59,8 @@ class ArchonActStartSupportTest {
     void skipsStartedOrFinishedActs() {
         var rules = List.of(rule(1401, 4004, 40, 1308));
         assertEquals(
-                List.of(), ArchonActStartSupport.headsToStart(rules, c -> c == 1308, 50, h -> true));
+                List.of(),
+                ArchonActStartSupport.headsToStart(rules, c -> c == 1308, 50, h -> true));
         assertEquals(
                 List.of(), ArchonActStartSupport.headsToStart(rules, c -> true, 50, h -> false));
     }

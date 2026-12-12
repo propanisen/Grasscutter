@@ -85,7 +85,7 @@ public class GameQuest {
                     this.getOwner()
                             .getWorld()
                             .getSceneById(newTrigger.getSceneId())
-                            .loadTriggerFromGroup(group, newTrigger.getTriggerName());
+                            .loadTriggerFromGroup(group, newTrigger.getTriggerName(), this.getOwner());
                 }
             }
         }

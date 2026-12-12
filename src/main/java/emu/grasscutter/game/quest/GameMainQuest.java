@@ -419,6 +419,10 @@ public class GameMainQuest {
     void tryStartFollowingQuests() {
         if (!this.isFinished && this.state != ParentQuestState.PARENT_QUEST_STATE_FINISHED) return;
 
+        for (int next : MainQuestHandoffs.after(this.parentQuestId)) {
+            this.getOwner().getQuestManager().startMainQuestIfUnlinked(next);
+        }
+
         var mainQuestData = GameData.getMainQuestDataMap().get(this.parentQuestId);
         if (mainQuestData == null || mainQuestData.getSuggestTrackMainQuestList() == null) return;
 

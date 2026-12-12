@@ -38,5 +38,77 @@
     "after": [1402],
     "name": "Chapter IV Act III",
     "source": "Unlock: Adventure Rank 40 and Chapter IV Act II completed (guides for 4.1). Rank matches needPlayerLevel of chapter 1403."
+  },
+  {
+    "chapter": 1406,
+    "head": 8019,
+    "rank": 40,
+    "after": [1405],
+    "name": "Chapter IV Act VI \"Bedtime Story\"",
+    "source": "Unlock: Chapter IV Act V \"Masquerade of the Guilty\" completed (Game8 guide for Cold Case Commission, https://game8.co/games/Genshin-Impact/archives/457097). Rank matches needPlayerLevel of chapter 1406; the chapter icon says Act VI."
+  },
+  {
+    "chapter": 1500,
+    "head": 5000,
+    "rank": 40,
+    "after": [1406],
+    "name": "Chapter V Act I \"Flowers Resplendent on the Sun-Scorched Sojourn\"",
+    "source": "Unlock: Adventure Rank 40 and Chapter IV Act VI \"Bedtime Story\" completed (HoYoLAB 5.0 notes https://www.hoyolab.com/article/32490645, Gameleap, Game8). The 5.0 quick start (AR 28 and Chapter I Act III) is not used; needPlayerLevel of chapter 1500 is 28."
+  },
+  {
+    "chapter": 1506,
+    "head": 8016,
+    "rank": 28,
+    "after": [1504, 1505],
+    "name": "Chapter V \"A Space and Time for You\" (chapter 1506)",
+    "source": "Unlock: Adventure Rank 28 and Chapter V Act V \"Incandescent Ode of Resurrection\" completed (GameWith https://gamewith.net/genshin-impact/article/show/57469; Game8). Guides and the chapter icons disagree on whether 1504 or 1505 is that act, so both are required; Game8 says Act V itself needs the interlude before it. Rank matches needPlayerLevel of chapter 1506."
+  },
+  {
+    "chapter": 1602,
+    "head": 6004,
+    "rank": 28,
+    "after": [1506],
+    "name": "Song of the Welkin Moon, Prelude \"Journey Home\" (Nod-Krai)",
+    "source": "Unlock: Adventure Rank 28 and Chapter V Act VI \"A Space and Time for You\" completed (Game8 https://game8.co/games/Genshin-Impact/archives/538081). GameWith gives the 5.8 quick start (Chapter I Act III) instead, which is not used. The chapter icon numbers it 1 of the Nod-Krai chapters; rank matches needPlayerLevel of chapter 1602."
+  },
+  {
+    "chapter": 1600,
+    "head": 6000,
+    "rank": 28,
+    "after": [1602],
+    "name": "Song of the Welkin Moon Act I \"A Dance of Snowy Tides and Hoarfrost Groves\" (Nod-Krai)",
+    "source": "Unlock: the Prelude \"Journey Home\" completed (Game8 https://game8.co/games/Genshin-Impact/archives/538081: completing the Prelude unlocks Act I; HoYoLAB quick start note: Adventure Rank 28). Game8 also names the Interlude \"Paralogism\", which is no chapter in the 7.2 data and is not required. Chapter 1600 starts with \"Where the Moon Rises\", the first part of Act I (Sportskeeda)."
+  },
+  {
+    "chapter": 1603,
+    "head": 6012,
+    "rank": 28,
+    "after": [1601],
+    "name": "Song of the Welkin Moon Act III \"A Nation That Doesn't Exist\" (Nod-Krai)",
+    "source": "Unlock: \"Hidden in the Shadows\" opens after \"Rest Beyond Reach\", the last part of Act II (Game8 https://game8.co/games/Genshin-Impact/archives/559961); HoYoLAB Luna II notes https://www.hoyolab.com/article/41848206: Adventure Rank 28 and the previous act for Acts III and IV. The chapter icon numbers it 4 of the Nod-Krai chapters; rank matches needPlayerLevel of chapter 1603. The two in-game days of waiting are not enforced."
+  },
+  {
+    "chapter": 1605,
+    "head": 6025,
+    "rank": 28,
+    "after": [1604],
+    "name": "Song of the Welkin Moon Act V \"A Nocturne of the Far North\" (Nod-Krai)",
+    "source": "Unlock: \"In the Shifting Light of the Moon\" opens after Act IV \"An Elegy for Faded Moonlight\" (Game8 quest guide); act order from the Fandom change history https://genshin-impact.fandom.com/wiki/Song_of_the_Welkin_Moon/Change_History. Chapter 1604 (Act IV) ends with 6020, which names no next quest. Rank matches needPlayerLevel of chapter 1605."
+  },
+  {
+    "chapter": 1607,
+    "head": 6003,
+    "rank": 28,
+    "after": [1606],
+    "name": "Song of the Welkin Moon Act VII \"A Traveler on a Winter's Night\" (Nod-Krai)",
+    "source": "Unlock: \"Moonless Night\" opens after \"Return to the Moon\", the last part of Act VI (Game8 https://game8.co/games/Genshin-Impact/archives/574438; BitTopup 6.3 guide https://bittopup.com/article/Genshin-63-Archon-Quest-Guide-Complete-Walkthrough-2026). The in-game time window 08:00-12:00 is not enforced. Rank matches needPlayerLevel of chapter 1607."
+  },
+  {
+    "chapter": 1609,
+    "head": 3034,
+    "rank": 28,
+    "after": [1608],
+    "name": "Song of the Welkin Moon Act IX \"As All Falls to Emptiness\" (Nod-Krai)",
+    "source": "Unlock: Adventure Rank 28 and Act VIII \"True Moon\" completed (Fandom event page https://genshin-impact.fandom.com/wiki/As_All_Falls_to_Emptiness_(Event); wotpack guide https://wotpack.ru/en/i-vse-vozvratitsya-v-prah-v-genshin-impact-prohozhdenie-9-glavy-pesni-poloy-luny/). The Fandom act page says AR 40; needPlayerLevel of chapter 1609 is 28, which is used."
   }
 ]

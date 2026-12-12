@@ -33,7 +33,6 @@
 {"subId":601846,"after":601852,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[601852,2],"param_str":""}]},
 {"subId":602017,"after":602024,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[602022,2],"param_str":""}]},
 {"subId":602024,"after":602023,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[602022,2],"param_str":""}]},
-{"subId":602633,"after":602632,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[602637,2],"param_str":""}]},
 {"subId":603521,"after":603514,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[603520,2],"param_str":""}]},
 {"subId":603523,"after":603527,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[603520,2],"param_str":""}]},
 {"subId":700510,"after":700509,"acceptCondComb":"LOGIC_NONE","acceptCond":[{"type":"QUEST_COND_STATE_EQUAL","param":[700515,2],"param_str":""}]},

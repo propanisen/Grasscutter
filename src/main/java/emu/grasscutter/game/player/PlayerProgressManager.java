@@ -1078,6 +1078,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         this.player
                 .getQuestManager()
                 .queueEvent(QuestContent.QUEST_CONTENT_UNLOCK_ANY_TRANS_POINT, sceneId, pointId);
+        emu.grasscutter.game.quest.FontaineDivingSupport.onTransPointUnlocked(
+                this.player.getQuestManager());
         try {
             if (this.player.getScene() != null) {
                 this.player

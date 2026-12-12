@@ -867,7 +867,7 @@ public final class PacketOpcodes {
     // public static final int NCDDACPBBDF = 26654;
     // public static final int KCJCNHKHJCB = 2144;
     public static final int DealAddFriendReq = 9350; // 7.1: 29699
-    public static final int GetCityReputationInfoReq = 0; // 7.1 CmdId unknown (7.0: 5298)
+    public static final int GetCityReputationInfoReq = 26100; // 7.2 dump, city id in field 4
     // public static final int HAEAGNKJEJN = 22794;
     public static final int WindFieldGalleryInfoNotify = 0; // 7.2 CmdId unknown (7.1: 4948)
     // public static final int OFCAEIEAGFB = 8469;

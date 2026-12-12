@@ -5,15 +5,54 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+### Changed
+- Open-world enemies no longer stand around quest places: while a quest step with a map marker
+  runs, enemies of groups that do not belong to a quest are not spawned within 200 m of the
+  groups the step works with (`questing.monsterFreeRadius`, `0` turns it off). The marker
+  position itself is client data, so this covers about 2000 steps in Teyvat with a known place;
+  steps that only talk to someone are not covered. Not yet tested in the game.
+- The README is shorter: the status table only says what works in a few words, details stay in
+  `docs/status.md`. The account page details moved to `docs/setup.md` (Player accounts).
+
 ### Fixed
+- *Collector of Anemo Sigils*: when a step waits for the player to enter an area, the player
+  already stands inside it, and nothing happened until they walked out and back in: after
+  talking to Marjorie the quest did not go on. Players already inside now count as entering.
+  Not yet tested in the game.
+- Nod-Krai Act V stopped in *Ripples That Will Never Reach*: a derived rule started step 602633
+  together with 602637, whose closing talk makes 602633 fail at once. The rule is gone, and the
+  step starts after 602632 again, as in the 7.2 data.
+- Talking to Hertha about the city reputation asked the server for the city's reputation with a
+  request it did not know (26100 in 7.2), and the client waited for an answer. It now gets one
+  with an empty reputation; city reputation itself is still not implemented. Not yet tested in
+  the game.
+- Fontaine Act II stopped at 400223 "Find a way to get underwater": the hidden quest that
+  unlocks diving (74668) never started, its start condition is lost in every data source. It now
+  starts once the player has unlocked any Statue of The Seven in Fontaine, as public guides
+  describe (`FontaineDivingSupport`). Server-side, the story walk now gets through all of
+  Fontaine up to *Finale*. Not yet tested in the game.
+- *The Kabukimono's Finale*: going from one quest domain straight into the next (dungeon 1170
+  into 1171 at step 303113) failed with an unknown error, because the server refused to enter a
+  domain from inside another. It is now allowed for the domain and entry point a running quest
+  step waits for. Not yet tested in the game.
 - *The Kabukimono's Finale* (*Inversion of Genesis*) stopped at step 303125, Fontaine Act I at
   400518 and 400618: a step waiting in the background for a later step, which only started once
   the waiting step was finished. The first step behind such a waiting step now starts as soon
   as it runs (`state_deadlock_derived.json`, 160 more steps). Existing saves pick it up at the
   next login. Server-side, the story walk now gets through *Inversion of Genesis* and Fontaine
-  Act I. Not yet tested in the game.
+  Act I. Tested in the game (2026-12-11): after the fix, *The Kabukimono's Finale* goes on with
+  "Take a walk around the Grand Bazaar" and its talk.
 
 ### Added
+- Nod-Krai (*Song of the Welkin Moon*): start rules for the Prelude and Acts I, III, V, VII and
+  IX from public unlock requirements (`archon_act_starts.json`), and *Smoldering* now starts after
+  *Flamelets* (`main_quest_handoffs.json`; the data names no next quest there). The other acts
+  start on their own. Server-side, the story walk now gets through Act V and stops in Act VI at
+  step 602731, which waits for a quest variable the client sets. Not yet tested in the game.
+- Start rules for Chapter IV Act VI (*Cold Case Commission*), Chapter V Act I (*Natlan! A New
+  Adventure*) and chapter 1506 (*The Key That Unlocks Fate*), from public unlock requirements
+  (`archon_act_starts.json`). The Natlan acts in between start on their own. Server-side, the
+  story walk now gets through all of Natlan. Not yet tested in the game.
 - The story walk can save its player and go on from there later (`GRASSCUTTER_STORY_SAVE`,
   `GRASSCUTTER_STORY_FROM=snapshot:<name>` and `prologue`; `StoryWalkSnapshot`). It keeps a
   journal of every finished step, in order and with how it finished.
@@ -21,10 +60,6 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   quest with every step id in the order the walk played them, each marked as played, skipped
   (missing scene scripts), forced, repaired start condition or where the walk stops. Generated
   by `tools/storywalk-md.py`.
-
-### Changed
-- The README is shorter: the status table only says what works in a few words, details stay in
-  `docs/status.md`. The account page details moved to `docs/setup.md` (Player accounts).
 
 ## v7.2.0-27 (2026-12-11)
 

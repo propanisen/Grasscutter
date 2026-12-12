@@ -37,6 +37,10 @@ import org.luaj.vm2.lib.jse.CoerceJavaToLua;
 
 public class SceneScriptManager {
     private final Scene scene;
+
+    /** Group metadata from the blocks, looked up by the quest area filter without loading. */
+    private final Map<Integer, SceneGroup> groupMetaCache = new ConcurrentHashMap<>();
+
     private final SealBattleManager sealBattleManager;
     private final Map<String, Integer> variables;
 
@@ -519,6 +523,24 @@ public class SceneScriptManager {
                 .anyMatch(r -> r.getGroupId() == groupId && r.getConfigId() == configId);
     }
 
+    /**
+     * Makes the region forget these entities, so the next region tick raises its enter event for
+     * them again if they still stand inside. Returns how many memberships were dropped.
+     */
+    public int forgetRegionMembers(int groupId, int configId, Collection<Integer> entityIds) {
+        int dropped = 0;
+        for (var region : this.regions.values()) {
+            if (region.getGroupId() != groupId || region.getConfigId() != configId) continue;
+            for (int entityId : entityIds) {
+                if (region.getEntities().contains(entityId)) {
+                    region.removeEntity(entityId);
+                    dropped++;
+                }
+            }
+        }
+        return dropped;
+    }
+
     public void registerRegion(EntityRegion region) {
         regions.put(region.getId(), region);
         Grasscutter.getLogger()
@@ -585,6 +607,24 @@ public class SceneScriptManager {
             if (group != null) return group;
         }
         return null;
+    }
+
+    /** The quest areas in which the open-world monsters of this group must not spawn. */
+    private QuestAreaMonsterFilter questAreaFor(SceneGroup group) {
+        if (group == null
+                || group.dynamic_load
+                || this.scene.getSceneType() != SceneType.SCENE_WORLD
+                || this.scene.getPlayers().isEmpty()) return QuestAreaMonsterFilter.none();
+        try {
+            return QuestAreaMonsterFilter.of(
+                    this.scene.getId(),
+                    this.scene.getPlayers(),
+                    id -> this.groupMetaCache.computeIfAbsent(id, this::findGroupById),
+                    Configuration.GAME_OPTIONS.questing.monsterFreeRadius);
+        } catch (RuntimeException e) {
+            Grasscutter.getLogger().debug("Quest area lookup failed for group {}", group.id, e);
+            return QuestAreaMonsterFilter.none();
+        }
     }
 
     public SceneGroupInstance getGroupInstanceById(int groupId) {
@@ -1011,6 +1051,7 @@ public class SceneScriptManager {
     public List<EntityMonster> getMonstersInGroupSuite(
             SceneGroupInstance groupInstance, SceneSuite suite) {
         var group = groupInstance.getLuaGroup();
+        var questArea = this.questAreaFor(group);
         return suite.sceneMonsters.stream()
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
@@ -1018,6 +1059,16 @@ public class SceneScriptManager {
                             entity != null && entity.getGroupId() == group.id,
                             suite.ban_refresh,
                             groupInstance.getDeadEntities().contains(m.config_id));
+                })
+                .filter(m -> {
+                    if (!questArea.blocks(group, m.pos)) return true;
+                    Grasscutter.getLogger()
+                            .debug(
+                                    "Not spawning monster {} of group {}: within {} m of a running quest",
+                                    m.config_id,
+                                    group.id,
+                                    (int) questArea.getRadius());
+                    return false;
                 })
                 .map(mob -> createMonster(group.id, group.block_id, mob))
                 .filter(Objects::nonNull)

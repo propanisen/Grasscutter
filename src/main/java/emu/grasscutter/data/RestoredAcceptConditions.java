@@ -93,6 +93,8 @@ public final class RestoredAcceptConditions {
      * data: a step whose talk the client only offers while the step runs, and that talk is needed
      * by, or only offered before the end of, an earlier step, starts as soon as that earlier step
      * runs. Where the 6.5 data has such steps, they start together with the earlier step too.
+     * Step 602633 is left out: it fails on talk 602617, which finishes the step it would start
+     * with, so it was rewound at once and Nod-Krai Act V stopped there.
      *
      * <p>{@code /quests/state_deadlock_derived.json} is derived the same way for steps that finish
      * when a later step of the same quest runs, while that later step only starts once the first

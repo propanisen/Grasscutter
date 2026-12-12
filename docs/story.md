@@ -100,12 +100,18 @@ each walk. The latest walk in short:
 | Chapter III Act VI *Caribert*, *Destined Encounter* to *Portended Fate* | complete; started by the act start rules. In the game it starts (tested 2026-12-11) but stops in *Destined Encounter*: see below |
 | *Inversion of Genesis* (chapter 1307), *The Night-Bird Falls at the Curtain's Call* to *As Though Morning Dew* | complete (stopped at step 303125 until 2026-12-11, see "Steps that wait for each other" below) |
 | Chapter IV Act I (Fontaine), *Soloist's Prologue* to *Lies Cast Shadows Under Gathered Lights* | complete (stopped at steps 400518 and 400618 until 2026-12-11) |
-| Chapter IV Act II, *Like the Faint Moonlight of Yesteryear* to *When All Return to the Waters* | stops at step 400223 in *When All Return to the Waters*, which waits for world quest step 7466801 |
-| Chapter IV Act III and later | not reached |
+| Chapter IV Act II, *Like the Faint Moonlight of Yesteryear* to *When All Return to the Waters* | complete (stopped at step 400223 until 2026-12-11, see "Diving in Fontaine" below) |
+| Chapters 1403 to 1405 (rest of Fontaine), *A Tea Party Most Thorny* to *Finale* | complete; they start on their own after Act II |
+| Chapter IV Act VI (chapter 1406), *Cold Case Commission* to *World-Order Narration* | complete; started by the act start rules |
+| Chapter V (Natlan, chapters 1500 to 1506), *Natlan! A New Adventure* to *A Space and Time Without You* | complete; Act I and chapter 1506 started by the act start rules, the acts in between on their own. Many steps are skipped (missing scene scripts) |
+| Nod-Krai Prelude to Act V (chapters 1602, 1600, 1601, 1603 to 1605), *Flamelets* to *Ripples That Will Never Reach* | complete; the Prelude, Acts I, III and V started by the act start rules, *Smoldering* after *Flamelets* by a hand-off rule (`main_quest_handoffs.json`), the rest on their own |
+| Nod-Krai Act VI (chapter 1606), *Where Does Her Name Rest?* to *Return to the Moon* | stops at step 602731 in *The Night the Moon Returns Home*: it waits for a quest variable that the client sets, which the walk cannot do |
+| Nod-Krai Acts VII to X (chapters 1607 to 1611) | start rules are in place (Acts VII and IX); not reached by the walk yet |
+| Snezhnaya (chapters 1700 and later) | not started: no start rule yet |
 
-In total about 5500 quest steps finish on the walk (story, Story Quests and world quests; about
-5000 of them by the walk's own actions, the rest on their own or skipped), and it ends at
-Adventure Rank 48.
+In total about 6900 quest steps finish on the walk (story, Story Quests and world quests; most
+of them by the walk's own actions, the rest on their own or skipped), and it ends at Adventure
+Rank 51.
 
 ## Known gaps in the game data
 
@@ -131,6 +137,15 @@ Two more gaps come from the same data loss:
   stopped at 400518 and 400618 the same way. Where the waiting step cannot finish any other way,
   the first step behind it starts as soon as the waiting step runs
   (`state_deadlock_derived.json`, 175 steps, derived from the data, not taken from game data).
+  Tested in the game for *The Kabukimono's Finale* (2026-12-11): 303102 starts and its talk
+  with the merchant plays.
+- **Diving in Fontaine.** *When All Return to the Waters* waits at 400223 "Find a way to get
+  underwater" for the hidden world quest 74668, which sets the player able to dive. Its first
+  step has only the "quest 0" placeholder as start condition and never started. Public guides
+  for 4.0 say diving unlocks by attuning to any Statue of The Seven in Fontaine, with no quest
+  needed, and the step itself finishes on exactly those eight statues. So the server starts 74668
+  as soon as one of them is unlocked, also for players who unlocked one earlier
+  (`FontaineDivingSupport`). Not yet tested in the game.
 - **Missing quest actions.** The 7.2 data lost the actions of about 4500 steps that spawn
   chests, monsters or NPCs. They are put back from the 6.5 data (`restored_execs_6_5.json`).
   A step that was already running before an update does not run them again.

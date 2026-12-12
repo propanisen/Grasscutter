@@ -481,6 +481,7 @@ public final class QuestManager extends BasePlayerManager {
             eventExecutor.submit(() -> MondstadtStoryQuestSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> RequiredStoryChapterSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> ArchonActStartSupport.resumeOnLogin(this));
+            eventExecutor.submit(() -> FontaineDivingSupport.resumeOnLogin(this));
             eventExecutor.submit(() -> UnplayableQuests.resumeOnLogin(this));
             // The next chapter after Liyue Act IV waits for onActivitiesReady.
         }

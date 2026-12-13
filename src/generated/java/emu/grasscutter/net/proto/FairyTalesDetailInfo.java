@@ -79,17 +79,17 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         int index);
 
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @return A list containing the jLGIAAGNLCO.
      */
     java.util.List<java.lang.Integer> getJLGIAAGNLCOList();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @return The count of jLGIAAGNLCO.
      */
     int getJLGIAAGNLCOCount();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @param index The index of the element to return.
      * @return The jLGIAAGNLCO at the given index.
      */
@@ -120,17 +120,17 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         int index);
 
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      * @return Whether the fBKBOIEBJCH field is set.
      */
     boolean hasFBKBOIEBJCH();
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      * @return The fBKBOIEBJCH.
      */
     emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM getFBKBOIEBJCH();
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      */
     emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNMOrBuilder getFBKBOIEBJCHOrBuilder();
 
@@ -269,12 +269,12 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       return iCALMLAHAAL_.get(index);
     }
 
-    public static final int JLGIAAGNLCO_FIELD_NUMBER = 20002;
+    public static final int JLGIAAGNLCO_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jLGIAAGNLCO_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @return A list containing the jLGIAAGNLCO.
      */
     @java.lang.Override
@@ -283,14 +283,14 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       return jLGIAAGNLCO_;
     }
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @return The count of jLGIAAGNLCO.
      */
     public int getJLGIAAGNLCOCount() {
       return jLGIAAGNLCO_.size();
     }
     /**
-     * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+     * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
      * @param index The index of the element to return.
      * @return The jLGIAAGNLCO at the given index.
      */
@@ -340,10 +340,10 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       return hIIIBLGMMLF_.get(index);
     }
 
-    public static final int FBKBOIEBJCH_FIELD_NUMBER = 20004;
+    public static final int FBKBOIEBJCH_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM fBKBOIEBJCH_;
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      * @return Whether the fBKBOIEBJCH field is set.
      */
     @java.lang.Override
@@ -351,7 +351,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      * @return The fBKBOIEBJCH.
      */
     @java.lang.Override
@@ -359,7 +359,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       return fBKBOIEBJCH_ == null ? emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM.getDefaultInstance() : fBKBOIEBJCH_;
     }
     /**
-     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+     * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNMOrBuilder getFBKBOIEBJCHOrBuilder() {
@@ -392,6 +392,16 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(3, getFBKBOIEBJCH());
+      }
+      if (getJLGIAAGNLCOList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(jLGIAAGNLCOMemoizedSerializedSize);
+      }
+      for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
+        output.writeUInt32NoTag(jLGIAAGNLCO_.getInt(i));
+      }
       if (eLCGFJCJMNN_ != false) {
         output.writeBool(6, eLCGFJCJMNN_);
       }
@@ -401,23 +411,31 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       for (int i = 0; i < iCALMLAHAAL_.size(); i++) {
         output.writeMessage(20001, iCALMLAHAAL_.get(i));
       }
-      if (getJLGIAAGNLCOList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(jLGIAAGNLCOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
-        output.writeUInt32NoTag(jLGIAAGNLCO_.getInt(i));
-      }
       for (int i = 0; i < hIIIBLGMMLF_.size(); i++) {
         output.writeMessage(20003, hIIIBLGMMLF_.get(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20004, getFBKBOIEBJCH());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getFBKBOIEBJCH());
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(jLGIAAGNLCO_.getInt(i));
+        }
+        size += dataSize;
+        if (!getJLGIAAGNLCOList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        jLGIAAGNLCOMemoizedSerializedSize = dataSize;
+      }
       if (eLCGFJCJMNN_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, eLCGFJCJMNN_);
@@ -440,20 +458,6 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
             }
             size += 3 * count;
           }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < jLGIAAGNLCO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(jLGIAAGNLCO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getJLGIAAGNLCOList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        jLGIAAGNLCOMemoizedSerializedSize = dataSize;
-      }
 
           {
             final int count = hIIIBLGMMLF_.size();
@@ -463,10 +467,6 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
             }
             size += 3 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20004, getFBKBOIEBJCH());
-      }
       return size;
     }
     @java.lang.Override
@@ -920,6 +920,29 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
+              case 26: {
+                input.readMessage(
+                    internalGetFBKBOIEBJCHFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 26
+              case 40: {
+                int v = input.readUInt32();
+                ensureJLGIAAGNLCOIsMutable();
+                jLGIAAGNLCO_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureJLGIAAGNLCOIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  jLGIAAGNLCO_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
               case 48: {
                 eLCGFJCJMNN_ = input.readBool();
                 bitField0_ |= 0x00000020;
@@ -951,22 +974,6 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
                 }
                 break;
               } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureJLGIAAGNLCOIsMutable();
-                jLGIAAGNLCO_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureJLGIAAGNLCOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  jLGIAAGNLCO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
               case 160026: {
                 emu.grasscutter.net.proto.GBGKDGMAEGAOuterClass.GBGKDGMAEGA m =
                     input.readMessage(
@@ -980,13 +987,6 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
                 }
                 break;
               } // case 160026
-              case 160034: {
-                input.readMessage(
-                    internalGetFBKBOIEBJCHFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160034
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1480,7 +1480,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @return A list containing the jLGIAAGNLCO.
        */
       public java.util.List<java.lang.Integer>
@@ -1489,14 +1489,14 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return jLGIAAGNLCO_;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @return The count of jLGIAAGNLCO.
        */
       public int getJLGIAAGNLCOCount() {
         return jLGIAAGNLCO_.size();
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @param index The index of the element to return.
        * @return The jLGIAAGNLCO at the given index.
        */
@@ -1504,7 +1504,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return jLGIAAGNLCO_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @param index The index to set the value at.
        * @param value The jLGIAAGNLCO to set.
        * @return This builder for chaining.
@@ -1519,7 +1519,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @param value The jLGIAAGNLCO to add.
        * @return This builder for chaining.
        */
@@ -1532,7 +1532,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @param values The jLGIAAGNLCO to add.
        * @return This builder for chaining.
        */
@@ -1546,7 +1546,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 JLGIAAGNLCO = 20002;</code>
+       * <code>repeated uint32 JLGIAAGNLCO = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLGIAAGNLCO() {
@@ -1794,14 +1794,14 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM, emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM.Builder, emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNMOrBuilder> fBKBOIEBJCHBuilder_;
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        * @return Whether the fBKBOIEBJCH field is set.
        */
       public boolean hasFBKBOIEBJCH() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        * @return The fBKBOIEBJCH.
        */
       public emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM getFBKBOIEBJCH() {
@@ -1812,7 +1812,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public Builder setFBKBOIEBJCH(emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM value) {
         if (fBKBOIEBJCHBuilder_ == null) {
@@ -1826,7 +1826,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public Builder setFBKBOIEBJCH(
           emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM.Builder builderForValue) {
@@ -1840,7 +1840,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public Builder mergeFBKBOIEBJCH(emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM value) {
         if (fBKBOIEBJCHBuilder_ == null) {
@@ -1861,7 +1861,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public Builder clearFBKBOIEBJCH() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1874,7 +1874,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM.Builder getFBKBOIEBJCHBuilder() {
         bitField0_ |= 0x00000010;
@@ -1882,7 +1882,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         return internalGetFBKBOIEBJCHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       public emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNMOrBuilder getFBKBOIEBJCHOrBuilder() {
         if (fBKBOIEBJCHBuilder_ != null) {
@@ -1893,7 +1893,7 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 20004;</code>
+       * <code>.DGAJHBBIDNM FBKBOIEBJCH = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM, emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNM.Builder, emu.grasscutter.net.proto.DGAJHBBIDNMOuterClass.DGAJHBBIDNMOrBuilder> 
@@ -2008,13 +2008,13 @@ public final class FairyTalesDetailInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_FairyTalesDetailInfo.proto\032\021DGAJHBBID" +
       "NM.proto\032\021GBGKDGMAEGA.proto\032\021JIEHJMIEHPM" +
-      ".proto\032\021MPAFKGBDMGD.proto\"\327\001\n\025_FairyTale" +
+      ".proto\032\021MPAFKGBDMGD.proto\"\323\001\n\025_FairyTale" +
       "sDetailInfo\022#\n\013PKAOIMANLKC\030\240\234\001 \003(\0132\014.MPA" +
       "FKGBDMGD\022#\n\013ICALMLAHAAL\030\241\234\001 \003(\0132\014.JIEHJM" +
-      "IEHPM\022\025\n\013JLGIAAGNLCO\030\242\234\001 \003(\r\022#\n\013HIIIBLGM" +
-      "MLF\030\243\234\001 \003(\0132\014.GBGKDGMAEGA\022#\n\013FBKBOIEBJCH" +
-      "\030\244\234\001 \001(\0132\014.DGAJHBBIDNM\022\023\n\013ELCGFJCJMNN\030\006 " +
-      "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "IEHPM\022\023\n\013JLGIAAGNLCO\030\005 \003(\r\022#\n\013HIIIBLGMML" +
+      "F\030\243\234\001 \003(\0132\014.GBGKDGMAEGA\022!\n\013FBKBOIEBJCH\030\003" +
+      " \001(\0132\014.DGAJHBBIDNM\022\023\n\013ELCGFJCJMNN\030\006 \001(\010B" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

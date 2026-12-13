@@ -118,17 +118,17 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDNMDKFFCNPJOrBuilder();
 
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     java.util.List<java.lang.Integer> getOHPEIAGBOIKList();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @return The count of oHPEIAGBOIK.
      */
     int getOHPEIAGBOIKCount();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
@@ -573,12 +573,12 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return dNMDKFFCNPJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : dNMDKFFCNPJ_;
     }
 
-    public static final int OHPEIAGBOIK_FIELD_NUMBER = 20002;
+    public static final int OHPEIAGBOIK_FIELD_NUMBER = 636;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList oHPEIAGBOIK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @return A list containing the oHPEIAGBOIK.
      */
     @java.lang.Override
@@ -587,14 +587,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       return oHPEIAGBOIK_;
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @return The count of oHPEIAGBOIK.
      */
     public int getOHPEIAGBOIKCount() {
       return oHPEIAGBOIK_.size();
     }
     /**
-     * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+     * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
      * @param index The index of the element to return.
      * @return The oHPEIAGBOIK at the given index.
      */
@@ -1062,6 +1062,13 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       if (mOEKEMAHBNN_ != 0) {
         output.writeUInt32(550, mOEKEMAHBNN_);
       }
+      if (getOHPEIAGBOIKList().size() > 0) {
+        output.writeUInt32NoTag(5090);
+        output.writeUInt32NoTag(oHPEIAGBOIKMemoizedSerializedSize);
+      }
+      for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
+        output.writeUInt32NoTag(oHPEIAGBOIK_.getInt(i));
+      }
       if (((bitField0_ & 0x00000020) != 0)) {
         output.writeMessage(867, getInterpolateMoveInfo());
       }
@@ -1073,13 +1080,6 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(20001, getDNMDKFFCNPJ());
-      }
-      if (getOHPEIAGBOIKList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(oHPEIAGBOIKMemoizedSerializedSize);
-      }
-      for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
-        output.writeUInt32NoTag(oHPEIAGBOIK_.getInt(i));
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         output.writeMessage(20003, getEFBFOAOJADK());
@@ -1201,6 +1201,20 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(550, mOEKEMAHBNN_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(oHPEIAGBOIK_.getInt(i));
+        }
+        size += dataSize;
+        if (!getOHPEIAGBOIKList().isEmpty()) {
+          size += 2;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        oHPEIAGBOIKMemoizedSerializedSize = dataSize;
+      }
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(867, getInterpolateMoveInfo());
@@ -1216,20 +1230,6 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20001, getDNMDKFFCNPJ());
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < oHPEIAGBOIK_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oHPEIAGBOIK_.getInt(i));
-        }
-        size += dataSize;
-        if (!getOHPEIAGBOIKList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        oHPEIAGBOIKMemoizedSerializedSize = dataSize;
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -2218,6 +2218,22 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000800;
                 break;
               } // case 4400
+              case 5088: {
+                int v = input.readUInt32();
+                ensureOHPEIAGBOIKIsMutable();
+                oHPEIAGBOIK_.addInt(v);
+                break;
+              } // case 5088
+              case 5090: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureOHPEIAGBOIKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  oHPEIAGBOIK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 5090
               case 6938: {
                 input.readMessage(
                     internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
@@ -2244,22 +2260,6 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000020;
                 break;
               } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureOHPEIAGBOIKIsMutable();
-                oHPEIAGBOIK_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureOHPEIAGBOIKIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  oHPEIAGBOIK_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
               case 160026: {
                 input.readMessage(
                     internalGetEFBFOAOJADKFieldBuilder().getBuilder(),
@@ -3072,7 +3072,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000040;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @return A list containing the oHPEIAGBOIK.
        */
       public java.util.List<java.lang.Integer>
@@ -3081,14 +3081,14 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return oHPEIAGBOIK_;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @return The count of oHPEIAGBOIK.
        */
       public int getOHPEIAGBOIKCount() {
         return oHPEIAGBOIK_.size();
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @param index The index of the element to return.
        * @return The oHPEIAGBOIK at the given index.
        */
@@ -3096,7 +3096,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return oHPEIAGBOIK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @param index The index to set the value at.
        * @param value The oHPEIAGBOIK to set.
        * @return This builder for chaining.
@@ -3111,7 +3111,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @param value The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3124,7 +3124,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @param values The oHPEIAGBOIK to add.
        * @return This builder for chaining.
        */
@@ -3138,7 +3138,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 OHPEIAGBOIK = 20002;</code>
+       * <code>repeated uint32 OHPEIAGBOIK = 636;</code>
        * @return This builder for chaining.
        */
       public Builder clearOHPEIAGBOIK() {
@@ -4534,35 +4534,35 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
       "proto\032\033AttackHitEffectResult.proto\032\021CIHE" +
       "NMDCMGJ.proto\032\021HIMBAGFLEHM.proto\032\022HitCol" +
       "lision.proto\032\014Vector.proto\032\032_Interpolate" +
-      "MoveInfo.proto\"\260\010\n\014AttackResult\022\037\n\014resol" +
+      "MoveInfo.proto\"\257\010\n\014AttackResult\022\037\n\014resol" +
       "ved_dir\030\240\234\001 \001(\0132\007.Vector\022.\n\022ability_iden" +
       "tifier\030\r \001(\0132\022.AbilityIdentifier\022$\n\rhit_" +
       "collision\030\005 \001(\0132\r.HitCollision\022.\n\016hit_ef" +
       "f_result\030\003 \001(\0132\026.AttackHitEffectResult\022\025" +
       "\n\ranim_event_id\030\014 \001(\t\022\036\n\013DNMDKFFCNPJ\030\241\234\001" +
-      " \001(\0132\007.Vector\022\025\n\013OHPEIAGBOIK\030\242\234\001 \003(\r\0226\n\026" +
-      "_interpolate_move_info\030\343\006 \001(\0132\025._Interpo" +
-      "lateMoveInfo\022#\n\013EFBFOAOJADK\030\243\234\001 \001(\0132\014.CI" +
-      "HENMDCMGJ\022#\n\013PGPBACPJGNM\030\244\234\001 \001(\0132\014.HIMBA" +
-      "GFLEHM\022\025\n\013OOFNGENKHKG\030\245\234\001 \001(\002\022\024\n\013MOEKEMA" +
-      "HBNN\030\246\004 \001(\r\022\025\n\013FDEGAMMGNGI\030\247\234\001 \001(\r\022\025\n\013CF" +
-      "KHDFPCHCL\030\250\234\001 \001(\r\022\025\n\013EKDNPKHMJIE\030\251\234\001 \001(\r" +
-      "\022\025\n\013MDBPICGKMLB\030\252\234\001 \001(\002\022\025\n\013LNFCPOINHKK\030\253" +
-      "\234\001 \001(\r\022\025\n\013IFHJIFEBKAO\030\254\234\001 \001(\r\022\025\n\013EPLABAA" +
-      "GCKE\030\255\234\001 \001(\010\022\025\n\013DMIEAHDCHFA\030\256\234\001 \001(\010\022\024\n\014e" +
-      "lement_type\030\002 \001(\r\022\016\n\006damage\030\016 \001(\002\022\025\n\013NJF" +
-      "MEBDIICN\030\257\234\001 \001(\002\022\023\n\013AFPBFDHCDNK\030\006 \001(\r\022\025\n" +
-      "\013IDENIGMCBJB\030\261\234\001 \001(\r\022\022\n\ndefense_id\030\004 \001(\r" +
-      "\022\025\n\013PKOFLCBFEOA\030\262\234\001 \001(\010\022\025\n\013OMJGKPMPFBI\030\263" +
-      "\234\001 \001(\010\022\025\n\013GGAMPLOEPMG\030\264\234\001 \001(\010\022\025\n\013PLNPCMI" +
-      "LPPD\030\265\234\001 \001(\r\022\025\n\013NILAPFIGLLH\030\266\234\001 \001(\002\022\025\n\013M" +
-      "HJDKCODNAA\030\267\234\001 \001(\r\022\024\n\013BNBBLJCDMPJ\030\233\001 \001(\r" +
-      "\022\023\n\013attacker_id\030\001 \001(\r\022\025\n\013MDECMKGHDAK\030\271\234\001" +
-      " \001(\002\022 \n\030hit_retreat_angle_compat\030\013 \001(\005\022\025" +
-      "\n\013GMNALDFDANK\030\272\234\001 \001(\r\022\025\n\013JCPDJCGGJCC\030\273\234\001" +
-      " \001(\r\022\024\n\013JILIGGDCLDH\030\354\016 \001(\r\022\025\n\013BJHAEPGOAK" +
-      "M\030\275\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      " \001(\0132\007.Vector\022\024\n\013OHPEIAGBOIK\030\374\004 \003(\r\0226\n\026_" +
+      "interpolate_move_info\030\343\006 \001(\0132\025._Interpol" +
+      "ateMoveInfo\022#\n\013EFBFOAOJADK\030\243\234\001 \001(\0132\014.CIH" +
+      "ENMDCMGJ\022#\n\013PGPBACPJGNM\030\244\234\001 \001(\0132\014.HIMBAG" +
+      "FLEHM\022\025\n\013OOFNGENKHKG\030\245\234\001 \001(\002\022\024\n\013MOEKEMAH" +
+      "BNN\030\246\004 \001(\r\022\025\n\013FDEGAMMGNGI\030\247\234\001 \001(\r\022\025\n\013CFK" +
+      "HDFPCHCL\030\250\234\001 \001(\r\022\025\n\013EKDNPKHMJIE\030\251\234\001 \001(\r\022" +
+      "\025\n\013MDBPICGKMLB\030\252\234\001 \001(\002\022\025\n\013LNFCPOINHKK\030\253\234" +
+      "\001 \001(\r\022\025\n\013IFHJIFEBKAO\030\254\234\001 \001(\r\022\025\n\013EPLABAAG" +
+      "CKE\030\255\234\001 \001(\010\022\025\n\013DMIEAHDCHFA\030\256\234\001 \001(\010\022\024\n\014el" +
+      "ement_type\030\002 \001(\r\022\016\n\006damage\030\016 \001(\002\022\025\n\013NJFM" +
+      "EBDIICN\030\257\234\001 \001(\002\022\023\n\013AFPBFDHCDNK\030\006 \001(\r\022\025\n\013" +
+      "IDENIGMCBJB\030\261\234\001 \001(\r\022\022\n\ndefense_id\030\004 \001(\r\022" +
+      "\025\n\013PKOFLCBFEOA\030\262\234\001 \001(\010\022\025\n\013OMJGKPMPFBI\030\263\234" +
+      "\001 \001(\010\022\025\n\013GGAMPLOEPMG\030\264\234\001 \001(\010\022\025\n\013PLNPCMIL" +
+      "PPD\030\265\234\001 \001(\r\022\025\n\013NILAPFIGLLH\030\266\234\001 \001(\002\022\025\n\013MH" +
+      "JDKCODNAA\030\267\234\001 \001(\r\022\024\n\013BNBBLJCDMPJ\030\233\001 \001(\r\022" +
+      "\023\n\013attacker_id\030\001 \001(\r\022\025\n\013MDECMKGHDAK\030\271\234\001 " +
+      "\001(\002\022 \n\030hit_retreat_angle_compat\030\013 \001(\005\022\025\n" +
+      "\013GMNALDFDANK\030\272\234\001 \001(\r\022\025\n\013JCPDJCGGJCC\030\273\234\001 " +
+      "\001(\r\022\024\n\013JILIGGDCLDH\030\354\016 \001(\r\022\025\n\013BJHAEPGOAKM" +
+      "\030\275\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

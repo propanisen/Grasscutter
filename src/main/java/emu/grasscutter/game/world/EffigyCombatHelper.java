@@ -135,14 +135,10 @@ public final class EffigyCombatHelper {
                     42004006, // InitialPos (center marker — often the lingering floaty)
                     42004007, // DefencePartCurrent
                     42004008, // ThunderDrop
-                    42004010, // RebornPart
                     42004012, // RushPos (ConfigBornByGlobalValue — stacks at origin)
                     42004013, // Elite pile
                     42004014, // elite charge bullet
                     42004015, // elite electric bullet
-                    42004016, // elite reborn
-                    42004017,
-                    42004018, // elite reborn big
                     42004019,
                     42004020 ->
                     true;
@@ -153,6 +149,11 @@ public final class EffigyCombatHelper {
     /**
      * Rebirth prisms, which the Effigy spawns several of at once.
      *
+     * <p>These are real combat gadgets (own combat config and element-shield ability) that the
+     * server has to create: in a recorded fight the client sent no EvtCreateGadgetNotify for any
+     * 42004xxx gadget, so treating them as client-owned left the boss in its rebirth phase with no
+     * prisms to destroy.
+     *
      * <p>{@code CreateRebornPart1/2/3} all name the same gadget id, so the one-summon-per-owner
      * cleanup in {@code ActionCreateGadget} would delete prism #1 while spawning #2 and leave the
      * arena with a single prism the fight cannot be finished from.
@@ -160,7 +161,8 @@ public final class EffigyCombatHelper {
     public static boolean isEffigyRebornPrismGadget(int gadgetId) {
         return switch (gadgetId) {
             case 42004010, // RebornPart
-                    42004016, // elite reborn
+                    42004016, // elite reborn small
+                    42004017, // elite reborn norm
                     42004018 -> // elite reborn big
                     true;
             default -> false;
@@ -178,7 +180,9 @@ public final class EffigyCombatHelper {
                     scene.getEntities().values().stream()
                             .filter(e ->
                                     e instanceof emu.grasscutter.game.entity.EntityGadget g
-                                            && isEffigyClientOwnedGadget(g.getGadgetId())
+                                            && (isEffigyClientOwnedGadget(g.getGadgetId())
+                                                    || isEffigyRebornPrismGadget(
+                                                            g.getGadgetId()))
                                             && (g.getOwner() == monster
                                                     || g.getOwner() == null
                                                     || distanceSq(monster, g) < 80f * 80f))

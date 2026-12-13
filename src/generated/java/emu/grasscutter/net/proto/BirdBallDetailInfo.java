@@ -79,7 +79,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
         int index);
 
     /**
-     * <code>uint32 GAKBBPPDPEG = 20002;</code>
+     * <code>uint32 GAKBBPPDPEG = 3;</code>
      * @return The gAKBBPPDPEG.
      */
     int getGAKBBPPDPEG();
@@ -210,10 +210,10 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
       return hBAJAHIMHEA_.get(index);
     }
 
-    public static final int GAKBBPPDPEG_FIELD_NUMBER = 20002;
+    public static final int GAKBBPPDPEG_FIELD_NUMBER = 3;
     private int gAKBBPPDPEG_ = 0;
     /**
-     * <code>uint32 GAKBBPPDPEG = 20002;</code>
+     * <code>uint32 GAKBBPPDPEG = 3;</code>
      * @return The gAKBBPPDPEG.
      */
     @java.lang.Override
@@ -235,19 +235,23 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (gAKBBPPDPEG_ != 0) {
+        output.writeUInt32(3, gAKBBPPDPEG_);
+      }
       for (int i = 0; i < kCOEGOOMHFF_.size(); i++) {
         output.writeMessage(20000, kCOEGOOMHFF_.get(i));
       }
       for (int i = 0; i < hBAJAHIMHEA_.size(); i++) {
         output.writeMessage(20001, hBAJAHIMHEA_.get(i));
       }
-      if (gAKBBPPDPEG_ != 0) {
-        output.writeUInt32(20002, gAKBBPPDPEG_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gAKBBPPDPEG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, gAKBBPPDPEG_);
+      }
 
           {
             final int count = kCOEGOOMHFF_.size();
@@ -266,10 +270,6 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
             }
             size += 3 * count;
           }
-      if (gAKBBPPDPEG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, gAKBBPPDPEG_);
-      }
       return size;
     }
     @java.lang.Override
@@ -618,6 +618,11 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
+              case 24: {
+                gAKBBPPDPEG_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               case 160002: {
                 emu.grasscutter.net.proto.KOCMFKMIOLGOuterClass.KOCMFKMIOLG m =
                     input.readMessage(
@@ -644,11 +649,6 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
                 }
                 break;
               } // case 160010
-              case 160016: {
-                gAKBBPPDPEG_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1136,7 +1136,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private int gAKBBPPDPEG_ ;
       /**
-       * <code>uint32 GAKBBPPDPEG = 20002;</code>
+       * <code>uint32 GAKBBPPDPEG = 3;</code>
        * @return The gAKBBPPDPEG.
        */
       @java.lang.Override
@@ -1144,7 +1144,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
         return gAKBBPPDPEG_;
       }
       /**
-       * <code>uint32 GAKBBPPDPEG = 20002;</code>
+       * <code>uint32 GAKBBPPDPEG = 3;</code>
        * @param value The gAKBBPPDPEG to set.
        * @return This builder for chaining.
        */
@@ -1156,7 +1156,7 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 GAKBBPPDPEG = 20002;</code>
+       * <code>uint32 GAKBBPPDPEG = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearGAKBBPPDPEG() {
@@ -1232,11 +1232,11 @@ public final class BirdBallDetailInfo extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\031_BirdBallDetailInfo.proto\032\021KOCMFKMIOLG" +
-      ".proto\"v\n\023_BirdBallDetailInfo\022#\n\013KCOEGOO" +
+      ".proto\"t\n\023_BirdBallDetailInfo\022#\n\013KCOEGOO" +
       "MHFF\030\240\234\001 \003(\0132\014.KOCMFKMIOLG\022#\n\013HBAJAHIMHE" +
-      "A\030\241\234\001 \003(\0132\014.KOCMFKMIOLG\022\025\n\013GAKBBPPDPEG\030\242" +
-      "\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "A\030\241\234\001 \003(\0132\014.KOCMFKMIOLG\022\023\n\013GAKBBPPDPEG\030\003" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

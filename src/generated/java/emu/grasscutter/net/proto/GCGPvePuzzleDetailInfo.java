@@ -31,17 +31,17 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @return A list containing the lIPNPNHELML.
      */
     java.util.List<java.lang.Integer> getLIPNPNHELMLList();
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @return The count of lIPNPNHELML.
      */
     int getLIPNPNHELMLCount();
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @param index The index of the element to return.
      * @return The lIPNPNHELML at the given index.
      */
@@ -96,12 +96,12 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo.class, emu.grasscutter.net.proto.GCGPvePuzzleDetailInfo._GCGPvePuzzleDetailInfo.Builder.class);
     }
 
-    public static final int LIPNPNHELML_FIELD_NUMBER = 20000;
+    public static final int LIPNPNHELML_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lIPNPNHELML_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @return A list containing the lIPNPNHELML.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       return lIPNPNHELML_;
     }
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @return The count of lIPNPNHELML.
      */
     public int getLIPNPNHELMLCount() {
       return lIPNPNHELML_.size();
     }
     /**
-     * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+     * <code>repeated uint32 LIPNPNHELML = 12;</code>
      * @param index The index of the element to return.
      * @return The lIPNPNHELML at the given index.
      */
@@ -156,7 +156,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         output.writeBool(9, isGcgPveModeOpen_);
       }
       if (getLIPNPNHELMLList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(lIPNPNHELMLMemoizedSerializedSize);
       }
       for (int i = 0; i < lIPNPNHELML_.size(); i++) {
@@ -178,7 +178,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         }
         size += dataSize;
         if (!getLIPNPNHELMLList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -460,13 +460,13 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000002;
                 break;
               } // case 72
-              case 160000: {
+              case 96: {
                 int v = input.readUInt32();
                 ensureLIPNPNHELMLIsMutable();
                 lIPNPNHELML_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLIPNPNHELMLIsMutable();
@@ -475,7 +475,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +501,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @return A list containing the lIPNPNHELML.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +510,14 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return lIPNPNHELML_;
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @return The count of lIPNPNHELML.
        */
       public int getLIPNPNHELMLCount() {
         return lIPNPNHELML_.size();
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @param index The index of the element to return.
        * @return The lIPNPNHELML at the given index.
        */
@@ -525,7 +525,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return lIPNPNHELML_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @param index The index to set the value at.
        * @param value The lIPNPNHELML to set.
        * @return This builder for chaining.
@@ -540,7 +540,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @param value The lIPNPNHELML to add.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @param values The lIPNPNHELML to add.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LIPNPNHELML = 20000;</code>
+       * <code>repeated uint32 LIPNPNHELML = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLIPNPNHELML() {
@@ -674,10 +674,10 @@ public final class GCGPvePuzzleDetailInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_GCGPvePuzzleDetailInfo.proto\"N\n\027_GCGP" +
-      "vePuzzleDetailInfo\022\025\n\013LIPNPNHELML\030\240\234\001 \003(" +
-      "\r\022\034\n\024is_gcg_pve_mode_open\030\t \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\035_GCGPvePuzzleDetailInfo.proto\"L\n\027_GCGP" +
+      "vePuzzleDetailInfo\022\023\n\013LIPNPNHELML\030\014 \003(\r\022" +
+      "\034\n\024is_gcg_pve_mode_open\030\t \001(\010B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

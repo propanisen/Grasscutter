@@ -31,11 +31,11 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     int getLMDBPHELBDMCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     boolean containsLMDBPHELBDM(
         int key);
@@ -46,18 +46,18 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLMDBPHELBDM();
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getLMDBPHELBDMMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     int getLMDBPHELBDMOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     int getLMDBPHELBDMOrThrow(
         int key);
@@ -101,7 +101,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
+        case 10:
           return internalGetLMDBPHELBDM();
         default:
           throw new RuntimeException(
@@ -116,7 +116,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.MistTrialSettleInfo._MistTrialSettleInfo.class, emu.grasscutter.net.proto.MistTrialSettleInfo._MistTrialSettleInfo.Builder.class);
     }
 
-    public static final int LMDBPHELBDM_FIELD_NUMBER = 20000;
+    public static final int LMDBPHELBDM_FIELD_NUMBER = 10;
     private static final class LMDBPHELBDMDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +143,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       return internalGetLMDBPHELBDM().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     @java.lang.Override
     public boolean containsLMDBPHELBDM(
@@ -160,14 +160,14 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       return getLMDBPHELBDMMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getLMDBPHELBDMMap() {
       return internalGetLMDBPHELBDM().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     @java.lang.Override
     public int getLMDBPHELBDMOrDefault(
@@ -179,7 +179,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
      */
     @java.lang.Override
     public int getLMDBPHELBDMOrThrow(
@@ -212,7 +212,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
           output,
           internalGetLMDBPHELBDM(),
           LMDBPHELBDMDefaultEntryHolder.defaultEntry,
-          20000);
+          10);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +225,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, lMDBPHELBDM__);
+            .computeMessageSize(10, lMDBPHELBDM__);
       }
       return size;
     }
@@ -381,7 +381,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
+          case 10:
             return internalGetLMDBPHELBDM();
           default:
             throw new RuntimeException(
@@ -392,7 +392,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
+          case 10:
             return internalGetMutableLMDBPHELBDM();
           default:
             throw new RuntimeException(
@@ -500,7 +500,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 82: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 lMDBPHELBDM__ = input.readMessage(
                     LMDBPHELBDMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +508,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
                     lMDBPHELBDM__.getKey(), lMDBPHELBDM__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +553,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return internalGetLMDBPHELBDM().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       @java.lang.Override
       public boolean containsLMDBPHELBDM(
@@ -570,14 +570,14 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return getLMDBPHELBDMMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getLMDBPHELBDMMap() {
         return internalGetLMDBPHELBDM().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       @java.lang.Override
       public int getLMDBPHELBDMOrDefault(
@@ -589,7 +589,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       @java.lang.Override
       public int getLMDBPHELBDMOrThrow(
@@ -609,7 +609,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       public Builder removeLMDBPHELBDM(
           int key) {
@@ -628,7 +628,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return internalGetMutableLMDBPHELBDM().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       public Builder putLMDBPHELBDM(
           int key,
@@ -641,7 +641,7 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; LMDBPHELBDM = 10;</code>
        */
       public Builder putAllLMDBPHELBDM(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -721,12 +721,12 @@ public final class MistTrialSettleInfo extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032_MistTrialSettleInfo.proto\"\211\001\n\024_MistTr" +
-      "ialSettleInfo\022=\n\013LMDBPHELBDM\030\240\234\001 \003(\0132&._" +
-      "MistTrialSettleInfo.LMDBPHELBDMEntry\0322\n\020" +
-      "LMDBPHELBDMEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002" +
-      " \001(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\032_MistTrialSettleInfo.proto\"\207\001\n\024_MistTr" +
+      "ialSettleInfo\022;\n\013LMDBPHELBDM\030\n \003(\0132&._Mi" +
+      "stTrialSettleInfo.LMDBPHELBDMEntry\0322\n\020LM" +
+      "DBPHELBDMEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001" +
+      "(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

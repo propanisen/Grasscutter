@@ -235,25 +235,25 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     int getEKBHAAKJINF();
 
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> 
         getKAGKMENGAFHList();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index);
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     int getKAGKMENGAFHCount();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
         getKAGKMENGAFHOrBuilderList();
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
         int index);
@@ -690,18 +690,18 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return eKBHAAKJINF_;
     }
 
-    public static final int KAGKMENGAFH_FIELD_NUMBER = 20013;
+    public static final int KAGKMENGAFH_FIELD_NUMBER = 1055;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> kAGKMENGAFH_;
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> getKAGKMENGAFHList() {
       return kAGKMENGAFH_;
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
@@ -709,21 +709,21 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       return kAGKMENGAFH_;
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     @java.lang.Override
     public int getKAGKMENGAFHCount() {
       return kAGKMENGAFH_.size();
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index) {
       return kAGKMENGAFH_.get(index);
     }
     /**
-     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+     * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
@@ -818,6 +818,9 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       if (discountBeginTime_ != 0) {
         output.writeUInt32(984, discountBeginTime_);
       }
+      for (int i = 0; i < kAGKMENGAFH_.size(); i++) {
+        output.writeMessage(1055, kAGKMENGAFH_.get(i));
+      }
       if (singleLimit_ != 0) {
         output.writeUInt32(1983, singleLimit_);
       }
@@ -865,9 +868,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       }
       if (eKBHAAKJINF_ != 0) {
         output.writeUInt32(20012, eKBHAAKJINF_);
-      }
-      for (int i = 0; i < kAGKMENGAFH_.size(); i++) {
-        output.writeMessage(20013, kAGKMENGAFH_.get(i));
       }
       if (mBMIKDBJNAN_ != false) {
         output.writeBool(20014, mBMIKDBJNAN_);
@@ -936,6 +936,15 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(984, discountBeginTime_);
       }
+
+          {
+            final int count = kAGKMENGAFH_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(kAGKMENGAFH_.get(i));
+            }
+            size += 2 * count;
+          }
       if (singleLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1983, singleLimit_);
@@ -1014,15 +1023,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20012, eKBHAAKJINF_);
       }
-
-          {
-            final int count = kAGKMENGAFH_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(kAGKMENGAFH_.get(i));
-            }
-            size += 3 * count;
-          }
       if (mBMIKDBJNAN_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20014, mBMIKDBJNAN_);
@@ -1786,6 +1786,19 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00010000;
                 break;
               } // case 7872
+              case 8442: {
+                emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.parser(),
+                        extensionRegistry);
+                if (kAGKMENGAFHBuilder_ == null) {
+                  ensureKAGKMENGAFHIsMutable();
+                  kAGKMENGAFH_.add(m);
+                } else {
+                  kAGKMENGAFHBuilder_.addMessage(m);
+                }
+                break;
+              } // case 8442
               case 15864: {
                 singleLimit_ = input.readUInt32();
                 bitField0_ |= 0x00040000;
@@ -1879,19 +1892,6 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00800000;
                 break;
               } // case 160096
-              case 160106: {
-                emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.parser(),
-                        extensionRegistry);
-                if (kAGKMENGAFHBuilder_ == null) {
-                  ensureKAGKMENGAFHIsMutable();
-                  kAGKMENGAFH_.add(m);
-                } else {
-                  kAGKMENGAFHBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160106
               case 160112: {
                 mBMIKDBJNAN_ = input.readBool();
                 bitField0_ |= 0x02000000;
@@ -3145,7 +3145,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
           emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> kAGKMENGAFHBuilder_;
 
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> getKAGKMENGAFHList() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3155,7 +3155,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public int getKAGKMENGAFHCount() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3165,7 +3165,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH getKAGKMENGAFH(int index) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3175,7 +3175,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder setKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
@@ -3190,7 +3190,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder setKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3204,7 +3204,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder addKAGKMENGAFH(emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3218,7 +3218,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder addKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH value) {
@@ -3233,7 +3233,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder addKAGKMENGAFH(
           emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3247,7 +3247,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder addKAGKMENGAFH(
           int index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder builderForValue) {
@@ -3261,7 +3261,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder addAllKAGKMENGAFH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH> values) {
@@ -3276,7 +3276,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder clearKAGKMENGAFH() {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3289,7 +3289,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public Builder removeKAGKMENGAFH(int index) {
         if (kAGKMENGAFHBuilder_ == null) {
@@ -3302,14 +3302,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder getKAGKMENGAFHBuilder(
           int index) {
         return internalGetKAGKMENGAFHFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder getKAGKMENGAFHOrBuilder(
           int index) {
@@ -3319,7 +3319,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNHOrBuilder> 
            getKAGKMENGAFHOrBuilderList() {
@@ -3330,14 +3330,14 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder addKAGKMENGAFHBuilder() {
         return internalGetKAGKMENGAFHFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder addKAGKMENGAFHBuilder(
           int index) {
@@ -3345,7 +3345,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
             index, emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.getDefaultInstance());
       }
       /**
-       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 20013;</code>
+       * <code>repeated .AOGBDADBNNH KAGKMENGAFH = 1055;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AOGBDADBNNHOuterClass.AOGBDADBNNH.Builder> 
            getKAGKMENGAFHBuilderList() {
@@ -3528,7 +3528,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\017ShopGoods.proto\032\021AOGBDADBNNH.proto\032\017It" +
-      "emParam.proto\"\223\005\n\tShopGoods\022\022\n\nbought_nu" +
+      "emParam.proto\"\222\005\n\tShopGoods\022\022\n\nbought_nu" +
       "m\030\017 \001(\r\022\025\n\013MEODDILKAAD\030\240\234\001 \003(\r\022\036\n\ngoods_" +
       "item\030\r \001(\0132\n.ItemParam\022\"\n\016cost_item_list" +
       "\030\005 \003(\0132\n.ItemParam\022\020\n\010goods_id\030\001 \001(\r\022\021\n\t" +
@@ -3542,11 +3542,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       "it\030\277\017 \001(\r\022\025\n\013NGPHJJIEDEH\030\250\234\001 \001(\010\022\025\n\013MMMF" +
       "LNHEDNI\030\251\234\001 \003(\r\022\025\n\013LDCJFLOPNMP\030\252\234\001 \001(\r\022\025" +
       "\n\013AIALJDFIEAI\030\253\234\001 \003(\r\022\025\n\013EKBHAAKJINF\030\254\234\001" +
-      " \001(\r\022#\n\013KAGKMENGAFH\030\255\234\001 \003(\0132\014.AOGBDADBNN" +
-      "H\022\025\n\013MBMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end" +
-      "_time\030\336\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031e" +
-      "mu.grasscutter.net.protoB\023ShopGoodsOuter" +
-      "Classb\006proto3"
+      " \001(\r\022\"\n\013KAGKMENGAFH\030\237\010 \003(\0132\014.AOGBDADBNNH" +
+      "\022\025\n\013MBMIKDBJNAN\030\256\234\001 \001(\010\022\032\n\021discount_end_" +
+      "time\030\336\003 \001(\r\022\025\n\013DCMBDJMCGGP\030\257\234\001 \001(\rB0\n\031em" +
+      "u.grasscutter.net.protoB\023ShopGoodsOuterC" +
+      "lassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

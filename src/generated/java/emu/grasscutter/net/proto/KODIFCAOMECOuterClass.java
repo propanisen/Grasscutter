@@ -43,7 +43,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
     int getLevelId();
 
     /**
-     * <code>uint32 CHJDGMGPDPE = 20001;</code>
+     * <code>uint32 CHJDGMGPDPE = 4;</code>
      * @return The cHJDGMGPDPE.
      */
     int getCHJDGMGPDPE();
@@ -118,10 +118,10 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int CHJDGMGPDPE_FIELD_NUMBER = 20001;
+    public static final int CHJDGMGPDPE_FIELD_NUMBER = 4;
     private int cHJDGMGPDPE_ = 0;
     /**
-     * <code>uint32 CHJDGMGPDPE = 20001;</code>
+     * <code>uint32 CHJDGMGPDPE = 4;</code>
      * @return The cHJDGMGPDPE.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(3, dEADDOKKEHM_);
       }
       if (cHJDGMGPDPE_ != 0) {
-        output.writeUInt32(20001, cHJDGMGPDPE_);
+        output.writeUInt32(4, cHJDGMGPDPE_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -184,7 +184,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (cHJDGMGPDPE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, cHJDGMGPDPE_);
+          .computeUInt32Size(4, cHJDGMGPDPE_);
       }
       return size;
     }
@@ -483,11 +483,11 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 24
-              case 160008: {
+              case 32: {
                 cHJDGMGPDPE_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -571,7 +571,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
 
       private int cHJDGMGPDPE_ ;
       /**
-       * <code>uint32 CHJDGMGPDPE = 20001;</code>
+       * <code>uint32 CHJDGMGPDPE = 4;</code>
        * @return The cHJDGMGPDPE.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
         return cHJDGMGPDPE_;
       }
       /**
-       * <code>uint32 CHJDGMGPDPE = 20001;</code>
+       * <code>uint32 CHJDGMGPDPE = 4;</code>
        * @param value The cHJDGMGPDPE to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 CHJDGMGPDPE = 20001;</code>
+       * <code>uint32 CHJDGMGPDPE = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCHJDGMGPDPE() {
@@ -698,10 +698,10 @@ public final class KODIFCAOMECOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021KODIFCAOMEC.proto\"\\\n\013KODIFCAOMEC\022\023\n\013DE" +
-      "ADDOKKEHM\030\003 \001(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\013CHJ" +
-      "DGMGPDPE\030\241\234\001 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\021KODIFCAOMEC.proto\"Z\n\013KODIFCAOMEC\022\023\n\013DE" +
+      "ADDOKKEHM\030\003 \001(\r\022\020\n\010level_id\030\001 \001(\r\022\023\n\013CHJ" +
+      "DGMGPDPE\030\004 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

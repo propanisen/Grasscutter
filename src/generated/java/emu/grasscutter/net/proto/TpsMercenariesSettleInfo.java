@@ -84,7 +84,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
     int getDifficulty();
 
     /**
-     * <code>bool ICBLEOKBPAJ = 20004;</code>
+     * <code>bool ICBLEOKBPAJ = 9;</code>
      * @return The iCBLEOKBPAJ.
      */
     boolean getICBLEOKBPAJ();
@@ -270,10 +270,10 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       return difficulty_;
     }
 
-    public static final int ICBLEOKBPAJ_FIELD_NUMBER = 20004;
+    public static final int ICBLEOKBPAJ_FIELD_NUMBER = 9;
     private boolean iCBLEOKBPAJ_ = false;
     /**
-     * <code>bool ICBLEOKBPAJ = 20004;</code>
+     * <code>bool ICBLEOKBPAJ = 9;</code>
      * @return The iCBLEOKBPAJ.
      */
     @java.lang.Override
@@ -392,6 +392,9 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       if (score_ != 0) {
         output.writeUInt32(6, score_);
       }
+      if (iCBLEOKBPAJ_ != false) {
+        output.writeBool(9, iCBLEOKBPAJ_);
+      }
       if (difficulty_ != 0) {
         output.writeUInt32(10, difficulty_);
       }
@@ -409,9 +412,6 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       }
       if (java.lang.Float.floatToRawIntBits(nBFANLFNCCO_) != 0) {
         output.writeFloat(20003, nBFANLFNCCO_);
-      }
-      if (iCBLEOKBPAJ_ != false) {
-        output.writeBool(20004, iCBLEOKBPAJ_);
       }
       if (gADNKLEDPAK_ != 0) {
         output.writeUInt32(20005, gADNKLEDPAK_);
@@ -456,6 +456,10 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, score_);
       }
+      if (iCBLEOKBPAJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, iCBLEOKBPAJ_);
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, difficulty_);
@@ -479,10 +483,6 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       if (java.lang.Float.floatToRawIntBits(nBFANLFNCCO_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(20003, nBFANLFNCCO_);
-      }
-      if (iCBLEOKBPAJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, iCBLEOKBPAJ_);
       }
       if (gADNKLEDPAK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -951,6 +951,11 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000200;
                 break;
               } // case 48
+              case 72: {
+                iCBLEOKBPAJ_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 72
               case 80: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
@@ -981,11 +986,6 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000008;
                 break;
               } // case 160029
-              case 160032: {
-                iCBLEOKBPAJ_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160032
               case 160040: {
                 gADNKLEDPAK_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
@@ -1296,7 +1296,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
 
       private boolean iCBLEOKBPAJ_ ;
       /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
+       * <code>bool ICBLEOKBPAJ = 9;</code>
        * @return The iCBLEOKBPAJ.
        */
       @java.lang.Override
@@ -1304,7 +1304,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return iCBLEOKBPAJ_;
       }
       /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
+       * <code>bool ICBLEOKBPAJ = 9;</code>
        * @param value The iCBLEOKBPAJ to set.
        * @return This builder for chaining.
        */
@@ -1316,7 +1316,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
+       * <code>bool ICBLEOKBPAJ = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearICBLEOKBPAJ() {
@@ -1615,17 +1615,17 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_TpsMercenariesSettleInfo.proto\"\327\002\n\031_T" +
+      "\n\037_TpsMercenariesSettleInfo.proto\"\325\002\n\031_T" +
       "psMercenariesSettleInfo\022\023\n\013FHINHGGMCEI\030\002" +
       " \003(\r\022\025\n\013LCGFBJHGFHF\030\241\234\001 \001(\002\022\025\n\013ICLCODDOB" +
       "DM\030\242\234\001 \001(\r\022\025\n\013NBFANLFNCCO\030\243\234\001 \001(\002\022\020\n\010lev" +
       "el_id\030\005 \001(\r\022\021\n\tleft_time\030\003 \001(\r\022\022\n\ndiffic" +
-      "ulty\030\n \001(\r\022\025\n\013ICBLEOKBPAJ\030\244\234\001 \001(\010\022\025\n\ris_" +
-      "new_record\030\013 \001(\010\022\r\n\005score\030\006 \001(\r\022\025\n\013GADNK" +
-      "LEDPAK\030\245\234\001 \001(\r\022\025\n\013KDLJHPGCKEK\030\246\234\001 \001(\r\022\025\n" +
-      "\013DLCKFLBGLPL\030\247\234\001 \001(\r\022\023\n\013BKLAKFGNCIH\030\001 \001(" +
-      "\r\022\020\n\010use_time\030\r \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "ulty\030\n \001(\r\022\023\n\013ICBLEOKBPAJ\030\t \001(\010\022\025\n\ris_ne" +
+      "w_record\030\013 \001(\010\022\r\n\005score\030\006 \001(\r\022\025\n\013GADNKLE" +
+      "DPAK\030\245\234\001 \001(\r\022\025\n\013KDLJHPGCKEK\030\246\234\001 \001(\r\022\025\n\013D" +
+      "LCKFLBGLPL\030\247\234\001 \001(\r\022\023\n\013BKLAKFGNCIH\030\001 \001(\r\022" +
+      "\020\n\010use_time\030\r \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

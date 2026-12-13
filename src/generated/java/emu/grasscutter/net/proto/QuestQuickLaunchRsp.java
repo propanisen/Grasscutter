@@ -43,7 +43,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
     int getQuestId();
 
     /**
-     * <code>int32 DKMKHOCJAEC = 20000;</code>
+     * <code>int32 DKMKHOCJAEC = 12;</code>
      * @return The dKMKHOCJAEC.
      */
     int getDKMKHOCJAEC();
@@ -118,10 +118,10 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       return questId_;
     }
 
-    public static final int DKMKHOCJAEC_FIELD_NUMBER = 20000;
+    public static final int DKMKHOCJAEC_FIELD_NUMBER = 12;
     private int dKMKHOCJAEC_ = 0;
     /**
-     * <code>int32 DKMKHOCJAEC = 20000;</code>
+     * <code>int32 DKMKHOCJAEC = 12;</code>
      * @return The dKMKHOCJAEC.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         output.writeInt32(8, retcode_);
       }
       if (dKMKHOCJAEC_ != 0) {
-        output.writeInt32(20000, dKMKHOCJAEC_);
+        output.writeInt32(12, dKMKHOCJAEC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -184,7 +184,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       }
       if (dKMKHOCJAEC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(20000, dKMKHOCJAEC_);
+          .computeInt32Size(12, dKMKHOCJAEC_);
       }
       return size;
     }
@@ -483,11 +483,11 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
                 bitField0_ |= 0x00000001;
                 break;
               } // case 64
-              case 160000: {
+              case 96: {
                 dKMKHOCJAEC_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -571,7 +571,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
 
       private int dKMKHOCJAEC_ ;
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
+       * <code>int32 DKMKHOCJAEC = 12;</code>
        * @return The dKMKHOCJAEC.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         return dKMKHOCJAEC_;
       }
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
+       * <code>int32 DKMKHOCJAEC = 12;</code>
        * @param value The dKMKHOCJAEC to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>int32 DKMKHOCJAEC = 20000;</code>
+       * <code>int32 DKMKHOCJAEC = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearDKMKHOCJAEC() {
@@ -698,11 +698,11 @@ public final class QuestQuickLaunchRsp extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032_QuestQuickLaunchRsp.proto\"n\n\024_QuestQu" +
+      "\n\032_QuestQuickLaunchRsp.proto\"l\n\024_QuestQu" +
       "ickLaunchRsp\022\017\n\007retcode\030\010 \001(\005\022\020\n\010quest_i" +
-      "d\030\003 \001(\r\022\025\n\013DKMKHOCJAEC\030\240\234\001 \001(\005\022\034\n\024_is_en" +
-      "ter_focus_mode\030\007 \001(\010B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "d\030\003 \001(\r\022\023\n\013DKMKHOCJAEC\030\014 \001(\005\022\034\n\024_is_ente" +
+      "r_focus_mode\030\007 \001(\010B\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -345,13 +345,13 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     int getScoreLimit();
 
     /**
-     * <code>uint64 OPPDJKGIKBJ = 20005;</code>
+     * <code>uint64 OPPDJKGIKBJ = 1875;</code>
      * @return The oPPDJKGIKBJ.
      */
     long getOPPDJKGIKBJ();
 
     /**
-     * <code>uint32 DIEFHMGFNIJ = 20006;</code>
+     * <code>uint32 DIEFHMGFNIJ = 1324;</code>
      * @return The dIEFHMGFNIJ.
      */
     int getDIEFHMGFNIJ();
@@ -3766,10 +3766,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       return scoreLimit_;
     }
 
-    public static final int OPPDJKGIKBJ_FIELD_NUMBER = 20005;
+    public static final int OPPDJKGIKBJ_FIELD_NUMBER = 1875;
     private long oPPDJKGIKBJ_ = 0L;
     /**
-     * <code>uint64 OPPDJKGIKBJ = 20005;</code>
+     * <code>uint64 OPPDJKGIKBJ = 1875;</code>
      * @return The oPPDJKGIKBJ.
      */
     @java.lang.Override
@@ -3777,10 +3777,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       return oPPDJKGIKBJ_;
     }
 
-    public static final int DIEFHMGFNIJ_FIELD_NUMBER = 20006;
+    public static final int DIEFHMGFNIJ_FIELD_NUMBER = 1324;
     private int dIEFHMGFNIJ_ = 0;
     /**
-     * <code>uint32 DIEFHMGFNIJ = 20006;</code>
+     * <code>uint32 DIEFHMGFNIJ = 1324;</code>
      * @return The dIEFHMGFNIJ.
      */
     @java.lang.Override
@@ -9105,6 +9105,9 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       if (detailCase_ == 1314) {
         output.writeMessage(1314, (emu.grasscutter.net.proto.BlessingV2DetailInfo._BlessingV2DetailInfo) detail_);
       }
+      if (dIEFHMGFNIJ_ != 0) {
+        output.writeUInt32(1324, dIEFHMGFNIJ_);
+      }
       if (detailCase_ == 1340) {
         output.writeMessage(1340, (emu.grasscutter.net.proto.BrickBreakerDetailInfoOuterClass.BrickBreakerDetailInfo) detail_);
       }
@@ -9255,6 +9258,9 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       if (detailCase_ == 1849) {
         output.writeMessage(1849, (emu.grasscutter.net.proto.CharAmusementDetailInfoOuterClass.CharAmusementDetailInfo) detail_);
       }
+      if (oPPDJKGIKBJ_ != 0L) {
+        output.writeUInt64(1875, oPPDJKGIKBJ_);
+      }
       if (detailCase_ == 1879) {
         output.writeMessage(1879, (emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo) detail_);
       }
@@ -9322,12 +9328,6 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       if (isStarting_ != false) {
         output.writeBool(20004, isStarting_);
-      }
-      if (oPPDJKGIKBJ_ != 0L) {
-        output.writeUInt64(20005, oPPDJKGIKBJ_);
-      }
-      if (dIEFHMGFNIJ_ != 0) {
-        output.writeUInt32(20006, dIEFHMGFNIJ_);
       }
       if (isCommonContentClosed_ != false) {
         output.writeBool(20007, isCommonContentClosed_);
@@ -9854,6 +9854,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1314, (emu.grasscutter.net.proto.BlessingV2DetailInfo._BlessingV2DetailInfo) detail_);
       }
+      if (dIEFHMGFNIJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1324, dIEFHMGFNIJ_);
+      }
       if (detailCase_ == 1340) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1340, (emu.grasscutter.net.proto.BrickBreakerDetailInfoOuterClass.BrickBreakerDetailInfo) detail_);
@@ -9906,14 +9910,14 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1440, (emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo) detail_);
       }
-      if (detailCase_ == 1441) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1441, (emu.grasscutter.net.proto.WindFieldDetailInfoOuterClass.WindFieldDetailInfo) detail_);
-      }
       return size;
     }
     private int computeSerializedSize_4() {
       int size = 0;
+      if (detailCase_ == 1441) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1441, (emu.grasscutter.net.proto.WindFieldDetailInfoOuterClass.WindFieldDetailInfo) detail_);
+      }
       if (detailCase_ == 1466) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1466, (emu.grasscutter.net.proto.ToyBattleDetailInfo._ToyBattleDetailInfo) detail_);
@@ -10043,14 +10047,14 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             }
             size += 2 * count;
           }
-      if (detailCase_ == 1816) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1816, (emu.grasscutter.net.proto.NatlanRaceDetailInfo._NatlanRaceDetailInfo) detail_);
-      }
       return size;
     }
     private int computeSerializedSize_5() {
       int size = 0;
+      if (detailCase_ == 1816) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1816, (emu.grasscutter.net.proto.NatlanRaceDetailInfo._NatlanRaceDetailInfo) detail_);
+      }
       if (detailCase_ == 1820) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1820, (emu.grasscutter.net.proto.TreasureHuntV4DetailInfo._TreasureHuntV4DetailInfo) detail_);
@@ -10066,6 +10070,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       if (detailCase_ == 1849) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1849, (emu.grasscutter.net.proto.CharAmusementDetailInfoOuterClass.CharAmusementDetailInfo) detail_);
+      }
+      if (oPPDJKGIKBJ_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(1875, oPPDJKGIKBJ_);
       }
       if (detailCase_ == 1879) {
         size += com.google.protobuf.CodedOutputStream
@@ -10166,14 +10174,6 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       if (isStarting_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20004, isStarting_);
-      }
-      if (oPPDJKGIKBJ_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(20005, oPPDJKGIKBJ_);
-      }
-      if (dIEFHMGFNIJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, dIEFHMGFNIJ_);
       }
       if (isCommonContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -14843,6 +14843,11 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
                 detailCase_ = 1314;
                 break;
               } // case 10514
+              case 10592: {
+                dIEFHMGFNIJ_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 10592
               case 10722: {
                 input.readMessage(
                     internalGetBrickBreakerInfoFieldBuilder().getBuilder(),
@@ -15195,6 +15200,11 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
                 detailCase_ = 1849;
                 break;
               } // case 14794
+              case 15000: {
+                oPPDJKGIKBJ_ = input.readUInt64();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 15000
               case 15034: {
                 input.readMessage(
                     internalGetQuickTimeCombatInfoFieldBuilder().getBuilder(),
@@ -15351,16 +15361,6 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00008000;
                 break;
               } // case 160032
-              case 160040: {
-                oPPDJKGIKBJ_ = input.readUInt64();
-                bitField0_ |= 0x01000000;
-                break;
-              } // case 160040
-              case 160048: {
-                dIEFHMGFNIJ_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
-                break;
-              } // case 160048
               case 160056: {
                 isCommonContentClosed_ = input.readBool();
                 bitField0_ |= 0x08000000;
@@ -17289,7 +17289,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
 
       private long oPPDJKGIKBJ_ ;
       /**
-       * <code>uint64 OPPDJKGIKBJ = 20005;</code>
+       * <code>uint64 OPPDJKGIKBJ = 1875;</code>
        * @return The oPPDJKGIKBJ.
        */
       @java.lang.Override
@@ -17297,7 +17297,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return oPPDJKGIKBJ_;
       }
       /**
-       * <code>uint64 OPPDJKGIKBJ = 20005;</code>
+       * <code>uint64 OPPDJKGIKBJ = 1875;</code>
        * @param value The oPPDJKGIKBJ to set.
        * @return This builder for chaining.
        */
@@ -17309,7 +17309,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint64 OPPDJKGIKBJ = 20005;</code>
+       * <code>uint64 OPPDJKGIKBJ = 1875;</code>
        * @return This builder for chaining.
        */
       public Builder clearOPPDJKGIKBJ() {
@@ -17321,7 +17321,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
 
       private int dIEFHMGFNIJ_ ;
       /**
-       * <code>uint32 DIEFHMGFNIJ = 20006;</code>
+       * <code>uint32 DIEFHMGFNIJ = 1324;</code>
        * @return The dIEFHMGFNIJ.
        */
       @java.lang.Override
@@ -17329,7 +17329,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return dIEFHMGFNIJ_;
       }
       /**
-       * <code>uint32 DIEFHMGFNIJ = 20006;</code>
+       * <code>uint32 DIEFHMGFNIJ = 1324;</code>
        * @param value The dIEFHMGFNIJ to set.
        * @return This builder for chaining.
        */
@@ -17341,7 +17341,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 DIEFHMGFNIJ = 20006;</code>
+       * <code>uint32 DIEFHMGFNIJ = 1324;</code>
        * @return This builder for chaining.
        */
       public Builder clearDIEFHMGFNIJ() {
@@ -39804,7 +39804,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       "DetailInfo.proto\032\032_TradeShowDetailInfo.p" +
       "roto\032\037_TreasureHuntV4DetailInfo.proto\032\026_" +
       "UgcV2DetailInfo.proto\032\031_WatergunDetailIn" +
-      "fo.proto\032\033_WeekActiveDetailInfo.proto\"\357R" +
+      "fo.proto\032\033_WeekActiveDetailInfo.proto\"\355R" +
       "\n\014ActivityInfo\022=\n\021wish_gift_num_map\030\244\010 \003" +
       "(\0132!.ActivityInfo.WishGiftNumMapEntry\022<\n" +
       "\034activity_push_tips_data_list\030\226\016 \003(\0132\025.A" +
@@ -39825,253 +39825,253 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       "\022\n\tis_hidden\030\211\010 \001(\010\022\023\n\013is_finished\030\004 \001(\010" +
       "\022\022\n\tcur_score\030\254\005 \001(\r\022\020\n\010end_time\030\017 \001(\r\022\023" +
       "\n\013schedule_id\030\002 \001(\r\022\025\n\ractivity_type\030\010 \001" +
-      "(\r\022\024\n\013score_limit\030\305\n \001(\r\022\025\n\013OPPDJKGIKBJ\030" +
-      "\245\234\001 \001(\004\022\025\n\013DIEFHMGFNIJ\030\246\234\001 \001(\r\022\022\n\nbegin_" +
-      "time\030\006 \001(\r\022\"\n\030is_common_content_closed\030\247" +
-      "\234\001 \001(\010\022\031\n\021is_play_open_anim\030\n \001(\010\022\026\n\ris_" +
-      "quick_open\030\353\r \001(\010\0223\n\rsam_lamp_info\030\005 \001(\013" +
-      "2\032.SeaLampActivityDetailInfoH\000\0224\n\rcrucib" +
-      "le_info\030\007 \001(\0132\033.CrucibleActivityDetailIn" +
-      "foH\000\0224\n\rsalesman_info\030\016 \001(\0132\033.SalesmanAc" +
-      "tivityDetailInfoH\000\022;\n\021trial_avatar_info\030" +
-      "\r \001(\0132\036.TrialAvatarActivityDetailInfoH\000\022" +
-      "4\n\rdelivery_info\030\033 \001(\0132\033.DeliveryActivit" +
-      "yDetailInfoH\000\022/\n\naster_info\030\367\010 \001(\0132\030.Ast" +
-      "erActivityDetailInfoH\000\0221\n\013flight_info\030\374\003" +
-      " \001(\0132\031.FlightActivityDetailInfoH\000\022<\n\021dra" +
-      "gon_spine_info\030\214\017 \001(\0132\036.DragonSpineActiv" +
-      "ityDetailInfoH\000\0221\n\013effigy_info\030\324\002 \001(\0132\031." +
-      "EffigyActivityDetailInfoH\000\022<\n\021treasure_m" +
-      "ap_info\030\375\002 \001(\0132\036.TreasureMapActivityDeta" +
-      "ilInfoH\000\0225\n\rblessing_info\030\237\013 \001(\0132\033.Bless" +
-      "ingActivityDetailInfoH\000\022.\n\rsea_lamp_info" +
-      "\030\336\007 \001(\0132\024.SeaLampActivityInfoH\000\0228\n\017exped" +
-      "ition_info\030x \001(\0132\035.ExpeditionActivityDet" +
-      "ailInfoH\000\022B\n\024arena_challenge_info\030\336\016 \001(\013" +
-      "2!.ArenaChallengeActivityDetailInfoH\000\0228\n" +
-      "\017fleur_fair_info\030\352\002 \001(\0132\034.FleurFairActiv" +
-      "ityDetailInfoH\000\022<\n\021water_spirit_info\030\371\005 " +
-      "\001(\0132\036.WaterSpiritActivityDetailInfoH\000\022@\n" +
-      "\024challneler_slab_info\030Y \001(\0132 .ChannelerS" +
-      "labActivityDetailInfoH\000\022@\n\030mist_trial_ac" +
-      "tivity_info\030C \001(\0132\034.MistTrialActivityDet" +
-      "ailInfoH\000\022=\n\022hide_and_seek_info\030\274\001 \001(\0132\036" +
-      ".HideAndSeekActivityDetailInfoH\000\0228\n\023find" +
-      "_hilichurl_info\030\351\006 \001(\0132\030.FindHilichurlDe" +
-      "tailInfoH\000\0222\n\020summer_time_info\030\322\017 \001(\0132\025." +
-      "SummerTimeDetailInfoH\000\0228\n\023buoyant_combat" +
-      "_info\030\326\010 \001(\0132\030.BuoyantCombatDetailInfoH\000" +
-      "\0220\n\017echo_shell_info\030\374\005 \001(\0132\024.EchoShellDe" +
-      "tailInfoH\000\022D\n\025bounce_conjuring_info\030\266\002 \001" +
-      "(\0132\".BounceConjuringActivityDetailInfoH\000" +
-      "\0228\n\017blitz_rush_info\030\205\002 \001(\0132\034.BlitzRushAc" +
-      "tivityDetailInfoH\000\022/\n\nchess_info\030\255\001 \001(\0132" +
-      "\030.ChessActivityDetailInfoH\000\022-\n\tsumo_info" +
-      "\030\267\014 \001(\0132\027.SumoActivityDetailInfoH\000\022>\n\022mo" +
-      "onfin_trial_info\030\261\014 \001(\0132\037.MoonfinTrialAc" +
-      "tivityDetailInfoH\000\022.\n\016luna_rite_info\030\335\007 " +
-      "\001(\0132\023.LunaRiteDetailInfoH\000\022<\n\021plant_flow" +
-      "er_info\030\203\016 \001(\0132\036.PlantFlowerActivityDeta" +
-      "ilInfoH\000\0228\n\017music_game_info\030\331\r \001(\0132\034.Mus" +
-      "icGameActivityDetailInfoH\000\022F\n\026roguelike_" +
-      "dungoen_info\030\274\013 \001(\0132#.RoguelikeDungeonAc" +
-      "tivityDetailInfoH\000\022+\n\010dig_info\030\363\010 \001(\0132\026." +
-      "DigActivityDetailInfoH\000\022/\n\nhachi_info\030\215\002" +
-      " \001(\0132\030.HachiActivityDetailInfoH\000\022:\n\020wint" +
-      "er_camp_info\030\212\002 \001(\0132\035.WinterCampActivity" +
-      "DetailInfoH\000\0221\n\013potion_info\030\356\001 \001(\0132\031.Pot" +
-      "ionActivityDetailInfoH\000\022G\n\033tanuki_travel" +
-      "_activity_info\030\344\002 \001(\0132\037.TanukiTravelActi" +
-      "vityDetailInfoH\000\022E\n\032lantern_rite_activit" +
-      "y_info\030\355\002 \001(\0132\036.LanternRiteActivityDetai" +
-      "lInfoH\000\022B\n\024michiae_matsuri_info\030\211\017 \001(\0132!" +
-      ".MichiaeMatsuriActivityDetailInfoH\000\0227\n\016b" +
-      "artender_info\030\242\001 \001(\0132\034.BartenderActivity" +
-      "DetailInfoH\000\022+\n\010ugc_info\030\276\005 \001(\0132\026.UgcAct" +
-      "ivityDetailInfoH\000\022<\n\021crystal_link_info\030\332" +
-      "\013 \001(\0132\036.CrystalLinkActivityDetailInfoH\000\022" +
-      "3\n\014irodori_info\030\271\006 \001(\0132\032.IrodoriActivity" +
-      "DetailInfoH\000\022.\n\nphoto_info\030( \001(\0132\030.Photo" +
-      "ActivityDetailInfoH\000\022/\n\nspice_info\030\310\003 \001(" +
-      "\0132\030.SpiceActivityDetailInfoH\000\022/\n\ngacha_i" +
-      "nfo\030\343\014 \001(\0132\030.GachaActivityDetailInfoH\000\022U" +
-      "\n\036luminance_stone_challenge_info\030\241\002 \001(\0132" +
-      "*.LuminanceStoneChallengeActivityDetailI" +
-      "nfoH\000\022:\n\020rogue_diary_info\030\220\014 \001(\0132\035.Rogue" +
-      "DiaryActivityDetailInfoH\000\0227\n\024summer_time" +
-      "_v_2_info\030\035 \001(\0132\027.SummerTimeV2DetailInfo" +
-      "H\000\0224\n\021island_party_info\030\341\007 \001(\0132\026.IslandP" +
-      "artyDetailInfoH\000\022-\n\tgear_info\030\247\004 \001(\0132\027.G" +
-      "earActivityDetailInfoH\000\022<\n\025graven_innoce" +
-      "nce_info\030\322\014 \001(\0132\032.GravenInnocenceDetailI" +
-      "nfoH\000\0228\n\023instable_spray_info\030\241\005 \001(\0132\030.In" +
-      "stableSprayDetailInfoH\000\022@\n\023muqadas_potio" +
-      "n_info\030\247\010 \001(\0132 .MuqadasPotionActivityDet" +
-      "ailInfoH\000\022B\n\024treasure_seelie_info\030\373\n \001(\013" +
-      "2!.TreasureSeelieActivityDetailInfoH\000\022?\n" +
-      "\027rock_board_explore_info\030\375\013 \001(\0132\033.RockBo" +
-      "ardExploreDetailInfoH\000\0223\n\014vintage_info\030\234" +
-      "\t \001(\0132\032.VintageActivityDetailInfoH\000\0220\n\017w" +
-      "ind_field_info\030\241\013 \001(\0132\024.WindFieldDetailI" +
-      "nfoH\000\0228\n\023fungus_fighter_info\030\277\n \001(\0132\030.Fu" +
-      "ngusFighterDetailInfoH\000\0228\n\023char_amusemen" +
-      "t_info\030\271\016 \001(\0132\030.CharAmusementDetailInfoH" +
-      "\000\022>\n\025effigy_challenge_info\030\340\013 \001(\0132\034.Effi" +
-      "gyChallengeV2DetailInfoH\000\0224\n\021coin_collec" +
-      "t_info\030\324\r \001(\0132\026.CoinCollectDetailInfoH\000\022" +
-      "6\n\022brick_breaker_info\030\274\n \001(\0132\027.BrickBrea" +
-      "kerDetailInfoH\000\0220\n\017duel_heart_info\030\205\t \001(" +
-      "\0132\024.DuelHeartDetailInfoH\000\0222\n\021sea_lamp_v_" +
-      "3_info\030\220\013 \001(\0132\024.SeaLampV3DetailInfoH\000\0220\n" +
-      "\017team_chain_info\030\201\n \001(\0132\024.TeamChainDetai" +
-      "lInfoH\000\022H\n\033electrohercules_battle_info\030\236" +
-      "\017 \001(\0132 .ElectroherculesBattleDetailInfoH" +
-      "\000\0224\n\021gcg_festival_info\030\340\014 \001(\0132\026.GCGFesti" +
-      "valDetailInfoH\000\0227\n\023fleur_fair_v_2_info\030\376" +
-      "\003 \001(\0132\027._FleurFairV2DetailInfoH\000\022?\n\027fung" +
-      "us_fighter_v_2_info\030\256\006 \001(\0132\033._FungusFigh" +
-      "terV2DetailInfoH\000\022+\n\014aka_fes_info\030\203\013 \001(\013" +
-      "2\022._AkaFesDetailInfoH\000\022B\n\033sandworm_canno" +
-      "n_detail_info\030\340\002 \001(\0132\032._SandwormCannonDe" +
-      "tailInfoH\000\0225\n\021sorush_trial_info\030\213\002 \001(\0132\027" +
-      "._SorushTrialDetailInfoH\000\022,\n\014journey_inf" +
-      "o\030\261\010 \001(\0132\023._JourneyDetailInfoH\000\022C\n\031effig" +
-      "y_challenge_v_4_info\030\241\r \001(\0132\035._EffigyCha" +
-      "llengeV4DetailInfoH\000\022+\n\014gcg_pve_info\030\320\r " +
-      "\001(\0132\022._GCGPveDetailInfoH\000\022*\n\014ugc_v_2_inf" +
-      "o\030\363\r \001(\0132\021._UgcV2DetailInfoH\000\022A\n\027penumbr" +
-      "a_adventure_info\030\371\004 \001(\0132\035._PenumbraAdven" +
-      "tureDetailInfoH\000\0223\n\020animal_view_info\030\331\016 " +
-      "\001(\0132\026._AnimalViewDetailInfoH\000\022L\n\035activit" +
-      "y_multi_character_info\030\360\017 \001(\0132\"._Activit" +
-      "yMultiCharacterDetailInfoH\000\022<\n\025gcg_pve_i" +
-      "nfinite_info\030\243\010 \001(\0132\032._GCGPveInfiniteDet" +
-      "ailInfoH\000\0221\n\017toy_battle_info\030\272\013 \001(\0132\025._T" +
-      "oyBattleDetailInfoH\000\0229\n\023photo_undersea_i" +
-      "nfo\030\225\013 \001(\0132\031._PhotoUnderseaDetailInfoH\000\022" +
-      ";\n\024fontaine_gather_info\030\345\003 \001(\0132\032._Fontai" +
-      "neGatherDetailInfoH\000\0228\n\023gcg_pve_puzzle_i" +
-      "nfo\030\336\n \001(\0132\030._GCGPvePuzzleDetailInfoH\000\022A" +
-      "\n\027collect_underwater_info\030\376\001 \001(\0132\035._Coll" +
-      "ectUnderwaterDetailInfoH\000\022>\n\026quick_time_" +
-      "combat_info\030\327\016 \001(\0132\033._QuickTimeCombatDet" +
-      "ailInfoH\000\022B\n\033poetry_festival_detail_info" +
-      "\030\222\010 \001(\0132\032._PoetryFestivalDetailInfoH\000\0225\n" +
-      "\021fish_blaster_info\030\200\014 \001(\0132\027._FishBlaster" +
-      "DetailInfoH\000\0224\n\021blessing_v_2_info\030\242\n \001(\013" +
-      "2\026._BlessingV2DetailInfoH\000\022@\n\032rainbow_pr" +
-      "ince_detail_info\030\224\007 \001(\0132\031._RainbowPrince" +
-      "DetailInfoH\000\022?\n\027fungus_fighter_v_3_info\030" +
-      "\354\t \001(\0132\033._FungusFighterV3DetailInfoH\000\0225\n" +
-      "\024filmfest_detail_info\030\277\005 \001(\0132\024._Filmfest" +
-      "DetailInfoH\000\0229\n\023goal_challenge_info\030\377\004 \001" +
-      "(\0132\031._GoalChallengeDetailInfoH\000\022=\n\026treas" +
-      "ure_hunt_v_4_info\030\234\016 \001(\0132\032._TreasureHunt" +
-      "V4DetailInfoH\000\0227\n\022stamina_fight_info\030\322\010 " +
-      "\001(\0132\030._StaminaFightDetailInfoH\000\022;\n\025lante" +
-      "rn_rite_v_4_info\030\363\005 \001(\0132\031._LanternRiteV4" +
-      "DetailInfoH\000\0229\n\023lost_samachurl_info\030\200\017 \001" +
-      "(\0132\031._LostSamachurlDetailInfoH\000\0226\n\025cook_" +
-      "game_detail_info\030\266\007 \001(\0132\024._CookGameDetai" +
-      "lInfoH\000\022:\n\027alchemy_sim_detail_info\030\305\002 \001(" +
-      "\0132\026._AlchemySimDetailInfoH\000\022?\n\032auto_time" +
-      "_stop_detail_info\030\302\r \001(\0132\030._AutoTimeStop" +
-      "DetailInfoH\000\0223\n\023catcafe_detail_info\030\327\004 \001" +
-      "(\0132\023._CatcafeDetailInfoH\000\022<\n\030slime_canno" +
-      "n_detail_info\030\224\r \001(\0132\027._SlimeCannonDetai" +
-      "lInfoH\000\022J\n effigy_challenge_v_5_detail_i" +
-      "nfo\030\237\005 \001(\0132\035._EffigyChallengeV5DetailInf" +
-      "oH\000\022F\n\036great_festival_v_2_detail_info\030\303\r" +
-      " \001(\0132\033._GreatFestivalV2DetailInfoH\000\022K\n\035h" +
-      "ide_and_seek_v_4_detail_info\030\257\016 \001(\0132!._H" +
-      "ideAndSeekV4ActivityDetailInfoH\000\022F\n\035acro" +
-      "batics_battle_detail_info\030\322\t \001(\0132\034._Acro" +
-      "baticsBattleDetailInfoH\000\022.\n\rwatergun_inf" +
-      "o\030\363\t \001(\0132\024._WatergunDetailInfoH\000\022G\n\036mons" +
-      "ter_vs_monster_detail_info\030\321\t \001(\0132\034._Mon" +
-      "sterVsMonsterDetailInfoH\000\022:\n\027bullet_hell" +
-      "_detail_info\030\354\r \001(\0132\026._BulletHellDetailI" +
-      "nfoH\000\0226\n\025bird_ball_detail_info\030\224\005 \001(\0132\024." +
-      "_BirdBallDetailInfoH\000\022:\n\027fairy_tales_det" +
-      "ail_info\030\354\013 \001(\0132\026._FairyTalesDetailInfoH" +
-      "\000\022>\n\031recharge_disk_detail_info\030\314\n \001(\0132\030." +
-      "_RechargeDiskDetailInfoH\000\022>\n\031bomber_dodo" +
-      "co_detail_info\030\370\003 \001(\0132\030._BomberDodocoDet" +
-      "ailInfoH\000\0226\n\025gain_buff_detail_info\030\357\004 \001(" +
-      "\0132\024._GainBuffDetailInfoH\000\022:\n\027natlan_tour" +
-      "_detail_info\030\332\n \001(\0132\026._NatlanTourDetailI" +
-      "nfoH\000\022<\n\030nahida_birth_detail_info\030\371\t \001(\013" +
-      "2\027._NahidaBirthDetailInfoH\000\022H\n\037arena_cha" +
-      "llenge_v_5_detail_info\030\375\r \001(\0132\034._ArenaCh" +
-      "allengeV5DetailInfoH\000\022>\n\031boltbug_abyss_d" +
-      "etail_info\030\210\017 \001(\0132\030._BoltbugAbyssDetailI" +
-      "nfoH\000\022J\n\037cooperate_challenge_detail_info" +
-      "\030\345\017 \001(\0132\036._CooperateChallengeDetailInfoH" +
-      "\000\022J\n gcg_auto_battle_card_detail_info\030\244\r" +
-      " \001(\0132\035._GCGAutoBattleCardDetailInfoH\000\022>\n" +
-      "\031monster_chess_detail_info\030\241\t \001(\0132\030._Mon" +
-      "sterChessDetailInfoH\000\022.\n\rceremony_info\030\331" +
-      "\006 \001(\0132\024._CeremonyDetailInfoH\000\022X\n$limited" +
-      "_time_reward_area_banner_info\030\223\002 \001(\0132\'._" +
-      "LimitedTimeRewardAreaBannerDetailInfoH\000\022" +
-      "B\n\034lantern_rite_v_5_detail_info\030\355\010 \001(\0132\031" +
-      "._LanternRiteV5DetailInfoH\000\022V\n&electrohe" +
-      "rcules_battle_v_3_detail_info\030\206\017 \001(\0132#._" +
-      "ElectroherculesBattleV3DetailInfoH\000\0223\n\020n" +
-      "atlan_race_info\030\230\016 \001(\0132\026._NatlanRaceDeta" +
-      "ilInfoH\000\022:\n\027ad_shooting_detail_info\030\376\010 \001" +
-      "(\0132\026._AdShootingDetailInfoH\000\022B\n\033tower_ch" +
-      "allenge_detail_info\030\240\013 \001(\0132\032._TowerChall" +
-      "engeDetailInfoH\000\022:\n\027fishing_joy_detail_i" +
-      "nfo\030\374\014 \001(\0132\026._FishingJoyDetailInfoH\000\022>\n\031" +
-      "mikawa_flower_detail_info\030\376\007 \001(\0132\030._Mika" +
-      "waFlowerDetailInfoH\000\022/\n\021party_detail_inf" +
-      "o\030\252\004 \001(\0132\021._PartyDetailInfoH\000\0225\n\021natlan_" +
-      "drill_info\030\230\003 \001(\0132\027._NatlanDrillDetailIn" +
-      "foH\000\022<\n\030natlan_arena_detail_info\030\242\017 \001(\0132" +
-      "\027._NatlanArenaDetailInfoH\000\022?\n\032theme_park" +
-      "_sim_detail_info\030\261\016 \001(\0132\030._ThemeParkSimD" +
-      "etailInfoH\000\022D\n\034diversity_battle_detail_i" +
-      "nfo\030\317\001 \001(\0132\033._DiversityBattleDetailInfoH" +
-      "\000\022-\n\021mvm_2_detail_info\030\026 \001(\0132\020._Mvm2Deta" +
-      "ilInfoH\000\022F\n\036ley_line_challenge_detail_in" +
-      "fo\030Z \001(\0132\034._LeyLineChallengeDetailInfoH\000" +
-      "\022/\n\016autochess_info\030_ \001(\0132\025._AutochessDet" +
-      "ailInfoH\000\022@\n\032holiday_resort_detail_info\030" +
-      "\373\013 \001(\0132\031._HolidayResortDetailInfoH\000\022:\n\027w" +
-      "eek_active_detail_info\030\223\007 \001(\0132\026._WeekAct" +
-      "iveDetailInfoH\000\022U\n%sumeru_adventure_trai" +
-      "ning_detail_info\030\211\007 \001(\0132#._SumeruAdventu" +
-      "reTrainingDetailInfoH\000\0226\n\025snow_race_deta" +
-      "il_info\030\353\006 \001(\0132\024._SnowRaceDetailInfoH\000\022D" +
-      "\n\035monster_chess_v_2_detail_info\030\223\005 \001(\0132\032" +
-      "._MonsterChessV2DetailInfoH\000\022;\n\025lantern_" +
-      "rite_v_6_info\030\370\005 \001(\0132\031._LanternRiteV6Det" +
-      "ailInfoH\000\022>\n\031tower_defense_detail_info\030\315" +
-      "\014 \001(\0132\030._TowerDefenseDetailInfoH\000\022<\n\030bub" +
-      "ble_drama_detail_info\030\302\001 \001(\0132\027._BubbleDr" +
-      "amaDetailInfoH\000\0228\n\026trade_show_detail_inf" +
-      "o\030\214\005 \001(\0132\025._TradeShowDetailInfoH\000\022:\n\027sho" +
-      "rt_video_detail_info\030\330\013 \001(\0132\026._ShortVide" +
-      "oDetailInfoH\000\022:\n\027loli_friend_detail_info" +
-      "\030\202\013 \001(\0132\026._LoliFriendDetailInfoH\000\0228\n\026col" +
-      "or_ball_detail_info\030\226\017 \001(\0132\025._ColorBallD" +
-      "etailInfoH\000\0225\n\024aquarium_detail_info\030\211\n \001" +
-      "(\0132\024._AquariumDetailInfoH\000\022<\n\030ranked_mat" +
-      "ch_detail_info\030\247\t \001(\0132\027._RankedMatchDeta" +
-      "ilInfoH\000\022F\n\035adventurer_statue_detail_inf" +
-      "o\030\200\006 \001(\0132\034._AdventurerStatueDetailInfoH\000" +
-      "\022:\n\027tps_defense_detail_info\030\374\016 \001(\0132\026._Tp" +
-      "sDefenseDetailInfoH\000\022A\n\033snow_ball_fight_" +
-      "detail_info\030\370\004 \001(\0132\031._SnowBallFightDetai" +
-      "lInfoH\000\022?\n\032gambling_chess_detail_info\030\353\010" +
-      " \001(\0132\030.GamblingChessDetailInfoH\000\0224\n\022luna" +
-      "_rite_v_2_info\030s \001(\0132\026._LunaRiteV2Detail" +
-      "InfoH\000\0325\n\023WishGiftNumMapEntry\022\013\n\003key\030\001 \001" +
-      "(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n\024ActivityCoinMap" +
-      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\010\n" +
-      "\006detailB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "(\r\022\024\n\013score_limit\030\305\n \001(\r\022\024\n\013OPPDJKGIKBJ\030" +
+      "\323\016 \001(\004\022\024\n\013DIEFHMGFNIJ\030\254\n \001(\r\022\022\n\nbegin_ti" +
+      "me\030\006 \001(\r\022\"\n\030is_common_content_closed\030\247\234\001" +
+      " \001(\010\022\031\n\021is_play_open_anim\030\n \001(\010\022\026\n\ris_qu" +
+      "ick_open\030\353\r \001(\010\0223\n\rsam_lamp_info\030\005 \001(\0132\032" +
+      ".SeaLampActivityDetailInfoH\000\0224\n\rcrucible" +
+      "_info\030\007 \001(\0132\033.CrucibleActivityDetailInfo" +
+      "H\000\0224\n\rsalesman_info\030\016 \001(\0132\033.SalesmanActi" +
+      "vityDetailInfoH\000\022;\n\021trial_avatar_info\030\r " +
+      "\001(\0132\036.TrialAvatarActivityDetailInfoH\000\0224\n" +
+      "\rdelivery_info\030\033 \001(\0132\033.DeliveryActivityD" +
+      "etailInfoH\000\022/\n\naster_info\030\367\010 \001(\0132\030.Aster" +
+      "ActivityDetailInfoH\000\0221\n\013flight_info\030\374\003 \001" +
+      "(\0132\031.FlightActivityDetailInfoH\000\022<\n\021drago" +
+      "n_spine_info\030\214\017 \001(\0132\036.DragonSpineActivit" +
+      "yDetailInfoH\000\0221\n\013effigy_info\030\324\002 \001(\0132\031.Ef" +
+      "figyActivityDetailInfoH\000\022<\n\021treasure_map" +
+      "_info\030\375\002 \001(\0132\036.TreasureMapActivityDetail" +
+      "InfoH\000\0225\n\rblessing_info\030\237\013 \001(\0132\033.Blessin" +
+      "gActivityDetailInfoH\000\022.\n\rsea_lamp_info\030\336" +
+      "\007 \001(\0132\024.SeaLampActivityInfoH\000\0228\n\017expedit" +
+      "ion_info\030x \001(\0132\035.ExpeditionActivityDetai" +
+      "lInfoH\000\022B\n\024arena_challenge_info\030\336\016 \001(\0132!" +
+      ".ArenaChallengeActivityDetailInfoH\000\0228\n\017f" +
+      "leur_fair_info\030\352\002 \001(\0132\034.FleurFairActivit" +
+      "yDetailInfoH\000\022<\n\021water_spirit_info\030\371\005 \001(" +
+      "\0132\036.WaterSpiritActivityDetailInfoH\000\022@\n\024c" +
+      "hallneler_slab_info\030Y \001(\0132 .ChannelerSla" +
+      "bActivityDetailInfoH\000\022@\n\030mist_trial_acti" +
+      "vity_info\030C \001(\0132\034.MistTrialActivityDetai" +
+      "lInfoH\000\022=\n\022hide_and_seek_info\030\274\001 \001(\0132\036.H" +
+      "ideAndSeekActivityDetailInfoH\000\0228\n\023find_h" +
+      "ilichurl_info\030\351\006 \001(\0132\030.FindHilichurlDeta" +
+      "ilInfoH\000\0222\n\020summer_time_info\030\322\017 \001(\0132\025.Su" +
+      "mmerTimeDetailInfoH\000\0228\n\023buoyant_combat_i" +
+      "nfo\030\326\010 \001(\0132\030.BuoyantCombatDetailInfoH\000\0220" +
+      "\n\017echo_shell_info\030\374\005 \001(\0132\024.EchoShellDeta" +
+      "ilInfoH\000\022D\n\025bounce_conjuring_info\030\266\002 \001(\013" +
+      "2\".BounceConjuringActivityDetailInfoH\000\0228" +
+      "\n\017blitz_rush_info\030\205\002 \001(\0132\034.BlitzRushActi" +
+      "vityDetailInfoH\000\022/\n\nchess_info\030\255\001 \001(\0132\030." +
+      "ChessActivityDetailInfoH\000\022-\n\tsumo_info\030\267" +
+      "\014 \001(\0132\027.SumoActivityDetailInfoH\000\022>\n\022moon" +
+      "fin_trial_info\030\261\014 \001(\0132\037.MoonfinTrialActi" +
+      "vityDetailInfoH\000\022.\n\016luna_rite_info\030\335\007 \001(" +
+      "\0132\023.LunaRiteDetailInfoH\000\022<\n\021plant_flower" +
+      "_info\030\203\016 \001(\0132\036.PlantFlowerActivityDetail" +
+      "InfoH\000\0228\n\017music_game_info\030\331\r \001(\0132\034.Music" +
+      "GameActivityDetailInfoH\000\022F\n\026roguelike_du" +
+      "ngoen_info\030\274\013 \001(\0132#.RoguelikeDungeonActi" +
+      "vityDetailInfoH\000\022+\n\010dig_info\030\363\010 \001(\0132\026.Di" +
+      "gActivityDetailInfoH\000\022/\n\nhachi_info\030\215\002 \001" +
+      "(\0132\030.HachiActivityDetailInfoH\000\022:\n\020winter" +
+      "_camp_info\030\212\002 \001(\0132\035.WinterCampActivityDe" +
+      "tailInfoH\000\0221\n\013potion_info\030\356\001 \001(\0132\031.Potio" +
+      "nActivityDetailInfoH\000\022G\n\033tanuki_travel_a" +
+      "ctivity_info\030\344\002 \001(\0132\037.TanukiTravelActivi" +
+      "tyDetailInfoH\000\022E\n\032lantern_rite_activity_" +
+      "info\030\355\002 \001(\0132\036.LanternRiteActivityDetailI" +
+      "nfoH\000\022B\n\024michiae_matsuri_info\030\211\017 \001(\0132!.M" +
+      "ichiaeMatsuriActivityDetailInfoH\000\0227\n\016bar" +
+      "tender_info\030\242\001 \001(\0132\034.BartenderActivityDe" +
+      "tailInfoH\000\022+\n\010ugc_info\030\276\005 \001(\0132\026.UgcActiv" +
+      "ityDetailInfoH\000\022<\n\021crystal_link_info\030\332\013 " +
+      "\001(\0132\036.CrystalLinkActivityDetailInfoH\000\0223\n" +
+      "\014irodori_info\030\271\006 \001(\0132\032.IrodoriActivityDe" +
+      "tailInfoH\000\022.\n\nphoto_info\030( \001(\0132\030.PhotoAc" +
+      "tivityDetailInfoH\000\022/\n\nspice_info\030\310\003 \001(\0132" +
+      "\030.SpiceActivityDetailInfoH\000\022/\n\ngacha_inf" +
+      "o\030\343\014 \001(\0132\030.GachaActivityDetailInfoH\000\022U\n\036" +
+      "luminance_stone_challenge_info\030\241\002 \001(\0132*." +
+      "LuminanceStoneChallengeActivityDetailInf" +
+      "oH\000\022:\n\020rogue_diary_info\030\220\014 \001(\0132\035.RogueDi" +
+      "aryActivityDetailInfoH\000\0227\n\024summer_time_v" +
+      "_2_info\030\035 \001(\0132\027.SummerTimeV2DetailInfoH\000" +
+      "\0224\n\021island_party_info\030\341\007 \001(\0132\026.IslandPar" +
+      "tyDetailInfoH\000\022-\n\tgear_info\030\247\004 \001(\0132\027.Gea" +
+      "rActivityDetailInfoH\000\022<\n\025graven_innocenc" +
+      "e_info\030\322\014 \001(\0132\032.GravenInnocenceDetailInf" +
+      "oH\000\0228\n\023instable_spray_info\030\241\005 \001(\0132\030.Inst" +
+      "ableSprayDetailInfoH\000\022@\n\023muqadas_potion_" +
+      "info\030\247\010 \001(\0132 .MuqadasPotionActivityDetai" +
+      "lInfoH\000\022B\n\024treasure_seelie_info\030\373\n \001(\0132!" +
+      ".TreasureSeelieActivityDetailInfoH\000\022?\n\027r" +
+      "ock_board_explore_info\030\375\013 \001(\0132\033.RockBoar" +
+      "dExploreDetailInfoH\000\0223\n\014vintage_info\030\234\t " +
+      "\001(\0132\032.VintageActivityDetailInfoH\000\0220\n\017win" +
+      "d_field_info\030\241\013 \001(\0132\024.WindFieldDetailInf" +
+      "oH\000\0228\n\023fungus_fighter_info\030\277\n \001(\0132\030.Fung" +
+      "usFighterDetailInfoH\000\0228\n\023char_amusement_" +
+      "info\030\271\016 \001(\0132\030.CharAmusementDetailInfoH\000\022" +
+      ">\n\025effigy_challenge_info\030\340\013 \001(\0132\034.Effigy" +
+      "ChallengeV2DetailInfoH\000\0224\n\021coin_collect_" +
+      "info\030\324\r \001(\0132\026.CoinCollectDetailInfoH\000\0226\n" +
+      "\022brick_breaker_info\030\274\n \001(\0132\027.BrickBreake" +
+      "rDetailInfoH\000\0220\n\017duel_heart_info\030\205\t \001(\0132" +
+      "\024.DuelHeartDetailInfoH\000\0222\n\021sea_lamp_v_3_" +
+      "info\030\220\013 \001(\0132\024.SeaLampV3DetailInfoH\000\0220\n\017t" +
+      "eam_chain_info\030\201\n \001(\0132\024.TeamChainDetailI" +
+      "nfoH\000\022H\n\033electrohercules_battle_info\030\236\017 " +
+      "\001(\0132 .ElectroherculesBattleDetailInfoH\000\022" +
+      "4\n\021gcg_festival_info\030\340\014 \001(\0132\026.GCGFestiva" +
+      "lDetailInfoH\000\0227\n\023fleur_fair_v_2_info\030\376\003 " +
+      "\001(\0132\027._FleurFairV2DetailInfoH\000\022?\n\027fungus" +
+      "_fighter_v_2_info\030\256\006 \001(\0132\033._FungusFighte" +
+      "rV2DetailInfoH\000\022+\n\014aka_fes_info\030\203\013 \001(\0132\022" +
+      "._AkaFesDetailInfoH\000\022B\n\033sandworm_cannon_" +
+      "detail_info\030\340\002 \001(\0132\032._SandwormCannonDeta" +
+      "ilInfoH\000\0225\n\021sorush_trial_info\030\213\002 \001(\0132\027._" +
+      "SorushTrialDetailInfoH\000\022,\n\014journey_info\030" +
+      "\261\010 \001(\0132\023._JourneyDetailInfoH\000\022C\n\031effigy_" +
+      "challenge_v_4_info\030\241\r \001(\0132\035._EffigyChall" +
+      "engeV4DetailInfoH\000\022+\n\014gcg_pve_info\030\320\r \001(" +
+      "\0132\022._GCGPveDetailInfoH\000\022*\n\014ugc_v_2_info\030" +
+      "\363\r \001(\0132\021._UgcV2DetailInfoH\000\022A\n\027penumbra_" +
+      "adventure_info\030\371\004 \001(\0132\035._PenumbraAdventu" +
+      "reDetailInfoH\000\0223\n\020animal_view_info\030\331\016 \001(" +
+      "\0132\026._AnimalViewDetailInfoH\000\022L\n\035activity_" +
+      "multi_character_info\030\360\017 \001(\0132\"._ActivityM" +
+      "ultiCharacterDetailInfoH\000\022<\n\025gcg_pve_inf" +
+      "inite_info\030\243\010 \001(\0132\032._GCGPveInfiniteDetai" +
+      "lInfoH\000\0221\n\017toy_battle_info\030\272\013 \001(\0132\025._Toy" +
+      "BattleDetailInfoH\000\0229\n\023photo_undersea_inf" +
+      "o\030\225\013 \001(\0132\031._PhotoUnderseaDetailInfoH\000\022;\n" +
+      "\024fontaine_gather_info\030\345\003 \001(\0132\032._Fontaine" +
+      "GatherDetailInfoH\000\0228\n\023gcg_pve_puzzle_inf" +
+      "o\030\336\n \001(\0132\030._GCGPvePuzzleDetailInfoH\000\022A\n\027" +
+      "collect_underwater_info\030\376\001 \001(\0132\035._Collec" +
+      "tUnderwaterDetailInfoH\000\022>\n\026quick_time_co" +
+      "mbat_info\030\327\016 \001(\0132\033._QuickTimeCombatDetai" +
+      "lInfoH\000\022B\n\033poetry_festival_detail_info\030\222" +
+      "\010 \001(\0132\032._PoetryFestivalDetailInfoH\000\0225\n\021f" +
+      "ish_blaster_info\030\200\014 \001(\0132\027._FishBlasterDe" +
+      "tailInfoH\000\0224\n\021blessing_v_2_info\030\242\n \001(\0132\026" +
+      "._BlessingV2DetailInfoH\000\022@\n\032rainbow_prin" +
+      "ce_detail_info\030\224\007 \001(\0132\031._RainbowPrinceDe" +
+      "tailInfoH\000\022?\n\027fungus_fighter_v_3_info\030\354\t" +
+      " \001(\0132\033._FungusFighterV3DetailInfoH\000\0225\n\024f" +
+      "ilmfest_detail_info\030\277\005 \001(\0132\024._FilmfestDe" +
+      "tailInfoH\000\0229\n\023goal_challenge_info\030\377\004 \001(\013" +
+      "2\031._GoalChallengeDetailInfoH\000\022=\n\026treasur" +
+      "e_hunt_v_4_info\030\234\016 \001(\0132\032._TreasureHuntV4" +
+      "DetailInfoH\000\0227\n\022stamina_fight_info\030\322\010 \001(" +
+      "\0132\030._StaminaFightDetailInfoH\000\022;\n\025lantern" +
+      "_rite_v_4_info\030\363\005 \001(\0132\031._LanternRiteV4De" +
+      "tailInfoH\000\0229\n\023lost_samachurl_info\030\200\017 \001(\013" +
+      "2\031._LostSamachurlDetailInfoH\000\0226\n\025cook_ga" +
+      "me_detail_info\030\266\007 \001(\0132\024._CookGameDetailI" +
+      "nfoH\000\022:\n\027alchemy_sim_detail_info\030\305\002 \001(\0132" +
+      "\026._AlchemySimDetailInfoH\000\022?\n\032auto_time_s" +
+      "top_detail_info\030\302\r \001(\0132\030._AutoTimeStopDe" +
+      "tailInfoH\000\0223\n\023catcafe_detail_info\030\327\004 \001(\013" +
+      "2\023._CatcafeDetailInfoH\000\022<\n\030slime_cannon_" +
+      "detail_info\030\224\r \001(\0132\027._SlimeCannonDetailI" +
+      "nfoH\000\022J\n effigy_challenge_v_5_detail_inf" +
+      "o\030\237\005 \001(\0132\035._EffigyChallengeV5DetailInfoH" +
+      "\000\022F\n\036great_festival_v_2_detail_info\030\303\r \001" +
+      "(\0132\033._GreatFestivalV2DetailInfoH\000\022K\n\035hid" +
+      "e_and_seek_v_4_detail_info\030\257\016 \001(\0132!._Hid" +
+      "eAndSeekV4ActivityDetailInfoH\000\022F\n\035acroba" +
+      "tics_battle_detail_info\030\322\t \001(\0132\034._Acroba" +
+      "ticsBattleDetailInfoH\000\022.\n\rwatergun_info\030" +
+      "\363\t \001(\0132\024._WatergunDetailInfoH\000\022G\n\036monste" +
+      "r_vs_monster_detail_info\030\321\t \001(\0132\034._Monst" +
+      "erVsMonsterDetailInfoH\000\022:\n\027bullet_hell_d" +
+      "etail_info\030\354\r \001(\0132\026._BulletHellDetailInf" +
+      "oH\000\0226\n\025bird_ball_detail_info\030\224\005 \001(\0132\024._B" +
+      "irdBallDetailInfoH\000\022:\n\027fairy_tales_detai" +
+      "l_info\030\354\013 \001(\0132\026._FairyTalesDetailInfoH\000\022" +
+      ">\n\031recharge_disk_detail_info\030\314\n \001(\0132\030._R" +
+      "echargeDiskDetailInfoH\000\022>\n\031bomber_dodoco" +
+      "_detail_info\030\370\003 \001(\0132\030._BomberDodocoDetai" +
+      "lInfoH\000\0226\n\025gain_buff_detail_info\030\357\004 \001(\0132" +
+      "\024._GainBuffDetailInfoH\000\022:\n\027natlan_tour_d" +
+      "etail_info\030\332\n \001(\0132\026._NatlanTourDetailInf" +
+      "oH\000\022<\n\030nahida_birth_detail_info\030\371\t \001(\0132\027" +
+      "._NahidaBirthDetailInfoH\000\022H\n\037arena_chall" +
+      "enge_v_5_detail_info\030\375\r \001(\0132\034._ArenaChal" +
+      "lengeV5DetailInfoH\000\022>\n\031boltbug_abyss_det" +
+      "ail_info\030\210\017 \001(\0132\030._BoltbugAbyssDetailInf" +
+      "oH\000\022J\n\037cooperate_challenge_detail_info\030\345" +
+      "\017 \001(\0132\036._CooperateChallengeDetailInfoH\000\022" +
+      "J\n gcg_auto_battle_card_detail_info\030\244\r \001" +
+      "(\0132\035._GCGAutoBattleCardDetailInfoH\000\022>\n\031m" +
+      "onster_chess_detail_info\030\241\t \001(\0132\030._Monst" +
+      "erChessDetailInfoH\000\022.\n\rceremony_info\030\331\006 " +
+      "\001(\0132\024._CeremonyDetailInfoH\000\022X\n$limited_t" +
+      "ime_reward_area_banner_info\030\223\002 \001(\0132\'._Li" +
+      "mitedTimeRewardAreaBannerDetailInfoH\000\022B\n" +
+      "\034lantern_rite_v_5_detail_info\030\355\010 \001(\0132\031._" +
+      "LanternRiteV5DetailInfoH\000\022V\n&electroherc" +
+      "ules_battle_v_3_detail_info\030\206\017 \001(\0132#._El" +
+      "ectroherculesBattleV3DetailInfoH\000\0223\n\020nat" +
+      "lan_race_info\030\230\016 \001(\0132\026._NatlanRaceDetail" +
+      "InfoH\000\022:\n\027ad_shooting_detail_info\030\376\010 \001(\013" +
+      "2\026._AdShootingDetailInfoH\000\022B\n\033tower_chal" +
+      "lenge_detail_info\030\240\013 \001(\0132\032._TowerChallen" +
+      "geDetailInfoH\000\022:\n\027fishing_joy_detail_inf" +
+      "o\030\374\014 \001(\0132\026._FishingJoyDetailInfoH\000\022>\n\031mi" +
+      "kawa_flower_detail_info\030\376\007 \001(\0132\030._Mikawa" +
+      "FlowerDetailInfoH\000\022/\n\021party_detail_info\030" +
+      "\252\004 \001(\0132\021._PartyDetailInfoH\000\0225\n\021natlan_dr" +
+      "ill_info\030\230\003 \001(\0132\027._NatlanDrillDetailInfo" +
+      "H\000\022<\n\030natlan_arena_detail_info\030\242\017 \001(\0132\027." +
+      "_NatlanArenaDetailInfoH\000\022?\n\032theme_park_s" +
+      "im_detail_info\030\261\016 \001(\0132\030._ThemeParkSimDet" +
+      "ailInfoH\000\022D\n\034diversity_battle_detail_inf" +
+      "o\030\317\001 \001(\0132\033._DiversityBattleDetailInfoH\000\022" +
+      "-\n\021mvm_2_detail_info\030\026 \001(\0132\020._Mvm2Detail" +
+      "InfoH\000\022F\n\036ley_line_challenge_detail_info" +
+      "\030Z \001(\0132\034._LeyLineChallengeDetailInfoH\000\022/" +
+      "\n\016autochess_info\030_ \001(\0132\025._AutochessDetai" +
+      "lInfoH\000\022@\n\032holiday_resort_detail_info\030\373\013" +
+      " \001(\0132\031._HolidayResortDetailInfoH\000\022:\n\027wee" +
+      "k_active_detail_info\030\223\007 \001(\0132\026._WeekActiv" +
+      "eDetailInfoH\000\022U\n%sumeru_adventure_traini" +
+      "ng_detail_info\030\211\007 \001(\0132#._SumeruAdventure" +
+      "TrainingDetailInfoH\000\0226\n\025snow_race_detail" +
+      "_info\030\353\006 \001(\0132\024._SnowRaceDetailInfoH\000\022D\n\035" +
+      "monster_chess_v_2_detail_info\030\223\005 \001(\0132\032._" +
+      "MonsterChessV2DetailInfoH\000\022;\n\025lantern_ri" +
+      "te_v_6_info\030\370\005 \001(\0132\031._LanternRiteV6Detai" +
+      "lInfoH\000\022>\n\031tower_defense_detail_info\030\315\014 " +
+      "\001(\0132\030._TowerDefenseDetailInfoH\000\022<\n\030bubbl" +
+      "e_drama_detail_info\030\302\001 \001(\0132\027._BubbleDram" +
+      "aDetailInfoH\000\0228\n\026trade_show_detail_info\030" +
+      "\214\005 \001(\0132\025._TradeShowDetailInfoH\000\022:\n\027short" +
+      "_video_detail_info\030\330\013 \001(\0132\026._ShortVideoD" +
+      "etailInfoH\000\022:\n\027loli_friend_detail_info\030\202" +
+      "\013 \001(\0132\026._LoliFriendDetailInfoH\000\0228\n\026color" +
+      "_ball_detail_info\030\226\017 \001(\0132\025._ColorBallDet" +
+      "ailInfoH\000\0225\n\024aquarium_detail_info\030\211\n \001(\013" +
+      "2\024._AquariumDetailInfoH\000\022<\n\030ranked_match" +
+      "_detail_info\030\247\t \001(\0132\027._RankedMatchDetail" +
+      "InfoH\000\022F\n\035adventurer_statue_detail_info\030" +
+      "\200\006 \001(\0132\034._AdventurerStatueDetailInfoH\000\022:" +
+      "\n\027tps_defense_detail_info\030\374\016 \001(\0132\026._TpsD" +
+      "efenseDetailInfoH\000\022A\n\033snow_ball_fight_de" +
+      "tail_info\030\370\004 \001(\0132\031._SnowBallFightDetailI" +
+      "nfoH\000\022?\n\032gambling_chess_detail_info\030\353\010 \001" +
+      "(\0132\030.GamblingChessDetailInfoH\000\0224\n\022luna_r" +
+      "ite_v_2_info\030s \001(\0132\026._LunaRiteV2DetailIn" +
+      "foH\000\0325\n\023WishGiftNumMapEntry\022\013\n\003key\030\001 \001(\r" +
+      "\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n\024ActivityCoinMapEn" +
+      "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\010\n\006d" +
+      "etailB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

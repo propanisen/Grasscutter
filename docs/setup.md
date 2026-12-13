@@ -115,7 +115,7 @@ quest log, check that `server.game.gameOptions.questing.enabled` and
 `false`.
 
 While a quest step with a map marker runs, open-world enemies that do not belong to a quest are
-not spawned within `server.game.gameOptions.questing.monsterFreeRadius` metres (default `200`)
+not spawned within `server.game.gameOptions.questing.monsterFreeRadius` metres (default `100`)
 of the place the step leads to. `0` turns it off. The server does not know the exact marker
 position, which is client data; it uses the groups the step works with. Enemies that are already
 standing there when the step starts stay until the area loads again.

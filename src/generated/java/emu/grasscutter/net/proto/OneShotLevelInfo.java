@@ -31,7 +31,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EOOPLKDIDJO = 20000;</code>
+     * <code>uint32 EOOPLKDIDJO = 13;</code>
      * @return The eOOPLKDIDJO.
      */
     int getEOOPLKDIDJO();
@@ -78,10 +78,10 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.class, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder.class);
     }
 
-    public static final int EOOPLKDIDJO_FIELD_NUMBER = 20000;
+    public static final int EOOPLKDIDJO_FIELD_NUMBER = 13;
     private int eOOPLKDIDJO_ = 0;
     /**
-     * <code>uint32 EOOPLKDIDJO = 20000;</code>
+     * <code>uint32 EOOPLKDIDJO = 13;</code>
      * @return The eOOPLKDIDJO.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eOOPLKDIDJO_ != 0) {
-        output.writeUInt32(20000, eOOPLKDIDJO_);
+        output.writeUInt32(13, eOOPLKDIDJO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (eOOPLKDIDJO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eOOPLKDIDJO_);
+          .computeUInt32Size(13, eOOPLKDIDJO_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 104: {
                 eOOPLKDIDJO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
 
       private int eOOPLKDIDJO_ ;
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
+       * <code>uint32 EOOPLKDIDJO = 13;</code>
        * @return The eOOPLKDIDJO.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
         return eOOPLKDIDJO_;
       }
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
+       * <code>uint32 EOOPLKDIDJO = 13;</code>
        * @param value The eOOPLKDIDJO to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
+       * <code>uint32 EOOPLKDIDJO = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearEOOPLKDIDJO() {
@@ -481,9 +481,9 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_OneShotLevelInfo.proto\"*\n\021_OneShotLev" +
-      "elInfo\022\025\n\013EOOPLKDIDJO\030\240\234\001 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\027_OneShotLevelInfo.proto\"(\n\021_OneShotLev" +
+      "elInfo\022\023\n\013EOOPLKDIDJO\030\r \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

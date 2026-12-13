@@ -31,7 +31,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>fixed32 BNBMJMEHPLJ = 20000;</code>
+     * <code>fixed32 BNBMJMEHPLJ = 7;</code>
      * @return The bNBMJMEHPLJ.
      */
     int getBNBMJMEHPLJ();
@@ -158,10 +158,10 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
           detailCase_);
     }
 
-    public static final int BNBMJMEHPLJ_FIELD_NUMBER = 20000;
+    public static final int BNBMJMEHPLJ_FIELD_NUMBER = 7;
     private int bNBMJMEHPLJ_ = 0;
     /**
-     * <code>fixed32 BNBMJMEHPLJ = 20000;</code>
+     * <code>fixed32 BNBMJMEHPLJ = 7;</code>
      * @return The bNBMJMEHPLJ.
      */
     @java.lang.Override
@@ -256,6 +256,9 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (bNBMJMEHPLJ_ != 0) {
+        output.writeFixed32(7, bNBMJMEHPLJ_);
+      }
       if (timestamp_ != 0) {
         output.writeFixed32(9, timestamp_);
       }
@@ -265,13 +268,14 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       if (detailCase_ == 550) {
         output.writeMessage(550, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
       }
-      if (bNBMJMEHPLJ_ != 0) {
-        output.writeFixed32(20000, bNBMJMEHPLJ_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (bNBMJMEHPLJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFixed32Size(7, bNBMJMEHPLJ_);
+      }
       if (timestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFixed32Size(9, timestamp_);
@@ -283,10 +287,6 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
       if (detailCase_ == 550) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(550, (emu.grasscutter.net.proto.EDLMACJNHGPOuterClass.EDLMACJNHGP) detail_);
-      }
-      if (bNBMJMEHPLJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(20000, bNBMJMEHPLJ_);
       }
       return size;
     }
@@ -607,6 +607,11 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
+              case 61: {
+                bNBMJMEHPLJ_ = input.readFixed32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 61
               case 77: {
                 timestamp_ = input.readFixed32();
                 bitField0_ |= 0x00000002;
@@ -626,11 +631,6 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
                 detailCase_ = 550;
                 break;
               } // case 4402
-              case 160005: {
-                bNBMJMEHPLJ_ = input.readFixed32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160005
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -665,7 +665,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
 
       private int bNBMJMEHPLJ_ ;
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 20000;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
        * @return The bNBMJMEHPLJ.
        */
       @java.lang.Override
@@ -673,7 +673,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return bNBMJMEHPLJ_;
       }
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 20000;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
        * @param value The bNBMJMEHPLJ to set.
        * @return This builder for chaining.
        */
@@ -685,7 +685,7 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>fixed32 BNBMJMEHPLJ = 20000;</code>
+       * <code>fixed32 BNBMJMEHPLJ = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBNBMJMEHPLJ() {
@@ -1073,12 +1073,12 @@ public final class LanV6LanternGiftSource extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_LanV6LanternGiftSource.proto\032\021EDLMACJ" +
-      "NHGP.proto\032\021FIEHCAPFKFI.proto\"\214\001\n\027_LanV6" +
-      "LanternGiftSource\022\025\n\013BNBMJMEHPLJ\030\240\234\001 \001(\007" +
-      "\022\021\n\ttimestamp\030\t \001(\007\022\037\n\006player\030\246\004 \001(\0132\014.E" +
-      "DLMACJNHGPH\000\022\034\n\003npc\030\255\001 \001(\0132\014.FIEHCAPFKFI" +
-      "H\000B\010\n\006detailB\033\n\031emu.grasscutter.net.prot" +
-      "ob\006proto3"
+      "NHGP.proto\032\021FIEHCAPFKFI.proto\"\212\001\n\027_LanV6" +
+      "LanternGiftSource\022\023\n\013BNBMJMEHPLJ\030\007 \001(\007\022\021" +
+      "\n\ttimestamp\030\t \001(\007\022\037\n\006player\030\246\004 \001(\0132\014.EDL" +
+      "MACJNHGPH\000\022\034\n\003npc\030\255\001 \001(\0132\014.FIEHCAPFKFIH\000" +
+      "B\010\n\006detailB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

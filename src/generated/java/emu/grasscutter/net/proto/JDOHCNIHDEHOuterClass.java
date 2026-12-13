@@ -31,25 +31,25 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA> 
         getFECHNEFCAACList();
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA getFECHNEFCAAC(int index);
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     int getFECHNEFCAACCount();
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder> 
         getFECHNEFCAACOrBuilderList();
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder getFECHNEFCAACOrBuilder(
         int index);
@@ -61,7 +61,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
     boolean getIsFinish();
 
     /**
-     * <code>bool HLPAFFCCGLF = 20001;</code>
+     * <code>bool HLPAFFCCGLF = 10;</code>
      * @return The hLPAFFCCGLF.
      */
     boolean getHLPAFFCCGLF();
@@ -121,18 +121,18 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.class, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder.class);
     }
 
-    public static final int FECHNEFCAAC_FIELD_NUMBER = 20000;
+    public static final int FECHNEFCAAC_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA> fECHNEFCAAC_;
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA> getFECHNEFCAACList() {
       return fECHNEFCAAC_;
     }
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder> 
@@ -140,21 +140,21 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
       return fECHNEFCAAC_;
     }
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     @java.lang.Override
     public int getFECHNEFCAACCount() {
       return fECHNEFCAAC_.size();
     }
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA getFECHNEFCAAC(int index) {
       return fECHNEFCAAC_.get(index);
     }
     /**
-     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+     * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder getFECHNEFCAACOrBuilder(
@@ -173,10 +173,10 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
       return isFinish_;
     }
 
-    public static final int HLPAFFCCGLF_FIELD_NUMBER = 20001;
+    public static final int HLPAFFCCGLF_FIELD_NUMBER = 10;
     private boolean hLPAFFCCGLF_ = false;
     /**
-     * <code>bool HLPAFFCCGLF = 20001;</code>
+     * <code>bool HLPAFFCCGLF = 10;</code>
      * @return The hLPAFFCCGLF.
      */
     @java.lang.Override
@@ -223,17 +223,17 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
       if (isOpen_ != false) {
         output.writeBool(6, isOpen_);
       }
+      for (int i = 0; i < fECHNEFCAAC_.size(); i++) {
+        output.writeMessage(9, fECHNEFCAAC_.get(i));
+      }
+      if (hLPAFFCCGLF_ != false) {
+        output.writeBool(10, hLPAFFCCGLF_);
+      }
       if (isFinish_ != false) {
         output.writeBool(13, isFinish_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(15, levelId_);
-      }
-      for (int i = 0; i < fECHNEFCAAC_.size(); i++) {
-        output.writeMessage(20000, fECHNEFCAAC_.get(i));
-      }
-      if (hLPAFFCCGLF_ != false) {
-        output.writeBool(20001, hLPAFFCCGLF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -243,14 +243,6 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isOpen_);
       }
-      if (isFinish_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isFinish_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, levelId_);
-      }
 
           {
             final int count = fECHNEFCAAC_.size();
@@ -258,11 +250,19 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(fECHNEFCAAC_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       if (hLPAFFCCGLF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, hLPAFFCCGLF_);
+          .computeBoolSize(10, hLPAFFCCGLF_);
+      }
+      if (isFinish_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isFinish_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, levelId_);
       }
       return size;
     }
@@ -605,17 +605,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 48
-              case 104: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 120: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 120
-              case 160002: {
+              case 74: {
                 emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.parser(),
@@ -627,12 +617,22 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
                   fECHNEFCAACBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
-              case 160008: {
+              } // case 74
+              case 80: {
                 hLPAFFCCGLF_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 80
+              case 104: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
+              case 120: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -663,7 +663,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder> fECHNEFCAACBuilder_;
 
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA> getFECHNEFCAACList() {
         if (fECHNEFCAACBuilder_ == null) {
@@ -673,7 +673,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public int getFECHNEFCAACCount() {
         if (fECHNEFCAACBuilder_ == null) {
@@ -683,7 +683,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA getFECHNEFCAAC(int index) {
         if (fECHNEFCAACBuilder_ == null) {
@@ -693,7 +693,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder setFECHNEFCAAC(
           int index, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA value) {
@@ -708,7 +708,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder setFECHNEFCAAC(
           int index, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder addFECHNEFCAAC(emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA value) {
         if (fECHNEFCAACBuilder_ == null) {
@@ -736,7 +736,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder addFECHNEFCAAC(
           int index, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA value) {
@@ -751,7 +751,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder addFECHNEFCAAC(
           emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder builderForValue) {
@@ -765,7 +765,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder addFECHNEFCAAC(
           int index, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder builderForValue) {
@@ -779,7 +779,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder addAllFECHNEFCAAC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA> values) {
@@ -794,7 +794,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder clearFECHNEFCAAC() {
         if (fECHNEFCAACBuilder_ == null) {
@@ -807,7 +807,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public Builder removeFECHNEFCAAC(int index) {
         if (fECHNEFCAACBuilder_ == null) {
@@ -820,14 +820,14 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder getFECHNEFCAACBuilder(
           int index) {
         return internalGetFECHNEFCAACFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder getFECHNEFCAACOrBuilder(
           int index) {
@@ -837,7 +837,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBAOrBuilder> 
            getFECHNEFCAACOrBuilderList() {
@@ -848,14 +848,14 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder addFECHNEFCAACBuilder() {
         return internalGetFECHNEFCAACFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.getDefaultInstance());
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder addFECHNEFCAACBuilder(
           int index) {
@@ -863,7 +863,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.getDefaultInstance());
       }
       /**
-       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 20000;</code>
+       * <code>repeated .EAOEICFJOBA FECHNEFCAAC = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EAOEICFJOBAOuterClass.EAOEICFJOBA.Builder> 
            getFECHNEFCAACBuilderList() {
@@ -918,7 +918,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean hLPAFFCCGLF_ ;
       /**
-       * <code>bool HLPAFFCCGLF = 20001;</code>
+       * <code>bool HLPAFFCCGLF = 10;</code>
        * @return The hLPAFFCCGLF.
        */
       @java.lang.Override
@@ -926,7 +926,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return hLPAFFCCGLF_;
       }
       /**
-       * <code>bool HLPAFFCCGLF = 20001;</code>
+       * <code>bool HLPAFFCCGLF = 10;</code>
        * @param value The hLPAFFCCGLF to set.
        * @return This builder for chaining.
        */
@@ -938,7 +938,7 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool HLPAFFCCGLF = 20001;</code>
+       * <code>bool HLPAFFCCGLF = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearHLPAFFCCGLF() {
@@ -1077,12 +1077,11 @@ public final class JDOHCNIHDEHOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021JDOHCNIHDEH.proto\032\021EAOEICFJOBA.proto\"\177" +
-      "\n\013JDOHCNIHDEH\022#\n\013FECHNEFCAAC\030\240\234\001 \003(\0132\014.E" +
-      "AOEICFJOBA\022\021\n\tis_finish\030\r \001(\010\022\025\n\013HLPAFFC" +
-      "CGLF\030\241\234\001 \001(\010\022\017\n\007is_open\030\006 \001(\010\022\020\n\010level_i" +
-      "d\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\021JDOHCNIHDEH.proto\032\021EAOEICFJOBA.proto\"{" +
+      "\n\013JDOHCNIHDEH\022!\n\013FECHNEFCAAC\030\t \003(\0132\014.EAO" +
+      "EICFJOBA\022\021\n\tis_finish\030\r \001(\010\022\023\n\013HLPAFFCCG" +
+      "LF\030\n \001(\010\022\017\n\007is_open\030\006 \001(\010\022\020\n\010level_id\030\017 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

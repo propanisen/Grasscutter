@@ -31,25 +31,25 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG> 
         getOIJEHCLCPFNList();
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG getOIJEHCLCPFN(int index);
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     int getOIJEHCLCPFNCount();
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder> 
         getOIJEHCLCPFNOrBuilderList();
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder getOIJEHCLCPFNOrBuilder(
         int index);
@@ -139,18 +139,18 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.BlessingV2DetailInfo._BlessingV2DetailInfo.class, emu.grasscutter.net.proto.BlessingV2DetailInfo._BlessingV2DetailInfo.Builder.class);
     }
 
-    public static final int OIJEHCLCPFN_FIELD_NUMBER = 20000;
+    public static final int OIJEHCLCPFN_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG> oIJEHCLCPFN_;
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG> getOIJEHCLCPFNList() {
       return oIJEHCLCPFN_;
     }
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder> 
@@ -158,21 +158,21 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
       return oIJEHCLCPFN_;
     }
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     @java.lang.Override
     public int getOIJEHCLCPFNCount() {
       return oIJEHCLCPFN_.size();
     }
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG getOIJEHCLCPFN(int index) {
       return oIJEHCLCPFN_.get(index);
     }
     /**
-     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+     * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder getOIJEHCLCPFNOrBuilder(
@@ -280,11 +280,11 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
       if (contentCloseTime_ != 0) {
         output.writeFixed32(6, contentCloseTime_);
       }
+      for (int i = 0; i < oIJEHCLCPFN_.size(); i++) {
+        output.writeMessage(7, oIJEHCLCPFN_.get(i));
+      }
       if (eLCGFJCJMNN_ != false) {
         output.writeBool(8, eLCGFJCJMNN_);
-      }
-      for (int i = 0; i < oIJEHCLCPFN_.size(); i++) {
-        output.writeMessage(20000, oIJEHCLCPFN_.get(i));
       }
       if (dKHOJDNIKGN_ != 0) {
         output.writeUInt32(20001, dKHOJDNIKGN_);
@@ -311,10 +311,6 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeFixed32Size(6, contentCloseTime_);
       }
-      if (eLCGFJCJMNN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, eLCGFJCJMNN_);
-      }
 
           {
             final int count = oIJEHCLCPFN_.size();
@@ -322,8 +318,12 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(oIJEHCLCPFN_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
+      if (eLCGFJCJMNN_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, eLCGFJCJMNN_);
+      }
       if (dKHOJDNIKGN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20001, dKHOJDNIKGN_);
@@ -719,12 +719,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000040;
                 break;
               } // case 53
-              case 64: {
-                eLCGFJCJMNN_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 160002: {
+              case 58: {
                 emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.parser(),
@@ -736,7 +731,12 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
                   oIJEHCLCPFNBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 58
+              case 64: {
+                eLCGFJCJMNN_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
               case 160008: {
                 dKHOJDNIKGN_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -782,7 +782,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder> oIJEHCLCPFNBuilder_;
 
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG> getOIJEHCLCPFNList() {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -792,7 +792,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public int getOIJEHCLCPFNCount() {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -802,7 +802,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG getOIJEHCLCPFN(int index) {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -812,7 +812,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder setOIJEHCLCPFN(
           int index, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG value) {
@@ -827,7 +827,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder setOIJEHCLCPFN(
           int index, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder builderForValue) {
@@ -841,7 +841,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder addOIJEHCLCPFN(emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG value) {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -855,7 +855,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder addOIJEHCLCPFN(
           int index, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG value) {
@@ -870,7 +870,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder addOIJEHCLCPFN(
           emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder builderForValue) {
@@ -884,7 +884,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder addOIJEHCLCPFN(
           int index, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder builderForValue) {
@@ -898,7 +898,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder addAllOIJEHCLCPFN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG> values) {
@@ -913,7 +913,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder clearOIJEHCLCPFN() {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -926,7 +926,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public Builder removeOIJEHCLCPFN(int index) {
         if (oIJEHCLCPFNBuilder_ == null) {
@@ -939,14 +939,14 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder getOIJEHCLCPFNBuilder(
           int index) {
         return internalGetOIJEHCLCPFNFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder getOIJEHCLCPFNOrBuilder(
           int index) {
@@ -956,7 +956,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHGOrBuilder> 
            getOIJEHCLCPFNOrBuilderList() {
@@ -967,14 +967,14 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder addOIJEHCLCPFNBuilder() {
         return internalGetOIJEHCLCPFNFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.getDefaultInstance());
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder addOIJEHCLCPFNBuilder(
           int index) {
@@ -982,7 +982,7 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.getDefaultInstance());
       }
       /**
-       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 20000;</code>
+       * <code>repeated .ADMKLIPHAHG OIJEHCLCPFN = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ADMKLIPHAHGOuterClass.ADMKLIPHAHG.Builder> 
            getOIJEHCLCPFNBuilderList() {
@@ -1293,13 +1293,13 @@ public final class BlessingV2DetailInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_BlessingV2DetailInfo.proto\032\021ADMKLIPHA" +
-      "HG.proto\"\343\001\n\025_BlessingV2DetailInfo\022#\n\013OI" +
-      "JEHCLCPFN\030\240\234\001 \003(\0132\014.ADMKLIPHAHG\022\025\n\013DKHOJ" +
-      "DNIKGN\030\241\234\001 \001(\r\022\023\n\013ELCGFJCJMNN\030\010 \001(\010\022\024\n\014i" +
-      "s_activated\030\001 \001(\010\022\031\n\021next_refresh_time\030\005" +
-      " \001(\007\022\025\n\013HLGJOMHPMDA\030\243\234\001 \001(\r\022\032\n\022content_c" +
-      "lose_time\030\006 \001(\007\022\025\n\013GFJBLFOFJIP\030\244\234\001 \001(\rB\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "HG.proto\"\341\001\n\025_BlessingV2DetailInfo\022!\n\013OI" +
+      "JEHCLCPFN\030\007 \003(\0132\014.ADMKLIPHAHG\022\025\n\013DKHOJDN" +
+      "IKGN\030\241\234\001 \001(\r\022\023\n\013ELCGFJCJMNN\030\010 \001(\010\022\024\n\014is_" +
+      "activated\030\001 \001(\010\022\031\n\021next_refresh_time\030\005 \001" +
+      "(\007\022\025\n\013HLGJOMHPMDA\030\243\234\001 \001(\r\022\032\n\022content_clo" +
+      "se_time\030\006 \001(\007\022\025\n\013GFJBLFOFJIP\030\244\234\001 \001(\rB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -61,7 +61,7 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
     boolean getIsOpen();
 
     /**
-     * <code>uint32 MCBOJPBIBID = 20000;</code>
+     * <code>uint32 MCBOJPBIBID = 4;</code>
      * @return The mCBOJPBIBID.
      */
     int getMCBOJPBIBID();
@@ -173,10 +173,10 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
       return isOpen_;
     }
 
-    public static final int MCBOJPBIBID_FIELD_NUMBER = 20000;
+    public static final int MCBOJPBIBID_FIELD_NUMBER = 4;
     private int mCBOJPBIBID_ = 0;
     /**
-     * <code>uint32 MCBOJPBIBID = 20000;</code>
+     * <code>uint32 MCBOJPBIBID = 4;</code>
      * @return The mCBOJPBIBID.
      */
     @java.lang.Override
@@ -226,14 +226,14 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
       if (isOpen_ != false) {
         output.writeBool(2, isOpen_);
       }
+      if (mCBOJPBIBID_ != 0) {
+        output.writeUInt32(4, mCBOJPBIBID_);
+      }
       if (bestCostTime_ != 0) {
         output.writeUInt32(7, bestCostTime_);
       }
       for (int i = 0; i < avatarInfoList_.size(); i++) {
         output.writeMessage(8, avatarInfoList_.get(i));
-      }
-      if (mCBOJPBIBID_ != 0) {
-        output.writeUInt32(20000, mCBOJPBIBID_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -246,6 +246,10 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isOpen_);
+      }
+      if (mCBOJPBIBID_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, mCBOJPBIBID_);
       }
       if (bestCostTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -260,10 +264,6 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
-      if (mCBOJPBIBID_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mCBOJPBIBID_);
-      }
       return size;
     }
     @java.lang.Override
@@ -608,6 +608,11 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 32: {
+                mCBOJPBIBID_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
               case 56: {
                 bestCostTime_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -626,11 +631,6 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 66
-              case 160000: {
-                mCBOJPBIBID_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -916,7 +916,7 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
 
       private int mCBOJPBIBID_ ;
       /**
-       * <code>uint32 MCBOJPBIBID = 20000;</code>
+       * <code>uint32 MCBOJPBIBID = 4;</code>
        * @return The mCBOJPBIBID.
        */
       @java.lang.Override
@@ -924,7 +924,7 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
         return mCBOJPBIBID_;
       }
       /**
-       * <code>uint32 MCBOJPBIBID = 20000;</code>
+       * <code>uint32 MCBOJPBIBID = 4;</code>
        * @param value The mCBOJPBIBID to set.
        * @return This builder for chaining.
        */
@@ -936,7 +936,7 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 MCBOJPBIBID = 20000;</code>
+       * <code>uint32 MCBOJPBIBID = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMCBOJPBIBID() {
@@ -1075,12 +1075,12 @@ public final class NDPGIKHKOHFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NDPGIKHKOHF.proto\032\021PFPIOBPBJMM.proto\"\207" +
+      "\n\021NDPGIKHKOHF.proto\032\021PFPIOBPBJMM.proto\"\205" +
       "\001\n\013NDPGIKHKOHF\022&\n\020avatar_info_list\030\010 \003(\013" +
-      "2\014.PFPIOBPBJMM\022\017\n\007is_open\030\002 \001(\010\022\025\n\013MCBOJ" +
-      "PBIBID\030\240\234\001 \001(\r\022\020\n\010stage_id\030\001 \001(\r\022\026\n\016best" +
-      "_cost_time\030\007 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "2\014.PFPIOBPBJMM\022\017\n\007is_open\030\002 \001(\010\022\023\n\013MCBOJ" +
+      "PBIBID\030\004 \001(\r\022\020\n\010stage_id\030\001 \001(\r\022\026\n\016best_c" +
+      "ost_time\030\007 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

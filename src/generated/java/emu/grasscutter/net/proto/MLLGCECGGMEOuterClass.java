@@ -31,25 +31,25 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO> 
         getIOEDAJLIHPCList();
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO getIOEDAJLIHPC(int index);
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     int getIOEDAJLIHPCCount();
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder> 
         getIOEDAJLIHPCOrBuilderList();
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder getIOEDAJLIHPCOrBuilder(
         int index);
@@ -109,18 +109,18 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.class, emu.grasscutter.net.proto.MLLGCECGGMEOuterClass.MLLGCECGGME.Builder.class);
     }
 
-    public static final int IOEDAJLIHPC_FIELD_NUMBER = 20000;
+    public static final int IOEDAJLIHPC_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO> iOEDAJLIHPC_;
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO> getIOEDAJLIHPCList() {
       return iOEDAJLIHPC_;
     }
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder> 
@@ -128,21 +128,21 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
       return iOEDAJLIHPC_;
     }
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     @java.lang.Override
     public int getIOEDAJLIHPCCount() {
       return iOEDAJLIHPC_.size();
     }
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO getIOEDAJLIHPC(int index) {
       return iOEDAJLIHPC_.get(index);
     }
     /**
-     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+     * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder getIOEDAJLIHPCOrBuilder(
@@ -186,19 +186,28 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < iOEDAJLIHPC_.size(); i++) {
+        output.writeMessage(3, iOEDAJLIHPC_.get(i));
+      }
       if (kHJHFLNMNPC_ != 0) {
         output.writeUInt32(5, kHJHFLNMNPC_);
       }
       if (isOpen_ != false) {
         output.writeBool(14, isOpen_);
       }
-      for (int i = 0; i < iOEDAJLIHPC_.size(); i++) {
-        output.writeMessage(20000, iOEDAJLIHPC_.get(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = iOEDAJLIHPC_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(iOEDAJLIHPC_.get(i));
+            }
+            size += 1 * count;
+          }
       if (kHJHFLNMNPC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, kHJHFLNMNPC_);
@@ -207,15 +216,6 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(14, isOpen_);
       }
-
-          {
-            final int count = iOEDAJLIHPC_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(iOEDAJLIHPC_.get(i));
-            }
-            size += 3 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -528,17 +528,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                kHJHFLNMNPC_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 112: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
-              case 160002: {
+              case 26: {
                 emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.parser(),
@@ -550,7 +540,17 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
                   iOEDAJLIHPCBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 26
+              case 40: {
+                kHJHFLNMNPC_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 112: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder> iOEDAJLIHPCBuilder_;
 
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO> getIOEDAJLIHPCList() {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -591,7 +591,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public int getIOEDAJLIHPCCount() {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -601,7 +601,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO getIOEDAJLIHPC(int index) {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder setIOEDAJLIHPC(
           int index, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO value) {
@@ -626,7 +626,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder setIOEDAJLIHPC(
           int index, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder builderForValue) {
@@ -640,7 +640,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder addIOEDAJLIHPC(emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO value) {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -654,7 +654,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder addIOEDAJLIHPC(
           int index, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO value) {
@@ -669,7 +669,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder addIOEDAJLIHPC(
           emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder builderForValue) {
@@ -683,7 +683,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder addIOEDAJLIHPC(
           int index, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder builderForValue) {
@@ -697,7 +697,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder addAllIOEDAJLIHPC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO> values) {
@@ -712,7 +712,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder clearIOEDAJLIHPC() {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -725,7 +725,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public Builder removeIOEDAJLIHPC(int index) {
         if (iOEDAJLIHPCBuilder_ == null) {
@@ -738,14 +738,14 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder getIOEDAJLIHPCBuilder(
           int index) {
         return internalGetIOEDAJLIHPCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder getIOEDAJLIHPCOrBuilder(
           int index) {
@@ -755,7 +755,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCOOrBuilder> 
            getIOEDAJLIHPCOrBuilderList() {
@@ -766,14 +766,14 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder addIOEDAJLIHPCBuilder() {
         return internalGetIOEDAJLIHPCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.getDefaultInstance());
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder addIOEDAJLIHPCBuilder(
           int index) {
@@ -781,7 +781,7 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.getDefaultInstance());
       }
       /**
-       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 20000;</code>
+       * <code>repeated .BHJLAGLDHCO IOEDAJLIHPC = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BHJLAGLDHCOOuterClass.BHJLAGLDHCO.Builder> 
            getIOEDAJLIHPCBuilderList() {
@@ -931,11 +931,11 @@ public final class MLLGCECGGMEOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MLLGCECGGME.proto\032\021BHJLAGLDHCO.proto\"X" +
-      "\n\013MLLGCECGGME\022#\n\013IOEDAJLIHPC\030\240\234\001 \003(\0132\014.B" +
-      "HJLAGLDHCO\022\017\n\007is_open\030\016 \001(\010\022\023\n\013KHJHFLNMN" +
-      "PC\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\021MLLGCECGGME.proto\032\021BHJLAGLDHCO.proto\"V" +
+      "\n\013MLLGCECGGME\022!\n\013IOEDAJLIHPC\030\003 \003(\0132\014.BHJ" +
+      "LAGLDHCO\022\017\n\007is_open\030\016 \001(\010\022\023\n\013KHJHFLNMNPC" +
+      "\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

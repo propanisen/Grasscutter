@@ -37,7 +37,7 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
     int getCollectNum();
 
     /**
-     * <code>uint32 DOCOKIPMPKN = 20000;</code>
+     * <code>uint32 DOCOKIPMPKN = 10;</code>
      * @return The dOCOKIPMPKN.
      */
     int getDOCOKIPMPKN();
@@ -119,10 +119,10 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       return collectNum_;
     }
 
-    public static final int DOCOKIPMPKN_FIELD_NUMBER = 20000;
+    public static final int DOCOKIPMPKN_FIELD_NUMBER = 10;
     private int dOCOKIPMPKN_ = 0;
     /**
-     * <code>uint32 DOCOKIPMPKN = 20000;</code>
+     * <code>uint32 DOCOKIPMPKN = 10;</code>
      * @return The dOCOKIPMPKN.
      */
     @java.lang.Override
@@ -191,6 +191,9 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       if (levelId_ != 0) {
         output.writeUInt32(3, levelId_);
       }
+      if (dOCOKIPMPKN_ != 0) {
+        output.writeUInt32(10, dOCOKIPMPKN_);
+      }
       if (hitPoint_ != 0) {
         output.writeUInt32(11, hitPoint_);
       }
@@ -203,9 +206,6 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       if (collectNum_ != 0) {
         output.writeUInt32(15, collectNum_);
       }
-      if (dOCOKIPMPKN_ != 0) {
-        output.writeUInt32(20000, dOCOKIPMPKN_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -213,6 +213,10 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, levelId_);
+      }
+      if (dOCOKIPMPKN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, dOCOKIPMPKN_);
       }
       if (hitPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -229,10 +233,6 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, collectNum_);
-      }
-      if (dOCOKIPMPKN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dOCOKIPMPKN_);
       }
       return size;
     }
@@ -543,6 +543,11 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000008;
                 break;
               } // case 24
+              case 80: {
+                dOCOKIPMPKN_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               case 88: {
                 hitPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
@@ -563,11 +568,6 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000001;
                 break;
               } // case 120
-              case 160000: {
-                dOCOKIPMPKN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -619,7 +619,7 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
 
       private int dOCOKIPMPKN_ ;
       /**
-       * <code>uint32 DOCOKIPMPKN = 20000;</code>
+       * <code>uint32 DOCOKIPMPKN = 10;</code>
        * @return The dOCOKIPMPKN.
        */
       @java.lang.Override
@@ -627,7 +627,7 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
         return dOCOKIPMPKN_;
       }
       /**
-       * <code>uint32 DOCOKIPMPKN = 20000;</code>
+       * <code>uint32 DOCOKIPMPKN = 10;</code>
        * @param value The dOCOKIPMPKN to set.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 DOCOKIPMPKN = 20000;</code>
+       * <code>uint32 DOCOKIPMPKN = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDOCOKIPMPKN() {
@@ -842,12 +842,12 @@ public final class LoliRunDungeonSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_LoliRunDungeonSettleInfo.proto\"\222\001\n\031_L" +
+      "\n\037_LoliRunDungeonSettleInfo.proto\"\220\001\n\031_L" +
       "oliRunDungeonSettleInfo\022\023\n\013collect_num\030\017" +
-      " \001(\r\022\025\n\013DOCOKIPMPKN\030\240\234\001 \001(\r\022\r\n\005score\030\r \001" +
-      "(\r\022\020\n\010level_id\030\003 \001(\r\022\025\n\ris_new_record\030\014 " +
-      "\001(\010\022\021\n\thit_point\030\013 \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      " \001(\r\022\023\n\013DOCOKIPMPKN\030\n \001(\r\022\r\n\005score\030\r \001(\r" +
+      "\022\020\n\010level_id\030\003 \001(\r\022\025\n\ris_new_record\030\014 \001(" +
+      "\010\022\021\n\thit_point\030\013 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

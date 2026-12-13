@@ -58,7 +58,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
     int getSceneId();
 
     /**
-     * <code>uint32 CBENILCDDCB = 20000;</code>
+     * <code>uint32 CBENILCDDCB = 1;</code>
      * @return The cBENILCDDCB.
      */
     int getCBENILCDDCB();
@@ -190,10 +190,10 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       return sceneId_;
     }
 
-    public static final int CBENILCDDCB_FIELD_NUMBER = 20000;
+    public static final int CBENILCDDCB_FIELD_NUMBER = 1;
     private int cBENILCDDCB_ = 0;
     /**
-     * <code>uint32 CBENILCDDCB = 20000;</code>
+     * <code>uint32 CBENILCDDCB = 1;</code>
      * @return The cBENILCDDCB.
      */
     @java.lang.Override
@@ -281,6 +281,9 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (cBENILCDDCB_ != 0) {
+        output.writeUInt32(1, cBENILCDDCB_);
+      }
       if (isHintValid_ != false) {
         output.writeBool(3, isHintValid_);
       }
@@ -308,13 +311,14 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       if (isAllCollected_ != false) {
         output.writeBool(15, isAllCollected_);
       }
-      if (cBENILCDDCB_ != 0) {
-        output.writeUInt32(20000, cBENILCDDCB_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cBENILCDDCB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, cBENILCDDCB_);
+      }
       if (isHintValid_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isHintValid_);
@@ -350,10 +354,6 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
       if (isAllCollected_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(15, isAllCollected_);
-      }
-      if (cBENILCDDCB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, cBENILCDDCB_);
       }
       return size;
     }
@@ -724,6 +724,11 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
+              case 8: {
+                cBENILCDDCB_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 8
               case 24: {
                 isHintValid_ = input.readBool();
                 bitField0_ |= 0x00000200;
@@ -771,11 +776,6 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
                 bitField0_ |= 0x00000100;
                 break;
               } // case 120
-              case 160000: {
-                cBENILCDDCB_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -978,7 +978,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
 
       private int cBENILCDDCB_ ;
       /**
-       * <code>uint32 CBENILCDDCB = 20000;</code>
+       * <code>uint32 CBENILCDDCB = 1;</code>
        * @return The cBENILCDDCB.
        */
       @java.lang.Override
@@ -986,7 +986,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return cBENILCDDCB_;
       }
       /**
-       * <code>uint32 CBENILCDDCB = 20000;</code>
+       * <code>uint32 CBENILCDDCB = 1;</code>
        * @param value The cBENILCDDCB to set.
        * @return This builder for chaining.
        */
@@ -998,7 +998,7 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 CBENILCDDCB = 20000;</code>
+       * <code>uint32 CBENILCDDCB = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCBENILCDDCB() {
@@ -1266,14 +1266,14 @@ public final class OneoffGatherPointDetectorDataOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#OneoffGatherPointDetectorData.proto\032\014V" +
-      "ector.proto\"\201\002\n\035OneoffGatherPointDetecto" +
+      "ector.proto\"\377\001\n\035OneoffGatherPointDetecto" +
       "rData\022 \n\017hint_center_pos\030\014 \001(\0132\007.Vector\022" +
-      "\023\n\013material_id\030\t \001(\r\022\020\n\010scene_id\030\004 \001(\r\022\025" +
-      "\n\013CBENILCDDCB\030\240\234\001 \001(\r\022\021\n\tconfig_id\030\010 \001(\r" +
-      "\022\025\n\r_map_layer_id\030\007 \001(\r\022\020\n\010group_id\030\005 \001(" +
-      "\r\022\023\n\013hint_radius\030\013 \001(\r\022\030\n\020is_all_collect" +
-      "ed\030\017 \001(\010\022\025\n\ris_hint_valid\030\003 \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\023\n\013material_id\030\t \001(\r\022\020\n\010scene_id\030\004 \001(\r\022\023" +
+      "\n\013CBENILCDDCB\030\001 \001(\r\022\021\n\tconfig_id\030\010 \001(\r\022\025" +
+      "\n\r_map_layer_id\030\007 \001(\r\022\020\n\010group_id\030\005 \001(\r\022" +
+      "\023\n\013hint_radius\030\013 \001(\r\022\030\n\020is_all_collected" +
+      "\030\017 \001(\010\022\025\n\ris_hint_valid\030\003 \001(\010B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

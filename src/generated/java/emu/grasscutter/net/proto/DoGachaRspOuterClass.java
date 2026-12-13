@@ -157,7 +157,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
     boolean getIsUnderGeneralRestrict();
 
     /**
-     * <code>bool is_epitomized = 20002;</code>
+     * <code>bool is_epitomized = 462;</code>
      * @return The isEpitomized.
      */
     boolean getIsEpitomized();
@@ -444,10 +444,10 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       return isUnderGeneralRestrict_;
     }
 
-    public static final int IS_EPITOMIZED_FIELD_NUMBER = 20002;
+    public static final int IS_EPITOMIZED_FIELD_NUMBER = 462;
     private boolean isEpitomized_ = false;
     /**
-     * <code>bool is_epitomized = 20002;</code>
+     * <code>bool is_epitomized = 462;</code>
      * @return The isEpitomized.
      */
     @java.lang.Override
@@ -528,6 +528,9 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       if (dailyGachaTimes_ != 0) {
         output.writeUInt32(156, dailyGachaTimes_);
       }
+      if (isEpitomized_ != false) {
+        output.writeBool(462, isEpitomized_);
+      }
       if (curScheduleDailyGachaTimes_ != 0) {
         output.writeUInt32(489, curScheduleDailyGachaTimes_);
       }
@@ -536,9 +539,6 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       }
       if (isUnderGeneralRestrict_ != false) {
         output.writeBool(1715, isUnderGeneralRestrict_);
-      }
-      if (isEpitomized_ != false) {
-        output.writeBool(20002, isEpitomized_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -613,6 +613,10 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(156, dailyGachaTimes_);
       }
+      if (isEpitomized_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(462, isEpitomized_);
+      }
       if (curScheduleDailyGachaTimes_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(489, curScheduleDailyGachaTimes_);
@@ -624,10 +628,6 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       if (isUnderGeneralRestrict_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1715, isUnderGeneralRestrict_);
-      }
-      if (isEpitomized_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, isEpitomized_);
       }
       return size;
     }
@@ -1223,6 +1223,11 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00080000;
                 break;
               } // case 1248
+              case 3696: {
+                isEpitomized_ = input.readBool();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 3696
               case 3912: {
                 curScheduleDailyGachaTimes_ = input.readUInt32();
                 bitField0_ |= 0x00008000;
@@ -1238,11 +1243,6 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00020000;
                 break;
               } // case 13720
-              case 160016: {
-                isEpitomized_ = input.readBool();
-                bitField0_ |= 0x00040000;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2040,7 +2040,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private boolean isEpitomized_ ;
       /**
-       * <code>bool is_epitomized = 20002;</code>
+       * <code>bool is_epitomized = 462;</code>
        * @return The isEpitomized.
        */
       @java.lang.Override
@@ -2048,7 +2048,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
         return isEpitomized_;
       }
       /**
-       * <code>bool is_epitomized = 20002;</code>
+       * <code>bool is_epitomized = 462;</code>
        * @param value The isEpitomized to set.
        * @return This builder for chaining.
        */
@@ -2060,7 +2060,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool is_epitomized = 20002;</code>
+       * <code>bool is_epitomized = 462;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEpitomized() {
@@ -2167,7 +2167,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020DoGachaRsp.proto\032\017GachaItem.proto\"\244\004\n\n" +
+      "\n\020DoGachaRsp.proto\032\017GachaItem.proto\"\243\004\n\n" +
       "DoGachaRsp\022\031\n\021ten_cost_item_num\030\006 \001(\r\022\030\n" +
       "\020left_gacha_times\030\003 \001(\r\022\023\n\013gacha_times\030\017" +
       " \001(\r\022\031\n\021gacha_times_limit\030\007 \001(\r\022\017\n\007retco" +
@@ -2180,10 +2180,10 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       "ew_gacha_random\030\004 \001(\r\022\'\n\036cur_schedule_da" +
       "ily_gacha_times\030\351\003 \001(\r\022!\n\030is_under_minor" +
       "s_restrict\030\245\n \001(\010\022\"\n\031is_under_general_re" +
-      "strict\030\263\r \001(\010\022\027\n\ris_epitomized\030\242\234\001 \001(\010\022\032" +
-      "\n\021daily_gacha_times\030\234\001 \001(\rB1\n\031emu.grassc" +
-      "utter.net.protoB\024DoGachaRspOuterClassb\006p" +
-      "roto3"
+      "strict\030\263\r \001(\010\022\026\n\ris_epitomized\030\316\003 \001(\010\022\032\n" +
+      "\021daily_gacha_times\030\234\001 \001(\rB1\n\031emu.grasscu" +
+      "tter.net.protoB\024DoGachaRspOuterClassb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -49,7 +49,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
     int getFinalScore();
 
     /**
-     * <code>bool FCNCJGEEOPL = 20001;</code>
+     * <code>bool FCNCJGEEOPL = 7;</code>
      * @return The fCNCJGEEOPL.
      */
     boolean getFCNCJGEEOPL();
@@ -147,10 +147,10 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       return finalScore_;
     }
 
-    public static final int FCNCJGEEOPL_FIELD_NUMBER = 20001;
+    public static final int FCNCJGEEOPL_FIELD_NUMBER = 7;
     private boolean fCNCJGEEOPL_ = false;
     /**
-     * <code>bool FCNCJGEEOPL = 20001;</code>
+     * <code>bool FCNCJGEEOPL = 7;</code>
      * @return The fCNCJGEEOPL.
      */
     @java.lang.Override
@@ -224,7 +224,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         output.writeUInt32(6, killEliteMonsterNum_);
       }
       if (fCNCJGEEOPL_ != false) {
-        output.writeBool(20001, fCNCJGEEOPL_);
+        output.writeBool(7, fCNCJGEEOPL_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -256,7 +256,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       }
       if (fCNCJGEEOPL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, fCNCJGEEOPL_);
+          .computeBoolSize(7, fCNCJGEEOPL_);
       }
       return size;
     }
@@ -604,11 +604,11 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
                 bitField0_ |= 0x00000001;
                 break;
               } // case 48
-              case 160008: {
+              case 56: {
                 fCNCJGEEOPL_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -724,7 +724,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
 
       private boolean fCNCJGEEOPL_ ;
       /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
+       * <code>bool FCNCJGEEOPL = 7;</code>
        * @return The fCNCJGEEOPL.
        */
       @java.lang.Override
@@ -732,7 +732,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         return fCNCJGEEOPL_;
       }
       /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
+       * <code>bool FCNCJGEEOPL = 7;</code>
        * @param value The fCNCJGEEOPL to set.
        * @return This builder for chaining.
        */
@@ -744,7 +744,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
+       * <code>bool FCNCJGEEOPL = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearFCNCJGEEOPL() {
@@ -915,13 +915,13 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"CrystalLinkDungeonSettleInfo.proto\"\313\001\n" +
+      "\n\"CrystalLinkDungeonSettleInfo.proto\"\311\001\n" +
       "\034CrystalLinkDungeonSettleInfo\022\036\n\026kill_el" +
       "ite_monster_num\030\006 \001(\r\022\025\n\rdifficulty_id\030\002" +
-      " \001(\r\022\023\n\013final_score\030\003 \001(\r\022\025\n\013FCNCJGEEOPL" +
-      "\030\241\234\001 \001(\010\022\025\n\ris_new_record\030\004 \001(\010\022\020\n\010level" +
-      "_id\030\001 \001(\r\022\037\n\027kill_normal_mosnter_num\030\005 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      " \001(\r\022\023\n\013final_score\030\003 \001(\r\022\023\n\013FCNCJGEEOPL" +
+      "\030\007 \001(\010\022\025\n\ris_new_record\030\004 \001(\010\022\020\n\010level_i" +
+      "d\030\001 \001(\r\022\037\n\027kill_normal_mosnter_num\030\005 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

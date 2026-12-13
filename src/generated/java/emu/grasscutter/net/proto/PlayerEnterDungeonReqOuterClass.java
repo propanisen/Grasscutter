@@ -46,7 +46,7 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
     emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfoOrBuilder getEnterPosInfoOrBuilder();
 
     /**
-     * <code>uint32 BAEJLCIOPMI = 20000;</code>
+     * <code>uint32 BAEJLCIOPMI = 7;</code>
      * @return The bAEJLCIOPMI.
      */
     int getBAEJLCIOPMI();
@@ -144,10 +144,10 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
       return enterPosInfo_ == null ? emu.grasscutter.net.proto.DungeonEnterPosInfoOuterClass.DungeonEnterPosInfo.getDefaultInstance() : enterPosInfo_;
     }
 
-    public static final int BAEJLCIOPMI_FIELD_NUMBER = 20000;
+    public static final int BAEJLCIOPMI_FIELD_NUMBER = 7;
     private int bAEJLCIOPMI_ = 0;
     /**
-     * <code>uint32 BAEJLCIOPMI = 20000;</code>
+     * <code>uint32 BAEJLCIOPMI = 7;</code>
      * @return The bAEJLCIOPMI.
      */
     @java.lang.Override
@@ -219,6 +219,9 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
       if (cCIOMCLOGDK_ != 0) {
         output.writeUInt32(5, cCIOMCLOGDK_);
       }
+      if (bAEJLCIOPMI_ != 0) {
+        output.writeUInt32(7, bAEJLCIOPMI_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getEnterPosInfo());
       }
@@ -227,9 +230,6 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
       }
       if (pointId_ != 0) {
         output.writeUInt32(14, pointId_);
-      }
-      if (bAEJLCIOPMI_ != 0) {
-        output.writeUInt32(20000, bAEJLCIOPMI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -243,6 +243,10 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, cCIOMCLOGDK_);
       }
+      if (bAEJLCIOPMI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, bAEJLCIOPMI_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getEnterPosInfo());
@@ -254,10 +258,6 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, pointId_);
-      }
-      if (bAEJLCIOPMI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, bAEJLCIOPMI_);
       }
       return size;
     }
@@ -593,6 +593,11 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 56: {
+                bAEJLCIOPMI_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
               case 82: {
                 input.readMessage(
                     internalGetEnterPosInfoFieldBuilder().getBuilder(),
@@ -610,11 +615,6 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000008;
                 break;
               } // case 112
-              case 160000: {
-                bAEJLCIOPMI_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -753,7 +753,7 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
 
       private int bAEJLCIOPMI_ ;
       /**
-       * <code>uint32 BAEJLCIOPMI = 20000;</code>
+       * <code>uint32 BAEJLCIOPMI = 7;</code>
        * @return The bAEJLCIOPMI.
        */
       @java.lang.Override
@@ -761,7 +761,7 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
         return bAEJLCIOPMI_;
       }
       /**
-       * <code>uint32 BAEJLCIOPMI = 20000;</code>
+       * <code>uint32 BAEJLCIOPMI = 7;</code>
        * @param value The bAEJLCIOPMI to set.
        * @return This builder for chaining.
        */
@@ -773,7 +773,7 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 BAEJLCIOPMI = 20000;</code>
+       * <code>uint32 BAEJLCIOPMI = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBAEJLCIOPMI() {
@@ -977,12 +977,12 @@ public final class PlayerEnterDungeonReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PlayerEnterDungeonReq.proto\032\031DungeonEn" +
-      "terPosInfo.proto\"\255\001\n\025PlayerEnterDungeonR" +
+      "terPosInfo.proto\"\253\001\n\025PlayerEnterDungeonR" +
       "eq\022,\n\016enter_pos_info\030\n \001(\0132\024.DungeonEnte" +
-      "rPosInfo\022\025\n\013BAEJLCIOPMI\030\240\234\001 \001(\r\022\022\n\ndunge" +
-      "on_id\030\001 \001(\r\022\020\n\010point_id\030\016 \001(\r\022\023\n\013CCIOMCL" +
-      "OGDK\030\005 \001(\r\022\024\n\014_is_continue\030\r \001(\010B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "rPosInfo\022\023\n\013BAEJLCIOPMI\030\007 \001(\r\022\022\n\ndungeon" +
+      "_id\030\001 \001(\r\022\020\n\010point_id\030\016 \001(\r\022\023\n\013CCIOMCLOG" +
+      "DK\030\005 \001(\r\022\024\n\014_is_continue\030\r \001(\010B\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

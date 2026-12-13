@@ -37,7 +37,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 OADBBPOMHAN = 20000;</code>
+     * <code>uint32 OADBBPOMHAN = 10;</code>
      * @return The oADBBPOMHAN.
      */
     int getOADBBPOMHAN();
@@ -113,10 +113,10 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       return isNewRecord_;
     }
 
-    public static final int OADBBPOMHAN_FIELD_NUMBER = 20000;
+    public static final int OADBBPOMHAN_FIELD_NUMBER = 10;
     private int oADBBPOMHAN_ = 0;
     /**
-     * <code>uint32 OADBBPOMHAN = 20000;</code>
+     * <code>uint32 OADBBPOMHAN = 10;</code>
      * @return The oADBBPOMHAN.
      */
     @java.lang.Override
@@ -177,14 +177,14 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       if (isNewRecord_ != false) {
         output.writeBool(3, isNewRecord_);
       }
+      if (oADBBPOMHAN_ != 0) {
+        output.writeUInt32(10, oADBBPOMHAN_);
+      }
       if (score_ != 0) {
         output.writeUInt32(12, score_);
       }
       if (difficulty_ != 0) {
         output.writeUInt32(15, difficulty_);
-      }
-      if (oADBBPOMHAN_ != 0) {
-        output.writeUInt32(20000, oADBBPOMHAN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -198,6 +198,10 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isNewRecord_);
       }
+      if (oADBBPOMHAN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, oADBBPOMHAN_);
+      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, score_);
@@ -205,10 +209,6 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, difficulty_);
-      }
-      if (oADBBPOMHAN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oADBBPOMHAN_);
       }
       return size;
     }
@@ -513,6 +513,11 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000001;
                 break;
               } // case 24
+              case 80: {
+                oADBBPOMHAN_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               case 96: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -523,11 +528,6 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000010;
                 break;
               } // case 120
-              case 160000: {
-                oADBBPOMHAN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -579,7 +579,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
 
       private int oADBBPOMHAN_ ;
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
+       * <code>uint32 OADBBPOMHAN = 10;</code>
        * @return The oADBBPOMHAN.
        */
       @java.lang.Override
@@ -587,7 +587,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         return oADBBPOMHAN_;
       }
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
+       * <code>uint32 OADBBPOMHAN = 10;</code>
        * @param value The oADBBPOMHAN to set.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
+       * <code>uint32 OADBBPOMHAN = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearOADBBPOMHAN() {
@@ -770,11 +770,11 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_SummonBattleSettleInfo.proto\"|\n\027_Summ" +
+      "\n\035_SummonBattleSettleInfo.proto\"z\n\027_Summ" +
       "onBattleSettleInfo\022\025\n\ris_new_record\030\003 \001(" +
-      "\010\022\025\n\013OADBBPOMHAN\030\240\234\001 \001(\r\022\r\n\005score\030\014 \001(\r\022" +
-      "\020\n\010level_id\030\001 \001(\r\022\022\n\ndifficulty\030\017 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\010\022\023\n\013OADBBPOMHAN\030\n \001(\r\022\r\n\005score\030\014 \001(\r\022\020\n" +
+      "\010level_id\030\001 \001(\r\022\022\n\ndifficulty\030\017 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

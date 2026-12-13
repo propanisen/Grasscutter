@@ -55,7 +55,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         int index);
 
     /**
-     * <code>bool MBDHOOMBAMG = 20000;</code>
+     * <code>bool MBDHOOMBAMG = 13;</code>
      * @return The mBDHOOMBAMG.
      */
     boolean getMBDHOOMBAMG();
@@ -144,10 +144,10 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
       return levelInfoList_.get(index);
     }
 
-    public static final int MBDHOOMBAMG_FIELD_NUMBER = 20000;
+    public static final int MBDHOOMBAMG_FIELD_NUMBER = 13;
     private boolean mBDHOOMBAMG_ = false;
     /**
-     * <code>bool MBDHOOMBAMG = 20000;</code>
+     * <code>bool MBDHOOMBAMG = 13;</code>
      * @return The mBDHOOMBAMG.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (mBDHOOMBAMG_ != false) {
+        output.writeBool(13, mBDHOOMBAMG_);
+      }
       for (int i = 0; i < levelInfoList_.size(); i++) {
         output.writeMessage(15, levelInfoList_.get(i));
-      }
-      if (mBDHOOMBAMG_ != false) {
-        output.writeBool(20000, mBDHOOMBAMG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (mBDHOOMBAMG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, mBDHOOMBAMG_);
+      }
 
           {
             final int count = levelInfoList_.size();
@@ -188,10 +192,6 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
-      if (mBDHOOMBAMG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, mBDHOOMBAMG_);
-      }
       return size;
     }
     @java.lang.Override
@@ -493,6 +493,11 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 104: {
+                mBDHOOMBAMG_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               case 122: {
                 emu.grasscutter.net.proto.GAALHKEALCNOuterClass.GAALHKEALCN m =
                     input.readMessage(
@@ -506,11 +511,6 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
                 }
                 break;
               } // case 122
-              case 160000: {
-                mBDHOOMBAMG_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -764,7 +764,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
 
       private boolean mBDHOOMBAMG_ ;
       /**
-       * <code>bool MBDHOOMBAMG = 20000;</code>
+       * <code>bool MBDHOOMBAMG = 13;</code>
        * @return The mBDHOOMBAMG.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return mBDHOOMBAMG_;
       }
       /**
-       * <code>bool MBDHOOMBAMG = 20000;</code>
+       * <code>bool MBDHOOMBAMG = 13;</code>
        * @param value The mBDHOOMBAMG to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool MBDHOOMBAMG = 20000;</code>
+       * <code>bool MBDHOOMBAMG = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMBDHOOMBAMG() {
@@ -860,10 +860,10 @@ public final class EffigyChallengeV5DetailInfo extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\"_EffigyChallengeV5DetailInfo.proto\032\021GA" +
-      "ALHKEALCN.proto\"\\\n\034_EffigyChallengeV5Det" +
+      "ALHKEALCN.proto\"Z\n\034_EffigyChallengeV5Det" +
       "ailInfo\022%\n\017level_info_list\030\017 \003(\0132\014.GAALH" +
-      "KEALCN\022\025\n\013MBDHOOMBAMG\030\240\234\001 \001(\010B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "KEALCN\022\023\n\013MBDHOOMBAMG\030\r \001(\010B\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -778,7 +778,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
     int getRecordIdList(int index);
 
     /**
-     * <code>uint64 timestamp = 20000;</code>
+     * <code>uint64 timestamp = 7;</code>
      * @return The timestamp.
      */
     long getTimestamp();
@@ -898,10 +898,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
     }
     private int recordIdListMemoizedSerializedSize = -1;
 
-    public static final int TIMESTAMP_FIELD_NUMBER = 20000;
+    public static final int TIMESTAMP_FIELD_NUMBER = 7;
     private long timestamp_ = 0L;
     /**
-     * <code>uint64 timestamp = 20000;</code>
+     * <code>uint64 timestamp = 7;</code>
      * @return The timestamp.
      */
     @java.lang.Override
@@ -927,15 +927,15 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       for (int i = 0; i < infoList_.size(); i++) {
         output.writeMessage(2, infoList_.get(i));
       }
+      if (timestamp_ != 0L) {
+        output.writeUInt64(7, timestamp_);
+      }
       if (getRecordIdListList().size() > 0) {
         output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(recordIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < recordIdList_.size(); i++) {
         output.writeUInt32NoTag(recordIdList_.getInt(i));
-      }
-      if (timestamp_ != 0L) {
-        output.writeUInt64(20000, timestamp_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -950,6 +950,10 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
+      if (timestamp_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(7, timestamp_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < recordIdList_.size(); i++) {
@@ -963,10 +967,6 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         recordIdListMemoizedSerializedSize = dataSize;
-      }
-      if (timestamp_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(20000, timestamp_);
       }
       return size;
     }
@@ -1304,6 +1304,11 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                 }
                 break;
               } // case 18
+              case 56: {
+                timestamp_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
               case 112: {
                 int v = input.readUInt32();
                 ensureRecordIdListIsMutable();
@@ -1320,11 +1325,6 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
                 input.popLimit(limit);
                 break;
               } // case 114
-              case 160000: {
-                timestamp_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1662,7 +1662,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
 
       private long timestamp_ ;
       /**
-       * <code>uint64 timestamp = 20000;</code>
+       * <code>uint64 timestamp = 7;</code>
        * @return The timestamp.
        */
       @java.lang.Override
@@ -1670,7 +1670,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return timestamp_;
       }
       /**
-       * <code>uint64 timestamp = 20000;</code>
+       * <code>uint64 timestamp = 7;</code>
        * @param value The timestamp to set.
        * @return This builder for chaining.
        */
@@ -1682,7 +1682,7 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 timestamp = 20000;</code>
+       * <code>uint64 timestamp = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearTimestamp() {
@@ -1765,11 +1765,11 @@ public final class AvatarWeaponSkinDataNotify extends com.google.protobuf.Genera
       "\n!_AvatarWeaponSkinDataNotify.proto\"a\n\017_" +
       "WeaponSkinInfo\022\023\n\013expire_time\030\002 \001(\004\022!\n\031e" +
       "quipped_avatar_guid_list\030\003 \003(\004\022\026\n\016weapon" +
-      "_skin_id\030\n \001(\r\"o\n\033_AvatarWeaponSkinDataN" +
+      "_skin_id\030\n \001(\r\"m\n\033_AvatarWeaponSkinDataN" +
       "otify\022#\n\tinfo_list\030\002 \003(\0132\020._WeaponSkinIn" +
-      "fo\022\026\n\016record_id_list\030\016 \003(\r\022\023\n\ttimestamp\030" +
-      "\240\234\001 \001(\004B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "fo\022\026\n\016record_id_list\030\016 \003(\r\022\021\n\ttimestamp\030" +
+      "\007 \001(\004B\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

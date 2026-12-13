@@ -6,13 +6,14 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 ## Played in the game
 
-Last updated: 2026-12-12.
+Last updated: 2026-12-13.
 
-The game is being played from a new account. Progress so far: **Adventure Rank 42, in
-Mondstadt.** Logging out and back in continues where it stopped.
+The game is being played from a new account. Progress so far: **Adventure Rank 46, the Prologue
+(Mondstadt) finished.** Logging out and back in continues where it stopped.
 
-Main story works up to: **Reunion With the Dragon**, the end of Prologue Act III (read from the
-server's database on 2026-12-12). "Chasing Shadows" was played to the end, including the chest
+Main story played up to: **When the Wind Dies Down**, the end of Prologue Act III (read from
+the server's database on 2026-12-13), including the seals in Stormterror's Lair and the fight
+against Dvalin (see "Still open" for the known bugs there). "Chasing Shadows" was played to the end, including the chest
 with the key. Story Quests and side quests finished on the same account: Kaeya's Troubles,
 Mystery of the Arcadian Ruins, Kaeya's Gain, License to Glide, Glide With the Wind, They Call Him
 Raptor, Outrider Style and Mondstadt Glider.
@@ -35,8 +36,23 @@ Found while playing, and fixed:
 | "Collector of Anemo Sigils" (Marjorie) | The quest started before Paimon's remark about the stall. | v7.2.0-28 (not yet tested in the game) |
 | Stormterror's Lair portal (listed as "Spiral Abyss portal" in v7.2.0-28) | Teleporting to it gave a server error. | v7.2.0-28 (tested in the game 2026-12-12); rule corrected in v7.2.0-29 |
 | Stormterror's Lair wind current | After the three Seelies, the wind current up to the portal was gone after logging out. | v7.2.0-29 (tested 2026-12-12 and 2026-12-13) |
+| "Break the seal in Stormterror's Lair", the seal with the battle | Only one of the three enemies came, so the battle always ended with "The ceremony failed". | after v7.2.0-29 (tested in the game 2026-12-13) |
+| Electro Hypostasis | The rebirth prisms never appeared, so the boss healed back up. | after v7.2.0-29 (tested in the game 2026-12-13 on the open-world boss) |
+| World quest *In the Aftermath* | The roadblocks and the hilichurl totems of the camps had infinite HP, so they could not be destroyed and the quest stopped. | after v7.2.0-29 (tested in the game 2026-12-13, quest finished) |
 
 Still open:
+
+- "Break the seal in Stormterror's Lair" (Prologue Act III) works when each seal is done in one
+  go: collect the lights and bring them straight to the seal. Known bugs (seen 2026-12-13):
+  - Walking far away with lights not yet brought to the seal loses them, and the light beams do
+    not come back. Teleport somewhere else and back (or log out and in), and they are there again.
+  - After the lights are put into the seal, they keep flying around the character for a while.
+  - The seal battle shows no timer.
+- "Defeat Dvalin" (Prologue Act III, second part of the fight): climbing onto Dvalin to reach his
+  weak spot does not work (seen 2026-12-13). The client reports the climb modifier, but the
+  server numbers Dvalin's abilities differently from the client, does not find the modifier and
+  never places the climb collider (gadget 42901069). Workaround: hit the weak spot with an aimed
+  shot from a bow, for example with the trial Venti of this fight (tested 2026-12-13).
 
 - *Caribert*, *Destined Encounter* (tested 2026-12-11 on a test account set up with
   `quest chapters`): the act shows up in the quest log after Sumeru Act V and its first steps

@@ -31,25 +31,25 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM> 
         getAABINJFFLHEList();
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM getAABINJFFLHE(int index);
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     int getAABINJFFLHECount();
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder> 
         getAABINJFFLHEOrBuilderList();
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder getAABINJFFLHEOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.TemplateText._TemplateText.class, emu.grasscutter.net.proto.TemplateText._TemplateText.Builder.class);
     }
 
-    public static final int AABINJFFLHE_FIELD_NUMBER = 20000;
+    public static final int AABINJFFLHE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM> aABINJFFLHE_;
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM> getAABINJFFLHEList() {
       return aABINJFFLHE_;
     }
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder> 
@@ -116,21 +116,21 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
       return aABINJFFLHE_;
     }
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     @java.lang.Override
     public int getAABINJFFLHECount() {
       return aABINJFFLHE_.size();
     }
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM getAABINJFFLHE(int index) {
       return aABINJFFLHE_.get(index);
     }
     /**
-     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+     * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder getAABINJFFLHEOrBuilder(
@@ -153,7 +153,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < aABINJFFLHE_.size(); i++) {
-        output.writeMessage(20000, aABINJFFLHE_.get(i));
+        output.writeMessage(1, aABINJFFLHE_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(aABINJFFLHE_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.parser(),
@@ -469,7 +469,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
                   aABINJFFLHEBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder> aABINJFFLHEBuilder_;
 
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM> getAABINJFFLHEList() {
         if (aABINJFFLHEBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public int getAABINJFFLHECount() {
         if (aABINJFFLHEBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM getAABINJFFLHE(int index) {
         if (aABINJFFLHEBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder setAABINJFFLHE(
           int index, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM value) {
@@ -545,7 +545,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder setAABINJFFLHE(
           int index, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder addAABINJFFLHE(emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM value) {
         if (aABINJFFLHEBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder addAABINJFFLHE(
           int index, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM value) {
@@ -588,7 +588,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder addAABINJFFLHE(
           emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder addAABINJFFLHE(
           int index, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder addAllAABINJFFLHE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM> values) {
@@ -631,7 +631,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder clearAABINJFFLHE() {
         if (aABINJFFLHEBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public Builder removeAABINJFFLHE(int index) {
         if (aABINJFFLHEBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder getAABINJFFLHEBuilder(
           int index) {
         return internalGetAABINJFFLHEFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder getAABINJFFLHEOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJMOrBuilder> 
            getAABINJFFLHEOrBuilderList() {
@@ -685,14 +685,14 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder addAABINJFFLHEBuilder() {
         return internalGetAABINJFFLHEFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.getDefaultInstance());
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder addAABINJFFLHEBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.getDefaultInstance());
       }
       /**
-       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 20000;</code>
+       * <code>repeated .ODFACIIAFJM AABINJFFLHE = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ODFACIIAFJMOuterClass.ODFACIIAFJM.Builder> 
            getAABINJFFLHEBuilderList() {
@@ -787,9 +787,9 @@ public final class TemplateText extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\023_TemplateText.proto\032\021ODFACIIAFJM.proto" +
-      "\"4\n\r_TemplateText\022#\n\013AABINJFFLHE\030\240\234\001 \003(\013" +
-      "2\014.ODFACIIAFJMB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\"2\n\r_TemplateText\022!\n\013AABINJFFLHE\030\001 \003(\0132\014" +
+      ".ODFACIIAFJMB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA> 
         getBIGLJFPGMECList();
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA getBIGLJFPGMEC(int index);
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     int getBIGLJFPGMECCount();
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder> 
         getBIGLJFPGMECOrBuilderList();
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder getBIGLJFPGMECOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AnimalViewDetailInfo._AnimalViewDetailInfo.class, emu.grasscutter.net.proto.AnimalViewDetailInfo._AnimalViewDetailInfo.Builder.class);
     }
 
-    public static final int BIGLJFPGMEC_FIELD_NUMBER = 20000;
+    public static final int BIGLJFPGMEC_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA> bIGLJFPGMEC_;
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA> getBIGLJFPGMECList() {
       return bIGLJFPGMEC_;
     }
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder> 
@@ -116,21 +116,21 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
       return bIGLJFPGMEC_;
     }
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     @java.lang.Override
     public int getBIGLJFPGMECCount() {
       return bIGLJFPGMEC_.size();
     }
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA getBIGLJFPGMEC(int index) {
       return bIGLJFPGMEC_.get(index);
     }
     /**
-     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+     * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder getBIGLJFPGMECOrBuilder(
@@ -153,7 +153,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < bIGLJFPGMEC_.size(); i++) {
-        output.writeMessage(20000, bIGLJFPGMEC_.get(i));
+        output.writeMessage(1, bIGLJFPGMEC_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(bIGLJFPGMEC_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.parser(),
@@ -469,7 +469,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
                   bIGLJFPGMECBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder> bIGLJFPGMECBuilder_;
 
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA> getBIGLJFPGMECList() {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public int getBIGLJFPGMECCount() {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA getBIGLJFPGMEC(int index) {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder setBIGLJFPGMEC(
           int index, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA value) {
@@ -545,7 +545,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder setBIGLJFPGMEC(
           int index, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder addBIGLJFPGMEC(emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA value) {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder addBIGLJFPGMEC(
           int index, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA value) {
@@ -588,7 +588,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder addBIGLJFPGMEC(
           emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder addBIGLJFPGMEC(
           int index, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder addAllBIGLJFPGMEC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA> values) {
@@ -631,7 +631,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder clearBIGLJFPGMEC() {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public Builder removeBIGLJFPGMEC(int index) {
         if (bIGLJFPGMECBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder getBIGLJFPGMECBuilder(
           int index) {
         return internalGetBIGLJFPGMECFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder getBIGLJFPGMECOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPAOrBuilder> 
            getBIGLJFPGMECOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder addBIGLJFPGMECBuilder() {
         return internalGetBIGLJFPGMECFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.getDefaultInstance());
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder addBIGLJFPGMECBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.getDefaultInstance());
       }
       /**
-       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 20000;</code>
+       * <code>repeated .BDHAKJPIEPA BIGLJFPGMEC = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BDHAKJPIEPAOuterClass.BDHAKJPIEPA.Builder> 
            getBIGLJFPGMECBuilderList() {
@@ -787,9 +787,9 @@ public final class AnimalViewDetailInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_AnimalViewDetailInfo.proto\032\021BDHAKJPIE" +
-      "PA.proto\"<\n\025_AnimalViewDetailInfo\022#\n\013BIG" +
-      "LJFPGMEC\030\240\234\001 \003(\0132\014.BDHAKJPIEPAB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "PA.proto\":\n\025_AnimalViewDetailInfo\022!\n\013BIG" +
+      "LJFPGMEC\030\001 \003(\0132\014.BDHAKJPIEPAB\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

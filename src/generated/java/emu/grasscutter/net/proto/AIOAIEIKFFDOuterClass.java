@@ -55,17 +55,17 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      * @return Whether the mNJFGIHFEPA field is set.
      */
     boolean hasMNJFGIHFEPA();
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      * @return The mNJFGIHFEPA.
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getMNJFGIHFEPA();
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      */
     emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getMNJFGIHFEPAOrBuilder();
 
@@ -118,7 +118,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>uint32 ACGFEKLLKKM = 20004;</code>
+     * <code>uint32 ACGFEKLLKKM = 5;</code>
      * @return The aCGFEKLLKKM.
      */
     int getACGFEKLLKKM();
@@ -210,10 +210,10 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       return cDMLMNAGMKJ_.get(index);
     }
 
-    public static final int MNJFGIHFEPA_FIELD_NUMBER = 20001;
+    public static final int MNJFGIHFEPA_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.CurrentPhase._CurrentPhase mNJFGIHFEPA_;
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      * @return Whether the mNJFGIHFEPA field is set.
      */
     @java.lang.Override
@@ -221,7 +221,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      * @return The mNJFGIHFEPA.
      */
     @java.lang.Override
@@ -229,7 +229,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       return mNJFGIHFEPA_ == null ? emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance() : mNJFGIHFEPA_;
     }
     /**
-     * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+     * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getMNJFGIHFEPAOrBuilder() {
@@ -318,10 +318,10 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       return gKPMNIPPOMG_.get(index);
     }
 
-    public static final int ACGFEKLLKKM_FIELD_NUMBER = 20004;
+    public static final int ACGFEKLLKKM_FIELD_NUMBER = 5;
     private int aCGFEKLLKKM_ = 0;
     /**
-     * <code>uint32 ACGFEKLLKKM = 20004;</code>
+     * <code>uint32 ACGFEKLLKKM = 5;</code>
      * @return The aCGFEKLLKKM.
      */
     @java.lang.Override
@@ -343,11 +343,14 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getMNJFGIHFEPA());
+      }
+      if (aCGFEKLLKKM_ != 0) {
+        output.writeUInt32(5, aCGFEKLLKKM_);
+      }
       for (int i = 0; i < cDMLMNAGMKJ_.size(); i++) {
         output.writeMessage(20000, cDMLMNAGMKJ_.get(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20001, getMNJFGIHFEPA());
       }
       for (int i = 0; i < cOMOLMAMDBB_.size(); i++) {
         output.writeMessage(20002, cOMOLMAMDBB_.get(i));
@@ -355,13 +358,18 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < gKPMNIPPOMG_.size(); i++) {
         output.writeMessage(20003, gKPMNIPPOMG_.get(i));
       }
-      if (aCGFEKLLKKM_ != 0) {
-        output.writeUInt32(20004, aCGFEKLLKKM_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getMNJFGIHFEPA());
+      }
+      if (aCGFEKLLKKM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, aCGFEKLLKKM_);
+      }
 
           {
             final int count = cDMLMNAGMKJ_.size();
@@ -371,10 +379,6 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 3 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getMNJFGIHFEPA());
-      }
 
           {
             final int count = cOMOLMAMDBB_.size();
@@ -393,10 +397,6 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 3 * count;
           }
-      if (aCGFEKLLKKM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, aCGFEKLLKKM_);
-      }
       return size;
     }
     @java.lang.Override
@@ -827,6 +827,18 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
+              case 10: {
+                input.readMessage(
+                    internalGetMNJFGIHFEPAFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 10
+              case 40: {
+                aCGFEKLLKKM_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 160002: {
                 emu.grasscutter.net.proto.BJNDIAIEGJJOuterClass.BJNDIAIEGJJ m =
                     input.readMessage(
@@ -840,13 +852,6 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetMNJFGIHFEPAFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160010
               case 160018: {
                 emu.grasscutter.net.proto.BECFBHPNDKDOuterClass.BECFBHPNDKD m =
                     input.readMessage(
@@ -873,11 +878,6 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 160026
-              case 160032: {
-                aCGFEKLLKKM_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160032
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1133,14 +1133,14 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> mNJFGIHFEPABuilder_;
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        * @return Whether the mNJFGIHFEPA field is set.
        */
       public boolean hasMNJFGIHFEPA() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        * @return The mNJFGIHFEPA.
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase getMNJFGIHFEPA() {
@@ -1151,7 +1151,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public Builder setMNJFGIHFEPA(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (mNJFGIHFEPABuilder_ == null) {
@@ -1165,7 +1165,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public Builder setMNJFGIHFEPA(
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder builderForValue) {
@@ -1179,7 +1179,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public Builder mergeMNJFGIHFEPA(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase value) {
         if (mNJFGIHFEPABuilder_ == null) {
@@ -1200,7 +1200,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public Builder clearMNJFGIHFEPA() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -1213,7 +1213,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder getMNJFGIHFEPABuilder() {
         bitField0_ |= 0x00000002;
@@ -1221,7 +1221,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetMNJFGIHFEPAFieldBuilder().getBuilder();
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       public emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder getMNJFGIHFEPAOrBuilder() {
         if (mNJFGIHFEPABuilder_ != null) {
@@ -1232,7 +1232,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>._CurrentPhase MNJFGIHFEPA = 20001;</code>
+       * <code>._CurrentPhase MNJFGIHFEPA = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CurrentPhase._CurrentPhase, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder, emu.grasscutter.net.proto.CurrentPhase._CurrentPhaseOrBuilder> 
@@ -1718,7 +1718,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
 
       private int aCGFEKLLKKM_ ;
       /**
-       * <code>uint32 ACGFEKLLKKM = 20004;</code>
+       * <code>uint32 ACGFEKLLKKM = 5;</code>
        * @return The aCGFEKLLKKM.
        */
       @java.lang.Override
@@ -1726,7 +1726,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return aCGFEKLLKKM_;
       }
       /**
-       * <code>uint32 ACGFEKLLKKM = 20004;</code>
+       * <code>uint32 ACGFEKLLKKM = 5;</code>
        * @param value The aCGFEKLLKKM to set.
        * @return This builder for chaining.
        */
@@ -1738,7 +1738,7 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 ACGFEKLLKKM = 20004;</code>
+       * <code>uint32 ACGFEKLLKKM = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearACGFEKLLKKM() {
@@ -1815,13 +1815,12 @@ public final class AIOAIEIKFFDOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021AIOAIEIKFFD.proto\032\021BDPJCGLCLJI.proto\032\021" +
       "BECFBHPNDKD.proto\032\021BJNDIAIEGJJ.proto\032\023_C" +
-      "urrentPhase.proto\"\272\001\n\013AIOAIEIKFFD\022#\n\013CDM" +
-      "LMNAGMKJ\030\240\234\001 \003(\0132\014.BJNDIAIEGJJ\022%\n\013MNJFGI" +
-      "HFEPA\030\241\234\001 \001(\0132\016._CurrentPhase\022#\n\013COMOLMA" +
-      "MDBB\030\242\234\001 \003(\0132\014.BECFBHPNDKD\022#\n\013GKPMNIPPOM" +
-      "G\030\243\234\001 \003(\0132\014.BDPJCGLCLJI\022\025\n\013ACGFEKLLKKM\030\244" +
-      "\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "urrentPhase.proto\"\266\001\n\013AIOAIEIKFFD\022#\n\013CDM" +
+      "LMNAGMKJ\030\240\234\001 \003(\0132\014.BJNDIAIEGJJ\022#\n\013MNJFGI" +
+      "HFEPA\030\001 \001(\0132\016._CurrentPhase\022#\n\013COMOLMAMD" +
+      "BB\030\242\234\001 \003(\0132\014.BECFBHPNDKD\022#\n\013GKPMNIPPOMG\030" +
+      "\243\234\001 \003(\0132\014.BDPJCGLCLJI\022\023\n\013ACGFEKLLKKM\030\005 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

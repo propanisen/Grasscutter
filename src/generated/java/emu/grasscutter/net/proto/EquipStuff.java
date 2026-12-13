@@ -31,25 +31,25 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB> 
         getIDAKLGDICPCList();
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB getIDAKLGDICPC(int index);
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     int getIDAKLGDICPCCount();
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder> 
         getIDAKLGDICPCOrBuilderList();
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder getIDAKLGDICPCOrBuilder(
         int index);
@@ -109,18 +109,18 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.EquipStuff._EquipStuff.class, emu.grasscutter.net.proto.EquipStuff._EquipStuff.Builder.class);
     }
 
-    public static final int IDAKLGDICPC_FIELD_NUMBER = 20000;
+    public static final int IDAKLGDICPC_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB> iDAKLGDICPC_;
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB> getIDAKLGDICPCList() {
       return iDAKLGDICPC_;
     }
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder> 
@@ -128,21 +128,21 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
       return iDAKLGDICPC_;
     }
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     @java.lang.Override
     public int getIDAKLGDICPCCount() {
       return iDAKLGDICPC_.size();
     }
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB getIDAKLGDICPC(int index) {
       return iDAKLGDICPC_.get(index);
     }
     /**
-     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+     * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder getIDAKLGDICPCOrBuilder(
@@ -187,7 +187,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < iDAKLGDICPC_.size(); i++) {
-        output.writeMessage(20000, iDAKLGDICPC_.get(i));
+        output.writeMessage(3, iDAKLGDICPC_.get(i));
       }
       if (bEKPAJHIHOJ_ != false) {
         output.writeBool(20001, bEKPAJHIHOJ_);
@@ -206,7 +206,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(iDAKLGDICPC_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       if (bEKPAJHIHOJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -529,7 +529,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 26: {
                 emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB m =
                     input.readMessage(
                         emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.parser(),
@@ -541,7 +541,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
                   iDAKLGDICPCBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 26
               case 160008: {
                 bEKPAJHIHOJ_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -582,7 +582,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder> iDAKLGDICPCBuilder_;
 
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB> getIDAKLGDICPCList() {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -592,7 +592,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public int getIDAKLGDICPCCount() {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -602,7 +602,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB getIDAKLGDICPC(int index) {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -612,7 +612,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder setIDAKLGDICPC(
           int index, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB value) {
@@ -627,7 +627,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder setIDAKLGDICPC(
           int index, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder builderForValue) {
@@ -641,7 +641,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder addIDAKLGDICPC(emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB value) {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -655,7 +655,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder addIDAKLGDICPC(
           int index, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB value) {
@@ -670,7 +670,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder addIDAKLGDICPC(
           emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder builderForValue) {
@@ -684,7 +684,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder addIDAKLGDICPC(
           int index, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder builderForValue) {
@@ -698,7 +698,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder addAllIDAKLGDICPC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB> values) {
@@ -713,7 +713,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder clearIDAKLGDICPC() {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -726,7 +726,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public Builder removeIDAKLGDICPC(int index) {
         if (iDAKLGDICPCBuilder_ == null) {
@@ -739,14 +739,14 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder getIDAKLGDICPCBuilder(
           int index) {
         return internalGetIDAKLGDICPCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder getIDAKLGDICPCOrBuilder(
           int index) {
@@ -756,7 +756,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOBOrBuilder> 
            getIDAKLGDICPCOrBuilderList() {
@@ -767,14 +767,14 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder addIDAKLGDICPCBuilder() {
         return internalGetIDAKLGDICPCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.getDefaultInstance());
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder addIDAKLGDICPCBuilder(
           int index) {
@@ -782,7 +782,7 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.getDefaultInstance());
       }
       /**
-       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 20000;</code>
+       * <code>repeated .FPCEOEFHGOB IDAKLGDICPC = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FPCEOEFHGOBOuterClass.FPCEOEFHGOB.Builder> 
            getIDAKLGDICPCBuilderList() {
@@ -932,11 +932,11 @@ public final class EquipStuff extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021_EquipStuff.proto\032\021FPCEOEFHGOB.proto\"`" +
-      "\n\013_EquipStuff\022#\n\013IDAKLGDICPC\030\240\234\001 \003(\0132\014.F" +
-      "PCEOEFHGOB\022\025\n\013BEKPAJHIHOJ\030\241\234\001 \001(\010\022\025\n\013MHD" +
-      "OFDCCPLH\030\242\234\001 \001(\010B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\021_EquipStuff.proto\032\021FPCEOEFHGOB.proto\"^" +
+      "\n\013_EquipStuff\022!\n\013IDAKLGDICPC\030\003 \003(\0132\014.FPC" +
+      "EOEFHGOB\022\025\n\013BEKPAJHIHOJ\030\241\234\001 \001(\010\022\025\n\013MHDOF" +
+      "DCCPLH\030\242\234\001 \001(\010B\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * Claims the bonus for finishing the day's four commissions.
  *
- * <p>A successful automatic claim also needs a confirmation when the player presses the button.
+ * <p>A bonus already taken today is answered with success and its item list again.
  */
 @Opcodes(PacketOpcodes.TakeDailyTaskScoreRewardReq)
 public class HandlerTakeDailyTaskScoreRewardReq extends PacketHandler {

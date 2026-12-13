@@ -31,17 +31,17 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      * @return Whether the bFLGEJHJKKC field is set.
      */
     boolean hasBFLGEJHJKKC();
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      * @return The bFLGEJHJKKC.
      */
     emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG getBFLGEJHJKKC();
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      */
     emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEGOrBuilder getBFLGEJHJKKCOrBuilder();
 
@@ -112,10 +112,10 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int BFLGEJHJKKC_FIELD_NUMBER = 20000;
+    public static final int BFLGEJHJKKC_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG bFLGEJHJKKC_;
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      * @return Whether the bFLGEJHJKKC field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      * @return The bFLGEJHJKKC.
      */
     @java.lang.Override
@@ -131,7 +131,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       return bFLGEJHJKKC_ == null ? emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.getDefaultInstance() : bFLGEJHJKKC_;
     }
     /**
-     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+     * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEGOrBuilder getBFLGEJHJKKCOrBuilder() {
@@ -209,7 +209,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(4, score_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getBFLGEJHJKKC());
+        output.writeMessage(5, getBFLGEJHJKKC());
       }
       getUnknownFields().writeTo(output);
     }
@@ -233,7 +233,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getBFLGEJHJKKC());
+          .computeMessageSize(5, getBFLGEJHJKKC());
       }
       return size;
     }
@@ -569,13 +569,13 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000010;
                 break;
               } // case 32
-              case 160002: {
+              case 42: {
                 input.readMessage(
                     internalGetBFLGEJHJKKCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -597,14 +597,14 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG, emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.Builder, emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEGOrBuilder> bFLGEJHJKKCBuilder_;
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        * @return Whether the bFLGEJHJKKC field is set.
        */
       public boolean hasBFLGEJHJKKC() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        * @return The bFLGEJHJKKC.
        */
       public emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG getBFLGEJHJKKC() {
@@ -615,7 +615,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public Builder setBFLGEJHJKKC(emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG value) {
         if (bFLGEJHJKKCBuilder_ == null) {
@@ -629,7 +629,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public Builder setBFLGEJHJKKC(
           emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public Builder mergeBFLGEJHJKKC(emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG value) {
         if (bFLGEJHJKKCBuilder_ == null) {
@@ -664,7 +664,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public Builder clearBFLGEJHJKKC() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -677,7 +677,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.Builder getBFLGEJHJKKCBuilder() {
         bitField0_ |= 0x00000001;
@@ -685,7 +685,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetBFLGEJHJKKCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       public emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEGOrBuilder getBFLGEJHJKKCOrBuilder() {
         if (bFLGEJHJKKCBuilder_ != null) {
@@ -696,7 +696,7 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 20000;</code>
+       * <code>.DBKDCMPAGEG BFLGEJHJKKC = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG, emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEG.Builder, emu.grasscutter.net.proto.DBKDCMPAGEGOuterClass.DBKDCMPAGEGOrBuilder> 
@@ -905,11 +905,11 @@ public final class NHCBLLBBFMIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021NHCBLLBBFMI.proto\032\021DBKDCMPAGEG.proto\"w" +
-      "\n\013NHCBLLBBFMI\022#\n\013BFLGEJHJKKC\030\240\234\001 \001(\0132\014.D" +
-      "BKDCMPAGEG\022\021\n\tis_finish\030\003 \001(\010\022\017\n\007is_open" +
-      "\030\002 \001(\010\022\020\n\010level_id\030\001 \001(\r\022\r\n\005score\030\004 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\021NHCBLLBBFMI.proto\032\021DBKDCMPAGEG.proto\"u" +
+      "\n\013NHCBLLBBFMI\022!\n\013BFLGEJHJKKC\030\005 \001(\0132\014.DBK" +
+      "DCMPAGEG\022\021\n\tis_finish\030\003 \001(\010\022\017\n\007is_open\030\002" +
+      " \001(\010\022\020\n\010level_id\030\001 \001(\r\022\r\n\005score\030\004 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,7 +31,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool CAMOAJLMJIO = 20000;</code>
+     * <code>bool CAMOAJLMJIO = 4;</code>
      * @return The cAMOAJLMJIO.
      */
     boolean getCAMOAJLMJIO();
@@ -96,10 +96,10 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.class, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder.class);
     }
 
-    public static final int CAMOAJLMJIO_FIELD_NUMBER = 20000;
+    public static final int CAMOAJLMJIO_FIELD_NUMBER = 4;
     private boolean cAMOAJLMJIO_ = false;
     /**
-     * <code>bool CAMOAJLMJIO = 20000;</code>
+     * <code>bool CAMOAJLMJIO = 4;</code>
      * @return The cAMOAJLMJIO.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(3, bestScore_);
       }
       if (cAMOAJLMJIO_ != false) {
-        output.writeBool(20000, cAMOAJLMJIO_);
+        output.writeBool(4, cAMOAJLMJIO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -184,7 +184,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (cAMOAJLMJIO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, cAMOAJLMJIO_);
+          .computeBoolSize(4, cAMOAJLMJIO_);
       }
       return size;
     }
@@ -484,11 +484,11 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 24
-              case 160000: {
+              case 32: {
                 cAMOAJLMJIO_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
 
       private boolean cAMOAJLMJIO_ ;
       /**
-       * <code>bool CAMOAJLMJIO = 20000;</code>
+       * <code>bool CAMOAJLMJIO = 4;</code>
        * @return The cAMOAJLMJIO.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
         return cAMOAJLMJIO_;
       }
       /**
-       * <code>bool CAMOAJLMJIO = 20000;</code>
+       * <code>bool CAMOAJLMJIO = 4;</code>
        * @param value The cAMOAJLMJIO to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool CAMOAJLMJIO = 20000;</code>
+       * <code>bool CAMOAJLMJIO = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCAMOAJLMJIO() {
@@ -699,10 +699,10 @@ public final class ANLGBIKALMFOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021ANLGBIKALMF.proto\"[\n\013ANLGBIKALMF\022\025\n\013CA" +
-      "MOAJLMJIO\030\240\234\001 \001(\010\022\017\n\007is_open\030\002 \001(\010\022\020\n\010st" +
-      "age_id\030\001 \001(\r\022\022\n\nbest_score\030\003 \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\021ANLGBIKALMF.proto\"Y\n\013ANLGBIKALMF\022\023\n\013CA" +
+      "MOAJLMJIO\030\004 \001(\010\022\017\n\007is_open\030\002 \001(\010\022\020\n\010stag" +
+      "e_id\030\001 \001(\r\022\022\n\nbest_score\030\003 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

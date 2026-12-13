@@ -130,11 +130,11 @@ public final class PlayerLoginRspOuterClass extends com.google.protobuf.Generate
         getClientSilenceMd5Bytes();
 
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     int getKKNBKGBLHDMCount();
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     boolean containsKKNBKGBLHDM(
         long key);
@@ -145,12 +145,12 @@ public final class PlayerLoginRspOuterClass extends com.google.protobuf.Generate
     java.util.Map<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
     getKKNBKGBLHDM();
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     java.util.Map<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
     getKKNBKGBLHDMMap();
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG getKKNBKGBLHDMOrDefault(
@@ -158,7 +158,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG getKKNBKGBLHDMOrDefa
         /* nullable */
 emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue);
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG getKKNBKGBLHDMOrThrow(
         long key);
@@ -570,7 +570,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20002:
+        case 265:
           return internalGetKKNBKGBLHDM();
         case 4:
           return internalGetAbilityHashMap();
@@ -835,7 +835,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue);
       }
     }
 
-    public static final int KKNBKGBLHDM_FIELD_NUMBER = 20002;
+    public static final int KKNBKGBLHDM_FIELD_NUMBER = 265;
     private static final class KKNBKGBLHDMDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> defaultEntry =
@@ -862,7 +862,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue);
       return internalGetKKNBKGBLHDM().getMap().size();
     }
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     @java.lang.Override
     public boolean containsKKNBKGBLHDM(
@@ -879,14 +879,14 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue);
       return getKKNBKGBLHDMMap();
     }
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> getKKNBKGBLHDMMap() {
       return internalGetKKNBKGBLHDM().getMap();
     }
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -900,7 +900,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+     * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG getKKNBKGBLHDMOrThrow(
@@ -1747,6 +1747,12 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 154, msg_);
       }
+      com.google.protobuf.GeneratedMessage
+        .serializeLongMapTo(
+          output,
+          internalGetKKNBKGBLHDM(),
+          KKNBKGBLHDMDefaultEntryHolder.defaultEntry,
+          265);
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(288, getLPFKKMMLFOP());
       }
@@ -1813,12 +1819,6 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getStopServerInfo());
       }
-      com.google.protobuf.GeneratedMessage
-        .serializeLongMapTo(
-          output,
-          internalGetKKNBKGBLHDM(),
-          KKNBKGBLHDMDefaultEntryHolder.defaultEntry,
-          20002);
       if (dPPKDPCKANP_ != 0) {
         output.writeUInt32(20004, dPPKDPCKANP_);
       }
@@ -1906,6 +1906,16 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(154, msg_);
       }
+      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> entry
+           : internalGetKKNBKGBLHDM().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
+        kKNBKGBLHDM__ = KKNBKGBLHDMDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(265, kKNBKGBLHDM__);
+      }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(288, getLPFKKMMLFOP());
@@ -1987,13 +1997,13 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(clientVersionSuffix_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(1792, clientVersionSuffix_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(registerCps_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1805, registerCps_);
-      }
       return size;
     }
     private int computeSerializedSize_1() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(registerCps_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1805, registerCps_);
+      }
       if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeDoubleSize(1852, totalTickTime_);
@@ -2001,16 +2011,6 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getStopServerInfo());
-      }
-      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> entry
-           : internalGetKKNBKGBLHDM().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
-        kKNBKGBLHDM__ = KKNBKGBLHDMDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20002, kKNBKGBLHDM__);
       }
       if (dPPKDPCKANP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -2421,7 +2421,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
+          case 265:
             return internalGetKKNBKGBLHDM();
           case 4:
             return internalGetAbilityHashMap();
@@ -2436,7 +2436,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
+          case 265:
             return internalGetMutableKKNBKGBLHDM();
           case 4:
             return internalGetMutableAbilityHashMap();
@@ -3069,6 +3069,15 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 1234
+              case 2122: {
+                com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
+                kKNBKGBLHDM__ = input.readMessage(
+                    KKNBKGBLHDMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableKKNBKGBLHDM().ensureBuilderMap().put(
+                    kKNBKGBLHDM__.getKey(), kKNBKGBLHDM__.getValue());
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 2122
               case 2306: {
                 input.readMessage(
                     internalGetLPFKKMMLFOPFieldBuilder().getBuilder(),
@@ -3202,15 +3211,6 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 160002
-              case 160018: {
-                com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG>
-                kKNBKGBLHDM__ = input.readMessage(
-                    KKNBKGBLHDMDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableKKNBKGBLHDM().ensureBuilderMap().put(
-                    kKNBKGBLHDM__.getKey(), kKNBKGBLHDM__.getValue());
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 160018
               case 160032: {
                 dPPKDPCKANP_ = input.readUInt32();
                 bitField0_ |= 0x01000000;
@@ -3987,7 +3987,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
         return internalGetKKNBKGBLHDM().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       @java.lang.Override
       public boolean containsKKNBKGBLHDM(
@@ -4004,14 +4004,14 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
         return getKKNBKGBLHDMMap();
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> getKKNBKGBLHDMMap() {
         return internalGetKKNBKGBLHDM().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -4024,7 +4024,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
         return map.containsKey(key) ? kKNBKGBLHDMConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG getKKNBKGBLHDMOrThrow(
@@ -4042,7 +4042,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       public Builder removeKKNBKGBLHDM(
           long key) {
@@ -4061,7 +4061,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
         return internalGetMutableKKNBKGBLHDM().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       public Builder putKKNBKGBLHDM(
           long key,
@@ -4074,7 +4074,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       public Builder putAllKKNBKGBLHDM(
           java.util.Map<java.lang.Long, emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG> values) {
@@ -4088,7 +4088,7 @@ emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 20002;</code>
+       * <code>map&lt;uint64, .MPGPEKAFHJG&gt; KKNBKGBLHDM = 265;</code>
        */
       public emu.grasscutter.net.proto.MPGPEKAFHJGOuterClass.MPGPEKAFHJG.Builder putKKNBKGBLHDMBuilderIfAbsent(
           long key) {
@@ -6342,46 +6342,46 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       "\021FNGEEAFJCDG.proto\032\026FeatureBlockInfo.pro" +
       "to\032\021MPGPEKAFHJG.proto\032\021NGKOPBGLDJM.proto" +
       "\032\026ResVersionConfig.proto\032\032ShortAbilityHa" +
-      "shPair.proto\032\024StopServerInfo.proto\"\350\013\n\016P" +
+      "shPair.proto\032\024StopServerInfo.proto\"\347\013\n\016P" +
       "layerLoginRsp\022\032\n\021next_resource_url\030\277\006 \001(" +
       "\t\022+\n\020stop_server_info\030\240\234\001 \001(\0132\017.StopServ" +
       "erInfo\022\014\n\003msg\030\232\001 \001(\t\022\023\n\013player_data\030\001 \001(" +
       "\014\022-\n\022res_version_config\030= \001(\0132\021.ResVersi" +
       "onConfig\022\"\n\013LPFKKMMLFOP\030\240\002 \001(\0132\014.NGKOPBG" +
       "LDJM\022\021\n\010birthday\030\323\n \001(\t\022\033\n\022client_silenc" +
-      "e_md5\030\265\003 \001(\t\0227\n\013KKNBKGBLHDM\030\242\234\001 \003(\0132 .Pl" +
-      "ayerLoginRsp.KKNBKGBLHDMEntry\022\023\n\nclient_" +
-      "md5\030\347\t \001(\t\0223\n\027next_res_version_config\030\271\n" +
-      " \001(\0132\021.ResVersionConfig\022\020\n\007sc_info\030\303\014 \001(" +
-      "\014\0226\n\026short_ability_hash_map\030\372\007 \003(\0132\025.Sho" +
-      "rtAbilityHashPair\022\020\n\010game_biz\030\003 \001(\t\022\036\n\025c" +
-      "lient_version_suffix\030\200\016 \001(\t\022\025\n\014country_c" +
-      "ode\030\364\003 \001(\t\022\025\n\014register_cps\030\215\016 \001(\t\022=\n\020abi" +
-      "lity_hash_map\030\004 \003(\0132#.PlayerLoginRsp.Abi" +
-      "lityHashMapEntry\022\"\n\013KJEMCDAJINF\030\326\003 \001(\0132\014" +
-      ".FNGEEAFJCDG\0223\n\027feature_block_info_list\030" +
-      "\256\004 \003(\0132\021.FeatureBlockInfo\022:\n\016block_info_" +
-      "map\030\302\t \003(\0132!.PlayerLoginRsp.BlockInfoMap" +
-      "Entry\022&\n\035client_silence_version_suffix\030\350" +
-      "\005 \001(\t\022\030\n\017total_tick_time\030\274\016 \001(\001\022\022\n\ntarge" +
-      "t_uid\030\006 \001(\r\022\025\n\013DPPKDPCKANP\030\244\234\001 \001(\r\022\031\n\021ab" +
-      "ility_hash_code\030\014 \001(\005\022\033\n\023client_data_ver" +
-      "sion\030\013 \001(\r\022\017\n\007retcode\030\010 \001(\005\022\024\n\nis_sc_ope" +
-      "n\030\245\234\001 \001(\010\022\024\n\013CGMBIAPFHGE\030\205\003 \001(\010\022\035\n\023is_us" +
-      "e_ability_hash\030\247\234\001 \001(\010\022\025\n\013GICKBBGJGCK\030\250\234" +
-      "\001 \001(\010\022\025\n\013JBEGCLMHOPF\030\251\234\001 \001(\r\022#\n\033client_s" +
-      "ilence_data_version\030\n \001(\r\022\024\n\013HPHGKOCDPJE" +
-      "\030\206\005 \001(\r\022\022\n\nis_relogin\030\016 \001(\010\022\025\n\013KLKDKMBAP" +
-      "GA\030\253\234\001 \001(\010\022\025\n\rplatform_type\030x \001(\r\022\021\n\010is_" +
-      "audit\030\307\004 \001(\010\022\025\n\013GHAJDNKLEDA\030\254\234\001 \001(\010\022\024\n\013M" +
-      "BPNFGLAJOG\030\232\003 \001(\010\022\025\n\013OEMHPIKBDMB\030\256\234\001 \001(\010" +
-      "\022\025\n\013HACEPFEEKGA\030\257\234\001 \001(\r\022\022\n\nlogin_rand\030\005 " +
-      "\001(\004\032@\n\020KKNBKGBLHDMEntry\022\013\n\003key\030\001 \001(\004\022\033\n\005" +
-      "value\030\002 \001(\0132\014.MPGPEKAFHJG:\0028\001\0325\n\023Ability" +
-      "HashMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005" +
-      ":\0028\001\032?\n\021BlockInfoMapEntry\022\013\n\003key\030\001 \001(\r\022\031" +
-      "\n\005value\030\002 \001(\0132\n.BlockInfo:\0028\001B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "e_md5\030\265\003 \001(\t\0226\n\013KKNBKGBLHDM\030\211\002 \003(\0132 .Pla" +
+      "yerLoginRsp.KKNBKGBLHDMEntry\022\023\n\nclient_m" +
+      "d5\030\347\t \001(\t\0223\n\027next_res_version_config\030\271\n " +
+      "\001(\0132\021.ResVersionConfig\022\020\n\007sc_info\030\303\014 \001(\014" +
+      "\0226\n\026short_ability_hash_map\030\372\007 \003(\0132\025.Shor" +
+      "tAbilityHashPair\022\020\n\010game_biz\030\003 \001(\t\022\036\n\025cl" +
+      "ient_version_suffix\030\200\016 \001(\t\022\025\n\014country_co" +
+      "de\030\364\003 \001(\t\022\025\n\014register_cps\030\215\016 \001(\t\022=\n\020abil" +
+      "ity_hash_map\030\004 \003(\0132#.PlayerLoginRsp.Abil" +
+      "ityHashMapEntry\022\"\n\013KJEMCDAJINF\030\326\003 \001(\0132\014." +
+      "FNGEEAFJCDG\0223\n\027feature_block_info_list\030\256" +
+      "\004 \003(\0132\021.FeatureBlockInfo\022:\n\016block_info_m" +
+      "ap\030\302\t \003(\0132!.PlayerLoginRsp.BlockInfoMapE" +
+      "ntry\022&\n\035client_silence_version_suffix\030\350\005" +
+      " \001(\t\022\030\n\017total_tick_time\030\274\016 \001(\001\022\022\n\ntarget" +
+      "_uid\030\006 \001(\r\022\025\n\013DPPKDPCKANP\030\244\234\001 \001(\r\022\031\n\021abi" +
+      "lity_hash_code\030\014 \001(\005\022\033\n\023client_data_vers" +
+      "ion\030\013 \001(\r\022\017\n\007retcode\030\010 \001(\005\022\024\n\nis_sc_open" +
+      "\030\245\234\001 \001(\010\022\024\n\013CGMBIAPFHGE\030\205\003 \001(\010\022\035\n\023is_use" +
+      "_ability_hash\030\247\234\001 \001(\010\022\025\n\013GICKBBGJGCK\030\250\234\001" +
+      " \001(\010\022\025\n\013JBEGCLMHOPF\030\251\234\001 \001(\r\022#\n\033client_si" +
+      "lence_data_version\030\n \001(\r\022\024\n\013HPHGKOCDPJE\030" +
+      "\206\005 \001(\r\022\022\n\nis_relogin\030\016 \001(\010\022\025\n\013KLKDKMBAPG" +
+      "A\030\253\234\001 \001(\010\022\025\n\rplatform_type\030x \001(\r\022\021\n\010is_a" +
+      "udit\030\307\004 \001(\010\022\025\n\013GHAJDNKLEDA\030\254\234\001 \001(\010\022\024\n\013MB" +
+      "PNFGLAJOG\030\232\003 \001(\010\022\025\n\013OEMHPIKBDMB\030\256\234\001 \001(\010\022" +
+      "\025\n\013HACEPFEEKGA\030\257\234\001 \001(\r\022\022\n\nlogin_rand\030\005 \001" +
+      "(\004\032@\n\020KKNBKGBLHDMEntry\022\013\n\003key\030\001 \001(\004\022\033\n\005v" +
+      "alue\030\002 \001(\0132\014.MPGPEKAFHJG:\0028\001\0325\n\023AbilityH" +
+      "ashMapEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:" +
+      "\0028\001\032?\n\021BlockInfoMapEntry\022\013\n\003key\030\001 \001(\r\022\031\n" +
+      "\005value\030\002 \001(\0132\n.BlockInfo:\0028\001B\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> 
         getLIFIMBEPICCList();
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getLIFIMBEPICC(int index);
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     int getLIFIMBEPICCCount();
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
         getLIFIMBEPICCOrBuilderList();
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getLIFIMBEPICCOrBuilder(
         int index);
@@ -145,18 +145,18 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.class, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder.class);
     }
 
-    public static final int LIFIMBEPICC_FIELD_NUMBER = 20000;
+    public static final int LIFIMBEPICC_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> lIFIMBEPICC_;
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getLIFIMBEPICCList() {
       return lIFIMBEPICC_;
     }
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
@@ -164,21 +164,21 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
       return lIFIMBEPICC_;
     }
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     @java.lang.Override
     public int getLIFIMBEPICCCount() {
       return lIFIMBEPICC_.size();
     }
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getLIFIMBEPICC(int index) {
       return lIFIMBEPICC_.get(index);
     }
     /**
-     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+     * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getLIFIMBEPICCOrBuilder(
@@ -298,7 +298,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         output.writeUInt32(5, levelId_);
       }
       for (int i = 0; i < lIFIMBEPICC_.size(); i++) {
-        output.writeMessage(20000, lIFIMBEPICC_.get(i));
+        output.writeMessage(6, lIFIMBEPICC_.get(i));
       }
       if (pAEIDOBHKMA_ != 0) {
         output.writeUInt32(20001, pAEIDOBHKMA_);
@@ -338,7 +338,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(lIFIMBEPICC_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       if (pAEIDOBHKMA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -754,7 +754,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000040;
                 break;
               } // case 40
-              case 160002: {
+              case 50: {
                 emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.parser(),
@@ -766,7 +766,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
                   lIFIMBEPICCBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 50
               case 160008: {
                 pAEIDOBHKMA_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -822,7 +822,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> lIFIMBEPICCBuilder_;
 
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getLIFIMBEPICCList() {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -832,7 +832,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public int getLIFIMBEPICCCount() {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -842,7 +842,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getLIFIMBEPICC(int index) {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -852,7 +852,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder setLIFIMBEPICC(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
@@ -867,7 +867,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder setLIFIMBEPICC(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -881,7 +881,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder addLIFIMBEPICC(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -895,7 +895,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder addLIFIMBEPICC(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
@@ -910,7 +910,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder addLIFIMBEPICC(
           emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -924,7 +924,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder addLIFIMBEPICC(
           int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
@@ -938,7 +938,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder addAllLIFIMBEPICC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> values) {
@@ -953,7 +953,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder clearLIFIMBEPICC() {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -966,7 +966,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public Builder removeLIFIMBEPICC(int index) {
         if (lIFIMBEPICCBuilder_ == null) {
@@ -979,14 +979,14 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder getLIFIMBEPICCBuilder(
           int index) {
         return internalGetLIFIMBEPICCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getLIFIMBEPICCOrBuilder(
           int index) {
@@ -996,7 +996,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
            getLIFIMBEPICCOrBuilderList() {
@@ -1007,14 +1007,14 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addLIFIMBEPICCBuilder() {
         return internalGetLIFIMBEPICCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addLIFIMBEPICCBuilder(
           int index) {
@@ -1022,7 +1022,7 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 20000;</code>
+       * <code>repeated .ShowAvatarInfo LIFIMBEPICC = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder> 
            getLIFIMBEPICCBuilderList() {
@@ -1365,13 +1365,13 @@ public final class MLHLODGBHKMOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021MLHLODGBHKM.proto\032\024ShowAvatarInfo.prot" +
-      "o\"\336\001\n\013MLHLODGBHKM\022&\n\013LIFIMBEPICC\030\240\234\001 \003(\013" +
-      "2\017.ShowAvatarInfo\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis" +
-      "_finish\030\003 \001(\010\022\025\n\013PAEIDOBHKMA\030\241\234\001 \001(\r\022\025\n\013" +
-      "FCJFGPBEEKD\030\242\234\001 \001(\r\022\025\n\013PBBBLFJECID\030\243\234\001 \001" +
-      "(\r\022\020\n\010level_id\030\005 \001(\r\022\025\n\013GHNIABHCKPO\030\244\234\001 " +
-      "\001(\r\022\025\n\013MLIINJCDNGJ\030\245\234\001 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "o\"\334\001\n\013MLHLODGBHKM\022$\n\013LIFIMBEPICC\030\006 \003(\0132\017" +
+      ".ShowAvatarInfo\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_f" +
+      "inish\030\003 \001(\010\022\025\n\013PAEIDOBHKMA\030\241\234\001 \001(\r\022\025\n\013FC" +
+      "JFGPBEEKD\030\242\234\001 \001(\r\022\025\n\013PBBBLFJECID\030\243\234\001 \001(\r" +
+      "\022\020\n\010level_id\030\005 \001(\r\022\025\n\013GHNIABHCKPO\030\244\234\001 \001(" +
+      "\r\022\025\n\013MLIINJCDNGJ\030\245\234\001 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

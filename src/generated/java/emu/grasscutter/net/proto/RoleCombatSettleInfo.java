@@ -31,41 +31,41 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB> 
         getHMINJJJIEBBList();
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB getHMINJJJIEBB(int index);
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     int getHMINJJJIEBBCount();
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder> 
         getHMINJJJIEBBOrBuilderList();
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder getHMINJJJIEBBOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @return A list containing the hFDHOLOKLJK.
      */
     java.util.List<java.lang.Long> getHFDHOLOKLJKList();
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @return The count of hFDHOLOKLJK.
      */
     int getHFDHOLOKLJKCount();
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @param index The index of the element to return.
      * @return The hFDHOLOKLJK at the given index.
      */
@@ -89,34 +89,34 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     long getAvatarGuidList(int index);
 
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @return A list containing the kNCAOGIMIJJ.
      */
     java.util.List<java.lang.Integer> getKNCAOGIMIJJList();
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @return The count of kNCAOGIMIJJ.
      */
     int getKNCAOGIMIJJCount();
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @param index The index of the element to return.
      * @return The kNCAOGIMIJJ at the given index.
      */
     int getKNCAOGIMIJJ(int index);
 
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      * @return Whether the nAMEIDCGGIF field is set.
      */
     boolean hasNAMEIDCGGIF();
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      * @return The nAMEIDCGGIF.
      */
     emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH getNAMEIDCGGIF();
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      */
     emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder getNAMEIDCGGIFOrBuilder();
 
@@ -127,7 +127,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     boolean getFBHFAMPKPPK();
 
     /**
-     * <code>bool INIDHGHIOOO = 20005;</code>
+     * <code>bool INIDHGHIOOO = 14;</code>
      * @return The iNIDHGHIOOO.
      */
     boolean getINIDHGHIOOO();
@@ -145,18 +145,18 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     int getCoinNum();
 
     /**
-     * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+     * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
      * @return The enum numeric value on the wire for pEENJAIFAEN.
      */
     int getPEENJAIFAENValue();
     /**
-     * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+     * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
      * @return The pEENJAIFAEN.
      */
     emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA getPEENJAIFAEN();
 
     /**
-     * <code>uint32 GBNCKPFLFIM = 20007;</code>
+     * <code>uint32 GBNCKPFLFIM = 15;</code>
      * @return The gBNCKPFLFIM.
      */
     int getGBNCKPFLFIM();
@@ -215,18 +215,18 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int HMINJJJIEBB_FIELD_NUMBER = 20000;
+    public static final int HMINJJJIEBB_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB> hMINJJJIEBB_;
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB> getHMINJJJIEBBList() {
       return hMINJJJIEBB_;
     }
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder> 
@@ -234,21 +234,21 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return hMINJJJIEBB_;
     }
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     @java.lang.Override
     public int getHMINJJJIEBBCount() {
       return hMINJJJIEBB_.size();
     }
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB getHMINJJJIEBB(int index) {
       return hMINJJJIEBB_.get(index);
     }
     /**
-     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+     * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder getHMINJJJIEBBOrBuilder(
@@ -256,12 +256,12 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return hMINJJJIEBB_.get(index);
     }
 
-    public static final int HFDHOLOKLJK_FIELD_NUMBER = 20001;
+    public static final int HFDHOLOKLJK_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList hFDHOLOKLJK_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @return A list containing the hFDHOLOKLJK.
      */
     @java.lang.Override
@@ -270,14 +270,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return hFDHOLOKLJK_;
     }
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @return The count of hFDHOLOKLJK.
      */
     public int getHFDHOLOKLJKCount() {
       return hFDHOLOKLJK_.size();
     }
     /**
-     * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+     * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
      * @param index The index of the element to return.
      * @return The hFDHOLOKLJK at the given index.
      */
@@ -316,12 +316,12 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int KNCAOGIMIJJ_FIELD_NUMBER = 20002;
+    public static final int KNCAOGIMIJJ_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList kNCAOGIMIJJ_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @return A list containing the kNCAOGIMIJJ.
      */
     @java.lang.Override
@@ -330,14 +330,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return kNCAOGIMIJJ_;
     }
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @return The count of kNCAOGIMIJJ.
      */
     public int getKNCAOGIMIJJCount() {
       return kNCAOGIMIJJ_.size();
     }
     /**
-     * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+     * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
      * @param index The index of the element to return.
      * @return The kNCAOGIMIJJ at the given index.
      */
@@ -346,10 +346,10 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     }
     private int kNCAOGIMIJJMemoizedSerializedSize = -1;
 
-    public static final int NAMEIDCGGIF_FIELD_NUMBER = 20003;
+    public static final int NAMEIDCGGIF_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH nAMEIDCGGIF_;
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      * @return Whether the nAMEIDCGGIF field is set.
      */
     @java.lang.Override
@@ -357,7 +357,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      * @return The nAMEIDCGGIF.
      */
     @java.lang.Override
@@ -365,7 +365,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return nAMEIDCGGIF_ == null ? emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.getDefaultInstance() : nAMEIDCGGIF_;
     }
     /**
-     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+     * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder getNAMEIDCGGIFOrBuilder() {
@@ -383,10 +383,10 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return fBHFAMPKPPK_;
     }
 
-    public static final int INIDHGHIOOO_FIELD_NUMBER = 20005;
+    public static final int INIDHGHIOOO_FIELD_NUMBER = 14;
     private boolean iNIDHGHIOOO_ = false;
     /**
-     * <code>bool INIDHGHIOOO = 20005;</code>
+     * <code>bool INIDHGHIOOO = 14;</code>
      * @return The iNIDHGHIOOO.
      */
     @java.lang.Override
@@ -416,17 +416,17 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return coinNum_;
     }
 
-    public static final int PEENJAIFAEN_FIELD_NUMBER = 20006;
+    public static final int PEENJAIFAEN_FIELD_NUMBER = 9;
     private int pEENJAIFAEN_ = 0;
     /**
-     * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+     * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
      * @return The enum numeric value on the wire for pEENJAIFAEN.
      */
     @java.lang.Override public int getPEENJAIFAENValue() {
       return pEENJAIFAEN_;
     }
     /**
-     * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+     * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
      * @return The pEENJAIFAEN.
      */
     @java.lang.Override public emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA getPEENJAIFAEN() {
@@ -434,10 +434,10 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       return result == null ? emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.UNRECOGNIZED : result;
     }
 
-    public static final int GBNCKPFLFIM_FIELD_NUMBER = 20007;
+    public static final int GBNCKPFLFIM_FIELD_NUMBER = 15;
     private int gBNCKPFLFIM_ = 0;
     /**
-     * <code>uint32 GBNCKPFLFIM = 20007;</code>
+     * <code>uint32 GBNCKPFLFIM = 15;</code>
      * @return The gBNCKPFLFIM.
      */
     @java.lang.Override
@@ -471,14 +471,30 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getNAMEIDCGGIF());
+      }
+      if (getKNCAOGIMIJJList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(kNCAOGIMIJJMemoizedSerializedSize);
+      }
+      for (int i = 0; i < kNCAOGIMIJJ_.size(); i++) {
+        output.writeUInt32NoTag(kNCAOGIMIJJ_.getInt(i));
+      }
       if (fBHFAMPKPPK_ != false) {
         output.writeBool(4, fBHFAMPKPPK_);
+      }
+      for (int i = 0; i < hMINJJJIEBB_.size(); i++) {
+        output.writeMessage(5, hMINJJJIEBB_.get(i));
       }
       if (difficultyId_ != 0) {
         output.writeUInt32(6, difficultyId_);
       }
       if (coinNum_ != 0) {
         output.writeUInt32(7, coinNum_);
+      }
+      if (pEENJAIFAEN_ != emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.NBMAFDLIACA_NONE.getNumber()) {
+        output.writeEnum(9, pEENJAIFAEN_);
       }
       if (getAvatarGuidListList().size() > 0) {
         output.writeUInt32NoTag(90);
@@ -490,43 +506,54 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       if (useTime_ != 0) {
         output.writeUInt32(12, useTime_);
       }
-      for (int i = 0; i < hMINJJJIEBB_.size(); i++) {
-        output.writeMessage(20000, hMINJJJIEBB_.get(i));
-      }
       if (getHFDHOLOKLJKList().size() > 0) {
-        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(hFDHOLOKLJKMemoizedSerializedSize);
       }
       for (int i = 0; i < hFDHOLOKLJK_.size(); i++) {
         output.writeUInt64NoTag(hFDHOLOKLJK_.getLong(i));
       }
-      if (getKNCAOGIMIJJList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(kNCAOGIMIJJMemoizedSerializedSize);
-      }
-      for (int i = 0; i < kNCAOGIMIJJ_.size(); i++) {
-        output.writeUInt32NoTag(kNCAOGIMIJJ_.getInt(i));
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20003, getNAMEIDCGGIF());
-      }
       if (iNIDHGHIOOO_ != false) {
-        output.writeBool(20005, iNIDHGHIOOO_);
-      }
-      if (pEENJAIFAEN_ != emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.NBMAFDLIACA_NONE.getNumber()) {
-        output.writeEnum(20006, pEENJAIFAEN_);
+        output.writeBool(14, iNIDHGHIOOO_);
       }
       if (gBNCKPFLFIM_ != 0) {
-        output.writeUInt32(20007, gBNCKPFLFIM_);
+        output.writeUInt32(15, gBNCKPFLFIM_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getNAMEIDCGGIF());
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < kNCAOGIMIJJ_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(kNCAOGIMIJJ_.getInt(i));
+        }
+        size += dataSize;
+        if (!getKNCAOGIMIJJList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        kNCAOGIMIJJMemoizedSerializedSize = dataSize;
+      }
       if (fBHFAMPKPPK_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(4, fBHFAMPKPPK_);
       }
+
+          {
+            final int count = hMINJJJIEBB_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(hMINJJJIEBB_.get(i));
+            }
+            size += 1 * count;
+          }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, difficultyId_);
@@ -534,6 +561,10 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       if (coinNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, coinNum_);
+      }
+      if (pEENJAIFAEN_ != emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.NBMAFDLIACA_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, pEENJAIFAEN_);
       }
       {
         int dataSize = 0;
@@ -553,15 +584,6 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, useTime_);
       }
-
-          {
-            final int count = hMINJJJIEBB_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(hMINJJJIEBB_.get(i));
-            }
-            size += 3 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < hFDHOLOKLJK_.size(); i++) {
@@ -570,41 +592,19 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
         size += dataSize;
         if (!getHFDHOLOKLJKList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         hFDHOLOKLJKMemoizedSerializedSize = dataSize;
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < kNCAOGIMIJJ_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kNCAOGIMIJJ_.getInt(i));
-        }
-        size += dataSize;
-        if (!getKNCAOGIMIJJList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        kNCAOGIMIJJMemoizedSerializedSize = dataSize;
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20003, getNAMEIDCGGIF());
-      }
       if (iNIDHGHIOOO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, iNIDHGHIOOO_);
-      }
-      if (pEENJAIFAEN_ != emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.NBMAFDLIACA_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20006, pEENJAIFAEN_);
+          .computeBoolSize(14, iNIDHGHIOOO_);
       }
       if (gBNCKPFLFIM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20007, gBNCKPFLFIM_);
+          .computeUInt32Size(15, gBNCKPFLFIM_);
       }
       return size;
     }
@@ -1071,11 +1071,47 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
+              case 18: {
+                input.readMessage(
+                    internalGetNAMEIDCGGIFFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 18
+              case 24: {
+                int v = input.readUInt32();
+                ensureKNCAOGIMIJJIsMutable();
+                kNCAOGIMIJJ_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKNCAOGIMIJJIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kNCAOGIMIJJ_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
               case 32: {
                 fBHFAMPKPPK_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 32
+              case 42: {
+                emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.parser(),
+                        extensionRegistry);
+                if (hMINJJJIEBBBuilder_ == null) {
+                  ensureHMINJJJIEBBIsMutable();
+                  hMINJJJIEBB_.add(m);
+                } else {
+                  hMINJJJIEBBBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
               case 48: {
                 difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
@@ -1086,6 +1122,11 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000100;
                 break;
               } // case 56
+              case 72: {
+                pEENJAIFAEN_ = input.readEnum();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 72
               case 88: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
@@ -1107,26 +1148,13 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000800;
                 break;
               } // case 96
-              case 160002: {
-                emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.parser(),
-                        extensionRegistry);
-                if (hMINJJJIEBBBuilder_ == null) {
-                  ensureHMINJJJIEBBIsMutable();
-                  hMINJJJIEBB_.add(m);
-                } else {
-                  hMINJJJIEBBBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160002
-              case 160008: {
+              case 104: {
                 long v = input.readUInt64();
                 ensureHFDHOLOKLJKIsMutable();
                 hFDHOLOKLJK_.addLong(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureHFDHOLOKLJKIsMutable();
@@ -1135,45 +1163,17 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureKNCAOGIMIJJIsMutable();
-                kNCAOGIMIJJ_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureKNCAOGIMIJJIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  kNCAOGIMIJJ_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
-              case 160026: {
-                input.readMessage(
-                    internalGetNAMEIDCGGIFFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160026
-              case 160040: {
+              } // case 106
+              case 112: {
                 iNIDHGHIOOO_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160040
-              case 160048: {
-                pEENJAIFAEN_ = input.readEnum();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 160048
-              case 160056: {
+              } // case 112
+              case 120: {
                 gBNCKPFLFIM_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 160056
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1204,7 +1204,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder> hMINJJJIEBBBuilder_;
 
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB> getHMINJJJIEBBList() {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1214,7 +1214,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public int getHMINJJJIEBBCount() {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1224,7 +1224,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB getHMINJJJIEBB(int index) {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1234,7 +1234,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder setHMINJJJIEBB(
           int index, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB value) {
@@ -1249,7 +1249,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder setHMINJJJIEBB(
           int index, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder builderForValue) {
@@ -1263,7 +1263,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder addHMINJJJIEBB(emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB value) {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1277,7 +1277,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder addHMINJJJIEBB(
           int index, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB value) {
@@ -1292,7 +1292,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder addHMINJJJIEBB(
           emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder builderForValue) {
@@ -1306,7 +1306,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder addHMINJJJIEBB(
           int index, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder builderForValue) {
@@ -1320,7 +1320,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder addAllHMINJJJIEBB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB> values) {
@@ -1335,7 +1335,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder clearHMINJJJIEBB() {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1348,7 +1348,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public Builder removeHMINJJJIEBB(int index) {
         if (hMINJJJIEBBBuilder_ == null) {
@@ -1361,14 +1361,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder getHMINJJJIEBBBuilder(
           int index) {
         return internalGetHMINJJJIEBBFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder getHMINJJJIEBBOrBuilder(
           int index) {
@@ -1378,7 +1378,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHBOrBuilder> 
            getHMINJJJIEBBOrBuilderList() {
@@ -1389,14 +1389,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder addHMINJJJIEBBBuilder() {
         return internalGetHMINJJJIEBBFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.getDefaultInstance());
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder addHMINJJJIEBBBuilder(
           int index) {
@@ -1404,7 +1404,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.getDefaultInstance());
       }
       /**
-       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 20000;</code>
+       * <code>repeated .IGNEGGFGNHB HMINJJJIEBB = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.IGNEGGFGNHBOuterClass.IGNEGGFGNHB.Builder> 
            getHMINJJJIEBBBuilderList() {
@@ -1433,7 +1433,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @return A list containing the hFDHOLOKLJK.
        */
       public java.util.List<java.lang.Long>
@@ -1442,14 +1442,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return hFDHOLOKLJK_;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @return The count of hFDHOLOKLJK.
        */
       public int getHFDHOLOKLJKCount() {
         return hFDHOLOKLJK_.size();
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @param index The index of the element to return.
        * @return The hFDHOLOKLJK at the given index.
        */
@@ -1457,7 +1457,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return hFDHOLOKLJK_.getLong(index);
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @param index The index to set the value at.
        * @param value The hFDHOLOKLJK to set.
        * @return This builder for chaining.
@@ -1472,7 +1472,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @param value The hFDHOLOKLJK to add.
        * @return This builder for chaining.
        */
@@ -1485,7 +1485,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @param values The hFDHOLOKLJK to add.
        * @return This builder for chaining.
        */
@@ -1499,7 +1499,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint64 HFDHOLOKLJK = 20001;</code>
+       * <code>repeated uint64 HFDHOLOKLJK = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearHFDHOLOKLJK() {
@@ -1601,7 +1601,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @return A list containing the kNCAOGIMIJJ.
        */
       public java.util.List<java.lang.Integer>
@@ -1610,14 +1610,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return kNCAOGIMIJJ_;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @return The count of kNCAOGIMIJJ.
        */
       public int getKNCAOGIMIJJCount() {
         return kNCAOGIMIJJ_.size();
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @param index The index of the element to return.
        * @return The kNCAOGIMIJJ at the given index.
        */
@@ -1625,7 +1625,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return kNCAOGIMIJJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @param index The index to set the value at.
        * @param value The kNCAOGIMIJJ to set.
        * @return This builder for chaining.
@@ -1640,7 +1640,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @param value The kNCAOGIMIJJ to add.
        * @return This builder for chaining.
        */
@@ -1653,7 +1653,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @param values The kNCAOGIMIJJ to add.
        * @return This builder for chaining.
        */
@@ -1667,7 +1667,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 KNCAOGIMIJJ = 20002;</code>
+       * <code>repeated uint32 KNCAOGIMIJJ = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearKNCAOGIMIJJ() {
@@ -1681,14 +1681,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.Builder, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder> nAMEIDCGGIFBuilder_;
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        * @return Whether the nAMEIDCGGIF field is set.
        */
       public boolean hasNAMEIDCGGIF() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        * @return The nAMEIDCGGIF.
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH getNAMEIDCGGIF() {
@@ -1699,7 +1699,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public Builder setNAMEIDCGGIF(emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH value) {
         if (nAMEIDCGGIFBuilder_ == null) {
@@ -1713,7 +1713,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public Builder setNAMEIDCGGIF(
           emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.Builder builderForValue) {
@@ -1727,7 +1727,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public Builder mergeNAMEIDCGGIF(emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH value) {
         if (nAMEIDCGGIFBuilder_ == null) {
@@ -1748,7 +1748,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public Builder clearNAMEIDCGGIF() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -1761,7 +1761,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.Builder getNAMEIDCGGIFBuilder() {
         bitField0_ |= 0x00000010;
@@ -1769,7 +1769,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return internalGetNAMEIDCGGIFFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       public emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder getNAMEIDCGGIFOrBuilder() {
         if (nAMEIDCGGIFBuilder_ != null) {
@@ -1780,7 +1780,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 20003;</code>
+       * <code>.DIGMMKNOMJH NAMEIDCGGIF = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJH.Builder, emu.grasscutter.net.proto.DIGMMKNOMJHOuterClass.DIGMMKNOMJHOrBuilder> 
@@ -1830,7 +1830,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
 
       private boolean iNIDHGHIOOO_ ;
       /**
-       * <code>bool INIDHGHIOOO = 20005;</code>
+       * <code>bool INIDHGHIOOO = 14;</code>
        * @return The iNIDHGHIOOO.
        */
       @java.lang.Override
@@ -1838,7 +1838,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return iNIDHGHIOOO_;
       }
       /**
-       * <code>bool INIDHGHIOOO = 20005;</code>
+       * <code>bool INIDHGHIOOO = 14;</code>
        * @param value The iNIDHGHIOOO to set.
        * @return This builder for chaining.
        */
@@ -1850,7 +1850,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool INIDHGHIOOO = 20005;</code>
+       * <code>bool INIDHGHIOOO = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearINIDHGHIOOO() {
@@ -1926,14 +1926,14 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int pEENJAIFAEN_ = 0;
       /**
-       * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+       * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
        * @return The enum numeric value on the wire for pEENJAIFAEN.
        */
       @java.lang.Override public int getPEENJAIFAENValue() {
         return pEENJAIFAEN_;
       }
       /**
-       * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+       * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
        * @param value The enum numeric value on the wire for pEENJAIFAEN to set.
        * @return This builder for chaining.
        */
@@ -1944,7 +1944,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+       * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
        * @return The pEENJAIFAEN.
        */
       @java.lang.Override
@@ -1953,7 +1953,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return result == null ? emu.grasscutter.net.proto.NBMAFDLIACAOuterClass.NBMAFDLIACA.UNRECOGNIZED : result;
       }
       /**
-       * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+       * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
        * @param value The pEENJAIFAEN to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1966,7 +1966,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.NBMAFDLIACA PEENJAIFAEN = 20006;</code>
+       * <code>.NBMAFDLIACA PEENJAIFAEN = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPEENJAIFAEN() {
@@ -1978,7 +1978,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int gBNCKPFLFIM_ ;
       /**
-       * <code>uint32 GBNCKPFLFIM = 20007;</code>
+       * <code>uint32 GBNCKPFLFIM = 15;</code>
        * @return The gBNCKPFLFIM.
        */
       @java.lang.Override
@@ -1986,7 +1986,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return gBNCKPFLFIM_;
       }
       /**
-       * <code>uint32 GBNCKPFLFIM = 20007;</code>
+       * <code>uint32 GBNCKPFLFIM = 15;</code>
        * @param value The gBNCKPFLFIM to set.
        * @return This builder for chaining.
        */
@@ -1998,7 +1998,7 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 GBNCKPFLFIM = 20007;</code>
+       * <code>uint32 GBNCKPFLFIM = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGBNCKPFLFIM() {
@@ -2107,16 +2107,16 @@ public final class RoleCombatSettleInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_RoleCombatSettleInfo.proto\032\021DIGMMKNOM" +
       "JH.proto\032\021IGNEGGFGNHB.proto\032\021NBMAFDLIACA" +
-      ".proto\"\314\002\n\025_RoleCombatSettleInfo\022#\n\013HMIN" +
-      "JJJIEBB\030\240\234\001 \003(\0132\014.IGNEGGFGNHB\022\025\n\013HFDHOLO" +
-      "KLJK\030\241\234\001 \003(\004\022\030\n\020avatar_guid_list\030\013 \003(\004\022\025" +
-      "\n\013KNCAOGIMIJJ\030\242\234\001 \003(\r\022#\n\013NAMEIDCGGIF\030\243\234\001" +
-      " \001(\0132\014.DIGMMKNOMJH\022\023\n\013FBHFAMPKPPK\030\004 \001(\010\022" +
-      "\025\n\013INIDHGHIOOO\030\245\234\001 \001(\010\022\025\n\rdifficulty_id\030" +
-      "\006 \001(\r\022\020\n\010coin_num\030\007 \001(\r\022#\n\013PEENJAIFAEN\030\246" +
-      "\234\001 \001(\0162\014.NBMAFDLIACA\022\025\n\013GBNCKPFLFIM\030\247\234\001 " +
-      "\001(\r\022\020\n\010use_time\030\014 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      ".proto\"\276\002\n\025_RoleCombatSettleInfo\022!\n\013HMIN" +
+      "JJJIEBB\030\005 \003(\0132\014.IGNEGGFGNHB\022\023\n\013HFDHOLOKL" +
+      "JK\030\r \003(\004\022\030\n\020avatar_guid_list\030\013 \003(\004\022\023\n\013KN" +
+      "CAOGIMIJJ\030\003 \003(\r\022!\n\013NAMEIDCGGIF\030\002 \001(\0132\014.D" +
+      "IGMMKNOMJH\022\023\n\013FBHFAMPKPPK\030\004 \001(\010\022\023\n\013INIDH" +
+      "GHIOOO\030\016 \001(\010\022\025\n\rdifficulty_id\030\006 \001(\r\022\020\n\010c" +
+      "oin_num\030\007 \001(\r\022!\n\013PEENJAIFAEN\030\t \001(\0162\014.NBM" +
+      "AFDLIACA\022\023\n\013GBNCKPFLFIM\030\017 \001(\r\022\020\n\010use_tim" +
+      "e\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

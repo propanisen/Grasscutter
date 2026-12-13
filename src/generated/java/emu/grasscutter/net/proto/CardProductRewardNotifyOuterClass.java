@@ -43,7 +43,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         getProductIdBytes();
 
     /**
-     * <code>bool OABOKBGPEHG = 20000;</code>
+     * <code>bool OABOKBGPEHG = 8;</code>
      * @return The oABOKBGPEHG.
      */
     boolean getOABOKBGPEHG();
@@ -142,10 +142,10 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       }
     }
 
-    public static final int OABOKBGPEHG_FIELD_NUMBER = 20000;
+    public static final int OABOKBGPEHG_FIELD_NUMBER = 8;
     private boolean oABOKBGPEHG_ = false;
     /**
-     * <code>bool OABOKBGPEHG = 20000;</code>
+     * <code>bool OABOKBGPEHG = 8;</code>
      * @return The oABOKBGPEHG.
      */
     @java.lang.Override
@@ -195,11 +195,11 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 7, productId_);
       }
+      if (oABOKBGPEHG_ != false) {
+        output.writeBool(8, oABOKBGPEHG_);
+      }
       if (hcoin_ != 0) {
         output.writeUInt32(14, hcoin_);
-      }
-      if (oABOKBGPEHG_ != false) {
-        output.writeBool(20000, oABOKBGPEHG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -212,13 +212,13 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(productId_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(7, productId_);
       }
+      if (oABOKBGPEHG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, oABOKBGPEHG_);
+      }
       if (hcoin_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, hcoin_);
-      }
-      if (oABOKBGPEHG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, oABOKBGPEHG_);
       }
       return size;
     }
@@ -514,16 +514,16 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
                 bitField0_ |= 0x00000001;
                 break;
               } // case 58
+              case 64: {
+                oABOKBGPEHG_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               case 112: {
                 hcoin_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 112
-              case 160000: {
-                oABOKBGPEHG_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -615,7 +615,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
 
       private boolean oABOKBGPEHG_ ;
       /**
-       * <code>bool OABOKBGPEHG = 20000;</code>
+       * <code>bool OABOKBGPEHG = 8;</code>
        * @return The oABOKBGPEHG.
        */
       @java.lang.Override
@@ -623,7 +623,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return oABOKBGPEHG_;
       }
       /**
-       * <code>bool OABOKBGPEHG = 20000;</code>
+       * <code>bool OABOKBGPEHG = 8;</code>
        * @param value The oABOKBGPEHG to set.
        * @return This builder for chaining.
        */
@@ -635,7 +635,7 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool OABOKBGPEHG = 20000;</code>
+       * <code>bool OABOKBGPEHG = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearOABOKBGPEHG() {
@@ -774,11 +774,11 @@ public final class CardProductRewardNotifyOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035CardProductRewardNotify.proto\"h\n\027CardP" +
-      "roductRewardNotify\022\022\n\nproduct_id\030\007 \001(\t\022\025" +
-      "\n\013OABOKBGPEHG\030\240\234\001 \001(\010\022\r\n\005hcoin\030\016 \001(\r\022\023\n\013" +
-      "remain_days\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\035CardProductRewardNotify.proto\"f\n\027CardP" +
+      "roductRewardNotify\022\022\n\nproduct_id\030\007 \001(\t\022\023" +
+      "\n\013OABOKBGPEHG\030\010 \001(\010\022\r\n\005hcoin\030\016 \001(\r\022\023\n\013re" +
+      "main_days\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

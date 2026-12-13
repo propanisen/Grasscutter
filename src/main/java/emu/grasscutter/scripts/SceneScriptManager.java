@@ -1050,8 +1050,19 @@ public class SceneScriptManager {
 
     public List<EntityMonster> getMonstersInGroupSuite(
             SceneGroupInstance groupInstance, SceneSuite suite) {
+        return this.getMonstersInGroupSuite(groupInstance, suite, true);
+    }
+
+    /**
+     * @param questAreaApplies False for a suite a group script adds on purpose (AddExtraGroupSuite):
+     *     a seal battle or challenge started next to a quest target is part of what the player is
+     *     doing there, not an open-world spawn the quest-area rule is meant to keep away.
+     */
+    private List<EntityMonster> getMonstersInGroupSuite(
+            SceneGroupInstance groupInstance, SceneSuite suite, boolean questAreaApplies) {
         var group = groupInstance.getLuaGroup();
-        var questArea = this.questAreaFor(group);
+        var questArea =
+                questAreaApplies ? this.questAreaFor(group) : QuestAreaMonsterFilter.none();
         return suite.sceneMonsters.stream()
                 .filter(m -> {
                     var entity = scene.getEntityByConfigId(m.config_id, group.id);
@@ -1081,13 +1092,26 @@ public class SceneScriptManager {
 
     public void addGroupSuite(
             SceneGroupInstance groupInstance, SceneSuite suite, List<GameEntity> entities) {
+        this.addGroupSuite(groupInstance, suite, entities, true);
+    }
+
+    /** A suite a group script adds itself (AddExtraGroupSuite); see getMonstersInGroupSuite. */
+    public void addExtraGroupSuite(SceneGroupInstance groupInstance, SceneSuite suite) {
+        this.addGroupSuite(groupInstance, suite, null, false);
+    }
+
+    private void addGroupSuite(
+            SceneGroupInstance groupInstance,
+            SceneSuite suite,
+            List<GameEntity> entities,
+            boolean questAreaApplies) {
         // we added trigger first
         registerTrigger(suite.sceneTriggers);
 
         var group = groupInstance.getLuaGroup();
         var toCreate = new ArrayList<GameEntity>();
         toCreate.addAll(getGadgetsInGroupSuite(groupInstance, suite));
-        toCreate.addAll(getMonstersInGroupSuite(groupInstance, suite));
+        toCreate.addAll(getMonstersInGroupSuite(groupInstance, suite, questAreaApplies));
         if (entities != null) entities.addAll(toCreate);
         else this.addEntities(toCreate);
 

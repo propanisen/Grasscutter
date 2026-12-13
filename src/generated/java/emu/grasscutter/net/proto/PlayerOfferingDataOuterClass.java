@@ -48,11 +48,11 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     int getTakenLevelRewardList(int index);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     int getTakenRandomLevelRewardMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     boolean containsTakenRandomLevelRewardMap(
         int key);
@@ -63,18 +63,18 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getTakenRandomLevelRewardMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getTakenRandomLevelRewardMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     int getTakenRandomLevelRewardMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     int getTakenRandomLevelRewardMapOrThrow(
         int key);
@@ -160,7 +160,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
+        case 2:
           return internalGetTakenRandomLevelRewardMap();
         default:
           throw new RuntimeException(
@@ -245,7 +245,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     }
     private int takenLevelRewardListMemoizedSerializedSize = -1;
 
-    public static final int TAKEN_RANDOM_LEVEL_REWARD_MAP_FIELD_NUMBER = 20000;
+    public static final int TAKEN_RANDOM_LEVEL_REWARD_MAP_FIELD_NUMBER = 2;
     private static final class TakenRandomLevelRewardMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -272,7 +272,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return internalGetTakenRandomLevelRewardMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     @java.lang.Override
     public boolean containsTakenRandomLevelRewardMap(
@@ -289,14 +289,14 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return getTakenRandomLevelRewardMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMapMap() {
       return internalGetTakenRandomLevelRewardMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     @java.lang.Override
     public int getTakenRandomLevelRewardMapOrDefault(
@@ -308,7 +308,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
      */
     @java.lang.Override
     public int getTakenRandomLevelRewardMapOrThrow(
@@ -412,6 +412,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetTakenRandomLevelRewardMap(),
+          TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry,
+          2);
       if (isFirstInteract_ != false) {
         output.writeBool(5, isFirstInteract_);
       }
@@ -434,16 +440,20 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       if (detailCase_ == 571) {
         output.writeMessage(571, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
       }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetTakenRandomLevelRewardMap(),
-          TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry,
-          20000);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetTakenRandomLevelRewardMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        takenRandomLevelRewardMap__ = TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(2, takenRandomLevelRewardMap__);
+      }
       if (isFirstInteract_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, isFirstInteract_);
@@ -477,16 +487,6 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       if (detailCase_ == 571) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(571, (emu.grasscutter.net.proto.OfferingPariDetailData._OfferingPariDetailData) detail_);
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetTakenRandomLevelRewardMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        takenRandomLevelRewardMap__ = TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, takenRandomLevelRewardMap__);
       }
       return size;
     }
@@ -683,7 +683,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
+          case 2:
             return internalGetTakenRandomLevelRewardMap();
           default:
             throw new RuntimeException(
@@ -694,7 +694,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
+          case 2:
             return internalGetMutableTakenRandomLevelRewardMap();
           default:
             throw new RuntimeException(
@@ -870,6 +870,15 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
+              case 18: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                takenRandomLevelRewardMap__ = input.readMessage(
+                    TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableTakenRandomLevelRewardMap().getMutableMap().put(
+                    takenRandomLevelRewardMap__.getKey(), takenRandomLevelRewardMap__.getValue());
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               case 40: {
                 isFirstInteract_ = input.readBool();
                 bitField0_ |= 0x00000010;
@@ -913,15 +922,6 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
                 detailCase_ = 571;
                 break;
               } // case 4570
-              case 160002: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                takenRandomLevelRewardMap__ = input.readMessage(
-                    TakenRandomLevelRewardMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableTakenRandomLevelRewardMap().getMutableMap().put(
-                    takenRandomLevelRewardMap__.getKey(), takenRandomLevelRewardMap__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1065,7 +1065,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return internalGetTakenRandomLevelRewardMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       @java.lang.Override
       public boolean containsTakenRandomLevelRewardMap(
@@ -1082,14 +1082,14 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return getTakenRandomLevelRewardMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getTakenRandomLevelRewardMapMap() {
         return internalGetTakenRandomLevelRewardMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       @java.lang.Override
       public int getTakenRandomLevelRewardMapOrDefault(
@@ -1101,7 +1101,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       @java.lang.Override
       public int getTakenRandomLevelRewardMapOrThrow(
@@ -1121,7 +1121,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       public Builder removeTakenRandomLevelRewardMap(
           int key) {
@@ -1140,7 +1140,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return internalGetMutableTakenRandomLevelRewardMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       public Builder putTakenRandomLevelRewardMap(
           int key,
@@ -1153,7 +1153,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; taken_random_level_reward_map = 2;</code>
        */
       public Builder putAllTakenRandomLevelRewardMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -1502,17 +1502,17 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030PlayerOfferingData.proto\032\035_OfferingPar" +
-      "iDetailData.proto\"\367\002\n\022PlayerOfferingData" +
-      "\022\037\n\027taken_level_reward_list\030\017 \003(\r\022[\n\035tak" +
-      "en_random_level_reward_map\030\240\234\001 \003(\01322.Pla" +
-      "yerOfferingData.TakenRandomLevelRewardMa" +
-      "pEntry\022\r\n\005level\030\013 \001(\r\022\023\n\013offering_id\030\007 \001" +
-      "(\r\022\031\n\021is_first_interact\030\005 \001(\010\022\030\n\020is_new_" +
-      "max_level\030\016 \001(\010\022>\n\031offering_pari_detail_" +
-      "data\030\273\004 \001(\0132\030._OfferingPariDetailDataH\000\032" +
-      "@\n\036TakenRandomLevelRewardMapEntry\022\013\n\003key" +
-      "\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\010\n\006detailB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "iDetailData.proto\"\365\002\n\022PlayerOfferingData" +
+      "\022\037\n\027taken_level_reward_list\030\017 \003(\r\022Y\n\035tak" +
+      "en_random_level_reward_map\030\002 \003(\01322.Playe" +
+      "rOfferingData.TakenRandomLevelRewardMapE" +
+      "ntry\022\r\n\005level\030\013 \001(\r\022\023\n\013offering_id\030\007 \001(\r" +
+      "\022\031\n\021is_first_interact\030\005 \001(\010\022\030\n\020is_new_ma" +
+      "x_level\030\016 \001(\010\022>\n\031offering_pari_detail_da" +
+      "ta\030\273\004 \001(\0132\030._OfferingPariDetailDataH\000\032@\n" +
+      "\036TakenRandomLevelRewardMapEntry\022\013\n\003key\030\001" +
+      " \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\010\n\006detailB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

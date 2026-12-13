@@ -43,7 +43,7 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
     boolean getIsFinished();
 
     /**
-     * <code>uint32 JBOONGMFCAO = 20000;</code>
+     * <code>uint32 JBOONGMFCAO = 4;</code>
      * @return The jBOONGMFCAO.
      */
     int getJBOONGMFCAO();
@@ -124,10 +124,10 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
       return isFinished_;
     }
 
-    public static final int JBOONGMFCAO_FIELD_NUMBER = 20000;
+    public static final int JBOONGMFCAO_FIELD_NUMBER = 4;
     private int jBOONGMFCAO_ = 0;
     /**
-     * <code>uint32 JBOONGMFCAO = 20000;</code>
+     * <code>uint32 JBOONGMFCAO = 4;</code>
      * @return The jBOONGMFCAO.
      */
     @java.lang.Override
@@ -180,11 +180,11 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
       if (isOpen_ != false) {
         output.writeBool(3, isOpen_);
       }
+      if (jBOONGMFCAO_ != 0) {
+        output.writeUInt32(4, jBOONGMFCAO_);
+      }
       if (difficulty_ != 0) {
         output.writeUInt32(5, difficulty_);
-      }
-      if (jBOONGMFCAO_ != 0) {
-        output.writeUInt32(20000, jBOONGMFCAO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -202,13 +202,13 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isOpen_);
       }
+      if (jBOONGMFCAO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, jBOONGMFCAO_);
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, difficulty_);
-      }
-      if (jBOONGMFCAO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, jBOONGMFCAO_);
       }
       return size;
     }
@@ -519,16 +519,16 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 24
+              case 32: {
+                jBOONGMFCAO_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
               case 40: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 160000: {
-                jBOONGMFCAO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -612,7 +612,7 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
 
       private int jBOONGMFCAO_ ;
       /**
-       * <code>uint32 JBOONGMFCAO = 20000;</code>
+       * <code>uint32 JBOONGMFCAO = 4;</code>
        * @return The jBOONGMFCAO.
        */
       @java.lang.Override
@@ -620,7 +620,7 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
         return jBOONGMFCAO_;
       }
       /**
-       * <code>uint32 JBOONGMFCAO = 20000;</code>
+       * <code>uint32 JBOONGMFCAO = 4;</code>
        * @param value The jBOONGMFCAO to set.
        * @return This builder for chaining.
        */
@@ -632,7 +632,7 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 JBOONGMFCAO = 20000;</code>
+       * <code>uint32 JBOONGMFCAO = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearJBOONGMFCAO() {
@@ -771,11 +771,11 @@ public final class BPCBGKJBBMOOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BPCBGKJBBMO.proto\"p\n\013BPCBGKJBBMO\022\017\n\007is" +
-      "_open\030\003 \001(\010\022\023\n\013is_finished\030\002 \001(\010\022\025\n\013JBOO" +
-      "NGMFCAO\030\240\234\001 \001(\r\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndif" +
-      "ficulty\030\005 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\021BPCBGKJBBMO.proto\"n\n\013BPCBGKJBBMO\022\017\n\007is" +
+      "_open\030\003 \001(\010\022\023\n\013is_finished\030\002 \001(\010\022\023\n\013JBOO" +
+      "NGMFCAO\030\004 \001(\r\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndiffi" +
+      "culty\030\005 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

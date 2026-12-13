@@ -31,25 +31,25 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL> 
         getEPPLNKCAPHJList();
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL getEPPLNKCAPHJ(int index);
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     int getEPPLNKCAPHJCount();
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder> 
         getEPPLNKCAPHJOrBuilderList();
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder getEPPLNKCAPHJOrBuilder(
         int index);
@@ -67,7 +67,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
     int getGNHNOINLCFC();
 
     /**
-     * <code>float NDAPJMNKOGL = 20003;</code>
+     * <code>float NDAPJMNKOGL = 3;</code>
      * @return The nDAPJMNKOGL.
      */
     float getNDAPJMNKOGL();
@@ -115,18 +115,18 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MonsterBase._MonsterBase.class, emu.grasscutter.net.proto.MonsterBase._MonsterBase.Builder.class);
     }
 
-    public static final int EPPLNKCAPHJ_FIELD_NUMBER = 20000;
+    public static final int EPPLNKCAPHJ_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL> ePPLNKCAPHJ_;
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL> getEPPLNKCAPHJList() {
       return ePPLNKCAPHJ_;
     }
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder> 
@@ -134,21 +134,21 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
       return ePPLNKCAPHJ_;
     }
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     @java.lang.Override
     public int getEPPLNKCAPHJCount() {
       return ePPLNKCAPHJ_.size();
     }
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL getEPPLNKCAPHJ(int index) {
       return ePPLNKCAPHJ_.get(index);
     }
     /**
-     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+     * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder getEPPLNKCAPHJOrBuilder(
@@ -178,10 +178,10 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
       return gNHNOINLCFC_;
     }
 
-    public static final int NDAPJMNKOGL_FIELD_NUMBER = 20003;
+    public static final int NDAPJMNKOGL_FIELD_NUMBER = 3;
     private float nDAPJMNKOGL_ = 0F;
     /**
-     * <code>float NDAPJMNKOGL = 20003;</code>
+     * <code>float NDAPJMNKOGL = 3;</code>
      * @return The nDAPJMNKOGL.
      */
     @java.lang.Override
@@ -203,8 +203,11 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (java.lang.Float.floatToRawIntBits(nDAPJMNKOGL_) != 0) {
+        output.writeFloat(3, nDAPJMNKOGL_);
+      }
       for (int i = 0; i < ePPLNKCAPHJ_.size(); i++) {
-        output.writeMessage(20000, ePPLNKCAPHJ_.get(i));
+        output.writeMessage(4, ePPLNKCAPHJ_.get(i));
       }
       if (nLACIAJDIGD_ != 0) {
         output.writeUInt32(20001, nLACIAJDIGD_);
@@ -212,13 +215,14 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
       if (gNHNOINLCFC_ != 0) {
         output.writeUInt32(20002, gNHNOINLCFC_);
       }
-      if (java.lang.Float.floatToRawIntBits(nDAPJMNKOGL_) != 0) {
-        output.writeFloat(20003, nDAPJMNKOGL_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (java.lang.Float.floatToRawIntBits(nDAPJMNKOGL_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, nDAPJMNKOGL_);
+      }
 
           {
             final int count = ePPLNKCAPHJ_.size();
@@ -226,7 +230,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(ePPLNKCAPHJ_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       if (nLACIAJDIGD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -235,10 +239,6 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
       if (gNHNOINLCFC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20002, gNHNOINLCFC_);
-      }
-      if (java.lang.Float.floatToRawIntBits(nDAPJMNKOGL_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20003, nDAPJMNKOGL_);
       }
       return size;
     }
@@ -564,7 +564,12 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 29: {
+                nDAPJMNKOGL_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 29
+              case 34: {
                 emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL m =
                     input.readMessage(
                         emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.parser(),
@@ -576,7 +581,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
                   ePPLNKCAPHJBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 34
               case 160008: {
                 nLACIAJDIGD_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -587,11 +592,6 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 160016
-              case 160029: {
-                nDAPJMNKOGL_ = input.readFloat();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160029
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -622,7 +622,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder> ePPLNKCAPHJBuilder_;
 
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL> getEPPLNKCAPHJList() {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -632,7 +632,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public int getEPPLNKCAPHJCount() {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -642,7 +642,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL getEPPLNKCAPHJ(int index) {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -652,7 +652,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder setEPPLNKCAPHJ(
           int index, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL value) {
@@ -667,7 +667,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder setEPPLNKCAPHJ(
           int index, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder builderForValue) {
@@ -681,7 +681,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder addEPPLNKCAPHJ(emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL value) {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -695,7 +695,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder addEPPLNKCAPHJ(
           int index, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL value) {
@@ -710,7 +710,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder addEPPLNKCAPHJ(
           emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder builderForValue) {
@@ -724,7 +724,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder addEPPLNKCAPHJ(
           int index, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder builderForValue) {
@@ -738,7 +738,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder addAllEPPLNKCAPHJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL> values) {
@@ -753,7 +753,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder clearEPPLNKCAPHJ() {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -766,7 +766,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public Builder removeEPPLNKCAPHJ(int index) {
         if (ePPLNKCAPHJBuilder_ == null) {
@@ -779,14 +779,14 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder getEPPLNKCAPHJBuilder(
           int index) {
         return internalGetEPPLNKCAPHJFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder getEPPLNKCAPHJOrBuilder(
           int index) {
@@ -796,7 +796,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBLOrBuilder> 
            getEPPLNKCAPHJOrBuilderList() {
@@ -807,14 +807,14 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder addEPPLNKCAPHJBuilder() {
         return internalGetEPPLNKCAPHJFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.getDefaultInstance());
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder addEPPLNKCAPHJBuilder(
           int index) {
@@ -822,7 +822,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.getDefaultInstance());
       }
       /**
-       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 20000;</code>
+       * <code>repeated .DJNNMCLAEBL EPPLNKCAPHJ = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.DJNNMCLAEBLOuterClass.DJNNMCLAEBL.Builder> 
            getEPPLNKCAPHJBuilderList() {
@@ -909,7 +909,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
 
       private float nDAPJMNKOGL_ ;
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @return The nDAPJMNKOGL.
        */
       @java.lang.Override
@@ -917,7 +917,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return nDAPJMNKOGL_;
       }
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @param value The nDAPJMNKOGL to set.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>float NDAPJMNKOGL = 20003;</code>
+       * <code>float NDAPJMNKOGL = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNDAPJMNKOGL() {
@@ -1005,10 +1005,10 @@ public final class MonsterBase extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\022_MonsterBase.proto\032\021DJNNMCLAEBL.proto\"" +
-      "x\n\014_MonsterBase\022#\n\013EPPLNKCAPHJ\030\240\234\001 \003(\0132\014" +
-      ".DJNNMCLAEBL\022\025\n\013NLACIAJDIGD\030\241\234\001 \001(\r\022\025\n\013G" +
-      "NHNOINLCFC\030\242\234\001 \001(\r\022\025\n\013NDAPJMNKOGL\030\243\234\001 \001(" +
-      "\002B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "t\n\014_MonsterBase\022!\n\013EPPLNKCAPHJ\030\004 \003(\0132\014.D" +
+      "JNNMCLAEBL\022\025\n\013NLACIAJDIGD\030\241\234\001 \001(\r\022\025\n\013GNH" +
+      "NOINLCFC\030\242\234\001 \001(\r\022\023\n\013NDAPJMNKOGL\030\003 \001(\002B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo> 
         getLevelDataInfoListList();
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo getLevelDataInfoList(int index);
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     int getLevelDataInfoListCount();
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder> 
         getLevelDataInfoListOrBuilderList();
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder getLevelDataInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EffigyChallengeV4DetailInfo._EffigyChallengeV4DetailInfo.class, emu.grasscutter.net.proto.EffigyChallengeV4DetailInfo._EffigyChallengeV4DetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_DATA_INFO_LIST_FIELD_NUMBER = 20000;
+    public static final int LEVEL_DATA_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo> levelDataInfoList_;
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo> getLevelDataInfoListList() {
       return levelDataInfoList_;
     }
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
       return levelDataInfoList_;
     }
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelDataInfoListCount() {
       return levelDataInfoList_.size();
     }
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo getLevelDataInfoList(int index) {
       return levelDataInfoList_.get(index);
     }
     /**
-     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+     * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder getLevelDataInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelDataInfoList_.size(); i++) {
-        output.writeMessage(20000, levelDataInfoList_.get(i));
+        output.writeMessage(1, levelDataInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(levelDataInfoList_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.parser(),
@@ -469,7 +469,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
                   levelDataInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder> levelDataInfoListBuilder_;
 
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo> getLevelDataInfoListList() {
         if (levelDataInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public int getLevelDataInfoListCount() {
         if (levelDataInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo getLevelDataInfoList(int index) {
         if (levelDataInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder setLevelDataInfoList(
           int index, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo value) {
@@ -545,7 +545,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder setLevelDataInfoList(
           int index, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder addLevelDataInfoList(emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo value) {
         if (levelDataInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder addLevelDataInfoList(
           int index, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo value) {
@@ -588,7 +588,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder addLevelDataInfoList(
           emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder addLevelDataInfoList(
           int index, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder addAllLevelDataInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo> values) {
@@ -631,7 +631,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder clearLevelDataInfoList() {
         if (levelDataInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public Builder removeLevelDataInfoList(int index) {
         if (levelDataInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder getLevelDataInfoListBuilder(
           int index) {
         return internalGetLevelDataInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder getLevelDataInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfoOrBuilder> 
            getLevelDataInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder addLevelDataInfoListBuilder() {
         return internalGetLevelDataInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder addLevelDataInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 20000;</code>
+       * <code>repeated .EffigyChallengeV4LevelDataInfo level_data_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EffigyChallengeV4LevelDataInfoOuterClass.EffigyChallengeV4LevelDataInfo.Builder> 
            getLevelDataInfoListBuilderList() {
@@ -787,11 +787,11 @@ public final class EffigyChallengeV4DetailInfo extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\"_EffigyChallengeV4DetailInfo.proto\032$Ef" +
-      "figyChallengeV4LevelDataInfo.proto\"_\n\034_E" +
-      "ffigyChallengeV4DetailInfo\022?\n\024level_data" +
-      "_info_list\030\240\234\001 \003(\0132\037.EffigyChallengeV4Le" +
-      "velDataInfoB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "figyChallengeV4LevelDataInfo.proto\"]\n\034_E" +
+      "ffigyChallengeV4DetailInfo\022=\n\024level_data" +
+      "_info_list\030\001 \003(\0132\037.EffigyChallengeV4Leve" +
+      "lDataInfoB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,7 +31,7 @@ import java.util.regex.Pattern;
  */
 public final class QuestAreaMonsterFilter {
     /** Default metres around a quest group in which open-world monsters are not spawned. */
-    public static final double DEFAULT_RADIUS = 200.0;
+    public static final double DEFAULT_RADIUS = 100.0;
 
     private static final Pattern NUMBER = Pattern.compile("\\d{9}");
     private static final QuestAreaMonsterFilter NONE =

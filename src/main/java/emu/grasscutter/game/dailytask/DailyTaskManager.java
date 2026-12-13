@@ -819,13 +819,8 @@ public class DailyTaskManager {
             return;
         }
 
-        /*
-         * If this kill finished commission #4, award the daily completion
-         * bonus immediately. Until the proper Katheryne/claim proto is
-         * identified, this acts as the server-side equivalent of claiming it.
-         */
-        this.tryAutoClaimScoreReward();
-
+        // The four-commission bonus is claimed at Katheryne (TakeDailyTaskScoreRewardReq, 7.2 cmd
+        // 20001, as in the 7.2 protocol dump), as on the live game; it is not handed out here.
         DailyTaskGroupLifecycle.progressChanged(this, scene, groupId);
         this.save();
         this.syncAll();
@@ -1035,12 +1030,6 @@ public class DailyTaskManager {
             this.unloadTaskGroups(this.player.getScene(), task);
         }
 
-        /*
-         * /dt finish should behave exactly like a naturally completed
-         * commission with regard to the four-task completion bonus.
-         */
-        this.tryAutoClaimScoreReward();
-
         this.save();
         this.syncAll();
 
@@ -1061,7 +1050,7 @@ public class DailyTaskManager {
         }
     }
 
-    private boolean tryAutoClaimScoreReward() {
+    private boolean grantScoreReward() {
         if (this.player == null || !this.hasCurrentBoard()) {
             return false;
         }
@@ -1079,7 +1068,7 @@ public class DailyTaskManager {
         if (!this.grantPreviewReward(rewardId, ActionReason.DailyTaskScore)) {
             Grasscutter.getLogger()
                     .warn(
-                            "[DailyTask] Failed to automatically grant the four-commission reward {} to UID {}.",
+                            "[DailyTask] Failed to grant the four-commission reward {} to UID {}.",
                             rewardId,
                             this.player.getUid());
 
@@ -1091,7 +1080,7 @@ public class DailyTaskManager {
 
         Grasscutter.getLogger()
                 .info(
-                        "[DailyTask] Automatically granted four-commission reward {} to UID {}.",
+                        "[DailyTask] Granted four-commission reward {} to UID {}.",
                         rewardId,
                         this.player.getUid());
 
@@ -1109,9 +1098,8 @@ public class DailyTaskManager {
     }
 
     /**
-     * The items the four-commission bonus pays out. The reward is granted automatically the moment
-     * the fourth commission is finished, but the client still asks for it and wants the list back
-     * to show, so this reads the same preview the grant used.
+     * The items the four-commission bonus pays out. The client shows this list after the player
+     * claims the bonus at Katheryne, so it reads the same preview the grant uses.
      */
     public List<ItemParamData> getScoreRewardItems() {
         RewardPreviewData reward = GameData.getRewardPreviewDataMap().get(this.getScoreRewardId());
@@ -1126,7 +1114,7 @@ public class DailyTaskManager {
     }
 
     public synchronized boolean claimScoreReward() {
-        if (!this.tryAutoClaimScoreReward()) {
+        if (!this.grantScoreReward()) {
             return false;
         }
 

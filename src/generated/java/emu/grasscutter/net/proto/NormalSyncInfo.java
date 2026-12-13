@@ -31,17 +31,17 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      * @return Whether the bFKACDGIBAI field is set.
      */
     boolean hasBFKACDGIBAI();
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      * @return The bFKACDGIBAI.
      */
     emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getBFKACDGIBAI();
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      */
     emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int BFKACDGIBAI_FIELD_NUMBER = 20000;
+    public static final int BFKACDGIBAI_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF bFKACDGIBAI_;
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      * @return Whether the bFKACDGIBAI field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      * @return The bFKACDGIBAI.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       return bFKACDGIBAI_ == null ? emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance() : bFKACDGIBAI_;
     }
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder() {
@@ -129,7 +129,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getBFKACDGIBAI());
+        output.writeMessage(1, getBFKACDGIBAI());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getBFKACDGIBAI());
+          .computeMessageSize(1, getBFKACDGIBAI());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 input.readMessage(
                     internalGetBFKACDGIBAIFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> bFKACDGIBAIBuilder_;
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        * @return Whether the bFKACDGIBAI field is set.
        */
       public boolean hasBFKACDGIBAI() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        * @return The bFKACDGIBAI.
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getBFKACDGIBAI() {
@@ -453,7 +453,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public Builder setBFKACDGIBAI(emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
         if (bFKACDGIBAIBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public Builder setBFKACDGIBAI(
           emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public Builder mergeBFKACDGIBAI(emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
         if (bFKACDGIBAIBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public Builder clearBFKACDGIBAI() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder getBFKACDGIBAIBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         return internalGetBFKACDGIBAIFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder() {
         if (bFKACDGIBAIBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.IHPAJHCDDIF BFKACDGIBAI = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> 
@@ -616,9 +616,9 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_NormalSyncInfo.proto\032\021IHPAJHCDDIF.pro" +
-      "to\"6\n\017_NormalSyncInfo\022#\n\013BFKACDGIBAI\030\240\234\001" +
-      " \001(\0132\014.IHPAJHCDDIFB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "to\"4\n\017_NormalSyncInfo\022!\n\013BFKACDGIBAI\030\001 \001" +
+      "(\0132\014.IHPAJHCDDIFB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

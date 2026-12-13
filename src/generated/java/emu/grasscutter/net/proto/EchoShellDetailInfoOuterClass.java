@@ -89,17 +89,17 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     int getTakenRewardList(int index);
 
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @return A list containing the mBGIBFEEOLH.
      */
     java.util.List<java.lang.Integer> getMBGIBFEEOLHList();
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @return The count of mBGIBFEEOLH.
      */
     int getMBGIBFEEOLHCount();
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @param index The index of the element to return.
      * @return The mBGIBFEEOLH at the given index.
      */
@@ -252,12 +252,12 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     }
     private int takenRewardListMemoizedSerializedSize = -1;
 
-    public static final int MBGIBFEEOLH_FIELD_NUMBER = 20001;
+    public static final int MBGIBFEEOLH_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mBGIBFEEOLH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @return A list containing the mBGIBFEEOLH.
      */
     @java.lang.Override
@@ -266,14 +266,14 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       return mBGIBFEEOLH_;
     }
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @return The count of mBGIBFEEOLH.
      */
     public int getMBGIBFEEOLHCount() {
       return mBGIBFEEOLH_.size();
     }
     /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+     * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
      * @param index The index of the element to return.
      * @return The mBGIBFEEOLH at the given index.
      */
@@ -315,7 +315,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         output.writeMessage(3, summerTimeDungeonList_.get(i));
       }
       if (getMBGIBFEEOLHList().size() > 0) {
-        output.writeUInt32NoTag(160010);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(mBGIBFEEOLHMemoizedSerializedSize);
       }
       for (int i = 0; i < mBGIBFEEOLH_.size(); i++) {
@@ -370,7 +370,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         }
         size += dataSize;
         if (!getMBGIBFEEOLHList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -776,13 +776,13 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
                 }
                 break;
               } // case 26
-              case 160008: {
+              case 32: {
                 int v = input.readUInt32();
                 ensureMBGIBFEEOLHIsMutable();
                 mBGIBFEEOLH_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMBGIBFEEOLHIsMutable();
@@ -791,7 +791,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1219,7 +1219,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @return A list containing the mBGIBFEEOLH.
        */
       public java.util.List<java.lang.Integer>
@@ -1228,14 +1228,14 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return mBGIBFEEOLH_;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @return The count of mBGIBFEEOLH.
        */
       public int getMBGIBFEEOLHCount() {
         return mBGIBFEEOLH_.size();
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @param index The index of the element to return.
        * @return The mBGIBFEEOLH at the given index.
        */
@@ -1243,7 +1243,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return mBGIBFEEOLH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @param index The index to set the value at.
        * @param value The mBGIBFEEOLH to set.
        * @return This builder for chaining.
@@ -1258,7 +1258,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @param value The mBGIBFEEOLH to add.
        * @return This builder for chaining.
        */
@@ -1271,7 +1271,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @param values The mBGIBFEEOLH to add.
        * @return This builder for chaining.
        */
@@ -1285,7 +1285,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 MBGIBFEEOLH = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMBGIBFEEOLH() {
@@ -1361,12 +1361,12 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031EchoShellDetailInfo.proto\032\033SummerTimeD" +
-      "ungeonInfo.proto\"\226\001\n\023EchoShellDetailInfo" +
+      "ungeonInfo.proto\"\224\001\n\023EchoShellDetailInfo" +
       "\022\023\n\013FHIALFGIKKC\030\002 \003(\r\0228\n\030summer_time_dun" +
       "geon_list\030\003 \003(\0132\026.SummerTimeDungeonInfo\022" +
-      "\031\n\021taken_reward_list\030\001 \003(\r\022\025\n\013MBGIBFEEOL" +
-      "H\030\241\234\001 \003(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "\031\n\021taken_reward_list\030\001 \003(\r\022\023\n\013MBGIBFEEOL" +
+      "H\030\004 \003(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

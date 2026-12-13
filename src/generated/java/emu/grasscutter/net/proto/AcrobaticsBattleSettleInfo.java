@@ -43,7 +43,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
     int getDifficulty();
 
     /**
-     * <code>bool MEJIIKGGCOO = 20000;</code>
+     * <code>bool MEJIIKGGCOO = 4;</code>
      * @return The mEJIIKGGCOO.
      */
     boolean getMEJIIKGGCOO();
@@ -118,10 +118,10 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       return difficulty_;
     }
 
-    public static final int MEJIIKGGCOO_FIELD_NUMBER = 20000;
+    public static final int MEJIIKGGCOO_FIELD_NUMBER = 4;
     private boolean mEJIIKGGCOO_ = false;
     /**
-     * <code>bool MEJIIKGGCOO = 20000;</code>
+     * <code>bool MEJIIKGGCOO = 4;</code>
      * @return The mEJIIKGGCOO.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         output.writeUInt32(3, costTime_);
       }
       if (mEJIIKGGCOO_ != false) {
-        output.writeBool(20000, mEJIIKGGCOO_);
+        output.writeBool(4, mEJIIKGGCOO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -184,7 +184,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       }
       if (mEJIIKGGCOO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, mEJIIKGGCOO_);
+          .computeBoolSize(4, mEJIIKGGCOO_);
       }
       return size;
     }
@@ -483,11 +483,11 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000008;
                 break;
               } // case 24
-              case 160000: {
+              case 32: {
                 mEJIIKGGCOO_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -571,7 +571,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
 
       private boolean mEJIIKGGCOO_ ;
       /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
+       * <code>bool MEJIIKGGCOO = 4;</code>
        * @return The mEJIIKGGCOO.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         return mEJIIKGGCOO_;
       }
       /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
+       * <code>bool MEJIIKGGCOO = 4;</code>
        * @param value The mEJIIKGGCOO to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool MEJIIKGGCOO = 20000;</code>
+       * <code>bool MEJIIKGGCOO = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMEJIIKGGCOO() {
@@ -698,11 +698,11 @@ public final class AcrobaticsBattleSettleInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_AcrobaticsBattleSettleInfo.proto\"m\n\033_" +
+      "\n!_AcrobaticsBattleSettleInfo.proto\"k\n\033_" +
       "AcrobaticsBattleSettleInfo\022\020\n\010stage_id\030\001" +
-      " \001(\r\022\022\n\ndifficulty\030\002 \001(\r\022\025\n\013MEJIIKGGCOO\030" +
-      "\240\234\001 \001(\010\022\021\n\tcost_time\030\003 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      " \001(\r\022\022\n\ndifficulty\030\002 \001(\r\022\023\n\013MEJIIKGGCOO\030" +
+      "\004 \001(\010\022\021\n\tcost_time\030\003 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

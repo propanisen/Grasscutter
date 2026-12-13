@@ -55,7 +55,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         int index);
 
     /**
-     * <code>uint32 parent_quest_id = 20000;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
@@ -144,10 +144,10 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
       return FishingItemInfoList_.get(index);
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 20000;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 1;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 20000;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -169,16 +169,20 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(1, parentQuestId_);
+      }
       for (int i = 0; i < FishingItemInfoList_.size(); i++) {
         output.writeMessage(4, FishingItemInfoList_.get(i));
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(20000, parentQuestId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (parentQuestId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, parentQuestId_);
+      }
 
           {
             final int count = FishingItemInfoList_.size();
@@ -188,10 +192,6 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
             }
             size += 1 * count;
           }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, parentQuestId_);
-      }
       return size;
     }
     @java.lang.Override
@@ -492,6 +492,11 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
+              case 8: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
               case 34: {
                 emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo m =
                     input.readMessage(
@@ -505,11 +510,6 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
                 }
                 break;
               } // case 34
-              case 160000: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -763,7 +763,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 20000;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 20000;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 20000;</code>
+       * <code>uint32 parent_quest_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -859,11 +859,11 @@ public final class AquariumFishingDungeonSettleInfo extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\'_AquariumFishingDungeonSettleInfo.prot" +
-      "o\032\036_AquariumFishingItemInfo.proto\"z\n!_Aq" +
+      "o\032\036_AquariumFishingItemInfo.proto\"x\n!_Aq" +
       "uariumFishingDungeonSettleInfo\022:\n\027_fishi" +
       "ng_item_info_list\030\004 \003(\0132\031._AquariumFishi" +
-      "ngItemInfo\022\031\n\017parent_quest_id\030\240\234\001 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "ngItemInfo\022\027\n\017parent_quest_id\030\001 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

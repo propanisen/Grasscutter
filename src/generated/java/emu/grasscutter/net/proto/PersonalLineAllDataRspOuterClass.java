@@ -89,17 +89,17 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     int getCanBeUnlockedPersonalLineList(int index);
 
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @return A list containing the nIPKCPGAMKF.
      */
     java.util.List<java.lang.Integer> getNIPKCPGAMKFList();
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @return The count of nIPKCPGAMKF.
      */
     int getNIPKCPGAMKFCount();
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @param index The index of the element to return.
      * @return The nIPKCPGAMKF at the given index.
      */
@@ -270,12 +270,12 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     }
     private int canBeUnlockedPersonalLineListMemoizedSerializedSize = -1;
 
-    public static final int NIPKCPGAMKF_FIELD_NUMBER = 20002;
+    public static final int NIPKCPGAMKF_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList nIPKCPGAMKF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @return A list containing the nIPKCPGAMKF.
      */
     @java.lang.Override
@@ -284,14 +284,14 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       return nIPKCPGAMKF_;
     }
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @return The count of nIPKCPGAMKF.
      */
     public int getNIPKCPGAMKFCount() {
       return nIPKCPGAMKF_.size();
     }
     /**
-     * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+     * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
      * @param index The index of the element to return.
      * @return The nIPKCPGAMKF at the given index.
      */
@@ -367,19 +367,19 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       for (int i = 0; i < canBeUnlockedPersonalLineList_.size(); i++) {
         output.writeUInt32NoTag(canBeUnlockedPersonalLineList_.getInt(i));
       }
+      if (getNIPKCPGAMKFList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(nIPKCPGAMKFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nIPKCPGAMKF_.size(); i++) {
+        output.writeUInt32NoTag(nIPKCPGAMKF_.getInt(i));
+      }
       if (getOngoingPersonalLineListList().size() > 0) {
         output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(ongoingPersonalLineListMemoizedSerializedSize);
       }
       for (int i = 0; i < ongoingPersonalLineList_.size(); i++) {
         output.writeUInt32NoTag(ongoingPersonalLineList_.getInt(i));
-      }
-      if (getNIPKCPGAMKFList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(nIPKCPGAMKFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < nIPKCPGAMKF_.size(); i++) {
-        output.writeUInt32NoTag(nIPKCPGAMKF_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -422,6 +422,20 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       }
       {
         int dataSize = 0;
+        for (int i = 0; i < nIPKCPGAMKF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nIPKCPGAMKF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNIPKCPGAMKFList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nIPKCPGAMKFMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
         for (int i = 0; i < ongoingPersonalLineList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(ongoingPersonalLineList_.getInt(i));
@@ -433,20 +447,6 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
               .computeInt32SizeNoTag(dataSize);
         }
         ongoingPersonalLineListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < nIPKCPGAMKF_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(nIPKCPGAMKF_.getInt(i));
-        }
-        size += dataSize;
-        if (!getNIPKCPGAMKFList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        nIPKCPGAMKFMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -880,6 +880,22 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
                 input.popLimit(limit);
                 break;
               } // case 82
+              case 88: {
+                int v = input.readUInt32();
+                ensureNIPKCPGAMKFIsMutable();
+                nIPKCPGAMKF_.addInt(v);
+                break;
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNIPKCPGAMKFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nIPKCPGAMKF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 90
               case 104: {
                 int v = input.readUInt32();
                 ensureOngoingPersonalLineListIsMutable();
@@ -896,22 +912,6 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
                 input.popLimit(limit);
                 break;
               } // case 106
-              case 160016: {
-                int v = input.readUInt32();
-                ensureNIPKCPGAMKFIsMutable();
-                nIPKCPGAMKF_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureNIPKCPGAMKFIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  nIPKCPGAMKF_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1339,7 +1339,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @return A list containing the nIPKCPGAMKF.
        */
       public java.util.List<java.lang.Integer>
@@ -1348,14 +1348,14 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return nIPKCPGAMKF_;
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @return The count of nIPKCPGAMKF.
        */
       public int getNIPKCPGAMKFCount() {
         return nIPKCPGAMKF_.size();
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @param index The index of the element to return.
        * @return The nIPKCPGAMKF at the given index.
        */
@@ -1363,7 +1363,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return nIPKCPGAMKF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @param index The index to set the value at.
        * @param value The nIPKCPGAMKF to set.
        * @return This builder for chaining.
@@ -1378,7 +1378,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @param value The nIPKCPGAMKF to add.
        * @return This builder for chaining.
        */
@@ -1391,7 +1391,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @param values The nIPKCPGAMKF to add.
        * @return This builder for chaining.
        */
@@ -1405,7 +1405,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 NIPKCPGAMKF = 20002;</code>
+       * <code>repeated uint32 NIPKCPGAMKF = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearNIPKCPGAMKF() {
@@ -1577,15 +1577,15 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034PersonalLineAllDataRsp.proto\032\034LockedPe" +
-      "rsonallineData.proto\"\220\002\n\026PersonalLineAll" +
+      "rsonallineData.proto\"\216\002\n\026PersonalLineAll" +
       "DataRsp\022\"\n\032ongoing_personal_line_list\030\r " +
       "\003(\r\022:\n\031locked_personal_line_list\030\004 \003(\0132\027" +
       ".LockedPersonallineData\022*\n\"can_be_unlock" +
-      "ed_personal_line_list\030\n \003(\r\022\025\n\013NIPKCPGAM" +
-      "KF\030\242\234\001 \003(\r\022%\n\035cur_finished_daily_task_co" +
-      "unt\030\007 \001(\r\022\033\n\023legendary_key_count\030\002 \001(\r\022\017" +
-      "\n\007retcode\030\005 \001(\005B\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "ed_personal_line_list\030\n \003(\r\022\023\n\013NIPKCPGAM" +
+      "KF\030\013 \003(\r\022%\n\035cur_finished_daily_task_coun" +
+      "t\030\007 \001(\r\022\033\n\023legendary_key_count\030\002 \001(\r\022\017\n\007" +
+      "retcode\030\005 \001(\005B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

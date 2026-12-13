@@ -100,7 +100,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getONNMHEPKCILOrBuilder();
 
     /**
-     * <code>uint32 JMGKOJGILKC = 20002;</code>
+     * <code>uint32 JMGKOJGILKC = 11;</code>
      * @return The jMGKOJGILKC.
      */
     int getJMGKOJGILKC();
@@ -268,10 +268,10 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       return oNNMHEPKCIL_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : oNNMHEPKCIL_;
     }
 
-    public static final int JMGKOJGILKC_FIELD_NUMBER = 20002;
+    public static final int JMGKOJGILKC_FIELD_NUMBER = 11;
     private int jMGKOJGILKC_ = 0;
     /**
-     * <code>uint32 JMGKOJGILKC = 20002;</code>
+     * <code>uint32 JMGKOJGILKC = 11;</code>
      * @return The jMGKOJGILKC.
      */
     @java.lang.Override
@@ -299,14 +299,14 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       for (int i = 0; i < recordList_.size(); i++) {
         output.writeMessage(10, recordList_.get(i));
       }
+      if (jMGKOJGILKC_ != 0) {
+        output.writeUInt32(11, jMGKOJGILKC_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(20000, getHGLPHFNBEDC());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(20001, getONNMHEPKCIL());
-      }
-      if (jMGKOJGILKC_ != 0) {
-        output.writeUInt32(20002, jMGKOJGILKC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -325,6 +325,10 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
             }
             size += 1 * count;
           }
+      if (jMGKOJGILKC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, jMGKOJGILKC_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20000, getHGLPHFNBEDC());
@@ -332,10 +336,6 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(20001, getONNMHEPKCIL());
-      }
-      if (jMGKOJGILKC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, jMGKOJGILKC_);
       }
       return size;
     }
@@ -737,6 +737,11 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
                 }
                 break;
               } // case 82
+              case 88: {
+                jMGKOJGILKC_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
               case 160002: {
                 input.readMessage(
                     internalGetHGLPHFNBEDCFieldBuilder().getBuilder(),
@@ -751,11 +756,6 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
                 bitField0_ |= 0x00000008;
                 break;
               } // case 160010
-              case 160016: {
-                jMGKOJGILKC_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1366,7 +1366,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
 
       private int jMGKOJGILKC_ ;
       /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
+       * <code>uint32 JMGKOJGILKC = 11;</code>
        * @return The jMGKOJGILKC.
        */
       @java.lang.Override
@@ -1374,7 +1374,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         return jMGKOJGILKC_;
       }
       /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
+       * <code>uint32 JMGKOJGILKC = 11;</code>
        * @param value The jMGKOJGILKC to set.
        * @return This builder for chaining.
        */
@@ -1386,7 +1386,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
+       * <code>uint32 JMGKOJGILKC = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearJMGKOJGILKC() {
@@ -1463,13 +1463,13 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\031_AutochessLevelInfo.proto\032\021KLCNKCBIENB" +
       ".proto\032\020Uint32Pair.proto\032!_AutochessReco" +
-      "rdSocialBrief.proto\"\333\001\n\023_AutochessLevelI" +
+      "rdSocialBrief.proto\"\331\001\n\023_AutochessLevelI" +
       "nfo\022#\n\013HGLPHFNBEDC\030\240\234\001 \001(\0132\014.KLCNKCBIENB" +
       "\0221\n\013best_record\030\t \001(\0132\034._AutochessRecord" +
       "SocialBrief\0221\n\013record_list\030\n \003(\0132\034._Auto" +
       "chessRecordSocialBrief\022\"\n\013ONNMHEPKCIL\030\241\234" +
-      "\001 \001(\0132\013.Uint32Pair\022\025\n\013JMGKOJGILKC\030\242\234\001 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\001 \001(\0132\013.Uint32Pair\022\023\n\013JMGKOJGILKC\030\013 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

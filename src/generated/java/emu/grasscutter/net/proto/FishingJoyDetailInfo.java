@@ -31,7 +31,7 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool FPKBKGBKGEG = 20000;</code>
+     * <code>bool FPKBKGBKGEG = 5;</code>
      * @return The fPKBKGBKGEG.
      */
     boolean getFPKBKGBKGEG();
@@ -90,10 +90,10 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo.class, emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo.Builder.class);
     }
 
-    public static final int FPKBKGBKGEG_FIELD_NUMBER = 20000;
+    public static final int FPKBKGBKGEG_FIELD_NUMBER = 5;
     private boolean fPKBKGBKGEG_ = false;
     /**
-     * <code>bool FPKBKGBKGEG = 20000;</code>
+     * <code>bool FPKBKGBKGEG = 5;</code>
      * @return The fPKBKGBKGEG.
      */
     @java.lang.Override
@@ -140,11 +140,11 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       if (lBCGNOOJDIC_ != false) {
         output.writeBool(2, lBCGNOOJDIC_);
       }
+      if (fPKBKGBKGEG_ != false) {
+        output.writeBool(5, fPKBKGBKGEG_);
+      }
       if (pLEDFNKONLB_ != 0) {
         output.writeUInt32(7, pLEDFNKONLB_);
-      }
-      if (fPKBKGBKGEG_ != false) {
-        output.writeBool(20000, fPKBKGBKGEG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +154,13 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, lBCGNOOJDIC_);
       }
+      if (fPKBKGBKGEG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, fPKBKGBKGEG_);
+      }
       if (pLEDFNKONLB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, pLEDFNKONLB_);
-      }
-      if (fPKBKGBKGEG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, fPKBKGBKGEG_);
       }
       return size;
     }
@@ -439,16 +439,16 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 40: {
+                fPKBKGBKGEG_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
               case 56: {
                 pLEDFNKONLB_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 56
-              case 160000: {
-                fPKBKGBKGEG_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
 
       private boolean fPKBKGBKGEG_ ;
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
+       * <code>bool FPKBKGBKGEG = 5;</code>
        * @return The fPKBKGBKGEG.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
         return fPKBKGBKGEG_;
       }
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
+       * <code>bool FPKBKGBKGEG = 5;</code>
        * @param value The fPKBKGBKGEG to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
+       * <code>bool FPKBKGBKGEG = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearFPKBKGBKGEG() {
@@ -627,10 +627,10 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_FishingJoyDetailInfo.proto\"X\n\025_Fishin" +
-      "gJoyDetailInfo\022\025\n\013FPKBKGBKGEG\030\240\234\001 \001(\010\022\023\n" +
-      "\013LBCGNOOJDIC\030\002 \001(\010\022\023\n\013PLEDFNKONLB\030\007 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\033_FishingJoyDetailInfo.proto\"V\n\025_Fishin" +
+      "gJoyDetailInfo\022\023\n\013FPKBKGBKGEG\030\005 \001(\010\022\023\n\013L" +
+      "BCGNOOJDIC\030\002 \001(\010\022\023\n\013PLEDFNKONLB\030\007 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

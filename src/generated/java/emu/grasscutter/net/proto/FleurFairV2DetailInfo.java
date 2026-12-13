@@ -46,17 +46,17 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
     emu.grasscutter.net.proto.FleurFairV2MusicGameInfoOuterClass.FleurFairV2MusicGameInfoOrBuilder getMusicGameInfoOrBuilder();
 
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      * @return Whether the pacmanInfo field is set.
      */
     boolean hasPacmanInfo();
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      * @return The pacmanInfo.
      */
     emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo getPacmanInfo();
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      */
     emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfoOrBuilder getPacmanInfoOrBuilder();
 
@@ -144,10 +144,10 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       return musicGameInfo_ == null ? emu.grasscutter.net.proto.FleurFairV2MusicGameInfoOuterClass.FleurFairV2MusicGameInfo.getDefaultInstance() : musicGameInfo_;
     }
 
-    public static final int PACMAN_INFO_FIELD_NUMBER = 20001;
+    public static final int PACMAN_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo pacmanInfo_;
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      * @return Whether the pacmanInfo field is set.
      */
     @java.lang.Override
@@ -155,7 +155,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      * @return The pacmanInfo.
      */
     @java.lang.Override
@@ -163,7 +163,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       return pacmanInfo_ == null ? emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.getDefaultInstance() : pacmanInfo_;
     }
     /**
-     * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+     * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfoOrBuilder getPacmanInfoOrBuilder() {
@@ -213,11 +213,11 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(1, getPhotoInfo());
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(2, getPacmanInfo());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getMusicGameInfo());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getPacmanInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -227,13 +227,13 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getPhotoInfo());
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getPacmanInfo());
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getMusicGameInfo());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getPacmanInfo());
       }
       return size;
     }
@@ -558,6 +558,13 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000004;
                 break;
               } // case 10
+              case 18: {
+                input.readMessage(
+                    internalGetPacmanInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               case 26: {
                 input.readMessage(
                     internalGetMusicGameInfoFieldBuilder().getBuilder(),
@@ -565,13 +572,6 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 26
-              case 160010: {
-                input.readMessage(
-                    internalGetPacmanInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -712,14 +712,14 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfoOrBuilder> pacmanInfoBuilder_;
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        * @return Whether the pacmanInfo field is set.
        */
       public boolean hasPacmanInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        * @return The pacmanInfo.
        */
       public emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo getPacmanInfo() {
@@ -730,7 +730,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public Builder setPacmanInfo(emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo value) {
         if (pacmanInfoBuilder_ == null) {
@@ -744,7 +744,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public Builder setPacmanInfo(
           emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder builderForValue) {
@@ -758,7 +758,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public Builder mergePacmanInfo(emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo value) {
         if (pacmanInfoBuilder_ == null) {
@@ -779,7 +779,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public Builder clearPacmanInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -792,7 +792,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder getPacmanInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -800,7 +800,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         return internalGetPacmanInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       public emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfoOrBuilder getPacmanInfoOrBuilder() {
         if (pacmanInfoBuilder_ != null) {
@@ -811,7 +811,7 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.FleurFairV2PacmanInfo pacman_info = 20001;</code>
+       * <code>.FleurFairV2PacmanInfo pacman_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfoOrBuilder> 
@@ -1014,12 +1014,12 @@ public final class FleurFairV2DetailInfo extends com.google.protobuf.GeneratedFi
       "\n\034_FleurFairV2DetailInfo.proto\032\036FleurFai" +
       "rV2MusicGameInfo.proto\032\033FleurFairV2Pacma" +
       "nInfo.proto\032\032FleurFairV2PhotoInfo.proto\"" +
-      "\246\001\n\026_FleurFairV2DetailInfo\0222\n\017music_game" +
-      "_info\030\003 \001(\0132\031.FleurFairV2MusicGameInfo\022-" +
-      "\n\013pacman_info\030\241\234\001 \001(\0132\026.FleurFairV2Pacma" +
-      "nInfo\022)\n\nphoto_info\030\001 \001(\0132\025.FleurFairV2P" +
-      "hotoInfoB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\244\001\n\026_FleurFairV2DetailInfo\0222\n\017music_game" +
+      "_info\030\003 \001(\0132\031.FleurFairV2MusicGameInfo\022+" +
+      "\n\013pacman_info\030\002 \001(\0132\026.FleurFairV2PacmanI" +
+      "nfo\022)\n\nphoto_info\030\001 \001(\0132\025.FleurFairV2Pho" +
+      "toInfoB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

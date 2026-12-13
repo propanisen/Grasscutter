@@ -31,17 +31,17 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      * @return Whether the iANMIFHGOMJ field is set.
      */
     boolean hasIANMIFHGOMJ();
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      * @return The iANMIFHGOMJ.
      */
     emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH getIANMIFHGOMJ();
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      */
     emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder();
 
@@ -124,10 +124,10 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int IANMIFHGOMJ_FIELD_NUMBER = 20000;
+    public static final int IANMIFHGOMJ_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH iANMIFHGOMJ_;
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      * @return Whether the iANMIFHGOMJ field is set.
      */
     @java.lang.Override
@@ -135,7 +135,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      * @return The iANMIFHGOMJ.
      */
     @java.lang.Override
@@ -143,7 +143,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       return iANMIFHGOMJ_ == null ? emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.getDefaultInstance() : iANMIFHGOMJ_;
     }
     /**
-     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+     * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder() {
@@ -237,7 +237,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         output.writeUInt32(7, dEADDOKKEHM_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getIANMIFHGOMJ());
+        output.writeMessage(13, getIANMIFHGOMJ());
       }
       if (mOLLHFILBFO_ != 0) {
         output.writeUInt32(20001, mOLLHFILBFO_);
@@ -265,7 +265,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getIANMIFHGOMJ());
+          .computeMessageSize(13, getIANMIFHGOMJ());
       }
       if (mOLLHFILBFO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -628,13 +628,13 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000008;
                 break;
               } // case 56
-              case 160002: {
+              case 106: {
                 input.readMessage(
                     internalGetIANMIFHGOMJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 106
               case 160008: {
                 mOLLHFILBFO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -676,14 +676,14 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder> iANMIFHGOMJBuilder_;
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        * @return Whether the iANMIFHGOMJ field is set.
        */
       public boolean hasIANMIFHGOMJ() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        * @return The iANMIFHGOMJ.
        */
       public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH getIANMIFHGOMJ() {
@@ -694,7 +694,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public Builder setIANMIFHGOMJ(emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH value) {
         if (iANMIFHGOMJBuilder_ == null) {
@@ -708,7 +708,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public Builder setIANMIFHGOMJ(
           emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder builderForValue) {
@@ -722,7 +722,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public Builder mergeIANMIFHGOMJ(emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH value) {
         if (iANMIFHGOMJBuilder_ == null) {
@@ -743,7 +743,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public Builder clearIANMIFHGOMJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -756,7 +756,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder getIANMIFHGOMJBuilder() {
         bitField0_ |= 0x00000001;
@@ -764,7 +764,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         return internalGetIANMIFHGOMJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       public emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder getIANMIFHGOMJOrBuilder() {
         if (iANMIFHGOMJBuilder_ != null) {
@@ -775,7 +775,7 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 20000;</code>
+       * <code>.IPHFKFLNBGH IANMIFHGOMJ = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGH.Builder, emu.grasscutter.net.proto.IPHFKFLNBGHOuterClass.IPHFKFLNBGHOrBuilder> 
@@ -1049,13 +1049,13 @@ public final class NatlanDrillBattleLevelInfo extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_NatlanDrillBattleLevelInfo.proto\032\021IPH" +
-      "FKFLNBGH.proto\"\310\001\n\033_NatlanDrillBattleLev" +
-      "elInfo\022#\n\013IANMIFHGOMJ\030\240\234\001 \001(\0132\014.IPHFKFLN" +
-      "BGH\022\023\n\013is_finished\030\004 \001(\010\022\025\n\013MOLLHFILBFO\030" +
-      "\241\234\001 \001(\r\022\023\n\013DEADDOKKEHM\030\007 \001(\r\022\025\n\013DHIFGDJP" +
-      "NCH\030\243\234\001 \001(\r\022\025\n\013KECOPPMCKBN\030\244\234\001 \001(\r\022\025\n\013LG" +
-      "KKNHDOBHE\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "FKFLNBGH.proto\"\306\001\n\033_NatlanDrillBattleLev" +
+      "elInfo\022!\n\013IANMIFHGOMJ\030\r \001(\0132\014.IPHFKFLNBG" +
+      "H\022\023\n\013is_finished\030\004 \001(\010\022\025\n\013MOLLHFILBFO\030\241\234" +
+      "\001 \001(\r\022\023\n\013DEADDOKKEHM\030\007 \001(\r\022\025\n\013DHIFGDJPNC" +
+      "H\030\243\234\001 \001(\r\022\025\n\013KECOPPMCKBN\030\244\234\001 \001(\r\022\025\n\013LGKK" +
+      "NHDOBHE\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

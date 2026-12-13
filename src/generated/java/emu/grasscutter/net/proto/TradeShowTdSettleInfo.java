@@ -43,7 +43,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 OOEGJHCJDKI = 20000;</code>
+     * <code>uint32 OOEGJHCJDKI = 9;</code>
      * @return The oOEGJHCJDKI.
      */
     int getOOEGJHCJDKI();
@@ -112,10 +112,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       return isNewRecord_;
     }
 
-    public static final int OOEGJHCJDKI_FIELD_NUMBER = 20000;
+    public static final int OOEGJHCJDKI_FIELD_NUMBER = 9;
     private int oOEGJHCJDKI_ = 0;
     /**
-     * <code>uint32 OOEGJHCJDKI = 20000;</code>
+     * <code>uint32 OOEGJHCJDKI = 9;</code>
      * @return The oOEGJHCJDKI.
      */
     @java.lang.Override
@@ -137,19 +137,23 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (oOEGJHCJDKI_ != 0) {
+        output.writeUInt32(9, oOEGJHCJDKI_);
+      }
       if (isNewRecord_ != false) {
         output.writeBool(13, isNewRecord_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(15, levelId_);
       }
-      if (oOEGJHCJDKI_ != 0) {
-        output.writeUInt32(20000, oOEGJHCJDKI_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (oOEGJHCJDKI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, oOEGJHCJDKI_);
+      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(13, isNewRecord_);
@@ -157,10 +161,6 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, levelId_);
-      }
-      if (oOEGJHCJDKI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oOEGJHCJDKI_);
       }
       return size;
     }
@@ -433,6 +433,11 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
+              case 72: {
+                oOEGJHCJDKI_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
               case 104: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000002;
@@ -443,11 +448,6 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000001;
                 break;
               } // case 120
-              case 160000: {
-                oOEGJHCJDKI_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -531,7 +531,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int oOEGJHCJDKI_ ;
       /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
+       * <code>uint32 OOEGJHCJDKI = 9;</code>
        * @return The oOEGJHCJDKI.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return oOEGJHCJDKI_;
       }
       /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
+       * <code>uint32 OOEGJHCJDKI = 9;</code>
        * @param value The oOEGJHCJDKI to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
+       * <code>uint32 OOEGJHCJDKI = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOOEGJHCJDKI() {
@@ -626,10 +626,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_TradeShowTdSettleInfo.proto\"X\n\026_Trade" +
+      "\n\034_TradeShowTdSettleInfo.proto\"V\n\026_Trade" +
       "ShowTdSettleInfo\022\020\n\010level_id\030\017 \001(\r\022\025\n\ris" +
-      "_new_record\030\r \001(\010\022\025\n\013OOEGJHCJDKI\030\240\234\001 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "_new_record\030\r \001(\010\022\023\n\013OOEGJHCJDKI\030\t \001(\rB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,7 +31,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 15;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
@@ -84,10 +84,10 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.SetBattlePassViewedRspOuterClass.SetBattlePassViewedRsp.class, emu.grasscutter.net.proto.SetBattlePassViewedRspOuterClass.SetBattlePassViewedRsp.Builder.class);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 10;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 15;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 15;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
         output.writeInt32(2, retcode_);
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(10, scheduleId_);
+        output.writeUInt32(15, scheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,7 +136,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
       }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, scheduleId_);
+          .computeUInt32Size(15, scheduleId_);
       }
       return size;
     }
@@ -402,11 +402,11 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 80: {
+              case 120: {
                 scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -554,7 +554,7 @@ public final class SetBattlePassViewedRspOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034SetBattlePassViewedRsp.proto\">\n\026SetBat" +
-      "tlePassViewedRsp\022\023\n\013schedule_id\030\n \001(\r\022\017\n" +
+      "tlePassViewedRsp\022\023\n\013schedule_id\030\017 \001(\r\022\017\n" +
       "\007retcode\030\002 \001(\005B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

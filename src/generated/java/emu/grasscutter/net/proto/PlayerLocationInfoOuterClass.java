@@ -46,17 +46,17 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @return A list containing the hPOIENCPHFN.
      */
     java.util.List<java.lang.Integer> getHPOIENCPHFNList();
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @return The count of hPOIENCPHFN.
      */
     int getHPOIENCPHFNCount();
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @param index The index of the element to return.
      * @return The hPOIENCPHFN at the given index.
      */
@@ -153,12 +153,12 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int HPOIENCPHFN_FIELD_NUMBER = 20000;
+    public static final int HPOIENCPHFN_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList hPOIENCPHFN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @return A list containing the hPOIENCPHFN.
      */
     @java.lang.Override
@@ -167,14 +167,14 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return hPOIENCPHFN_;
     }
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @return The count of hPOIENCPHFN.
      */
     public int getHPOIENCPHFNCount() {
       return hPOIENCPHFN_.size();
     }
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+     * <code>repeated uint32 HPOIENCPHFN = 4;</code>
      * @param index The index of the element to return.
      * @return The hPOIENCPHFN at the given index.
      */
@@ -235,6 +235,13 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getHPOIENCPHFNList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(hPOIENCPHFNMemoizedSerializedSize);
+      }
+      for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
+        output.writeUInt32NoTag(hPOIENCPHFN_.getInt(i));
+      }
       if (uid_ != 0) {
         output.writeUInt32(6, uid_);
       }
@@ -244,17 +251,24 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(14, getPos());
       }
-      if (getHPOIENCPHFNList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(hPOIENCPHFNMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
-        output.writeUInt32NoTag(hPOIENCPHFN_.getInt(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(hPOIENCPHFN_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHPOIENCPHFNList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hPOIENCPHFNMemoizedSerializedSize = dataSize;
+      }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, uid_);
@@ -266,20 +280,6 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(14, getPos());
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hPOIENCPHFN_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHPOIENCPHFNList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hPOIENCPHFNMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -606,6 +606,22 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
+              case 32: {
+                int v = input.readUInt32();
+                ensureHPOIENCPHFNIsMutable();
+                hPOIENCPHFN_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHPOIENCPHFNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hPOIENCPHFN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
               case 48: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -625,22 +641,6 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000001;
                 break;
               } // case 114
-              case 160000: {
-                int v = input.readUInt32();
-                ensureHPOIENCPHFNIsMutable();
-                hPOIENCPHFN_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHPOIENCPHFNIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hPOIENCPHFN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -785,7 +785,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @return A list containing the hPOIENCPHFN.
        */
       public java.util.List<java.lang.Integer>
@@ -794,14 +794,14 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return hPOIENCPHFN_;
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @return The count of hPOIENCPHFN.
        */
       public int getHPOIENCPHFNCount() {
         return hPOIENCPHFN_.size();
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @param index The index of the element to return.
        * @return The hPOIENCPHFN at the given index.
        */
@@ -809,7 +809,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return hPOIENCPHFN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @param index The index to set the value at.
        * @param value The hPOIENCPHFN to set.
        * @return This builder for chaining.
@@ -824,7 +824,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @param value The hPOIENCPHFN to add.
        * @return This builder for chaining.
        */
@@ -837,7 +837,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @param values The hPOIENCPHFN to add.
        * @return This builder for chaining.
        */
@@ -851,7 +851,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
+       * <code>repeated uint32 HPOIENCPHFN = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearHPOIENCPHFN() {
@@ -1078,10 +1078,10 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030PlayerLocationInfo.proto\032\014Vector.proto" +
-      "\"d\n\022PlayerLocationInfo\022\024\n\003pos\030\016 \001(\0132\007.Ve" +
-      "ctor\022\025\n\013HPOIENCPHFN\030\240\234\001 \003(\r\022\024\n\003rot\030\r \001(\013" +
-      "2\007.Vector\022\013\n\003uid\030\006 \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\"b\n\022PlayerLocationInfo\022\024\n\003pos\030\016 \001(\0132\007.Ve" +
+      "ctor\022\023\n\013HPOIENCPHFN\030\004 \003(\r\022\024\n\003rot\030\r \001(\0132\007" +
+      ".Vector\022\013\n\003uid\030\006 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

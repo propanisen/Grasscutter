@@ -195,7 +195,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     int getOwnerEntityId();
 
     /**
-     * <code>uint32 AAMABJDMIFN = 20002;</code>
+     * <code>uint32 AAMABJDMIFN = 6;</code>
      * @return The aAMABJDMIFN.
      */
     int getAAMABJDMIFN();
@@ -595,10 +595,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       return ownerEntityId_;
     }
 
-    public static final int AAMABJDMIFN_FIELD_NUMBER = 20002;
+    public static final int AAMABJDMIFN_FIELD_NUMBER = 6;
     private int aAMABJDMIFN_ = 0;
     /**
-     * <code>uint32 AAMABJDMIFN = 20002;</code>
+     * <code>uint32 AAMABJDMIFN = 6;</code>
      * @return The aAMABJDMIFN.
      */
     @java.lang.Override
@@ -746,6 +746,9 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       if (campType_ != 0) {
         output.writeUInt32(5, campType_);
       }
+      if (aAMABJDMIFN_ != 0) {
+        output.writeUInt32(6, aAMABJDMIFN_);
+      }
       if (entityId_ != 0) {
         output.writeUInt32(7, entityId_);
       }
@@ -808,9 +811,6 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       if (kMDOFBPMGAI_ != 0) {
         output.writeUInt32(2028, kMDOFBPMGAI_);
       }
-      if (aAMABJDMIFN_ != 0) {
-        output.writeUInt32(20002, aAMABJDMIFN_);
-      }
       if (nHNFGNMNDDE_ != false) {
         output.writeBool(20004, nHNFGNMNDDE_);
       }
@@ -843,6 +843,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       if (campType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, campType_);
+      }
+      if (aAMABJDMIFN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, aAMABJDMIFN_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -935,10 +939,6 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       if (kMDOFBPMGAI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2028, kMDOFBPMGAI_);
-      }
-      if (aAMABJDMIFN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aAMABJDMIFN_);
       }
       if (nHNFGNMNDDE_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -1595,6 +1595,11 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00002000;
                 break;
               } // case 40
+              case 48: {
+                aAMABJDMIFN_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 48
               case 56: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x04000000;
@@ -1715,11 +1720,6 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000800;
                 break;
               } // case 16224
-              case 160016: {
-                aAMABJDMIFN_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 160016
               case 160032: {
                 nHNFGNMNDDE_ = input.readBool();
                 bitField0_ |= 0x00200000;
@@ -2758,7 +2758,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
 
       private int aAMABJDMIFN_ ;
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
+       * <code>uint32 AAMABJDMIFN = 6;</code>
        * @return The aAMABJDMIFN.
        */
       @java.lang.Override
@@ -2766,7 +2766,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return aAMABJDMIFN_;
       }
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
+       * <code>uint32 AAMABJDMIFN = 6;</code>
        * @param value The aAMABJDMIFN to set.
        * @return This builder for chaining.
        */
@@ -2778,7 +2778,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
+       * <code>uint32 AAMABJDMIFN = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAAMABJDMIFN() {
@@ -3176,7 +3176,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       "\n\033EvtCreateGadgetNotify.proto\032\023AbilitySt" +
       "ring.proto\032\021CEAFBJOBFJE.proto\032\021ForwardTy" +
       "pe.proto\032\014Vector.proto\032\026_LifeByOwnerType" +
-      ".proto\"\343\005\n\025EvtCreateGadgetNotify\022%\n\014abil" +
+      ".proto\"\341\005\n\025EvtCreateGadgetNotify\022%\n\014abil" +
       "ity_name\030\330\013 \001(\0132\016.AbilityString\022%\n\034targe" +
       "t_lock_point_index_list\030\373\005 \003(\r\022\031\n\010init_p" +
       "os\030\014 \001(\0132\007.Vector\022\"\n\013BHJNCGINIJB\030\326\017 \001(\0132" +
@@ -3188,14 +3188,14 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       "\024\n\013KMDOFBPMGAI\030\354\017 \001(\r\022\017\n\007room_id\030\001 \001(\r\022\021" +
       "\n\tcamp_type\030\005 \001(\r\022.\n\023_life_by_owner_type" +
       "\030~ \001(\0162\021._LifeByOwnerType\022\027\n\017owner_entit" +
-      "y_id\030\002 \001(\r\022\025\n\013AAMABJDMIFN\030\242\234\001 \001(\r\022\021\n\tcon" +
-      "fig_id\030\t \001(\r\022\034\n\024prop_owner_entity_id\030\003 \001" +
-      "(\r\022\030\n\020target_entity_id\030\r \001(\r\022\024\n\013LDAODDFL" +
-      "PGB\030\231\017 \001(\r\022\025\n\013NHNFGNMNDDE\030\244\234\001 \001(\010\022\025\n\013LML" +
-      "MALLLGBB\030\245\234\001 \001(\010\022\037\n\026is_peer_id_from_play" +
-      "er\030\222\007 \001(\010\022\025\n\013PBLACGNNCDF\030\246\234\001 \001(\010\022\017\n\007camp" +
-      "_id\030\016 \001(\r\022\021\n\tentity_id\030\007 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "y_id\030\002 \001(\r\022\023\n\013AAMABJDMIFN\030\006 \001(\r\022\021\n\tconfi" +
+      "g_id\030\t \001(\r\022\034\n\024prop_owner_entity_id\030\003 \001(\r" +
+      "\022\030\n\020target_entity_id\030\r \001(\r\022\024\n\013LDAODDFLPG" +
+      "B\030\231\017 \001(\r\022\025\n\013NHNFGNMNDDE\030\244\234\001 \001(\010\022\025\n\013LMLMA" +
+      "LLLGBB\030\245\234\001 \001(\010\022\037\n\026is_peer_id_from_player" +
+      "\030\222\007 \001(\010\022\025\n\013PBLACGNNCDF\030\246\234\001 \001(\010\022\017\n\007camp_i" +
+      "d\030\016 \001(\r\022\021\n\tentity_id\030\007 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

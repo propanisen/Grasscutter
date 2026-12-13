@@ -37,7 +37,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
     int getPointId();
 
     /**
-     * <code>bool NCEIBFLFIPM = 20000;</code>
+     * <code>bool NCEIBFLFIPM = 13;</code>
      * @return The nCEIBFLFIPM.
      */
     boolean getNCEIBFLFIPM();
@@ -107,10 +107,10 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
       return pointId_;
     }
 
-    public static final int NCEIBFLFIPM_FIELD_NUMBER = 20000;
+    public static final int NCEIBFLFIPM_FIELD_NUMBER = 13;
     private boolean nCEIBFLFIPM_ = false;
     /**
-     * <code>bool NCEIBFLFIPM = 20000;</code>
+     * <code>bool NCEIBFLFIPM = 13;</code>
      * @return The nCEIBFLFIPM.
      */
     @java.lang.Override
@@ -164,7 +164,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
         output.writeUInt32(12, questId_);
       }
       if (nCEIBFLFIPM_ != false) {
-        output.writeBool(20000, nCEIBFLFIPM_);
+        output.writeBool(13, nCEIBFLFIPM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -184,7 +184,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
       }
       if (nCEIBFLFIPM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, nCEIBFLFIPM_);
+          .computeBoolSize(13, nCEIBFLFIPM_);
       }
       return size;
     }
@@ -483,11 +483,11 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000004;
                 break;
               } // case 96
-              case 160000: {
+              case 104: {
                 nCEIBFLFIPM_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -539,7 +539,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
 
       private boolean nCEIBFLFIPM_ ;
       /**
-       * <code>bool NCEIBFLFIPM = 20000;</code>
+       * <code>bool NCEIBFLFIPM = 13;</code>
        * @return The nCEIBFLFIPM.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
         return nCEIBFLFIPM_;
       }
       /**
-       * <code>bool NCEIBFLFIPM = 20000;</code>
+       * <code>bool NCEIBFLFIPM = 13;</code>
        * @param value The nCEIBFLFIPM to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool NCEIBFLFIPM = 20000;</code>
+       * <code>bool NCEIBFLFIPM = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearNCEIBFLFIPM() {
@@ -698,11 +698,11 @@ public final class QuestTransmitReqOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026QuestTransmitReq.proto\"k\n\020QuestTransmi" +
-      "tReq\022\020\n\010point_id\030\013 \001(\r\022\025\n\013NCEIBFLFIPM\030\240\234" +
-      "\001 \001(\010\022\020\n\010quest_id\030\014 \001(\r\022\034\n\024_template_loa" +
-      "ding_id\030\002 \001(\rB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\026QuestTransmitReq.proto\"i\n\020QuestTransmi" +
+      "tReq\022\020\n\010point_id\030\013 \001(\r\022\023\n\013NCEIBFLFIPM\030\r " +
+      "\001(\010\022\020\n\010quest_id\030\014 \001(\r\022\034\n\024_template_loadi" +
+      "ng_id\030\002 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

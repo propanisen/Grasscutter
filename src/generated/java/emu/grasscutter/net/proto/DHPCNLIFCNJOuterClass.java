@@ -148,7 +148,7 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
     int getLevelId();
 
     /**
-     * <code>uint32 EPDCAEBLLHA = 20005;</code>
+     * <code>uint32 EPDCAEBLLHA = 12;</code>
      * @return The ePDCAEBLLHA.
      */
     int getEPDCAEBLLHA();
@@ -2023,10 +2023,10 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int EPDCAEBLLHA_FIELD_NUMBER = 20005;
+    public static final int EPDCAEBLLHA_FIELD_NUMBER = 12;
     private int ePDCAEBLLHA_ = 0;
     /**
-     * <code>uint32 EPDCAEBLLHA = 20005;</code>
+     * <code>uint32 EPDCAEBLLHA = 12;</code>
      * @return The ePDCAEBLLHA.
      */
     @java.lang.Override
@@ -2063,6 +2063,9 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(9, getMFJAFOAHPDA());
       }
+      if (ePDCAEBLLHA_ != 0) {
+        output.writeUInt32(12, ePDCAEBLLHA_);
+      }
       if (dAGLJBFPHEK_ != false) {
         output.writeBool(14, dAGLJBFPHEK_);
       }
@@ -2074,9 +2077,6 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
       }
       for (int i = 0; i < cIFCCNMBLFA_.size(); i++) {
         output.writeMessage(20003, cIFCCNMBLFA_.get(i));
-      }
-      if (ePDCAEBLLHA_ != 0) {
-        output.writeUInt32(20005, ePDCAEBLLHA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2101,6 +2101,10 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(9, getMFJAFOAHPDA());
+      }
+      if (ePDCAEBLLHA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, ePDCAEBLLHA_);
       }
       if (dAGLJBFPHEK_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -2133,10 +2137,6 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 3 * count;
           }
-      if (ePDCAEBLLHA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, ePDCAEBLLHA_);
-      }
       return size;
     }
     @java.lang.Override
@@ -2652,6 +2652,11 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000004;
                 break;
               } // case 74
+              case 96: {
+                ePDCAEBLLHA_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 96
               case 112: {
                 dAGLJBFPHEK_ = input.readBool();
                 bitField0_ |= 0x00000020;
@@ -2696,11 +2701,6 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 160026
-              case 160040: {
-                ePDCAEBLLHA_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 160040
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3701,7 +3701,7 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
 
       private int ePDCAEBLLHA_ ;
       /**
-       * <code>uint32 EPDCAEBLLHA = 20005;</code>
+       * <code>uint32 EPDCAEBLLHA = 12;</code>
        * @return The ePDCAEBLLHA.
        */
       @java.lang.Override
@@ -3709,7 +3709,7 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
         return ePDCAEBLLHA_;
       }
       /**
-       * <code>uint32 EPDCAEBLLHA = 20005;</code>
+       * <code>uint32 EPDCAEBLLHA = 12;</code>
        * @param value The ePDCAEBLLHA to set.
        * @return This builder for chaining.
        */
@@ -3721,7 +3721,7 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 EPDCAEBLLHA = 20005;</code>
+       * <code>uint32 EPDCAEBLLHA = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEPDCAEBLLHA() {
@@ -3807,21 +3807,21 @@ public final class DHPCNLIFCNJOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021DHPCNLIFCNJ.proto\032\031_ActivityAvatarInfo" +
-      ".proto\"\223\004\n\013DHPCNLIFCNJ\022+\n\013CKFFOEMBBGD\030\240\234" +
+      ".proto\"\221\004\n\013DHPCNLIFCNJ\022+\n\013CKFFOEMBBGD\030\240\234" +
       "\001 \003(\0132\024._ActivityAvatarInfo\022+\n\013KJGGFDABO" +
       "NJ\030\241\234\001 \003(\0132\024._ActivityAvatarInfo\022-\n\013MFJA" +
       "FOAHPDA\030\t \001(\0132\030.DHPCNLIFCNJ.DGJFGKJJDAK\022" +
       "/\n\013CIFCCNMBLFA\030\243\234\001 \003(\0132\030.DHPCNLIFCNJ.NFP" +
       "OBMPOEKA\022\017\n\007is_open\030\001 \001(\010\022\023\n\013DAGLJBFPHEK" +
       "\030\016 \001(\010\022\021\n\tis_finish\030\010 \001(\010\022\021\n\tcost_time\030\004" +
-      " \001(\r\022\020\n\010level_id\030\002 \001(\r\022\025\n\013EPDCAEBLLHA\030\245\234" +
-      "\001 \001(\r\032\211\001\n\013DGJFGKJJDAK\022)\n\013avatar_list\030\004 \003" +
-      "(\0132\024._ActivityAvatarInfo\022\023\n\013EKLLGJEHJPA\030" +
-      "\002 \001(\r\022\023\n\013IMEPIKDEFHA\030\016 \001(\010\022\021\n\tcost_time\030" +
-      "\001 \001(\r\022\022\n\ndifficulty\030\r \001(\r\032I\n\013NFPOBMPOEKA" +
-      "\022\023\n\013avatar_type\030\n \001(\r\022\022\n\ncostume_id\030\017 \001(" +
-      "\r\022\021\n\tavatar_id\030\007 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      " \001(\r\022\020\n\010level_id\030\002 \001(\r\022\023\n\013EPDCAEBLLHA\030\014 " +
+      "\001(\r\032\211\001\n\013DGJFGKJJDAK\022)\n\013avatar_list\030\004 \003(\013" +
+      "2\024._ActivityAvatarInfo\022\023\n\013EKLLGJEHJPA\030\002 " +
+      "\001(\r\022\023\n\013IMEPIKDEFHA\030\016 \001(\010\022\021\n\tcost_time\030\001 " +
+      "\001(\r\022\022\n\ndifficulty\030\r \001(\r\032I\n\013NFPOBMPOEKA\022\023" +
+      "\n\013avatar_type\030\n \001(\r\022\022\n\ncostume_id\030\017 \001(\r\022" +
+      "\021\n\tavatar_id\030\007 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

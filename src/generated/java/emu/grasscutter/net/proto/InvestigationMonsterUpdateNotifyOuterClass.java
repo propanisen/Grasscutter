@@ -46,7 +46,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
     emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getInvestigationMonsterOrBuilder();
 
     /**
-     * <code>bool JDEPBCMJPOP = 20000;</code>
+     * <code>bool JDEPBCMJPOP = 4;</code>
      * @return The jDEPBCMJPOP.
      */
     boolean getJDEPBCMJPOP();
@@ -120,10 +120,10 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
       return investigationMonster_ == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance() : investigationMonster_;
     }
 
-    public static final int JDEPBCMJPOP_FIELD_NUMBER = 20000;
+    public static final int JDEPBCMJPOP_FIELD_NUMBER = 4;
     private boolean jDEPBCMJPOP_ = false;
     /**
-     * <code>bool JDEPBCMJPOP = 20000;</code>
+     * <code>bool JDEPBCMJPOP = 4;</code>
      * @return The jDEPBCMJPOP.
      */
     @java.lang.Override
@@ -145,23 +145,23 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (jDEPBCMJPOP_ != false) {
+        output.writeBool(4, jDEPBCMJPOP_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(12, getInvestigationMonster());
-      }
-      if (jDEPBCMJPOP_ != false) {
-        output.writeBool(20000, jDEPBCMJPOP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (jDEPBCMJPOP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, jDEPBCMJPOP_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(12, getInvestigationMonster());
-      }
-      if (jDEPBCMJPOP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, jDEPBCMJPOP_);
       }
       return size;
     }
@@ -443,6 +443,11 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
               case 0:
                 done = true;
                 break;
+              case 32: {
+                jDEPBCMJPOP_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
               case 98: {
                 input.readMessage(
                     internalGetInvestigationMonsterFieldBuilder().getBuilder(),
@@ -450,11 +455,6 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
                 bitField0_ |= 0x00000001;
                 break;
               } // case 98
-              case 160000: {
-                jDEPBCMJPOP_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -593,7 +593,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
 
       private boolean jDEPBCMJPOP_ ;
       /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
+       * <code>bool JDEPBCMJPOP = 4;</code>
        * @return The jDEPBCMJPOP.
        */
       @java.lang.Override
@@ -601,7 +601,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         return jDEPBCMJPOP_;
       }
       /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
+       * <code>bool JDEPBCMJPOP = 4;</code>
        * @param value The jDEPBCMJPOP to set.
        * @return This builder for chaining.
        */
@@ -613,7 +613,7 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>bool JDEPBCMJPOP = 20000;</code>
+       * <code>bool JDEPBCMJPOP = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearJDEPBCMJPOP() {
@@ -689,11 +689,11 @@ public final class InvestigationMonsterUpdateNotifyOuterClass extends com.google
   static {
     java.lang.String[] descriptorData = {
       "\n&InvestigationMonsterUpdateNotify.proto" +
-      "\032\032InvestigationMonster.proto\"o\n Investig" +
+      "\032\032InvestigationMonster.proto\"m\n Investig" +
       "ationMonsterUpdateNotify\0224\n\025investigatio" +
-      "n_monster\030\014 \001(\0132\025.InvestigationMonster\022\025" +
-      "\n\013JDEPBCMJPOP\030\240\234\001 \001(\010B\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "n_monster\030\014 \001(\0132\025.InvestigationMonster\022\023" +
+      "\n\013JDEPBCMJPOP\030\004 \001(\010B\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -61,7 +61,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
     int getDEADDOKKEHM();
 
     /**
-     * <code>uint32 PHICBDKBDDH = 20001;</code>
+     * <code>uint32 PHICBDKBDDH = 9;</code>
      * @return The pHICBDKBDDH.
      */
     int getPHICBDKBDDH();
@@ -161,10 +161,10 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       return dEADDOKKEHM_;
     }
 
-    public static final int PHICBDKBDDH_FIELD_NUMBER = 20001;
+    public static final int PHICBDKBDDH_FIELD_NUMBER = 9;
     private int pHICBDKBDDH_ = 0;
     /**
-     * <code>uint32 PHICBDKBDDH = 20001;</code>
+     * <code>uint32 PHICBDKBDDH = 9;</code>
      * @return The pHICBDKBDDH.
      */
     @java.lang.Override
@@ -193,7 +193,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         output.writeUInt32(6, dEADDOKKEHM_);
       }
       if (pHICBDKBDDH_ != 0) {
-        output.writeUInt32(20001, pHICBDKBDDH_);
+        output.writeUInt32(9, pHICBDKBDDH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -214,7 +214,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
       }
       if (pHICBDKBDDH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, pHICBDKBDDH_);
+          .computeUInt32Size(9, pHICBDKBDDH_);
       }
       return size;
     }
@@ -545,11 +545,11 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000002;
                 break;
               } // case 48
-              case 160008: {
+              case 72: {
                 pHICBDKBDDH_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -835,7 +835,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
 
       private int pHICBDKBDDH_ ;
       /**
-       * <code>uint32 PHICBDKBDDH = 20001;</code>
+       * <code>uint32 PHICBDKBDDH = 9;</code>
        * @return The pHICBDKBDDH.
        */
       @java.lang.Override
@@ -843,7 +843,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return pHICBDKBDDH_;
       }
       /**
-       * <code>uint32 PHICBDKBDDH = 20001;</code>
+       * <code>uint32 PHICBDKBDDH = 9;</code>
        * @param value The pHICBDKBDDH to set.
        * @return This builder for chaining.
        */
@@ -855,7 +855,7 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 PHICBDKBDDH = 20001;</code>
+       * <code>uint32 PHICBDKBDDH = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearPHICBDKBDDH() {
@@ -931,11 +931,11 @@ public final class SummonBattleLevelInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_SummonBattleLevelInfo.proto\032\031_Activit" +
-      "yAvatarInfo.proto\"o\n\026_SummonBattleLevelI" +
+      "yAvatarInfo.proto\"m\n\026_SummonBattleLevelI" +
       "nfo\022)\n\013avatar_list\030\002 \003(\0132\024._ActivityAvat" +
-      "arInfo\022\023\n\013DEADDOKKEHM\030\006 \001(\r\022\025\n\013PHICBDKBD" +
-      "DH\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "arInfo\022\023\n\013DEADDOKKEHM\030\006 \001(\r\022\023\n\013PHICBDKBD" +
+      "DH\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

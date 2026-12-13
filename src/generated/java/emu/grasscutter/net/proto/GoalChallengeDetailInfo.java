@@ -55,7 +55,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         int index);
 
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
+     * <code>uint32 AFLBMHKMOEF = 2;</code>
      * @return The aFLBMHKMOEF.
      */
     int getAFLBMHKMOEF();
@@ -144,10 +144,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       return stageInfoList_.get(index);
     }
 
-    public static final int AFLBMHKMOEF_FIELD_NUMBER = 20000;
+    public static final int AFLBMHKMOEF_FIELD_NUMBER = 2;
     private int aFLBMHKMOEF_ = 0;
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
+     * <code>uint32 AFLBMHKMOEF = 2;</code>
      * @return The aFLBMHKMOEF.
      */
     @java.lang.Override
@@ -173,7 +173,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         output.writeMessage(1, stageInfoList_.get(i));
       }
       if (aFLBMHKMOEF_ != 0) {
-        output.writeUInt32(20000, aFLBMHKMOEF_);
+        output.writeUInt32(2, aFLBMHKMOEF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
           }
       if (aFLBMHKMOEF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, aFLBMHKMOEF_);
+          .computeUInt32Size(2, aFLBMHKMOEF_);
       }
       return size;
     }
@@ -505,11 +505,11 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
                 }
                 break;
               } // case 10
-              case 160000: {
+              case 16: {
                 aFLBMHKMOEF_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -763,7 +763,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
 
       private int aFLBMHKMOEF_ ;
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @return The aFLBMHKMOEF.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return aFLBMHKMOEF_;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @param value The aFLBMHKMOEF to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 AFLBMHKMOEF = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAFLBMHKMOEF() {
@@ -859,10 +859,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_GoalChallengeDetailInfo.proto\032\021CCINMG" +
-      "MEJBN.proto\"X\n\030_GoalChallengeDetailInfo\022" +
-      "%\n\017stage_info_list\030\001 \003(\0132\014.CCINMGMEJBN\022\025" +
-      "\n\013AFLBMHKMOEF\030\240\234\001 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "MEJBN.proto\"V\n\030_GoalChallengeDetailInfo\022" +
+      "%\n\017stage_info_list\030\001 \003(\0132\014.CCINMGMEJBN\022\023" +
+      "\n\013AFLBMHKMOEF\030\002 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

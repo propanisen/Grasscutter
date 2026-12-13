@@ -46,46 +46,46 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getOLIPGCONBJCOrBuilder();
 
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD> 
         getFAHAJIEGCEPList();
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD getFAHAJIEGCEP(int index);
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     int getFAHAJIEGCEPCount();
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder> 
         getFAHAJIEGCEPOrBuilderList();
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder getFAHAJIEGCEPOrBuilder(
         int index);
 
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      * @return Whether the jPIGMAONIDJ field is set.
      */
     boolean hasJPIGMAONIDJ();
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      * @return The jPIGMAONIDJ.
      */
     emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF getJPIGMAONIDJ();
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      */
     emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEFOrBuilder getJPIGMAONIDJOrBuilder();
 
     /**
-     * <code>uint32 GACKKCOFACA = 20003;</code>
+     * <code>uint32 GACKKCOFACA = 1;</code>
      * @return The gACKKCOFACA.
      */
     int getGACKKCOFACA();
@@ -160,18 +160,18 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       return oLIPGCONBJC_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : oLIPGCONBJC_;
     }
 
-    public static final int FAHAJIEGCEP_FIELD_NUMBER = 20001;
+    public static final int FAHAJIEGCEP_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD> fAHAJIEGCEP_;
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD> getFAHAJIEGCEPList() {
       return fAHAJIEGCEP_;
     }
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder> 
@@ -179,21 +179,21 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       return fAHAJIEGCEP_;
     }
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     @java.lang.Override
     public int getFAHAJIEGCEPCount() {
       return fAHAJIEGCEP_.size();
     }
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD getFAHAJIEGCEP(int index) {
       return fAHAJIEGCEP_.get(index);
     }
     /**
-     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+     * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder getFAHAJIEGCEPOrBuilder(
@@ -201,10 +201,10 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       return fAHAJIEGCEP_.get(index);
     }
 
-    public static final int JPIGMAONIDJ_FIELD_NUMBER = 20002;
+    public static final int JPIGMAONIDJ_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF jPIGMAONIDJ_;
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      * @return Whether the jPIGMAONIDJ field is set.
      */
     @java.lang.Override
@@ -212,7 +212,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      * @return The jPIGMAONIDJ.
      */
     @java.lang.Override
@@ -220,17 +220,17 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       return jPIGMAONIDJ_ == null ? emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.getDefaultInstance() : jPIGMAONIDJ_;
     }
     /**
-     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+     * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEFOrBuilder getJPIGMAONIDJOrBuilder() {
       return jPIGMAONIDJ_ == null ? emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.getDefaultInstance() : jPIGMAONIDJ_;
     }
 
-    public static final int GACKKCOFACA_FIELD_NUMBER = 20003;
+    public static final int GACKKCOFACA_FIELD_NUMBER = 1;
     private int gACKKCOFACA_ = 0;
     /**
-     * <code>uint32 GACKKCOFACA = 20003;</code>
+     * <code>uint32 GACKKCOFACA = 1;</code>
      * @return The gACKKCOFACA.
      */
     @java.lang.Override
@@ -252,25 +252,25 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (gACKKCOFACA_ != 0) {
+        output.writeUInt32(1, gACKKCOFACA_);
+      }
+      for (int i = 0; i < fAHAJIEGCEP_.size(); i++) {
+        output.writeMessage(2, fAHAJIEGCEP_.get(i));
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getOLIPGCONBJC());
       }
-      for (int i = 0; i < fAHAJIEGCEP_.size(); i++) {
-        output.writeMessage(20001, fAHAJIEGCEP_.get(i));
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20002, getJPIGMAONIDJ());
-      }
-      if (gACKKCOFACA_ != 0) {
-        output.writeUInt32(20003, gACKKCOFACA_);
+        output.writeMessage(4, getJPIGMAONIDJ());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (gACKKCOFACA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getOLIPGCONBJC());
+          .computeUInt32Size(1, gACKKCOFACA_);
       }
 
           {
@@ -279,15 +279,15 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(fAHAJIEGCEP_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getOLIPGCONBJC());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getJPIGMAONIDJ());
-      }
-      if (gACKKCOFACA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, gACKKCOFACA_);
+          .computeMessageSize(4, getJPIGMAONIDJ());
       }
       return size;
     }
@@ -645,14 +645,12 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 26: {
-                input.readMessage(
-                    internalGetOLIPGCONBJCFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+              case 8: {
+                gACKKCOFACA_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 26
-              case 160010: {
+              } // case 8
+              case 18: {
                 emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD m =
                     input.readMessage(
                         emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.parser(),
@@ -664,19 +662,21 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
                   fAHAJIEGCEPBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 18
+              case 26: {
+                input.readMessage(
+                    internalGetOLIPGCONBJCFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              case 34: {
                 input.readMessage(
                     internalGetJPIGMAONIDJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160018
-              case 160024: {
-                gACKKCOFACA_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -826,7 +826,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder> fAHAJIEGCEPBuilder_;
 
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD> getFAHAJIEGCEPList() {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -836,7 +836,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public int getFAHAJIEGCEPCount() {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -846,7 +846,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD getFAHAJIEGCEP(int index) {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -856,7 +856,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder setFAHAJIEGCEP(
           int index, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD value) {
@@ -871,7 +871,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder setFAHAJIEGCEP(
           int index, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder builderForValue) {
@@ -885,7 +885,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder addFAHAJIEGCEP(emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD value) {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -899,7 +899,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder addFAHAJIEGCEP(
           int index, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD value) {
@@ -914,7 +914,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder addFAHAJIEGCEP(
           emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder builderForValue) {
@@ -928,7 +928,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder addFAHAJIEGCEP(
           int index, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder builderForValue) {
@@ -942,7 +942,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder addAllFAHAJIEGCEP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD> values) {
@@ -957,7 +957,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder clearFAHAJIEGCEP() {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -970,7 +970,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public Builder removeFAHAJIEGCEP(int index) {
         if (fAHAJIEGCEPBuilder_ == null) {
@@ -983,14 +983,14 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder getFAHAJIEGCEPBuilder(
           int index) {
         return internalGetFAHAJIEGCEPFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder getFAHAJIEGCEPOrBuilder(
           int index) {
@@ -1000,7 +1000,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPDOrBuilder> 
            getFAHAJIEGCEPOrBuilderList() {
@@ -1011,14 +1011,14 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder addFAHAJIEGCEPBuilder() {
         return internalGetFAHAJIEGCEPFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.getDefaultInstance());
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder addFAHAJIEGCEPBuilder(
           int index) {
@@ -1026,7 +1026,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.getDefaultInstance());
       }
       /**
-       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 20001;</code>
+       * <code>repeated .JGFGJGJGLPD FAHAJIEGCEP = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.JGFGJGJGLPDOuterClass.JGFGJGJGLPD.Builder> 
            getFAHAJIEGCEPBuilderList() {
@@ -1051,14 +1051,14 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF, emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.Builder, emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEFOrBuilder> jPIGMAONIDJBuilder_;
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        * @return Whether the jPIGMAONIDJ field is set.
        */
       public boolean hasJPIGMAONIDJ() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        * @return The jPIGMAONIDJ.
        */
       public emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF getJPIGMAONIDJ() {
@@ -1069,7 +1069,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public Builder setJPIGMAONIDJ(emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF value) {
         if (jPIGMAONIDJBuilder_ == null) {
@@ -1083,7 +1083,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public Builder setJPIGMAONIDJ(
           emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.Builder builderForValue) {
@@ -1097,7 +1097,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public Builder mergeJPIGMAONIDJ(emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF value) {
         if (jPIGMAONIDJBuilder_ == null) {
@@ -1118,7 +1118,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public Builder clearJPIGMAONIDJ() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1131,7 +1131,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.Builder getJPIGMAONIDJBuilder() {
         bitField0_ |= 0x00000004;
@@ -1139,7 +1139,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return internalGetJPIGMAONIDJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       public emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEFOrBuilder getJPIGMAONIDJOrBuilder() {
         if (jPIGMAONIDJBuilder_ != null) {
@@ -1150,7 +1150,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 20002;</code>
+       * <code>.MDGFOMDDDEF JPIGMAONIDJ = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF, emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEF.Builder, emu.grasscutter.net.proto.MDGFOMDDDEFOuterClass.MDGFOMDDDEFOrBuilder> 
@@ -1168,7 +1168,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
 
       private int gACKKCOFACA_ ;
       /**
-       * <code>uint32 GACKKCOFACA = 20003;</code>
+       * <code>uint32 GACKKCOFACA = 1;</code>
        * @return The gACKKCOFACA.
        */
       @java.lang.Override
@@ -1176,7 +1176,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return gACKKCOFACA_;
       }
       /**
-       * <code>uint32 GACKKCOFACA = 20003;</code>
+       * <code>uint32 GACKKCOFACA = 1;</code>
        * @param value The gACKKCOFACA to set.
        * @return This builder for chaining.
        */
@@ -1188,7 +1188,7 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 GACKKCOFACA = 20003;</code>
+       * <code>uint32 GACKKCOFACA = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGACKKCOFACA() {
@@ -1264,12 +1264,12 @@ public final class GadgetBase extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\021_GadgetBase.proto\032\021JGFGJGJGLPD.proto\032\021" +
-      "MDGFOMDDDEF.proto\032\014Vector.proto\"\214\001\n\013_Gad" +
-      "getBase\022\034\n\013OLIPGCONBJC\030\003 \001(\0132\007.Vector\022#\n" +
-      "\013FAHAJIEGCEP\030\241\234\001 \003(\0132\014.JGFGJGJGLPD\022#\n\013JP" +
-      "IGMAONIDJ\030\242\234\001 \001(\0132\014.MDGFOMDDDEF\022\025\n\013GACKK" +
-      "COFACA\030\243\234\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "MDGFOMDDDEF.proto\032\014Vector.proto\"\206\001\n\013_Gad" +
+      "getBase\022\034\n\013OLIPGCONBJC\030\003 \001(\0132\007.Vector\022!\n" +
+      "\013FAHAJIEGCEP\030\002 \003(\0132\014.JGFGJGJGLPD\022!\n\013JPIG" +
+      "MAONIDJ\030\004 \001(\0132\014.MDGFOMDDDEF\022\023\n\013GACKKCOFA" +
+      "CA\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,25 +31,25 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE> 
         getNBFDAIOLGFIList();
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE getNBFDAIOLGFI(int index);
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     int getNBFDAIOLGFICount();
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder> 
         getNBFDAIOLGFIOrBuilderList();
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder getNBFDAIOLGFIOrBuilder(
         int index);
@@ -121,18 +121,18 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.class, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder.class);
     }
 
-    public static final int NBFDAIOLGFI_FIELD_NUMBER = 20000;
+    public static final int NBFDAIOLGFI_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE> nBFDAIOLGFI_;
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE> getNBFDAIOLGFIList() {
       return nBFDAIOLGFI_;
     }
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder> 
@@ -140,21 +140,21 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
       return nBFDAIOLGFI_;
     }
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     @java.lang.Override
     public int getNBFDAIOLGFICount() {
       return nBFDAIOLGFI_.size();
     }
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE getNBFDAIOLGFI(int index) {
       return nBFDAIOLGFI_.get(index);
     }
     /**
-     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+     * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder getNBFDAIOLGFIOrBuilder(
@@ -233,7 +233,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         output.writeBool(4, isFinish_);
       }
       for (int i = 0; i < nBFDAIOLGFI_.size(); i++) {
-        output.writeMessage(20000, nBFDAIOLGFI_.get(i));
+        output.writeMessage(5, nBFDAIOLGFI_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -262,7 +262,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(nBFDAIOLGFI_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -619,7 +619,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000010;
                 break;
               } // case 32
-              case 160002: {
+              case 42: {
                 emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.parser(),
@@ -631,7 +631,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
                   nBFDAIOLGFIBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -662,7 +662,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder> nBFDAIOLGFIBuilder_;
 
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE> getNBFDAIOLGFIList() {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -672,7 +672,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public int getNBFDAIOLGFICount() {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -682,7 +682,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE getNBFDAIOLGFI(int index) {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -692,7 +692,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder setNBFDAIOLGFI(
           int index, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE value) {
@@ -707,7 +707,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder setNBFDAIOLGFI(
           int index, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder builderForValue) {
@@ -721,7 +721,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder addNBFDAIOLGFI(emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE value) {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -735,7 +735,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder addNBFDAIOLGFI(
           int index, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE value) {
@@ -750,7 +750,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder addNBFDAIOLGFI(
           emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder builderForValue) {
@@ -764,7 +764,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder addNBFDAIOLGFI(
           int index, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder builderForValue) {
@@ -778,7 +778,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder addAllNBFDAIOLGFI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE> values) {
@@ -793,7 +793,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder clearNBFDAIOLGFI() {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -806,7 +806,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public Builder removeNBFDAIOLGFI(int index) {
         if (nBFDAIOLGFIBuilder_ == null) {
@@ -819,14 +819,14 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder getNBFDAIOLGFIBuilder(
           int index) {
         return internalGetNBFDAIOLGFIFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder getNBFDAIOLGFIOrBuilder(
           int index) {
@@ -836,7 +836,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFEOrBuilder> 
            getNBFDAIOLGFIOrBuilderList() {
@@ -847,14 +847,14 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder addNBFDAIOLGFIBuilder() {
         return internalGetNBFDAIOLGFIFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.getDefaultInstance());
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder addNBFDAIOLGFIBuilder(
           int index) {
@@ -862,7 +862,7 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.getDefaultInstance());
       }
       /**
-       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 20000;</code>
+       * <code>repeated .GBLGAGAPIFE NBFDAIOLGFI = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GBLGAGAPIFEOuterClass.GBLGAGAPIFE.Builder> 
            getNBFDAIOLGFIBuilderList() {
@@ -1076,12 +1076,11 @@ public final class CCINMGMEJBNOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021CCINMGMEJBN.proto\032\021GBLGAGAPIFE.proto\"|" +
-      "\n\013CCINMGMEJBN\022#\n\013NBFDAIOLGFI\030\240\234\001 \003(\0132\014.G" +
-      "BLGAGAPIFE\022\020\n\010stage_id\030\001 \001(\r\022\022\n\nbest_sco" +
-      "re\030\003 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_finish\030\004" +
-      " \001(\010B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\021CCINMGMEJBN.proto\032\021GBLGAGAPIFE.proto\"z" +
+      "\n\013CCINMGMEJBN\022!\n\013NBFDAIOLGFI\030\005 \003(\0132\014.GBL" +
+      "GAGAPIFE\022\020\n\010stage_id\030\001 \001(\r\022\022\n\nbest_score" +
+      "\030\003 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_finish\030\004 \001" +
+      "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

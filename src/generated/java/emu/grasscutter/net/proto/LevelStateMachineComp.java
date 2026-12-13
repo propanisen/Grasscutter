@@ -31,12 +31,12 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string GACOKFFCBJO = 20000;</code>
+     * <code>string GACOKFFCBJO = 2;</code>
      * @return The gACOKFFCBJO.
      */
     java.lang.String getGACOKFFCBJO();
     /**
-     * <code>string GACOKFFCBJO = 20000;</code>
+     * <code>string GACOKFFCBJO = 2;</code>
      * @return The bytes for gACOKFFCBJO.
      */
     com.google.protobuf.ByteString
@@ -91,11 +91,11 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.class, emu.grasscutter.net.proto.LevelStateMachineComp._LevelStateMachineComp.Builder.class);
     }
 
-    public static final int GACOKFFCBJO_FIELD_NUMBER = 20000;
+    public static final int GACOKFFCBJO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gACOKFFCBJO_ = "";
     /**
-     * <code>string GACOKFFCBJO = 20000;</code>
+     * <code>string GACOKFFCBJO = 2;</code>
      * @return The gACOKFFCBJO.
      */
     @java.lang.Override
@@ -112,7 +112,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
       }
     }
     /**
-     * <code>string GACOKFFCBJO = 20000;</code>
+     * <code>string GACOKFFCBJO = 2;</code>
      * @return The bytes for gACOKFFCBJO.
      */
     @java.lang.Override
@@ -159,7 +159,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
         output.writeInt32(1, bIFLHAOJNJO_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gACOKFFCBJO_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20000, gACOKFFCBJO_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, gACOKFFCBJO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -170,7 +170,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
           .computeInt32Size(1, bIFLHAOJNJO_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gACOKFFCBJO_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, gACOKFFCBJO_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, gACOKFFCBJO_);
       }
       return size;
     }
@@ -438,11 +438,11 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000002;
                 break;
               } // case 8
-              case 160002: {
+              case 18: {
                 gACOKFFCBJO_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -462,7 +462,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
 
       private java.lang.Object gACOKFFCBJO_ = "";
       /**
-       * <code>string GACOKFFCBJO = 20000;</code>
+       * <code>string GACOKFFCBJO = 2;</code>
        * @return The gACOKFFCBJO.
        */
       public java.lang.String getGACOKFFCBJO() {
@@ -478,7 +478,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string GACOKFFCBJO = 20000;</code>
+       * <code>string GACOKFFCBJO = 2;</code>
        * @return The bytes for gACOKFFCBJO.
        */
       public com.google.protobuf.ByteString
@@ -495,7 +495,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>string GACOKFFCBJO = 20000;</code>
+       * <code>string GACOKFFCBJO = 2;</code>
        * @param value The gACOKFFCBJO to set.
        * @return This builder for chaining.
        */
@@ -508,7 +508,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string GACOKFFCBJO = 20000;</code>
+       * <code>string GACOKFFCBJO = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGACOKFFCBJO() {
@@ -518,7 +518,7 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>string GACOKFFCBJO = 20000;</code>
+       * <code>string GACOKFFCBJO = 2;</code>
        * @param value The bytes for gACOKFFCBJO to set.
        * @return This builder for chaining.
        */
@@ -629,10 +629,10 @@ public final class LevelStateMachineComp extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_LevelStateMachineComp.proto\"D\n\026_Level" +
-      "StateMachineComp\022\025\n\013GACOKFFCBJO\030\240\234\001 \001(\t\022" +
-      "\023\n\013BIFLHAOJNJO\030\001 \001(\005B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\034_LevelStateMachineComp.proto\"B\n\026_Level" +
+      "StateMachineComp\022\023\n\013GACOKFFCBJO\030\002 \001(\t\022\023\n" +
+      "\013BIFLHAOJNJO\030\001 \001(\005B\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

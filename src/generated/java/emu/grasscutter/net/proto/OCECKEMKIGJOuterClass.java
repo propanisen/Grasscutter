@@ -31,17 +31,17 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @return A list containing the eGCJHEIONKK.
      */
     java.util.List<java.lang.Integer> getEGCJHEIONKKList();
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @return The count of eGCJHEIONKK.
      */
     int getEGCJHEIONKKCount();
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @param index The index of the element to return.
      * @return The eGCJHEIONKK at the given index.
      */
@@ -132,12 +132,12 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.class, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder.class);
     }
 
-    public static final int EGCJHEIONKK_FIELD_NUMBER = 20000;
+    public static final int EGCJHEIONKK_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList eGCJHEIONKK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @return A list containing the eGCJHEIONKK.
      */
     @java.lang.Override
@@ -146,14 +146,14 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
       return eGCJHEIONKK_;
     }
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @return The count of eGCJHEIONKK.
      */
     public int getEGCJHEIONKKCount() {
       return eGCJHEIONKK_.size();
     }
     /**
-     * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+     * <code>repeated uint32 EGCJHEIONKK = 8;</code>
      * @param index The index of the element to return.
      * @return The eGCJHEIONKK at the given index.
      */
@@ -267,7 +267,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         output.writeBool(4, isFinished_);
       }
       if (getEGCJHEIONKKList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(eGCJHEIONKKMemoizedSerializedSize);
       }
       for (int i = 0; i < eGCJHEIONKK_.size(); i++) {
@@ -310,7 +310,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         size += dataSize;
         if (!getEGCJHEIONKKList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -687,13 +687,13 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 160000: {
+              case 64: {
                 int v = input.readUInt32();
                 ensureEGCJHEIONKKIsMutable();
                 eGCJHEIONKK_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEGCJHEIONKKIsMutable();
@@ -702,7 +702,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 66
               case 160008: {
                 iFFKFLBCHHL_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -743,7 +743,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @return A list containing the eGCJHEIONKK.
        */
       public java.util.List<java.lang.Integer>
@@ -752,14 +752,14 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         return eGCJHEIONKK_;
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @return The count of eGCJHEIONKK.
        */
       public int getEGCJHEIONKKCount() {
         return eGCJHEIONKK_.size();
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @param index The index of the element to return.
        * @return The eGCJHEIONKK at the given index.
        */
@@ -767,7 +767,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         return eGCJHEIONKK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @param index The index to set the value at.
        * @param value The eGCJHEIONKK to set.
        * @return This builder for chaining.
@@ -782,7 +782,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @param value The eGCJHEIONKK to add.
        * @return This builder for chaining.
        */
@@ -795,7 +795,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @param values The eGCJHEIONKK to add.
        * @return This builder for chaining.
        */
@@ -809,7 +809,7 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 EGCJHEIONKK = 20000;</code>
+       * <code>repeated uint32 EGCJHEIONKK = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearEGCJHEIONKK() {
@@ -1108,13 +1108,12 @@ public final class OCECKEMKIGJOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021OCECKEMKIGJ.proto\"\266\001\n\013OCECKEMKIGJ\022\025\n\013E" +
-      "GCJHEIONKK\030\240\234\001 \003(\r\022\021\n\tis_played\030\003 \001(\010\022\021\n" +
-      "\tis_unlock\030\002 \001(\010\022\023\n\013is_finished\030\004 \001(\010\022\025\n" +
-      "\013IFFKFLBCHHL\030\241\234\001 \001(\r\022\025\n\013ALNHCONFHHO\030\242\234\001 " +
-      "\001(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\013JPBOIPOIGNH\030\243\234\001" +
-      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\021OCECKEMKIGJ.proto\"\264\001\n\013OCECKEMKIGJ\022\023\n\013E" +
+      "GCJHEIONKK\030\010 \003(\r\022\021\n\tis_played\030\003 \001(\010\022\021\n\ti" +
+      "s_unlock\030\002 \001(\010\022\023\n\013is_finished\030\004 \001(\010\022\025\n\013I" +
+      "FFKFLBCHHL\030\241\234\001 \001(\r\022\025\n\013ALNHCONFHHO\030\242\234\001 \001(" +
+      "\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\013JPBOIPOIGNH\030\243\234\001 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

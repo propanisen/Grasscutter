@@ -31,17 +31,17 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @return A list containing the lLDFKPKHFFB.
      */
     java.util.List<java.lang.Integer> getLLDFKPKHFFBList();
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @return The count of lLDFKPKHFFB.
      */
     int getLLDFKPKHFFBCount();
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @param index The index of the element to return.
      * @return The lLDFKPKHFFB at the given index.
      */
@@ -114,12 +114,12 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo.class, emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo.Builder.class);
     }
 
-    public static final int LLDFKPKHFFB_FIELD_NUMBER = 20000;
+    public static final int LLDFKPKHFFB_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lLDFKPKHFFB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @return A list containing the lLDFKPKHFFB.
      */
     @java.lang.Override
@@ -128,14 +128,14 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       return lLDFKPKHFFB_;
     }
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @return The count of lLDFKPKHFFB.
      */
     public int getLLDFKPKHFFBCount() {
       return lLDFKPKHFFB_.size();
     }
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+     * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
      * @param index The index of the element to return.
      * @return The lLDFKPKHFFB at the given index.
      */
@@ -216,7 +216,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         output.writeUInt32(12, levelId_);
       }
       if (getLLDFKPKHFFBList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(lLDFKPKHFFBMemoizedSerializedSize);
       }
       for (int i = 0; i < lLDFKPKHFFB_.size(); i++) {
@@ -250,7 +250,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         }
         size += dataSize;
         if (!getLLDFKPKHFFBList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -580,13 +580,13 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000010;
                 break;
               } // case 96
-              case 160000: {
+              case 104: {
                 int v = input.readUInt32();
                 ensureLLDFKPKHFFBIsMutable();
                 lLDFKPKHFFB_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLLDFKPKHFFBIsMutable();
@@ -595,7 +595,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -621,7 +621,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @return A list containing the lLDFKPKHFFB.
        */
       public java.util.List<java.lang.Integer>
@@ -630,14 +630,14 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return lLDFKPKHFFB_;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @return The count of lLDFKPKHFFB.
        */
       public int getLLDFKPKHFFBCount() {
         return lLDFKPKHFFB_.size();
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @param index The index of the element to return.
        * @return The lLDFKPKHFFB at the given index.
        */
@@ -645,7 +645,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return lLDFKPKHFFB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @param index The index to set the value at.
        * @param value The lLDFKPKHFFB to set.
        * @return This builder for chaining.
@@ -660,7 +660,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @param value The lLDFKPKHFFB to add.
        * @return This builder for chaining.
        */
@@ -673,7 +673,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @param values The lLDFKPKHFFB to add.
        * @return This builder for chaining.
        */
@@ -687,7 +687,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
+       * <code>repeated uint32 LLDFKPKHFFB = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLLDFKPKHFFB() {
@@ -890,11 +890,11 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BadgetBattleSettleInfo.proto\"|\n\027_Badg" +
-      "etBattleSettleInfo\022\025\n\013LLDFKPKHFFB\030\240\234\001 \003(" +
-      "\r\022\025\n\ris_new_record\030\007 \001(\010\022\022\n\ndifficulty\030\t" +
-      " \001(\r\022\r\n\005score\030\004 \001(\r\022\020\n\010level_id\030\014 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\035_BadgetBattleSettleInfo.proto\"z\n\027_Badg" +
+      "etBattleSettleInfo\022\023\n\013LLDFKPKHFFB\030\r \003(\r\022" +
+      "\025\n\ris_new_record\030\007 \001(\010\022\022\n\ndifficulty\030\t \001" +
+      "(\r\022\r\n\005score\030\004 \001(\r\022\020\n\010level_id\030\014 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

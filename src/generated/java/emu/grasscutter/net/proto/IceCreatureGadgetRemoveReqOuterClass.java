@@ -54,7 +54,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
     int getSceneId();
 
     /**
-     * <code>bool unk_15 = 20000;</code>
+     * <code>bool unk_15 = 11;</code>
      * @return The unk15.
      */
     boolean getUnk15();
@@ -143,10 +143,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       return sceneId_;
     }
 
-    public static final int UNK_15_FIELD_NUMBER = 20000;
+    public static final int UNK_15_FIELD_NUMBER = 11;
     private boolean unk15_ = false;
     /**
-     * <code>bool unk_15 = 20000;</code>
+     * <code>bool unk_15 = 11;</code>
      * @return The unk15.
      */
     @java.lang.Override
@@ -169,6 +169,9 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (unk15_ != false) {
+        output.writeBool(11, unk15_);
+      }
       if (sceneId_ != 0) {
         output.writeUInt32(12, sceneId_);
       }
@@ -179,13 +182,14 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       for (int i = 0; i < entityIdList_.size(); i++) {
         output.writeUInt32NoTag(entityIdList_.getInt(i));
       }
-      if (unk15_ != false) {
-        output.writeBool(20000, unk15_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (unk15_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, unk15_);
+      }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, sceneId_);
@@ -203,10 +207,6 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
               .computeInt32SizeNoTag(dataSize);
         }
         entityIdListMemoizedSerializedSize = dataSize;
-      }
-      if (unk15_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, unk15_);
       }
       return size;
     }
@@ -490,6 +490,11 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
+              case 88: {
+                unk15_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
               case 96: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -511,11 +516,6 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
                 input.popLimit(limit);
                 break;
               } // case 114
-              case 160000: {
-                unk15_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -651,7 +651,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
 
       private boolean unk15_ ;
       /**
-       * <code>bool unk_15 = 20000;</code>
+       * <code>bool unk_15 = 11;</code>
        * @return The unk15.
        */
       @java.lang.Override
@@ -659,7 +659,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return unk15_;
       }
       /**
-       * <code>bool unk_15 = 20000;</code>
+       * <code>bool unk_15 = 11;</code>
        * @param value The unk15 to set.
        * @return This builder for chaining.
        */
@@ -671,7 +671,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>bool unk_15 = 20000;</code>
+       * <code>bool unk_15 = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnk15() {
@@ -746,11 +746,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n IceCreatureGadgetRemoveReq.proto\"X\n\032Ic" +
+      "\n IceCreatureGadgetRemoveReq.proto\"V\n\032Ic" +
       "eCreatureGadgetRemoveReq\022\026\n\016entity_id_li" +
-      "st\030\016 \003(\r\022\020\n\010scene_id\030\014 \001(\r\022\020\n\006unk_15\030\240\234\001" +
-      " \001(\010B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "st\030\016 \003(\r\022\020\n\010scene_id\030\014 \001(\r\022\016\n\006unk_15\030\013 \001" +
+      "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

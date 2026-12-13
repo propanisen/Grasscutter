@@ -31,17 +31,17 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @return A list containing the jOPIGPEPHCN.
      */
     java.util.List<java.lang.Integer> getJOPIGPEPHCNList();
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @return The count of jOPIGPEPHCN.
      */
     int getJOPIGPEPHCNCount();
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @param index The index of the element to return.
      * @return The jOPIGPEPHCN at the given index.
      */
@@ -139,12 +139,12 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
               emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo.class, emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo.Builder.class);
     }
 
-    public static final int JOPIGPEPHCN_FIELD_NUMBER = 20000;
+    public static final int JOPIGPEPHCN_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList jOPIGPEPHCN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @return A list containing the jOPIGPEPHCN.
      */
     @java.lang.Override
@@ -153,14 +153,14 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       return jOPIGPEPHCN_;
     }
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @return The count of jOPIGPEPHCN.
      */
     public int getJOPIGPEPHCNCount() {
       return jOPIGPEPHCN_.size();
     }
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+     * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
      * @param index The index of the element to return.
      * @return The jOPIGPEPHCN at the given index.
      */
@@ -281,15 +281,15 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       for (int i = 0; i < teamInfoList_.size(); i++) {
         output.writeMessage(4, teamInfoList_.get(i));
       }
-      if (isNewRecord_ != false) {
-        output.writeBool(6, isNewRecord_);
-      }
       if (getJOPIGPEPHCNList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(jOPIGPEPHCNMemoizedSerializedSize);
       }
       for (int i = 0; i < jOPIGPEPHCN_.size(); i++) {
         output.writeUInt32NoTag(jOPIGPEPHCN_.getInt(i));
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(6, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -316,10 +316,6 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isNewRecord_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < jOPIGPEPHCN_.size(); i++) {
@@ -328,11 +324,15 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         }
         size += dataSize;
         if (!getJOPIGPEPHCNList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         jOPIGPEPHCNMemoizedSerializedSize = dataSize;
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, isNewRecord_);
       }
       return size;
     }
@@ -718,18 +718,13 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
                 }
                 break;
               } // case 34
-              case 48: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 160000: {
+              case 40: {
                 int v = input.readUInt32();
                 ensureJOPIGPEPHCNIsMutable();
                 jOPIGPEPHCN_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureJOPIGPEPHCNIsMutable();
@@ -738,7 +733,12 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 42
+              case 48: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -764,7 +764,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @return A list containing the jOPIGPEPHCN.
        */
       public java.util.List<java.lang.Integer>
@@ -773,14 +773,14 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return jOPIGPEPHCN_;
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @return The count of jOPIGPEPHCN.
        */
       public int getJOPIGPEPHCNCount() {
         return jOPIGPEPHCN_.size();
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @param index The index of the element to return.
        * @return The jOPIGPEPHCN at the given index.
        */
@@ -788,7 +788,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return jOPIGPEPHCN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @param index The index to set the value at.
        * @param value The jOPIGPEPHCN to set.
        * @return This builder for chaining.
@@ -803,7 +803,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @param value The jOPIGPEPHCN to add.
        * @return This builder for chaining.
        */
@@ -816,7 +816,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @param values The jOPIGPEPHCN to add.
        * @return This builder for chaining.
        */
@@ -830,7 +830,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
+       * <code>repeated uint32 JOPIGPEPHCN = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearJOPIGPEPHCN() {
@@ -1268,12 +1268,12 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n&_MultiCharacterDungeonSettleInfo.proto" +
-      "\032\021AGMBEFMBBBF.proto\"\256\001\n _MultiCharacterD" +
-      "ungeonSettleInfo\022\025\n\013JOPIGPEPHCN\030\240\234\001 \003(\r\022" +
-      "$\n\016team_info_list\030\004 \003(\0132\014.AGMBEFMBBBF\022\020\n" +
-      "\010stage_id\030\001 \001(\r\022\025\n\ris_new_record\030\006 \001(\010\022\020" +
-      "\n\010level_id\030\003 \001(\r\022\022\n\ndifficulty\030\002 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\032\021AGMBEFMBBBF.proto\"\254\001\n _MultiCharacterD" +
+      "ungeonSettleInfo\022\023\n\013JOPIGPEPHCN\030\005 \003(\r\022$\n" +
+      "\016team_info_list\030\004 \003(\0132\014.AGMBEFMBBBF\022\020\n\010s" +
+      "tage_id\030\001 \001(\r\022\025\n\ris_new_record\030\006 \001(\010\022\020\n\010" +
+      "level_id\030\003 \001(\r\022\022\n\ndifficulty\030\002 \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

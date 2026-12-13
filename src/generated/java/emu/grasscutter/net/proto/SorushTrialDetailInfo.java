@@ -65,11 +65,11 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     int getBBFEAFFLOBA(int index);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     int getKCGIACHFPOCCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     boolean containsKCGIACHFPOC(
         int key);
@@ -80,18 +80,18 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getKCGIACHFPOC();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getKCGIACHFPOCMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     int getKCGIACHFPOCOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     int getKCGIACHFPOCOrThrow(
         int key);
@@ -155,7 +155,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20002:
+        case 4:
           return internalGetKCGIACHFPOC();
         default:
           throw new RuntimeException(
@@ -230,7 +230,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     }
     private int bBFEAFFLOBAMemoizedSerializedSize = -1;
 
-    public static final int KCGIACHFPOC_FIELD_NUMBER = 20002;
+    public static final int KCGIACHFPOC_FIELD_NUMBER = 4;
     private static final class KCGIACHFPOCDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -257,7 +257,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       return internalGetKCGIACHFPOC().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     @java.lang.Override
     public boolean containsKCGIACHFPOC(
@@ -274,14 +274,14 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       return getKCGIACHFPOCMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOCMap() {
       return internalGetKCGIACHFPOC().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     @java.lang.Override
     public int getKCGIACHFPOCOrDefault(
@@ -293,7 +293,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
      */
     @java.lang.Override
     public int getKCGIACHFPOCOrThrow(
@@ -352,6 +352,12 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetKCGIACHFPOC(),
+          KCGIACHFPOCDefaultEntryHolder.defaultEntry,
+          4);
       if (getIIDDBDAEPKCList().size() > 0) {
         output.writeUInt32NoTag(160002);
         output.writeUInt32NoTag(iIDDBDAEPKCMemoizedSerializedSize);
@@ -366,12 +372,6 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < bBFEAFFLOBA_.size(); i++) {
         output.writeUInt32NoTag(bBFEAFFLOBA_.getInt(i));
       }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetKCGIACHFPOC(),
-          KCGIACHFPOCDefaultEntryHolder.defaultEntry,
-          20002);
       if (getHOPCJHIJDDKList().size() > 0) {
         output.writeUInt32NoTag(160026);
         output.writeUInt32NoTag(hOPCJHIJDDKMemoizedSerializedSize);
@@ -383,6 +383,16 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetKCGIACHFPOC().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        kCGIACHFPOC__ = KCGIACHFPOCDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(4, kCGIACHFPOC__);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < iIDDBDAEPKC_.size(); i++) {
@@ -410,16 +420,6 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
               .computeInt32SizeNoTag(dataSize);
         }
         bBFEAFFLOBAMemoizedSerializedSize = dataSize;
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetKCGIACHFPOC().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        kCGIACHFPOC__ = KCGIACHFPOCDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20002, kCGIACHFPOC__);
       }
       {
         int dataSize = 0;
@@ -607,7 +607,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
+          case 4:
             return internalGetKCGIACHFPOC();
           default:
             throw new RuntimeException(
@@ -618,7 +618,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
+          case 4:
             return internalGetMutableKCGIACHFPOC();
           default:
             throw new RuntimeException(
@@ -774,6 +774,15 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
+              case 34: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                kCGIACHFPOC__ = input.readMessage(
+                    KCGIACHFPOCDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableKCGIACHFPOC().getMutableMap().put(
+                    kCGIACHFPOC__.getKey(), kCGIACHFPOC__.getValue());
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 34
               case 160000: {
                 int v = input.readUInt32();
                 ensureIIDDBDAEPKCIsMutable();
@@ -806,15 +815,6 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
                 input.popLimit(limit);
                 break;
               } // case 160010
-              case 160018: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                kCGIACHFPOC__ = input.readMessage(
-                    KCGIACHFPOCDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableKCGIACHFPOC().getMutableMap().put(
-                    kCGIACHFPOC__.getKey(), kCGIACHFPOC__.getValue());
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160018
               case 160024: {
                 int v = input.readUInt32();
                 ensureHOPCJHIJDDKIsMutable();
@@ -1043,7 +1043,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return internalGetKCGIACHFPOC().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       @java.lang.Override
       public boolean containsKCGIACHFPOC(
@@ -1060,14 +1060,14 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return getKCGIACHFPOCMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOCMap() {
         return internalGetKCGIACHFPOC().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       @java.lang.Override
       public int getKCGIACHFPOCOrDefault(
@@ -1079,7 +1079,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       @java.lang.Override
       public int getKCGIACHFPOCOrThrow(
@@ -1099,7 +1099,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       public Builder removeKCGIACHFPOC(
           int key) {
@@ -1118,7 +1118,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return internalGetMutableKCGIACHFPOC().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       public Builder putKCGIACHFPOC(
           int key,
@@ -1131,7 +1131,7 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 4;</code>
        */
       public Builder putAllKCGIACHFPOC(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -1295,13 +1295,13 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_SorushTrialDetailInfo.proto\"\322\001\n\026_Soru" +
+      "\n\034_SorushTrialDetailInfo.proto\"\320\001\n\026_Soru" +
       "shTrialDetailInfo\022\025\n\013IIDDBDAEPKC\030\240\234\001 \003(\r" +
-      "\022\025\n\013BBFEAFFLOBA\030\241\234\001 \003(\r\022?\n\013KCGIACHFPOC\030\242" +
-      "\234\001 \003(\0132(._SorushTrialDetailInfo.KCGIACHF" +
-      "POCEntry\022\025\n\013HOPCJHIJDDK\030\243\234\001 \003(\r\0322\n\020KCGIA" +
-      "CHFPOCEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:" +
-      "\0028\001B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\022\025\n\013BBFEAFFLOBA\030\241\234\001 \003(\r\022=\n\013KCGIACHFPOC\030\004" +
+      " \003(\0132(._SorushTrialDetailInfo.KCGIACHFPO" +
+      "CEntry\022\025\n\013HOPCJHIJDDK\030\243\234\001 \003(\r\0322\n\020KCGIACH" +
+      "FPOCEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028" +
+      "\001B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

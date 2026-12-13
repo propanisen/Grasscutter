@@ -31,25 +31,25 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC> 
         getNDADFCDJOBKList();
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC getNDADFCDJOBK(int index);
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     int getNDADFCDJOBKCount();
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder> 
         getNDADFCDJOBKOrBuilderList();
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder getNDADFCDJOBKOrBuilder(
         int index);
@@ -200,18 +200,18 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int NDADFCDJOBK_FIELD_NUMBER = 20000;
+    public static final int NDADFCDJOBK_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC> nDADFCDJOBK_;
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC> getNDADFCDJOBKList() {
       return nDADFCDJOBK_;
     }
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder> 
@@ -219,21 +219,21 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       return nDADFCDJOBK_;
     }
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     @java.lang.Override
     public int getNDADFCDJOBKCount() {
       return nDADFCDJOBK_.size();
     }
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC getNDADFCDJOBK(int index) {
       return nDADFCDJOBK_.get(index);
     }
     /**
-     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+     * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder getNDADFCDJOBKOrBuilder(
@@ -438,14 +438,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getFurnitureMakeSlot());
       }
+      for (int i = 0; i < nDADFCDJOBK_.size(); i++) {
+        output.writeMessage(11, nDADFCDJOBK_.get(i));
+      }
       for (int i = 0; i < helpedDataList_.size(); i++) {
         output.writeMessage(13, helpedDataList_.get(i));
       }
       if (retcode_ != 0) {
         output.writeInt32(15, retcode_);
-      }
-      for (int i = 0; i < nDADFCDJOBK_.size(); i++) {
-        output.writeMessage(20000, nDADFCDJOBK_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -479,6 +479,15 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       }
 
           {
+            final int count = nDADFCDJOBK_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(nDADFCDJOBK_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
             final int count = helpedDataList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
@@ -490,15 +499,6 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(15, retcode_);
       }
-
-          {
-            final int count = nDADFCDJOBK_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(nDADFCDJOBK_.get(i));
-            }
-            size += 3 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -1027,6 +1027,19 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000008;
                 break;
               } // case 82
+              case 90: {
+                emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.parser(),
+                        extensionRegistry);
+                if (nDADFCDJOBKBuilder_ == null) {
+                  ensureNDADFCDJOBKIsMutable();
+                  nDADFCDJOBK_.add(m);
+                } else {
+                  nDADFCDJOBKBuilder_.addMessage(m);
+                }
+                break;
+              } // case 90
               case 106: {
                 emu.grasscutter.net.proto.FurnitureMakeBeHelpedDataOuterClass.FurnitureMakeBeHelpedData m =
                     input.readMessage(
@@ -1045,19 +1058,6 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000020;
                 break;
               } // case 120
-              case 160002: {
-                emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.parser(),
-                        extensionRegistry);
-                if (nDADFCDJOBKBuilder_ == null) {
-                  ensureNDADFCDJOBKIsMutable();
-                  nDADFCDJOBK_.add(m);
-                } else {
-                  nDADFCDJOBKBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1088,7 +1088,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder> nDADFCDJOBKBuilder_;
 
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC> getNDADFCDJOBKList() {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1098,7 +1098,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public int getNDADFCDJOBKCount() {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1108,7 +1108,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC getNDADFCDJOBK(int index) {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1118,7 +1118,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder setNDADFCDJOBK(
           int index, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC value) {
@@ -1133,7 +1133,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder setNDADFCDJOBK(
           int index, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder builderForValue) {
@@ -1147,7 +1147,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder addNDADFCDJOBK(emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC value) {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1161,7 +1161,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder addNDADFCDJOBK(
           int index, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC value) {
@@ -1176,7 +1176,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder addNDADFCDJOBK(
           emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder builderForValue) {
@@ -1190,7 +1190,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder addNDADFCDJOBK(
           int index, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder builderForValue) {
@@ -1204,7 +1204,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder addAllNDADFCDJOBK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC> values) {
@@ -1219,7 +1219,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder clearNDADFCDJOBK() {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1232,7 +1232,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public Builder removeNDADFCDJOBK(int index) {
         if (nDADFCDJOBKBuilder_ == null) {
@@ -1245,14 +1245,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder getNDADFCDJOBKBuilder(
           int index) {
         return internalGetNDADFCDJOBKFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder getNDADFCDJOBKOrBuilder(
           int index) {
@@ -1262,7 +1262,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHCOrBuilder> 
            getNDADFCDJOBKOrBuilderList() {
@@ -1273,14 +1273,14 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder addNDADFCDJOBKBuilder() {
         return internalGetNDADFCDJOBKFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.getDefaultInstance());
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder addNDADFCDJOBKBuilder(
           int index) {
@@ -1288,7 +1288,7 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.getDefaultInstance());
       }
       /**
-       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 20000;</code>
+       * <code>repeated .CEIDAKMCDHC NDADFCDJOBK = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CEIDAKMCDHCOuterClass.CEIDAKMCDHC.Builder> 
            getNDADFCDJOBKBuilderList() {
@@ -2263,15 +2263,15 @@ public final class FurnitureMakeRspOuterClass extends com.google.protobuf.Genera
       "oto\032\037FurnitureMakeBeHelpedData.proto\032\033Fu" +
       "rnitureMakeHelpData.proto\032\033FurnitureMake" +
       "MakeInfo.proto\032\027FurnitureMakeSlot.proto\"" +
-      "\261\002\n\020FurnitureMakeRsp\022#\n\013NDADFCDJOBK\030\240\234\001 " +
-      "\003(\0132\014.CEIDAKMCDHC\022.\n\016make_info_list\030\t \003(" +
-      "\0132\026.FurnitureMakeMakeInfo\0224\n\020helped_data" +
-      "_list\030\r \003(\0132\032.FurnitureMakeBeHelpedData\022" +
-      "/\n\023furniture_make_slot\030\n \001(\0132\022.Furniture" +
-      "MakeSlot\022.\n\016help_data_list\030\010 \003(\0132\026.Furni" +
-      "tureMakeHelpData\022\017\n\007retcode\030\017 \001(\005\022 \n\030_fu" +
-      "rniture_make_slot_num\030\002 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\257\002\n\020FurnitureMakeRsp\022!\n\013NDADFCDJOBK\030\013 \003(" +
+      "\0132\014.CEIDAKMCDHC\022.\n\016make_info_list\030\t \003(\0132" +
+      "\026.FurnitureMakeMakeInfo\0224\n\020helped_data_l" +
+      "ist\030\r \003(\0132\032.FurnitureMakeBeHelpedData\022/\n" +
+      "\023furniture_make_slot\030\n \001(\0132\022.FurnitureMa" +
+      "keSlot\022.\n\016help_data_list\030\010 \003(\0132\026.Furnitu" +
+      "reMakeHelpData\022\017\n\007retcode\030\017 \001(\005\022 \n\030_furn" +
+      "iture_make_slot_num\030\002 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

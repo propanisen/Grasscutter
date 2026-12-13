@@ -31,7 +31,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 tower_level = 20000;</code>
+     * <code>uint32 tower_level = 1;</code>
      * @return The towerLevel.
      */
     int getTowerLevel();
@@ -78,10 +78,10 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo.class, emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo.Builder.class);
     }
 
-    public static final int TOWER_LEVEL_FIELD_NUMBER = 20000;
+    public static final int TOWER_LEVEL_FIELD_NUMBER = 1;
     private int towerLevel_ = 0;
     /**
-     * <code>uint32 tower_level = 20000;</code>
+     * <code>uint32 tower_level = 1;</code>
      * @return The towerLevel.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (towerLevel_ != 0) {
-        output.writeUInt32(20000, towerLevel_);
+        output.writeUInt32(1, towerLevel_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       int size = 0;
       if (towerLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, towerLevel_);
+          .computeUInt32Size(1, towerLevel_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 8: {
                 towerLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
 
       private int towerLevel_ ;
       /**
-       * <code>uint32 tower_level = 20000;</code>
+       * <code>uint32 tower_level = 1;</code>
        * @return The towerLevel.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
         return towerLevel_;
       }
       /**
-       * <code>uint32 tower_level = 20000;</code>
+       * <code>uint32 tower_level = 1;</code>
        * @param value The towerLevel to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 tower_level = 20000;</code>
+       * <code>uint32 tower_level = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearTowerLevel() {
@@ -481,10 +481,10 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _UgcTowerLevelUpGadgetInfo.proto\"3\n\032_U" +
-      "gcTowerLevelUpGadgetInfo\022\025\n\013tower_level\030" +
-      "\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n _UgcTowerLevelUpGadgetInfo.proto\"1\n\032_U" +
+      "gcTowerLevelUpGadgetInfo\022\023\n\013tower_level\030" +
+      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

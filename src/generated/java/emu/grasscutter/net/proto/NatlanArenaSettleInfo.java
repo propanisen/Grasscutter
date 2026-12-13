@@ -61,7 +61,7 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
     boolean getDAGLJBFPHEK();
 
     /**
-     * <code>bool LDMJHAPIDNA = 20002;</code>
+     * <code>bool LDMJHAPIDNA = 9;</code>
      * @return The lDMJHAPIDNA.
      */
     boolean getLDMJHAPIDNA();
@@ -187,10 +187,10 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       return dAGLJBFPHEK_;
     }
 
-    public static final int LDMJHAPIDNA_FIELD_NUMBER = 20002;
+    public static final int LDMJHAPIDNA_FIELD_NUMBER = 9;
     private boolean lDMJHAPIDNA_ = false;
     /**
-     * <code>bool LDMJHAPIDNA = 20002;</code>
+     * <code>bool LDMJHAPIDNA = 9;</code>
      * @return The lDMJHAPIDNA.
      */
     @java.lang.Override
@@ -268,14 +268,14 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       if (costTime_ != 0) {
         output.writeUInt32(8, costTime_);
       }
+      if (lDMJHAPIDNA_ != false) {
+        output.writeBool(9, lDMJHAPIDNA_);
+      }
       if (difficulty_ != 0) {
         output.writeUInt32(13, difficulty_);
       }
       if (eKLLGJEHJPA_ != 0) {
         output.writeUInt32(15, eKLLGJEHJPA_);
-      }
-      if (lDMJHAPIDNA_ != false) {
-        output.writeBool(20002, lDMJHAPIDNA_);
       }
       if (jGLPDDIMNAC_ != 0) {
         output.writeUInt32(20003, jGLPDDIMNAC_);
@@ -306,6 +306,10 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, costTime_);
       }
+      if (lDMJHAPIDNA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, lDMJHAPIDNA_);
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, difficulty_);
@@ -313,10 +317,6 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       if (eKLLGJEHJPA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, eKLLGJEHJPA_);
-      }
-      if (lDMJHAPIDNA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, lDMJHAPIDNA_);
       }
       if (jGLPDDIMNAC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -700,6 +700,11 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000040;
                 break;
               } // case 64
+              case 72: {
+                lDMJHAPIDNA_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 72
               case 104: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
@@ -710,11 +715,6 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000004;
                 break;
               } // case 120
-              case 160016: {
-                lDMJHAPIDNA_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160016
               case 160024: {
                 jGLPDDIMNAC_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
@@ -909,7 +909,7 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
 
       private boolean lDMJHAPIDNA_ ;
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
+       * <code>bool LDMJHAPIDNA = 9;</code>
        * @return The lDMJHAPIDNA.
        */
       @java.lang.Override
@@ -917,7 +917,7 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         return lDMJHAPIDNA_;
       }
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
+       * <code>bool LDMJHAPIDNA = 9;</code>
        * @param value The lDMJHAPIDNA to set.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
+       * <code>bool LDMJHAPIDNA = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLDMJHAPIDNA() {
@@ -1132,14 +1132,14 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_NatlanArenaSettleInfo.proto\"\356\001\n\026_Natl" +
+      "\n\034_NatlanArenaSettleInfo.proto\"\354\001\n\026_Natl" +
       "anArenaSettleInfo\022\022\n\ndifficulty\030\r \001(\r\022\020\n" +
       "\010level_id\030\006 \001(\r\022\023\n\013EKLLGJEHJPA\030\017 \001(\r\022\025\n\r" +
       "is_new_record\030\007 \001(\010\022\023\n\013DAGLJBFPHEK\030\001 \001(\010" +
-      "\022\025\n\013LDMJHAPIDNA\030\242\234\001 \001(\010\022\021\n\tcost_time\030\010 \001" +
-      "(\r\022\025\n\013JGLPDDIMNAC\030\243\234\001 \001(\r\022\025\n\013MDFOCKGPHEN" +
-      "\030\244\234\001 \001(\r\022\025\n\013BBHKPGDIDOP\030\245\234\001 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\022\023\n\013LDMJHAPIDNA\030\t \001(\010\022\021\n\tcost_time\030\010 \001(\r" +
+      "\022\025\n\013JGLPDDIMNAC\030\243\234\001 \001(\r\022\025\n\013MDFOCKGPHEN\030\244" +
+      "\234\001 \001(\r\022\025\n\013BBHKPGDIDOP\030\245\234\001 \001(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

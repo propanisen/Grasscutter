@@ -77,12 +77,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         getLevelNameBytes();
 
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
+     * <code>string IONHLOONKFG = 5;</code>
      * @return The iONHLOONKFG.
      */
     java.lang.String getIONHLOONKFG();
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
+     * <code>string IONHLOONKFG = 5;</code>
      * @return The bytes for iONHLOONKFG.
      */
     com.google.protobuf.ByteString
@@ -159,7 +159,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     int getLevelId();
 
     /**
-     * <code>bool FAAOOIKCIJO = 20004;</code>
+     * <code>bool FAAOOIKCIJO = 2;</code>
      * @return The fAAOOIKCIJO.
      */
     boolean getFAAOOIKCIJO();
@@ -324,11 +324,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int IONHLOONKFG_FIELD_NUMBER = 20002;
+    public static final int IONHLOONKFG_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object iONHLOONKFG_ = "";
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
+     * <code>string IONHLOONKFG = 5;</code>
      * @return The iONHLOONKFG.
      */
     @java.lang.Override
@@ -345,7 +345,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
+     * <code>string IONHLOONKFG = 5;</code>
      * @return The bytes for iONHLOONKFG.
      */
     @java.lang.Override
@@ -486,10 +486,10 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int FAAOOIKCIJO_FIELD_NUMBER = 20004;
+    public static final int FAAOOIKCIJO_FIELD_NUMBER = 2;
     private boolean fAAOOIKCIJO_ = false;
     /**
-     * <code>bool FAAOOIKCIJO = 20004;</code>
+     * <code>bool FAAOOIKCIJO = 2;</code>
      * @return The fAAOOIKCIJO.
      */
     @java.lang.Override
@@ -541,6 +541,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       for (int i = 0; i < tagList_.size(); i++) {
         output.writeUInt32NoTag(tagList_.getInt(i));
       }
+      if (fAAOOIKCIJO_ != false) {
+        output.writeBool(2, fAAOOIKCIJO_);
+      }
       if (getAvatarIdListList().size() > 0) {
         output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
@@ -550,6 +553,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
       if (levelId_ != 0) {
         output.writeUInt32(4, levelId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, iONHLOONKFG_);
       }
       for (int i = 0; i < avatarInfoList_.size(); i++) {
         output.writeMessage(6, avatarInfoList_.get(i));
@@ -571,14 +577,8 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       for (int i = 0; i < lKCCHMHJNEF_.size(); i++) {
         output.writeUInt32NoTag(lKCCHMHJNEF_.getInt(i));
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20002, iONHLOONKFG_);
-      }
       if (VoteNeutralNum_ != 0) {
         output.writeUInt32(20003, VoteNeutralNum_);
-      }
-      if (fAAOOIKCIJO_ != false) {
-        output.writeBool(20004, fAAOOIKCIJO_);
       }
       if (VotePositiveNum_ != 0) {
         output.writeUInt32(20005, VotePositiveNum_);
@@ -604,6 +604,10 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
         tagListMemoizedSerializedSize = dataSize;
       }
+      if (fAAOOIKCIJO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, fAAOOIKCIJO_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarIdList_.size(); i++) {
@@ -621,6 +625,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, levelId_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, iONHLOONKFG_);
       }
 
           {
@@ -662,16 +669,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
         lKCCHMHJNEFMemoizedSerializedSize = dataSize;
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, iONHLOONKFG_);
-      }
       if (VoteNeutralNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20003, VoteNeutralNum_);
-      }
-      if (fAAOOIKCIJO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, fAAOOIKCIJO_);
       }
       if (VotePositiveNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1156,6 +1156,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 input.popLimit(limit);
                 break;
               } // case 10
+              case 16: {
+                fAAOOIKCIJO_ = input.readBool();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 16
               case 24: {
                 int v = input.readUInt32();
                 ensureAvatarIdListIsMutable();
@@ -1177,6 +1182,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000100;
                 break;
               } // case 32
+              case 42: {
+                iONHLOONKFG_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 42
               case 50: {
                 emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo m =
                     input.readMessage(
@@ -1227,21 +1237,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 input.popLimit(limit);
                 break;
               } // case 160010
-              case 160018: {
-                iONHLOONKFG_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160018
               case 160024: {
                 VoteNeutralNum_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 160024
-              case 160032: {
-                fAAOOIKCIJO_ = input.readBool();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 160032
               case 160040: {
                 VotePositiveNum_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
@@ -1511,7 +1511,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private java.lang.Object iONHLOONKFG_ = "";
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string IONHLOONKFG = 5;</code>
        * @return The iONHLOONKFG.
        */
       public java.lang.String getIONHLOONKFG() {
@@ -1527,7 +1527,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string IONHLOONKFG = 5;</code>
        * @return The bytes for iONHLOONKFG.
        */
       public com.google.protobuf.ByteString
@@ -1544,7 +1544,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string IONHLOONKFG = 5;</code>
        * @param value The iONHLOONKFG to set.
        * @return This builder for chaining.
        */
@@ -1557,7 +1557,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string IONHLOONKFG = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIONHLOONKFG() {
@@ -1567,7 +1567,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string IONHLOONKFG = 5;</code>
        * @param value The bytes for iONHLOONKFG to set.
        * @return This builder for chaining.
        */
@@ -2049,7 +2049,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private boolean fAAOOIKCIJO_ ;
       /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
+       * <code>bool FAAOOIKCIJO = 2;</code>
        * @return The fAAOOIKCIJO.
        */
       @java.lang.Override
@@ -2057,7 +2057,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return fAAOOIKCIJO_;
       }
       /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
+       * <code>bool FAAOOIKCIJO = 2;</code>
        * @param value The fAAOOIKCIJO to set.
        * @return This builder for chaining.
        */
@@ -2069,7 +2069,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
+       * <code>bool FAAOOIKCIJO = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearFAAOOIKCIJO() {
@@ -2209,17 +2209,16 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_UgcShortVideoBriefInfo.proto\032\036_UgcSho" +
-      "rtVideoAvatarInfo.proto\"\324\002\n\027_UgcShortVid" +
+      "rtVideoAvatarInfo.proto\"\320\002\n\027_UgcShortVid" +
       "eoBriefInfo\022\025\n\013KOKGKGKFDEI\030\240\234\001 \003(\r\022\025\n\013LK" +
-      "CCHMHJNEF\030\241\234\001 \003(\r\022\023\n\013_level_name\030\016 \001(\t\022\025" +
-      "\n\013IONHLOONKFG\030\242\234\001 \001(\t\022\020\n\010tag_list\030\001 \003(\r\022" +
-      "\026\n\016avatar_id_list\030\003 \003(\r\0223\n\020avatar_info_l" +
-      "ist\030\006 \003(\0132\031._UgcShortVideoAvatarInfo\022\033\n\021" +
-      "_vote_neutral_num\030\243\234\001 \001(\r\022\020\n\010level_id\030\004 " +
-      "\001(\r\022\025\n\013FAAOOIKCIJO\030\244\234\001 \001(\010\022\034\n\022_vote_posi" +
-      "tive_num\030\245\234\001 \001(\r\022\034\n\022_vote_negative_num\030\246" +
-      "\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "CCHMHJNEF\030\241\234\001 \003(\r\022\023\n\013_level_name\030\016 \001(\t\022\023" +
+      "\n\013IONHLOONKFG\030\005 \001(\t\022\020\n\010tag_list\030\001 \003(\r\022\026\n" +
+      "\016avatar_id_list\030\003 \003(\r\0223\n\020avatar_info_lis" +
+      "t\030\006 \003(\0132\031._UgcShortVideoAvatarInfo\022\033\n\021_v" +
+      "ote_neutral_num\030\243\234\001 \001(\r\022\020\n\010level_id\030\004 \001(" +
+      "\r\022\023\n\013FAAOOIKCIJO\030\002 \001(\010\022\034\n\022_vote_positive" +
+      "_num\030\245\234\001 \001(\r\022\034\n\022_vote_negative_num\030\246\234\001 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

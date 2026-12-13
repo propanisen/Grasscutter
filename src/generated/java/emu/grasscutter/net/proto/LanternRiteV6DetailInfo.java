@@ -73,7 +73,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
     boolean getIsTakenCostumeReward();
 
     /**
-     * <code>uint32 JFKNEPBHALE = 20000;</code>
+     * <code>uint32 JFKNEPBHALE = 2;</code>
      * @return The jFKNEPBHALE.
      */
     int getJFKNEPBHALE();
@@ -195,10 +195,10 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       return isTakenCostumeReward_;
     }
 
-    public static final int JFKNEPBHALE_FIELD_NUMBER = 20000;
+    public static final int JFKNEPBHALE_FIELD_NUMBER = 2;
     private int jFKNEPBHALE_ = 0;
     /**
-     * <code>uint32 JFKNEPBHALE = 20000;</code>
+     * <code>uint32 JFKNEPBHALE = 2;</code>
      * @return The jFKNEPBHALE.
      */
     @java.lang.Override
@@ -220,6 +220,9 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (jFKNEPBHALE_ != 0) {
+        output.writeUInt32(2, jFKNEPBHALE_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getDanmakuInfo());
       }
@@ -232,13 +235,14 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(14, getCardInfo());
       }
-      if (jFKNEPBHALE_ != 0) {
-        output.writeUInt32(20000, jFKNEPBHALE_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (jFKNEPBHALE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, jFKNEPBHALE_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getDanmakuInfo());
@@ -254,10 +258,6 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(14, getCardInfo());
-      }
-      if (jFKNEPBHALE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, jFKNEPBHALE_);
       }
       return size;
     }
@@ -585,6 +585,11 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
+              case 16: {
+                jFKNEPBHALE_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 16
               case 34: {
                 input.readMessage(
                     internalGetDanmakuInfoFieldBuilder().getBuilder(),
@@ -609,11 +614,6 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
                 bitField0_ |= 0x00000002;
                 break;
               } // case 114
-              case 160000: {
-                jFKNEPBHALE_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -935,7 +935,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
 
       private int jFKNEPBHALE_ ;
       /**
-       * <code>uint32 JFKNEPBHALE = 20000;</code>
+       * <code>uint32 JFKNEPBHALE = 2;</code>
        * @return The jFKNEPBHALE.
        */
       @java.lang.Override
@@ -943,7 +943,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return jFKNEPBHALE_;
       }
       /**
-       * <code>uint32 JFKNEPBHALE = 20000;</code>
+       * <code>uint32 JFKNEPBHALE = 2;</code>
        * @param value The jFKNEPBHALE to set.
        * @return This builder for chaining.
        */
@@ -955,7 +955,7 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 JFKNEPBHALE = 20000;</code>
+       * <code>uint32 JFKNEPBHALE = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearJFKNEPBHALE() {
@@ -1032,13 +1032,13 @@ public final class LanternRiteV6DetailInfo extends com.google.protobuf.Generated
     java.lang.String[] descriptorData = {
       "\n\036_LanternRiteV6DetailInfo.proto\032\034_Lante" +
       "rnRiteV6CardInfo.proto\032\037_LanternRiteV6Da" +
-      "nmakuInfo.proto\"\304\001\n\030_LanternRiteV6Detail" +
+      "nmakuInfo.proto\"\302\001\n\030_LanternRiteV6Detail" +
       "Info\0221\n\r_danmaku_info\030\004 \001(\0132\032._LanternRi" +
       "teV6DanmakuInfo\022+\n\n_card_info\030\016 \001(\0132\027._L" +
       "anternRiteV6CardInfo\022\020\n\010like_num\030\007 \001(\r\022\037" +
-      "\n\027is_taken_costume_reward\030\n \001(\010\022\025\n\013JFKNE" +
-      "PBHALE\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\027is_taken_costume_reward\030\n \001(\010\022\023\n\013JFKNE" +
+      "PBHALE\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

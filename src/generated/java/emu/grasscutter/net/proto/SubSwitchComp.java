@@ -31,25 +31,25 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM> 
         getGFIDKBINAGHList();
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM getGFIDKBINAGH(int index);
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     int getGFIDKBINAGHCount();
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder> 
         getGFIDKBINAGHOrBuilderList();
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder getGFIDKBINAGHOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.class, emu.grasscutter.net.proto.SubSwitchComp._SubSwitchComp.Builder.class);
     }
 
-    public static final int GFIDKBINAGH_FIELD_NUMBER = 20000;
+    public static final int GFIDKBINAGH_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM> gFIDKBINAGH_;
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM> getGFIDKBINAGHList() {
       return gFIDKBINAGH_;
     }
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder> 
@@ -116,21 +116,21 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
       return gFIDKBINAGH_;
     }
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     @java.lang.Override
     public int getGFIDKBINAGHCount() {
       return gFIDKBINAGH_.size();
     }
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM getGFIDKBINAGH(int index) {
       return gFIDKBINAGH_.get(index);
     }
     /**
-     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+     * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder getGFIDKBINAGHOrBuilder(
@@ -153,7 +153,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < gFIDKBINAGH_.size(); i++) {
-        output.writeMessage(20000, gFIDKBINAGH_.get(i));
+        output.writeMessage(1, gFIDKBINAGH_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -166,7 +166,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(gFIDKBINAGH_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -457,7 +457,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.parser(),
@@ -469,7 +469,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
                   gFIDKBINAGHBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder> gFIDKBINAGHBuilder_;
 
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM> getGFIDKBINAGHList() {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public int getGFIDKBINAGHCount() {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM getGFIDKBINAGH(int index) {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder setGFIDKBINAGH(
           int index, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM value) {
@@ -545,7 +545,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder setGFIDKBINAGH(
           int index, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder addGFIDKBINAGH(emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM value) {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder addGFIDKBINAGH(
           int index, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM value) {
@@ -588,7 +588,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder addGFIDKBINAGH(
           emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder addGFIDKBINAGH(
           int index, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder addAllGFIDKBINAGH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM> values) {
@@ -631,7 +631,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder clearGFIDKBINAGH() {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public Builder removeGFIDKBINAGH(int index) {
         if (gFIDKBINAGHBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder getGFIDKBINAGHBuilder(
           int index) {
         return internalGetGFIDKBINAGHFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder getGFIDKBINAGHOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJMOrBuilder> 
            getGFIDKBINAGHOrBuilderList() {
@@ -685,14 +685,14 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder addGFIDKBINAGHBuilder() {
         return internalGetGFIDKBINAGHFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.getDefaultInstance());
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder addGFIDKBINAGHBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.getDefaultInstance());
       }
       /**
-       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 20000;</code>
+       * <code>repeated .EMMIEIAAMJM GFIDKBINAGH = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EMMIEIAAMJMOuterClass.EMMIEIAAMJM.Builder> 
            getGFIDKBINAGHBuilderList() {
@@ -787,9 +787,9 @@ public final class SubSwitchComp extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\024_SubSwitchComp.proto\032\021EMMIEIAAMJM.prot" +
-      "o\"5\n\016_SubSwitchComp\022#\n\013GFIDKBINAGH\030\240\234\001 \003" +
-      "(\0132\014.EMMIEIAAMJMB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "o\"3\n\016_SubSwitchComp\022!\n\013GFIDKBINAGH\030\001 \003(\013" +
+      "2\014.EMMIEIAAMJMB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

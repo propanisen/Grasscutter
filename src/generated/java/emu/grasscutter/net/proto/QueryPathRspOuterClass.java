@@ -55,25 +55,25 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         int index);
 
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD> 
         getINAAJKIFKIFList();
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD getINAAJKIFKIF(int index);
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     int getINAAJKIFKIFCount();
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder> 
         getINAAJKIFKIFOrBuilderList();
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder getINAAJKIFKIFOrBuilder(
         int index);
@@ -91,7 +91,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
     int getRetcode();
 
     /**
-     * <code>int32 FBLCJIHADLH = 20001;</code>
+     * <code>int32 FBLCJIHADLH = 3;</code>
      * @return The fBLCJIHADLH.
      */
     int getFBLCJIHADLH();
@@ -319,18 +319,18 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       return corners_.get(index);
     }
 
-    public static final int INAAJKIFKIF_FIELD_NUMBER = 20000;
+    public static final int INAAJKIFKIF_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD> iNAAJKIFKIF_;
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD> getINAAJKIFKIFList() {
       return iNAAJKIFKIF_;
     }
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder> 
@@ -338,21 +338,21 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       return iNAAJKIFKIF_;
     }
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     @java.lang.Override
     public int getINAAJKIFKIFCount() {
       return iNAAJKIFKIF_.size();
     }
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD getINAAJKIFKIF(int index) {
       return iNAAJKIFKIF_.get(index);
     }
     /**
-     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+     * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder getINAAJKIFKIFOrBuilder(
@@ -382,10 +382,10 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       return retcode_;
     }
 
-    public static final int FBLCJIHADLH_FIELD_NUMBER = 20001;
+    public static final int FBLCJIHADLH_FIELD_NUMBER = 3;
     private int fBLCJIHADLH_ = 0;
     /**
-     * <code>int32 FBLCJIHADLH = 20001;</code>
+     * <code>int32 FBLCJIHADLH = 3;</code>
      * @return The fBLCJIHADLH.
      */
     @java.lang.Override
@@ -425,11 +425,17 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (fBLCJIHADLH_ != 0) {
+        output.writeInt32(3, fBLCJIHADLH_);
+      }
       for (int i = 0; i < corners_.size(); i++) {
         output.writeMessage(4, corners_.get(i));
       }
       if (queryId_ != 0) {
         output.writeInt32(8, queryId_);
+      }
+      for (int i = 0; i < iNAAJKIFKIF_.size(); i++) {
+        output.writeMessage(10, iNAAJKIFKIF_.get(i));
       }
       if (queryStatus_ != emu.grasscutter.net.proto.QueryPathRspOuterClass.QueryPathRsp.PathStatusType.PathStatusType_STATUS_FAIL.getNumber()) {
         output.writeEnum(13, queryStatus_);
@@ -437,16 +443,14 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       if (retcode_ != 0) {
         output.writeInt32(15, retcode_);
       }
-      for (int i = 0; i < iNAAJKIFKIF_.size(); i++) {
-        output.writeMessage(20000, iNAAJKIFKIF_.get(i));
-      }
-      if (fBLCJIHADLH_ != 0) {
-        output.writeInt32(20001, fBLCJIHADLH_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (fBLCJIHADLH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, fBLCJIHADLH_);
+      }
 
           {
             final int count = corners_.size();
@@ -460,14 +464,6 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(8, queryId_);
       }
-      if (queryStatus_ != emu.grasscutter.net.proto.QueryPathRspOuterClass.QueryPathRsp.PathStatusType.PathStatusType_STATUS_FAIL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, queryStatus_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
-      }
 
           {
             final int count = iNAAJKIFKIF_.size();
@@ -475,11 +471,15 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(iNAAJKIFKIF_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
-      if (fBLCJIHADLH_ != 0) {
+      if (queryStatus_ != emu.grasscutter.net.proto.QueryPathRspOuterClass.QueryPathRsp.PathStatusType.PathStatusType_STATUS_FAIL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(20001, fBLCJIHADLH_);
+          .computeEnumSize(13, queryStatus_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -861,6 +861,11 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
+              case 24: {
+                fBLCJIHADLH_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 24
               case 34: {
                 emu.grasscutter.net.proto.VectorOuterClass.Vector m =
                     input.readMessage(
@@ -879,17 +884,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000004;
                 break;
               } // case 64
-              case 104: {
-                queryStatus_ = input.readEnum();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 104
-              case 120: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 120
-              case 160002: {
+              case 82: {
                 emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.parser(),
@@ -901,12 +896,17 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
                   iNAAJKIFKIFBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
-              case 160008: {
-                fBLCJIHADLH_ = input.readInt32();
-                bitField0_ |= 0x00000010;
+              } // case 82
+              case 104: {
+                queryStatus_ = input.readEnum();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160008
+              } // case 104
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1171,7 +1171,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder> iNAAJKIFKIFBuilder_;
 
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD> getINAAJKIFKIFList() {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1181,7 +1181,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public int getINAAJKIFKIFCount() {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1191,7 +1191,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD getINAAJKIFKIF(int index) {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1201,7 +1201,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder setINAAJKIFKIF(
           int index, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD value) {
@@ -1216,7 +1216,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder setINAAJKIFKIF(
           int index, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder builderForValue) {
@@ -1230,7 +1230,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder addINAAJKIFKIF(emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD value) {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1244,7 +1244,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder addINAAJKIFKIF(
           int index, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD value) {
@@ -1259,7 +1259,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder addINAAJKIFKIF(
           emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder builderForValue) {
@@ -1273,7 +1273,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder addINAAJKIFKIF(
           int index, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder builderForValue) {
@@ -1287,7 +1287,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder addAllINAAJKIFKIF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD> values) {
@@ -1302,7 +1302,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder clearINAAJKIFKIF() {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1315,7 +1315,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public Builder removeINAAJKIFKIF(int index) {
         if (iNAAJKIFKIFBuilder_ == null) {
@@ -1328,14 +1328,14 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder getINAAJKIFKIFBuilder(
           int index) {
         return internalGetINAAJKIFKIFFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder getINAAJKIFKIFOrBuilder(
           int index) {
@@ -1345,7 +1345,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHDOrBuilder> 
            getINAAJKIFKIFOrBuilderList() {
@@ -1356,14 +1356,14 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder addINAAJKIFKIFBuilder() {
         return internalGetINAAJKIFKIFFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.getDefaultInstance());
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder addINAAJKIFKIFBuilder(
           int index) {
@@ -1371,7 +1371,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.getDefaultInstance());
       }
       /**
-       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 20000;</code>
+       * <code>repeated .BEIKOGGHFHD INAAJKIFKIF = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BEIKOGGHFHDOuterClass.BEIKOGGHFHD.Builder> 
            getINAAJKIFKIFBuilderList() {
@@ -1458,7 +1458,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
 
       private int fBLCJIHADLH_ ;
       /**
-       * <code>int32 FBLCJIHADLH = 20001;</code>
+       * <code>int32 FBLCJIHADLH = 3;</code>
        * @return The fBLCJIHADLH.
        */
       @java.lang.Override
@@ -1466,7 +1466,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return fBLCJIHADLH_;
       }
       /**
-       * <code>int32 FBLCJIHADLH = 20001;</code>
+       * <code>int32 FBLCJIHADLH = 3;</code>
        * @param value The fBLCJIHADLH to set.
        * @return This builder for chaining.
        */
@@ -1478,7 +1478,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>int32 FBLCJIHADLH = 20001;</code>
+       * <code>int32 FBLCJIHADLH = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearFBLCJIHADLH() {
@@ -1606,15 +1606,15 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022QueryPathRsp.proto\032\021BEIKOGGHFHD.proto\032" +
-      "\014Vector.proto\"\260\002\n\014QueryPathRsp\022\030\n\007corner" +
-      "s\030\004 \003(\0132\007.Vector\022#\n\013INAAJKIFKIF\030\240\234\001 \003(\0132" +
-      "\014.BEIKOGGHFHD\022\020\n\010query_id\030\010 \001(\005\022\017\n\007retco" +
-      "de\030\017 \001(\005\022\025\n\013FBLCJIHADLH\030\241\234\001 \001(\005\0222\n\014query" +
-      "_status\030\r \001(\0162\034.QueryPathRsp.PathStatusT" +
-      "ype\"s\n\016PathStatusType\022\036\n\032PathStatusType_" +
-      "STATUS_FAIL\020\000\022\036\n\032PathStatusType_STATUS_S" +
-      "UCC\020\001\022!\n\035PathStatusType_STATUS_PARTIAL\020\002" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\014Vector.proto\"\254\002\n\014QueryPathRsp\022\030\n\007corner" +
+      "s\030\004 \003(\0132\007.Vector\022!\n\013INAAJKIFKIF\030\n \003(\0132\014." +
+      "BEIKOGGHFHD\022\020\n\010query_id\030\010 \001(\005\022\017\n\007retcode" +
+      "\030\017 \001(\005\022\023\n\013FBLCJIHADLH\030\003 \001(\005\0222\n\014query_sta" +
+      "tus\030\r \001(\0162\034.QueryPathRsp.PathStatusType\"" +
+      "s\n\016PathStatusType\022\036\n\032PathStatusType_STAT" +
+      "US_FAIL\020\000\022\036\n\032PathStatusType_STATUS_SUCC\020" +
+      "\001\022!\n\035PathStatusType_STATUS_PARTIAL\020\002B\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

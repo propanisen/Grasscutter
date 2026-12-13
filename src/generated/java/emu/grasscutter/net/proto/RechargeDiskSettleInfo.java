@@ -66,7 +66,7 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
     int getLevelId();
 
     /**
-     * <code>uint32 NNOCIHNFLNI = 20000;</code>
+     * <code>uint32 NNOCIHNFLNI = 4;</code>
      * @return The nNOCIHNFLNI.
      */
     int getNNOCIHNFLNI();
@@ -177,10 +177,10 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int NNOCIHNFLNI_FIELD_NUMBER = 20000;
+    public static final int NNOCIHNFLNI_FIELD_NUMBER = 4;
     private int nNOCIHNFLNI_ = 0;
     /**
-     * <code>uint32 NNOCIHNFLNI = 20000;</code>
+     * <code>uint32 NNOCIHNFLNI = 4;</code>
      * @return The nNOCIHNFLNI.
      */
     @java.lang.Override
@@ -216,11 +216,11 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
       if (isNewRecord_ != false) {
         output.writeBool(3, isNewRecord_);
       }
+      if (nNOCIHNFLNI_ != 0) {
+        output.writeUInt32(4, nNOCIHNFLNI_);
+      }
       if (difficulty_ != 0) {
         output.writeUInt32(5, difficulty_);
-      }
-      if (nNOCIHNFLNI_ != 0) {
-        output.writeUInt32(20000, nNOCIHNFLNI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -248,13 +248,13 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isNewRecord_);
       }
+      if (nNOCIHNFLNI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, nNOCIHNFLNI_);
+      }
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, difficulty_);
-      }
-      if (nNOCIHNFLNI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, nNOCIHNFLNI_);
       }
       return size;
     }
@@ -586,16 +586,16 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
+              case 32: {
+                nNOCIHNFLNI_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 32
               case 40: {
                 difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 40
-              case 160000: {
-                nNOCIHNFLNI_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -795,7 +795,7 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
 
       private int nNOCIHNFLNI_ ;
       /**
-       * <code>uint32 NNOCIHNFLNI = 20000;</code>
+       * <code>uint32 NNOCIHNFLNI = 4;</code>
        * @return The nNOCIHNFLNI.
        */
       @java.lang.Override
@@ -803,7 +803,7 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
         return nNOCIHNFLNI_;
       }
       /**
-       * <code>uint32 NNOCIHNFLNI = 20000;</code>
+       * <code>uint32 NNOCIHNFLNI = 4;</code>
        * @param value The nNOCIHNFLNI to set.
        * @return This builder for chaining.
        */
@@ -815,7 +815,7 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 NNOCIHNFLNI = 20000;</code>
+       * <code>uint32 NNOCIHNFLNI = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearNNOCIHNFLNI() {
@@ -890,11 +890,11 @@ public final class RechargeDiskSettleInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_RechargeDiskSettleInfo.proto\"\201\001\n\027_Rec" +
-      "hargeDiskSettleInfo\022\022\n\nscore_list\030\002 \003(\r\022" +
-      "\025\n\ris_new_record\030\003 \001(\010\022\022\n\ndifficulty\030\005 \001" +
-      "(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\013NNOCIHNFLNI\030\240\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\035_RechargeDiskSettleInfo.proto\"\177\n\027_Rech" +
+      "argeDiskSettleInfo\022\022\n\nscore_list\030\002 \003(\r\022\025" +
+      "\n\ris_new_record\030\003 \001(\010\022\022\n\ndifficulty\030\005 \001(" +
+      "\r\022\020\n\010level_id\030\001 \001(\r\022\023\n\013NNOCIHNFLNI\030\004 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -46,17 +46,17 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getIMFDIHLBFENOrBuilder();
 
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      * @return Whether the gMDLGOECLKP field is set.
      */
     boolean hasGMDLGOECLKP();
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      * @return The gMDLGOECLKP.
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getGMDLGOECLKP();
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getGMDLGOECLKPOrBuilder();
 
@@ -135,10 +135,10 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
       return iMFDIHLBFEN_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : iMFDIHLBFEN_;
     }
 
-    public static final int GMDLGOECLKP_FIELD_NUMBER = 20001;
+    public static final int GMDLGOECLKP_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion gMDLGOECLKP_;
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      * @return Whether the gMDLGOECLKP field is set.
      */
     @java.lang.Override
@@ -146,7 +146,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      * @return The gMDLGOECLKP.
      */
     @java.lang.Override
@@ -154,7 +154,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
       return gMDLGOECLKP_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : gMDLGOECLKP_;
     }
     /**
-     * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+     * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getGMDLGOECLKPOrBuilder() {
@@ -193,7 +193,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         output.writeFloat(2, lAIKIBMMJKD_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getGMDLGOECLKP());
+        output.writeMessage(3, getGMDLGOECLKP());
       }
       getUnknownFields().writeTo(output);
     }
@@ -209,7 +209,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getGMDLGOECLKP());
+          .computeMessageSize(3, getGMDLGOECLKP());
       }
       return size;
     }
@@ -528,13 +528,13 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 21
-              case 160010: {
+              case 26: {
                 input.readMessage(
                     internalGetGMDLGOECLKPFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -675,14 +675,14 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> gMDLGOECLKPBuilder_;
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        * @return Whether the gMDLGOECLKP field is set.
        */
       public boolean hasGMDLGOECLKP() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        * @return The gMDLGOECLKP.
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getGMDLGOECLKP() {
@@ -693,7 +693,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public Builder setGMDLGOECLKP(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (gMDLGOECLKPBuilder_ == null) {
@@ -707,7 +707,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public Builder setGMDLGOECLKP(
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
@@ -721,7 +721,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public Builder mergeGMDLGOECLKP(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
         if (gMDLGOECLKPBuilder_ == null) {
@@ -742,7 +742,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public Builder clearGMDLGOECLKP() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -755,7 +755,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getGMDLGOECLKPBuilder() {
         bitField0_ |= 0x00000002;
@@ -763,7 +763,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         return internalGetGMDLGOECLKPFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getGMDLGOECLKPOrBuilder() {
         if (gMDLGOECLKPBuilder_ != null) {
@@ -774,7 +774,7 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.MathQuaternion GMDLGOECLKP = 20001;</code>
+       * <code>.MathQuaternion GMDLGOECLKP = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
@@ -888,11 +888,11 @@ public final class RotateMoverInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_RotateMoverInfo.proto\032\024MathQuaternion" +
-      ".proto\032\014Vector.proto\"m\n\020_RotateMoverInfo" +
-      "\022\034\n\013IMFDIHLBFEN\030\001 \001(\0132\007.Vector\022&\n\013GMDLGO" +
-      "ECLKP\030\241\234\001 \001(\0132\017.MathQuaternion\022\023\n\013LAIKIB" +
-      "MMJKD\030\002 \001(\002B\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      ".proto\032\014Vector.proto\"k\n\020_RotateMoverInfo" +
+      "\022\034\n\013IMFDIHLBFEN\030\001 \001(\0132\007.Vector\022$\n\013GMDLGO" +
+      "ECLKP\030\003 \001(\0132\017.MathQuaternion\022\023\n\013LAIKIBMM" +
+      "JKD\030\002 \001(\002B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

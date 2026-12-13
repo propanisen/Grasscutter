@@ -103,7 +103,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
         int index);
 
     /**
-     * <code>bool JLNGANGGJLH = 20003;</code>
+     * <code>bool JLNGANGGJLH = 3;</code>
      * @return The jLNGANGGJLH.
      */
     boolean getJLNGANGGJLH();
@@ -276,10 +276,10 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
       return hGNLKDCGLBO_.get(index);
     }
 
-    public static final int JLNGANGGJLH_FIELD_NUMBER = 20003;
+    public static final int JLNGANGGJLH_FIELD_NUMBER = 3;
     private boolean jLNGANGGJLH_ = false;
     /**
-     * <code>bool JLNGANGGJLH = 20003;</code>
+     * <code>bool JLNGANGGJLH = 3;</code>
      * @return The jLNGANGGJLH.
      */
     @java.lang.Override
@@ -304,14 +304,14 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
       for (int i = 0; i < hGNLKDCGLBO_.size(); i++) {
         output.writeMessage(1, hGNLKDCGLBO_.get(i));
       }
+      if (jLNGANGGJLH_ != false) {
+        output.writeBool(3, jLNGANGGJLH_);
+      }
       for (int i = 0; i < oFIOKIABKNN_.size(); i++) {
         output.writeMessage(20000, oFIOKIABKNN_.get(i));
       }
       for (int i = 0; i < jLMEBPAKPNE_.size(); i++) {
         output.writeMessage(20001, jLMEBPAKPNE_.get(i));
-      }
-      if (jLNGANGGJLH_ != false) {
-        output.writeBool(20003, jLNGANGGJLH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -326,6 +326,10 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
             }
             size += 1 * count;
           }
+      if (jLNGANGGJLH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, jLNGANGGJLH_);
+      }
 
           {
             final int count = oFIOKIABKNN_.size();
@@ -344,10 +348,6 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
             }
             size += 3 * count;
           }
-      if (jLNGANGGJLH_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, jLNGANGGJLH_);
-      }
       return size;
     }
     @java.lang.Override
@@ -758,6 +758,11 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
                 }
                 break;
               } // case 10
+              case 24: {
+                jLNGANGGJLH_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 24
               case 160002: {
                 emu.grasscutter.net.proto.NPLDPCGLKMKOuterClass.NPLDPCGLKMK m =
                     input.readMessage(
@@ -784,11 +789,6 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
                 }
                 break;
               } // case 160010
-              case 160024: {
-                jLNGANGGJLH_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1510,7 +1510,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private boolean jLNGANGGJLH_ ;
       /**
-       * <code>bool JLNGANGGJLH = 20003;</code>
+       * <code>bool JLNGANGGJLH = 3;</code>
        * @return The jLNGANGGJLH.
        */
       @java.lang.Override
@@ -1518,7 +1518,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
         return jLNGANGGJLH_;
       }
       /**
-       * <code>bool JLNGANGGJLH = 20003;</code>
+       * <code>bool JLNGANGGJLH = 3;</code>
        * @param value The jLNGANGGJLH to set.
        * @return This builder for chaining.
        */
@@ -1530,7 +1530,7 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>bool JLNGANGGJLH = 20003;</code>
+       * <code>bool JLNGANGGJLH = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearJLNGANGGJLH() {
@@ -1607,11 +1607,11 @@ public final class FilmfestDetailInfo extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\031_FilmfestDetailInfo.proto\032\021FMNPNEKAICI" +
       ".proto\032\021NEHIBHKFNEG.proto\032\021NPLDPCGLKMK.p" +
-      "roto\"\231\001\n\023_FilmfestDetailInfo\022#\n\013OFIOKIAB" +
+      "roto\"\227\001\n\023_FilmfestDetailInfo\022#\n\013OFIOKIAB" +
       "KNN\030\240\234\001 \003(\0132\014.NPLDPCGLKMK\022#\n\013JLMEBPAKPNE" +
       "\030\241\234\001 \003(\0132\014.NEHIBHKFNEG\022!\n\013HGNLKDCGLBO\030\001 " +
-      "\003(\0132\014.FMNPNEKAICI\022\025\n\013JLNGANGGJLH\030\243\234\001 \001(\010" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\003(\0132\014.FMNPNEKAICI\022\023\n\013JLNGANGGJLH\030\003 \001(\010B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,36 +31,36 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB> 
         getIOFBONMICEBList();
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB getIOFBONMICEB(int index);
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     int getIOFBONMICEBCount();
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder> 
         getIOFBONMICEBOrBuilderList();
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder getIOFBONMICEBOrBuilder(
         int index);
 
     /**
-     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
      * @return The enum numeric value on the wire for iDLLCHKCKLM.
      */
     int getIDLLCHKCKLMValue();
     /**
-     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
      * @return The iDLLCHKCKLM.
      */
     emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getIDLLCHKCKLM();
@@ -72,7 +72,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
     boolean getKAJLCAPNCFA();
 
     /**
-     * <code>uint32 EAFGFOJNJMD = 20003;</code>
+     * <code>uint32 EAFGFOJNJMD = 1;</code>
      * @return The eAFGFOJNJMD.
      */
     int getEAFGFOJNJMD();
@@ -121,18 +121,18 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.AvatarBase._AvatarBase.class, emu.grasscutter.net.proto.AvatarBase._AvatarBase.Builder.class);
     }
 
-    public static final int IOFBONMICEB_FIELD_NUMBER = 20000;
+    public static final int IOFBONMICEB_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB> iOFBONMICEB_;
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB> getIOFBONMICEBList() {
       return iOFBONMICEB_;
     }
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder> 
@@ -140,21 +140,21 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
       return iOFBONMICEB_;
     }
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     @java.lang.Override
     public int getIOFBONMICEBCount() {
       return iOFBONMICEB_.size();
     }
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB getIOFBONMICEB(int index) {
       return iOFBONMICEB_.get(index);
     }
     /**
-     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+     * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder getIOFBONMICEBOrBuilder(
@@ -162,17 +162,17 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
       return iOFBONMICEB_.get(index);
     }
 
-    public static final int IDLLCHKCKLM_FIELD_NUMBER = 20001;
+    public static final int IDLLCHKCKLM_FIELD_NUMBER = 3;
     private int iDLLCHKCKLM_ = 0;
     /**
-     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
      * @return The enum numeric value on the wire for iDLLCHKCKLM.
      */
     @java.lang.Override public int getIDLLCHKCKLMValue() {
       return iDLLCHKCKLM_;
     }
     /**
-     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+     * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
      * @return The iDLLCHKCKLM.
      */
     @java.lang.Override public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getIDLLCHKCKLM() {
@@ -191,10 +191,10 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
       return kAJLCAPNCFA_;
     }
 
-    public static final int EAFGFOJNJMD_FIELD_NUMBER = 20003;
+    public static final int EAFGFOJNJMD_FIELD_NUMBER = 1;
     private int eAFGFOJNJMD_ = 0;
     /**
-     * <code>uint32 EAFGFOJNJMD = 20003;</code>
+     * <code>uint32 EAFGFOJNJMD = 1;</code>
      * @return The eAFGFOJNJMD.
      */
     @java.lang.Override
@@ -216,25 +216,33 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (eAFGFOJNJMD_ != 0) {
+        output.writeUInt32(1, eAFGFOJNJMD_);
+      }
       if (kAJLCAPNCFA_ != false) {
         output.writeBool(2, kAJLCAPNCFA_);
       }
-      for (int i = 0; i < iOFBONMICEB_.size(); i++) {
-        output.writeMessage(20000, iOFBONMICEB_.get(i));
-      }
       if (iDLLCHKCKLM_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        output.writeEnum(20001, iDLLCHKCKLM_);
+        output.writeEnum(3, iDLLCHKCKLM_);
       }
-      if (eAFGFOJNJMD_ != 0) {
-        output.writeUInt32(20003, eAFGFOJNJMD_);
+      for (int i = 0; i < iOFBONMICEB_.size(); i++) {
+        output.writeMessage(4, iOFBONMICEB_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (eAFGFOJNJMD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, eAFGFOJNJMD_);
+      }
       if (kAJLCAPNCFA_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, kAJLCAPNCFA_);
+      }
+      if (iDLLCHKCKLM_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(3, iDLLCHKCKLM_);
       }
 
           {
@@ -243,16 +251,8 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(iOFBONMICEB_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
-      if (iDLLCHKCKLM_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20001, iDLLCHKCKLM_);
-      }
-      if (eAFGFOJNJMD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, eAFGFOJNJMD_);
-      }
       return size;
     }
     @java.lang.Override
@@ -575,12 +575,22 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 8: {
+                eAFGFOJNJMD_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 8
               case 16: {
                 kAJLCAPNCFA_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 16
-              case 160002: {
+              case 24: {
+                iDLLCHKCKLM_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 34: {
                 emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.parser(),
@@ -592,17 +602,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
                   iOFBONMICEBBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
-              case 160008: {
-                iDLLCHKCKLM_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
-              case 160024: {
-                eAFGFOJNJMD_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -633,7 +633,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder> iOFBONMICEBBuilder_;
 
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB> getIOFBONMICEBList() {
         if (iOFBONMICEBBuilder_ == null) {
@@ -643,7 +643,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public int getIOFBONMICEBCount() {
         if (iOFBONMICEBBuilder_ == null) {
@@ -653,7 +653,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB getIOFBONMICEB(int index) {
         if (iOFBONMICEBBuilder_ == null) {
@@ -663,7 +663,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder setIOFBONMICEB(
           int index, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB value) {
@@ -678,7 +678,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder setIOFBONMICEB(
           int index, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder builderForValue) {
@@ -692,7 +692,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder addIOFBONMICEB(emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB value) {
         if (iOFBONMICEBBuilder_ == null) {
@@ -706,7 +706,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder addIOFBONMICEB(
           int index, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB value) {
@@ -721,7 +721,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder addIOFBONMICEB(
           emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder builderForValue) {
@@ -735,7 +735,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder addIOFBONMICEB(
           int index, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder builderForValue) {
@@ -749,7 +749,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder addAllIOFBONMICEB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB> values) {
@@ -764,7 +764,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder clearIOFBONMICEB() {
         if (iOFBONMICEBBuilder_ == null) {
@@ -777,7 +777,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public Builder removeIOFBONMICEB(int index) {
         if (iOFBONMICEBBuilder_ == null) {
@@ -790,14 +790,14 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder getIOFBONMICEBBuilder(
           int index) {
         return internalGetIOFBONMICEBFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder getIOFBONMICEBOrBuilder(
           int index) {
@@ -807,7 +807,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEBOrBuilder> 
            getIOFBONMICEBOrBuilderList() {
@@ -818,14 +818,14 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder addIOFBONMICEBBuilder() {
         return internalGetIOFBONMICEBFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.getDefaultInstance());
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder addIOFBONMICEBBuilder(
           int index) {
@@ -833,7 +833,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.getDefaultInstance());
       }
       /**
-       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 20000;</code>
+       * <code>repeated .EMCDNJLCAEB IOFBONMICEB = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EMCDNJLCAEBOuterClass.EMCDNJLCAEB.Builder> 
            getIOFBONMICEBBuilderList() {
@@ -856,14 +856,14 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
 
       private int iDLLCHKCKLM_ = 0;
       /**
-       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
        * @return The enum numeric value on the wire for iDLLCHKCKLM.
        */
       @java.lang.Override public int getIDLLCHKCKLMValue() {
         return iDLLCHKCKLM_;
       }
       /**
-       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
        * @param value The enum numeric value on the wire for iDLLCHKCKLM to set.
        * @return This builder for chaining.
        */
@@ -874,7 +874,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
        * @return The iDLLCHKCKLM.
        */
       @java.lang.Override
@@ -883,7 +883,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
       }
       /**
-       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
        * @param value The iDLLCHKCKLM to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -896,7 +896,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 20001;</code>
+       * <code>.JEOKDCIGCFP IDLLCHKCKLM = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIDLLCHKCKLM() {
@@ -940,7 +940,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
 
       private int eAFGFOJNJMD_ ;
       /**
-       * <code>uint32 EAFGFOJNJMD = 20003;</code>
+       * <code>uint32 EAFGFOJNJMD = 1;</code>
        * @return The eAFGFOJNJMD.
        */
       @java.lang.Override
@@ -948,7 +948,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return eAFGFOJNJMD_;
       }
       /**
-       * <code>uint32 EAFGFOJNJMD = 20003;</code>
+       * <code>uint32 EAFGFOJNJMD = 1;</code>
        * @param value The eAFGFOJNJMD to set.
        * @return This builder for chaining.
        */
@@ -960,7 +960,7 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 EAFGFOJNJMD = 20003;</code>
+       * <code>uint32 EAFGFOJNJMD = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEAFGFOJNJMD() {
@@ -1036,11 +1036,11 @@ public final class AvatarBase extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\021_AvatarBase.proto\032\021EMCDNJLCAEB.proto\032\021" +
-      "JEOKDCIGCFP.proto\"\203\001\n\013_AvatarBase\022#\n\013IOF" +
-      "BONMICEB\030\240\234\001 \003(\0132\014.EMCDNJLCAEB\022#\n\013IDLLCH" +
-      "KCKLM\030\241\234\001 \001(\0162\014.JEOKDCIGCFP\022\023\n\013KAJLCAPNC" +
-      "FA\030\002 \001(\010\022\025\n\013EAFGFOJNJMD\030\243\234\001 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "JEOKDCIGCFP.proto\"}\n\013_AvatarBase\022!\n\013IOFB" +
+      "ONMICEB\030\004 \003(\0132\014.EMCDNJLCAEB\022!\n\013IDLLCHKCK" +
+      "LM\030\003 \001(\0162\014.JEOKDCIGCFP\022\023\n\013KAJLCAPNCFA\030\002 " +
+      "\001(\010\022\023\n\013EAFGFOJNJMD\030\001 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

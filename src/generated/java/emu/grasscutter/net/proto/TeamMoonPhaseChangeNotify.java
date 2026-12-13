@@ -55,7 +55,7 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
     boolean getIsActivateDamseletteFreeMoonPhase();
 
     /**
-     * <code>uint64 LHLFHFACGNL = 20002;</code>
+     * <code>uint64 LHLFHFACGNL = 9;</code>
      * @return The lHLFHFACGNL.
      */
     long getLHLFHFACGNL();
@@ -146,10 +146,10 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
       return IsActivateDamseletteFreeMoonPhase_;
     }
 
-    public static final int LHLFHFACGNL_FIELD_NUMBER = 20002;
+    public static final int LHLFHFACGNL_FIELD_NUMBER = 9;
     private long lHLFHFACGNL_ = 0L;
     /**
-     * <code>uint64 LHLFHFACGNL = 20002;</code>
+     * <code>uint64 LHLFHFACGNL = 9;</code>
      * @return The lHLFHFACGNL.
      */
     @java.lang.Override
@@ -177,14 +177,14 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
       if (MoonPhaseType_ != 0) {
         output.writeUInt32(7, MoonPhaseType_);
       }
+      if (lHLFHFACGNL_ != 0L) {
+        output.writeUInt64(9, lHLFHFACGNL_);
+      }
       if (MoonPhaseLevel_ != 0) {
         output.writeUInt32(20000, MoonPhaseLevel_);
       }
       if (lIAGEGINEPH_ != 0) {
         output.writeUInt32(20001, lIAGEGINEPH_);
-      }
-      if (lHLFHFACGNL_ != 0L) {
-        output.writeUInt64(20002, lHLFHFACGNL_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -198,6 +198,10 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, MoonPhaseType_);
       }
+      if (lHLFHFACGNL_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(9, lHLFHFACGNL_);
+      }
       if (MoonPhaseLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20000, MoonPhaseLevel_);
@@ -205,10 +209,6 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
       if (lIAGEGINEPH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(20001, lIAGEGINEPH_);
-      }
-      if (lHLFHFACGNL_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(20002, lHLFHFACGNL_);
       }
       return size;
     }
@@ -514,6 +514,11 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000001;
                 break;
               } // case 56
+              case 72: {
+                lHLFHFACGNL_ = input.readUInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
               case 160000: {
                 MoonPhaseLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -524,11 +529,6 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000004;
                 break;
               } // case 160008
-              case 160016: {
-                lHLFHFACGNL_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -676,7 +676,7 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
 
       private long lHLFHFACGNL_ ;
       /**
-       * <code>uint64 LHLFHFACGNL = 20002;</code>
+       * <code>uint64 LHLFHFACGNL = 9;</code>
        * @return The lHLFHFACGNL.
        */
       @java.lang.Override
@@ -684,7 +684,7 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
         return lHLFHFACGNL_;
       }
       /**
-       * <code>uint64 LHLFHFACGNL = 20002;</code>
+       * <code>uint64 LHLFHFACGNL = 9;</code>
        * @param value The lHLFHFACGNL to set.
        * @return This builder for chaining.
        */
@@ -696,7 +696,7 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 LHLFHFACGNL = 20002;</code>
+       * <code>uint64 LHLFHFACGNL = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearLHLFHFACGNL() {
@@ -771,13 +771,13 @@ public final class TeamMoonPhaseChangeNotify extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _TeamMoonPhaseChangeNotify.proto\"\262\001\n\032_" +
+      "\n _TeamMoonPhaseChangeNotify.proto\"\260\001\n\032_" +
       "TeamMoonPhaseChangeNotify\022\030\n\020_moon_phase" +
       "_type\030\007 \001(\r\022\033\n\021_moon_phase_level\030\240\234\001 \001(\r" +
       "\022\025\n\013LIAGEGINEPH\030\241\234\001 \001(\r\022/\n\'_is_activate_" +
-      "damselette_free_moon_phase\030\006 \001(\010\022\025\n\013LHLF" +
-      "HFACGNL\030\242\234\001 \001(\004B\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "damselette_free_moon_phase\030\006 \001(\010\022\023\n\013LHLF" +
+      "HFACGNL\030\t \001(\004B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

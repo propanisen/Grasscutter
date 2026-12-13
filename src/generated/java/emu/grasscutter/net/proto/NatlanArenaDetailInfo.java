@@ -55,7 +55,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>uint32 POEJFFHKMGM = 20000;</code>
+     * <code>uint32 POEJFFHKMGM = 7;</code>
      * @return The pOEJFFHKMGM.
      */
     int getPOEJFFHKMGM();
@@ -144,10 +144,10 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
       return levelInfoList_.get(index);
     }
 
-    public static final int POEJFFHKMGM_FIELD_NUMBER = 20000;
+    public static final int POEJFFHKMGM_FIELD_NUMBER = 7;
     private int pOEJFFHKMGM_ = 0;
     /**
-     * <code>uint32 POEJFFHKMGM = 20000;</code>
+     * <code>uint32 POEJFFHKMGM = 7;</code>
      * @return The pOEJFFHKMGM.
      */
     @java.lang.Override
@@ -173,7 +173,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
         output.writeMessage(2, levelInfoList_.get(i));
       }
       if (pOEJFFHKMGM_ != 0) {
-        output.writeUInt32(20000, pOEJFFHKMGM_);
+        output.writeUInt32(7, pOEJFFHKMGM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
           }
       if (pOEJFFHKMGM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, pOEJFFHKMGM_);
+          .computeUInt32Size(7, pOEJFFHKMGM_);
       }
       return size;
     }
@@ -505,11 +505,11 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
                 }
                 break;
               } // case 18
-              case 160000: {
+              case 56: {
                 pOEJFFHKMGM_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -763,7 +763,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
 
       private int pOEJFFHKMGM_ ;
       /**
-       * <code>uint32 POEJFFHKMGM = 20000;</code>
+       * <code>uint32 POEJFFHKMGM = 7;</code>
        * @return The pOEJFFHKMGM.
        */
       @java.lang.Override
@@ -771,7 +771,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
         return pOEJFFHKMGM_;
       }
       /**
-       * <code>uint32 POEJFFHKMGM = 20000;</code>
+       * <code>uint32 POEJFFHKMGM = 7;</code>
        * @param value The pOEJFFHKMGM to set.
        * @return This builder for chaining.
        */
@@ -783,7 +783,7 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 POEJFFHKMGM = 20000;</code>
+       * <code>uint32 POEJFFHKMGM = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPOEJFFHKMGM() {
@@ -859,10 +859,10 @@ public final class NatlanArenaDetailInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_NatlanArenaDetailInfo.proto\032\021DHPCNLIF" +
-      "CNJ.proto\"V\n\026_NatlanArenaDetailInfo\022%\n\017l" +
-      "evel_info_list\030\002 \003(\0132\014.DHPCNLIFCNJ\022\025\n\013PO" +
-      "EJFFHKMGM\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "CNJ.proto\"T\n\026_NatlanArenaDetailInfo\022%\n\017l" +
+      "evel_info_list\030\002 \003(\0132\014.DHPCNLIFCNJ\022\023\n\013PO" +
+      "EJFFHKMGM\030\007 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

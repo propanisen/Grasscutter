@@ -384,7 +384,7 @@ public class ScriptLib {
                     .warn("trying to get suite that doesn't exist: {} {}", groupId, suite);
             return 1;
         }
-        this.getSceneScriptManager().addGroupSuite(groupInstance, suiteData);
+        this.getSceneScriptManager().addExtraGroupSuite(groupInstance, suiteData);
         return 0;
     }
 

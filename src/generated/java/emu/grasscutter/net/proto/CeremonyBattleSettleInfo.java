@@ -43,7 +43,7 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
     int getScore();
 
     /**
-     * <code>uint32 AKINHLAMEHF = 20000;</code>
+     * <code>uint32 AKINHLAMEHF = 4;</code>
      * @return The aKINHLAMEHF.
      */
     int getAKINHLAMEHF();
@@ -118,10 +118,10 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
       return score_;
     }
 
-    public static final int AKINHLAMEHF_FIELD_NUMBER = 20000;
+    public static final int AKINHLAMEHF_FIELD_NUMBER = 4;
     private int aKINHLAMEHF_ = 0;
     /**
-     * <code>uint32 AKINHLAMEHF = 20000;</code>
+     * <code>uint32 AKINHLAMEHF = 4;</code>
      * @return The aKINHLAMEHF.
      */
     @java.lang.Override
@@ -154,6 +154,9 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (aKINHLAMEHF_ != 0) {
+        output.writeUInt32(4, aKINHLAMEHF_);
+      }
       if (levelId_ != 0) {
         output.writeUInt32(7, levelId_);
       }
@@ -163,13 +166,14 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
       if (score_ != 0) {
         output.writeUInt32(12, score_);
       }
-      if (aKINHLAMEHF_ != 0) {
-        output.writeUInt32(20000, aKINHLAMEHF_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (aKINHLAMEHF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, aKINHLAMEHF_);
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, levelId_);
@@ -181,10 +185,6 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, score_);
-      }
-      if (aKINHLAMEHF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, aKINHLAMEHF_);
       }
       return size;
     }
@@ -468,6 +468,11 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
+              case 32: {
+                aKINHLAMEHF_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
               case 56: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
@@ -483,11 +488,6 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000002;
                 break;
               } // case 96
-              case 160000: {
-                aKINHLAMEHF_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -571,7 +571,7 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
 
       private int aKINHLAMEHF_ ;
       /**
-       * <code>uint32 AKINHLAMEHF = 20000;</code>
+       * <code>uint32 AKINHLAMEHF = 4;</code>
        * @return The aKINHLAMEHF.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
         return aKINHLAMEHF_;
       }
       /**
-       * <code>uint32 AKINHLAMEHF = 20000;</code>
+       * <code>uint32 AKINHLAMEHF = 4;</code>
        * @param value The aKINHLAMEHF to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 AKINHLAMEHF = 20000;</code>
+       * <code>uint32 AKINHLAMEHF = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAKINHLAMEHF() {
@@ -698,11 +698,11 @@ public final class CeremonyBattleSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_CeremonyBattleSettleInfo.proto\"j\n\031_Ce" +
+      "\n\037_CeremonyBattleSettleInfo.proto\"h\n\031_Ce" +
       "remonyBattleSettleInfo\022\025\n\ris_new_record\030" +
-      "\010 \001(\010\022\r\n\005score\030\014 \001(\r\022\025\n\013AKINHLAMEHF\030\240\234\001 " +
-      "\001(\r\022\020\n\010level_id\030\007 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\010 \001(\010\022\r\n\005score\030\014 \001(\r\022\023\n\013AKINHLAMEHF\030\004 \001(" +
+      "\r\022\020\n\010level_id\030\007 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

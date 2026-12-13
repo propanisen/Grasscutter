@@ -671,7 +671,7 @@ public class ConfigContainer {
              * Metres around a running quest step in which open-world monsters that do not belong to
              * a quest are not spawned. 0 turns it off. See QuestAreaMonsterFilter.
              */
-            public int monsterFreeRadius = 200;
+            public int monsterFreeRadius = 100;
         }
 
         /** How the login Lua shell watermark is sent; its text is the built-in LuaShell chunk. */

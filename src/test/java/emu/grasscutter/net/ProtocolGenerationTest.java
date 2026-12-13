@@ -65,15 +65,15 @@ public final class ProtocolGenerationTest {
                         .getNumber());
 
         assertEquals(
-                20000, AvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+                37, AvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
         assertEquals(
-                20000,
+                31,
                 SceneAvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
         assertEquals(
-                20000,
+                645,
                 SceneTeamAvatar.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
         assertEquals(
-                20000,
+                12,
                 AvatarEnterSceneInfo.getDescriptor()
                         .findFieldByName("tps_weapon_list")
                         .getNumber());

@@ -63,7 +63,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
     emu.grasscutter.net.proto.DPICLKABIDCOuterClass.DPICLKABIDCOrBuilder getDetailInfoOrBuilder();
 
     /**
-     * <code>uint32 EFIBMPKIJJH = 20000;</code>
+     * <code>uint32 EFIBMPKIJJH = 3;</code>
      * @return The eFIBMPKIJJH.
      */
     int getEFIBMPKIJJH();
@@ -240,10 +240,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       return detailInfo_ == null ? emu.grasscutter.net.proto.DPICLKABIDCOuterClass.DPICLKABIDC.getDefaultInstance() : detailInfo_;
     }
 
-    public static final int EFIBMPKIJJH_FIELD_NUMBER = 20000;
+    public static final int EFIBMPKIJJH_FIELD_NUMBER = 3;
     private int eFIBMPKIJJH_ = 0;
     /**
-     * <code>uint32 EFIBMPKIJJH = 20000;</code>
+     * <code>uint32 EFIBMPKIJJH = 3;</code>
      * @return The eFIBMPKIJJH.
      */
     @java.lang.Override
@@ -388,6 +388,9 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       if (changeHpReason_ != emu.grasscutter.net.proto.ChangHpReasonOuterClass.ChangHpReason.ChangHpReason_CHANGE_HP_NONE.getNumber()) {
         output.writeEnum(2, changeHpReason_);
       }
+      if (eFIBMPKIJJH_ != 0) {
+        output.writeUInt32(3, eFIBMPKIJJH_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(5, getDetailInfo());
       }
@@ -416,9 +419,6 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       if (propType_ != 0) {
         output.writeUInt32(15, propType_);
       }
-      if (eFIBMPKIJJH_ != 0) {
-        output.writeUInt32(20000, eFIBMPKIJJH_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -430,6 +430,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       if (changeHpReason_ != emu.grasscutter.net.proto.ChangHpReasonOuterClass.ChangHpReason.ChangHpReason_CHANGE_HP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, changeHpReason_);
+      }
+      if (eFIBMPKIJJH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, eFIBMPKIJJH_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
@@ -472,10 +476,6 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       if (propType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, propType_);
-      }
-      if (eFIBMPKIJJH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eFIBMPKIJJH_);
       }
       return size;
     }
@@ -876,6 +876,11 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
                 bitField0_ |= 0x00000040;
                 break;
               } // case 16
+              case 24: {
+                eFIBMPKIJJH_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               case 42: {
                 input.readMessage(
                     internalGetDetailInfoFieldBuilder().getBuilder(),
@@ -929,11 +934,6 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
                 bitField0_ |= 0x00000010;
                 break;
               } // case 120
-              case 160000: {
-                eFIBMPKIJJH_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1156,7 +1156,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
 
       private int eFIBMPKIJJH_ ;
       /**
-       * <code>uint32 EFIBMPKIJJH = 20000;</code>
+       * <code>uint32 EFIBMPKIJJH = 3;</code>
        * @return The eFIBMPKIJJH.
        */
       @java.lang.Override
@@ -1164,7 +1164,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
         return eFIBMPKIJJH_;
       }
       /**
-       * <code>uint32 EFIBMPKIJJH = 20000;</code>
+       * <code>uint32 EFIBMPKIJJH = 3;</code>
        * @param value The eFIBMPKIJJH to set.
        * @return This builder for chaining.
        */
@@ -1176,7 +1176,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
         return this;
       }
       /**
-       * <code>uint32 EFIBMPKIJJH = 20000;</code>
+       * <code>uint32 EFIBMPKIJJH = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearEFIBMPKIJJH() {
@@ -1591,17 +1591,17 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       "o\032\023ChangHpReason.proto\032\030ChangeEnergyReas" +
       "on.proto\032\021DPICLKABIDC.proto\032\026PropChangeR" +
       "eason.proto\032\032_ChangeHpDebtsReason.proto\"" +
-      "\372\002\n!EntityFightPropChangeReasonNotify\022\022\n" +
+      "\370\002\n!EntityFightPropChangeReasonNotify\022\022\n" +
       "\nparam_list\030\t \003(\r\022!\n\013detail_info\030\005 \001(\0132\014" +
-      ".DPICLKABIDC\022\025\n\013EFIBMPKIJJH\030\240\234\001 \001(\r\022\021\n\te" +
-      "ntity_id\030\010 \001(\r\022\021\n\tprop_type\030\017 \001(\r\0226\n\027_ch" +
-      "ange_hp_debts_reason\030\013 \001(\0162\025._ChangeHpDe" +
-      "btsReason\022(\n\020change_hp_reason\030\002 \001(\0162\016.Ch" +
-      "angHpReason\0220\n\023change_energy_reson\030\r \001(\016" +
-      "2\023.ChangeEnergyReason\022\026\n\016_paid_hp_debts\030" +
-      "\016 \001(\002\022!\n\006reason\030\001 \001(\0162\021.PropChangeReason" +
-      "\022\022\n\nprop_delta\030\n \001(\002B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      ".DPICLKABIDC\022\023\n\013EFIBMPKIJJH\030\003 \001(\r\022\021\n\tent" +
+      "ity_id\030\010 \001(\r\022\021\n\tprop_type\030\017 \001(\r\0226\n\027_chan" +
+      "ge_hp_debts_reason\030\013 \001(\0162\025._ChangeHpDebt" +
+      "sReason\022(\n\020change_hp_reason\030\002 \001(\0162\016.Chan" +
+      "gHpReason\0220\n\023change_energy_reson\030\r \001(\0162\023" +
+      ".ChangeEnergyReason\022\026\n\016_paid_hp_debts\030\016 " +
+      "\001(\002\022!\n\006reason\030\001 \001(\0162\021.PropChangeReason\022\022" +
+      "\n\nprop_delta\030\n \001(\002B\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

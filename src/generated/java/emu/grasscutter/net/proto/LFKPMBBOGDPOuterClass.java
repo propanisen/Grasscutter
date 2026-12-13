@@ -46,17 +46,17 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRegionCenterPosOrBuilder();
 
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @return A list containing the gHGKAOABLFK.
      */
     java.util.List<java.lang.Integer> getGHGKAOABLFKList();
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @return The count of gHGKAOABLFK.
      */
     int getGHGKAOABLFKCount();
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @param index The index of the element to return.
      * @return The gHGKAOABLFK at the given index.
      */
@@ -168,12 +168,12 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       return regionCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : regionCenterPos_;
     }
 
-    public static final int GHGKAOABLFK_FIELD_NUMBER = 20000;
+    public static final int GHGKAOABLFK_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gHGKAOABLFK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @return A list containing the gHGKAOABLFK.
      */
     @java.lang.Override
@@ -182,14 +182,14 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       return gHGKAOABLFK_;
     }
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @return The count of gHGKAOABLFK.
      */
     public int getGHGKAOABLFKCount() {
       return gHGKAOABLFK_.size();
     }
     /**
-     * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+     * <code>repeated uint32 GHGKAOABLFK = 4;</code>
      * @param index The index of the element to return.
      * @return The gHGKAOABLFK at the given index.
      */
@@ -288,6 +288,13 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       if (isFinish_ != false) {
         output.writeBool(3, isFinish_);
       }
+      if (getGHGKAOABLFKList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(gHGKAOABLFKMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gHGKAOABLFK_.size(); i++) {
+        output.writeUInt32NoTag(gHGKAOABLFK_.getInt(i));
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(5, getRegionCenterPos());
       }
@@ -299,13 +306,6 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (openTime_ != 0) {
         output.writeUInt32(8, openTime_);
-      }
-      if (getGHGKAOABLFKList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(gHGKAOABLFKMemoizedSerializedSize);
-      }
-      for (int i = 0; i < gHGKAOABLFK_.size(); i++) {
-        output.writeUInt32NoTag(gHGKAOABLFK_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -323,6 +323,20 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isFinish_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < gHGKAOABLFK_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(gHGKAOABLFK_.getInt(i));
+        }
+        size += dataSize;
+        if (!getGHGKAOABLFKList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        gHGKAOABLFKMemoizedSerializedSize = dataSize;
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getRegionCenterPos());
@@ -338,20 +352,6 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       if (openTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, openTime_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < gHGKAOABLFK_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(gHGKAOABLFK_.getInt(i));
-        }
-        size += dataSize;
-        if (!getGHGKAOABLFKList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        gHGKAOABLFKMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -728,6 +728,22 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000008;
                 break;
               } // case 24
+              case 32: {
+                int v = input.readUInt32();
+                ensureGHGKAOABLFKIsMutable();
+                gHGKAOABLFK_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGHGKAOABLFKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gHGKAOABLFK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
               case 42: {
                 input.readMessage(
                     internalGetRegionCenterPosFieldBuilder().getBuilder(),
@@ -750,22 +766,6 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000020;
                 break;
               } // case 64
-              case 160000: {
-                int v = input.readUInt32();
-                ensureGHGKAOABLFKIsMutable();
-                gHGKAOABLFK_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureGHGKAOABLFKIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  gHGKAOABLFK_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -910,7 +910,7 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @return A list containing the gHGKAOABLFK.
        */
       public java.util.List<java.lang.Integer>
@@ -919,14 +919,14 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         return gHGKAOABLFK_;
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @return The count of gHGKAOABLFK.
        */
       public int getGHGKAOABLFKCount() {
         return gHGKAOABLFK_.size();
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @param index The index of the element to return.
        * @return The gHGKAOABLFK at the given index.
        */
@@ -934,7 +934,7 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         return gHGKAOABLFK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @param index The index to set the value at.
        * @param value The gHGKAOABLFK to set.
        * @return This builder for chaining.
@@ -949,7 +949,7 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @param value The gHGKAOABLFK to add.
        * @return This builder for chaining.
        */
@@ -962,7 +962,7 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @param values The gHGKAOABLFK to add.
        * @return This builder for chaining.
        */
@@ -976,7 +976,7 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated uint32 GHGKAOABLFK = 20000;</code>
+       * <code>repeated uint32 GHGKAOABLFK = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGHGKAOABLFK() {
@@ -1243,13 +1243,13 @@ public final class LFKPMBBOGDPOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021LFKPMBBOGDP.proto\032\014Vector.proto\"\272\001\n\013LF" +
+      "\n\021LFKPMBBOGDP.proto\032\014Vector.proto\"\270\001\n\013LF" +
       "KPMBBOGDP\022\"\n\021region_center_pos\030\005 \001(\0132\007.V" +
-      "ector\022\025\n\013GHGKAOABLFK\030\240\234\001 \003(\r\022\017\n\007is_open\030" +
-      "\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010\022\020\n\010level_id\030\001 \001" +
-      "(\r\022\021\n\topen_time\030\010 \001(\r\022\025\n\rregion_radius\030\006" +
-      " \001(\002\022\020\n\010scene_id\030\007 \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "ector\022\023\n\013GHGKAOABLFK\030\004 \003(\r\022\017\n\007is_open\030\002 " +
+      "\001(\010\022\021\n\tis_finish\030\003 \001(\010\022\020\n\010level_id\030\001 \001(\r" +
+      "\022\021\n\topen_time\030\010 \001(\r\022\025\n\rregion_radius\030\006 \001" +
+      "(\002\022\020\n\010scene_id\030\007 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

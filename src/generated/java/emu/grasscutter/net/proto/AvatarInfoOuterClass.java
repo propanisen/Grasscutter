@@ -364,25 +364,25 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
         int key);
 
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
         getTpsWeaponListList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index);
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     int getTpsWeaponListCount();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
         getTpsWeaponListOrBuilderList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
         int index);
@@ -1300,18 +1300,18 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return map.get(key);
     }
 
-    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 20000;
+    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 37;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> tpsWeaponList_;
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
@@ -1319,21 +1319,21 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return tpsWeaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     @java.lang.Override
     public int getTpsWeaponListCount() {
       return tpsWeaponList_.size();
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
       return tpsWeaponList_.get(index);
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+     * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
@@ -1785,7 +1785,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         output.writeUInt32NoTag(UnlockedSkillDepotIdList_.getInt(i));
       }
       for (int i = 0; i < tpsWeaponList_.size(); i++) {
-        output.writeMessage(20000, tpsWeaponList_.get(i));
+        output.writeMessage(37, tpsWeaponList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -2047,7 +2047,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(tpsWeaponList_.get(i));
             }
-            size += 3 * count;
+            size += 2 * count;
           }
       return size;
     }
@@ -3260,7 +3260,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 input.popLimit(limit);
                 break;
               } // case 290
-              case 160002: {
+              case 298: {
                 emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.parser(),
@@ -3272,7 +3272,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                   tpsWeaponListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 298
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5117,7 +5117,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> tpsWeaponListBuilder_;
 
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -5127,7 +5127,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public int getTpsWeaponListCount() {
         if (tpsWeaponListBuilder_ == null) {
@@ -5137,7 +5137,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -5147,7 +5147,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -5162,7 +5162,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder setTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -5176,7 +5176,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder addTpsWeaponList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
         if (tpsWeaponListBuilder_ == null) {
@@ -5190,7 +5190,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
@@ -5205,7 +5205,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder addTpsWeaponList(
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -5219,7 +5219,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder addTpsWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
@@ -5233,7 +5233,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder addAllTpsWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
@@ -5248,7 +5248,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder clearTpsWeaponList() {
         if (tpsWeaponListBuilder_ == null) {
@@ -5261,7 +5261,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public Builder removeTpsWeaponList(int index) {
         if (tpsWeaponListBuilder_ == null) {
@@ -5274,14 +5274,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getTpsWeaponListBuilder(
           int index) {
         return internalGetTpsWeaponListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
           int index) {
@@ -5291,7 +5291,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
            getTpsWeaponListOrBuilderList() {
@@ -5302,14 +5302,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder() {
         return internalGetTpsWeaponListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder(
           int index) {
@@ -5317,7 +5317,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
             index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 20000;</code>
+       * <code>repeated .SceneWeaponInfo tps_weapon_list = 37;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder> 
            getTpsWeaponListBuilderList() {
@@ -6285,7 +6285,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       "to\032\025AvatarSkillInfo.proto\032\026MirrorAvatarI" +
       "nfo.proto\032\017PropValue.proto\032\025SceneWeaponI" +
       "nfo.proto\032\025TrialAvatarInfo.proto\032\033_Beyon" +
-      "dCostumeSetInfo.proto\"\371\013\n\nAvatarInfo\022&\n\013" +
+      "dCostumeSetInfo.proto\"\367\013\n\nAvatarInfo\022&\n\013" +
       "fetter_info\030\014 \001(\0132\021.AvatarFetterInfo\022#\n\033" +
       "pending_promote_reward_list\030\030 \003(\r\022/\n\020equ" +
       "ip_affix_list\030\026 \003(\0132\025.AvatarEquipAffixIn" +
@@ -6302,29 +6302,29 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       "fo.PropMapEntry\022\026\n\016talent_id_list\030\006 \003(\r\022" +
       "7\n\017skill_level_map\030\017 \003(\0132\036.AvatarInfo.Sk" +
       "illLevelMapEntry\0225\n\016fight_prop_map\030\007 \003(\013" +
-      "2\035.AvatarInfo.FightPropMapEntry\022+\n\017tps_w" +
-      "eapon_list\030\240\234\001 \003(\0132\020.SceneWeaponInfo\022%\n\035" +
-      "_unlocked_skill_depot_id_list\030$ \003(\r\022\027\n\017e" +
-      "quip_guid_list\030\005 \003(\004\022$\n\nexcel_info\030\032 \001(\013" +
-      "2\020.AvatarExcelInfo\022\021\n\tanim_hash\030\033 \001(\r\022\021\n" +
-      "\t_voice_id\030\" \001(\r\022\023\n\013avatar_type\030\023 \001(\r\022\020\n" +
-      "\010is_focus\030\022 \001(\010\022\014\n\004guid\030\002 \001(\004\022\023\n\013LDHKKNP" +
-      "GIMH\030\036 \001(\r\022\030\n\020_trace_effect_id\030\037 \001(\r\022\036\n\026" +
-      "core_proud_skill_level\030\r \001(\r\022\033\n\023wearing_" +
-      "flycloak_id\030\025 \001(\r\022\027\n\017_weapon_skin_id\030  \001" +
-      "(\r\022\026\n\016skill_depot_id\030\013 \001(\r\022\022\n\ncostume_id" +
-      "\030\031 \001(\r\022\021\n\tborn_time\030\027 \001(\r\0220\n\020expedition_" +
-      "state\030\020 \001(\0162\026.AvatarExpeditionState\022\022\n\nl" +
-      "ife_state\030\004 \001(\r\022\023\n\013JMFFNNBEHGG\030\035 \001(\r\022\021\n\t" +
-      "avatar_id\030\001 \001(\r\032>\n\034ProudSkillExtraLevelM" +
-      "apEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032" +
-      "A\n\rSkillMapEntry\022\013\n\003key\030\001 \001(\r\022\037\n\005value\030\002" +
-      " \001(\0132\020.AvatarSkillInfo:\0028\001\032:\n\014PropMapEnt" +
-      "ry\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030\002 \001(\0132\n.PropVal" +
-      "ue:\0028\001\0324\n\022SkillLevelMapEntry\022\013\n\003key\030\001 \001(" +
-      "\r\022\r\n\005value\030\002 \001(\r:\0028\001\0323\n\021FightPropMapEntr" +
-      "y\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\002:\0028\001B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "2\035.AvatarInfo.FightPropMapEntry\022)\n\017tps_w" +
+      "eapon_list\030% \003(\0132\020.SceneWeaponInfo\022%\n\035_u" +
+      "nlocked_skill_depot_id_list\030$ \003(\r\022\027\n\017equ" +
+      "ip_guid_list\030\005 \003(\004\022$\n\nexcel_info\030\032 \001(\0132\020" +
+      ".AvatarExcelInfo\022\021\n\tanim_hash\030\033 \001(\r\022\021\n\t_" +
+      "voice_id\030\" \001(\r\022\023\n\013avatar_type\030\023 \001(\r\022\020\n\010i" +
+      "s_focus\030\022 \001(\010\022\014\n\004guid\030\002 \001(\004\022\023\n\013LDHKKNPGI" +
+      "MH\030\036 \001(\r\022\030\n\020_trace_effect_id\030\037 \001(\r\022\036\n\026co" +
+      "re_proud_skill_level\030\r \001(\r\022\033\n\023wearing_fl" +
+      "ycloak_id\030\025 \001(\r\022\027\n\017_weapon_skin_id\030  \001(\r" +
+      "\022\026\n\016skill_depot_id\030\013 \001(\r\022\022\n\ncostume_id\030\031" +
+      " \001(\r\022\021\n\tborn_time\030\027 \001(\r\0220\n\020expedition_st" +
+      "ate\030\020 \001(\0162\026.AvatarExpeditionState\022\022\n\nlif" +
+      "e_state\030\004 \001(\r\022\023\n\013JMFFNNBEHGG\030\035 \001(\r\022\021\n\tav" +
+      "atar_id\030\001 \001(\r\032>\n\034ProudSkillExtraLevelMap" +
+      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032A\n" +
+      "\rSkillMapEntry\022\013\n\003key\030\001 \001(\r\022\037\n\005value\030\002 \001" +
+      "(\0132\020.AvatarSkillInfo:\0028\001\032:\n\014PropMapEntry" +
+      "\022\013\n\003key\030\001 \001(\r\022\031\n\005value\030\002 \001(\0132\n.PropValue" +
+      ":\0028\001\0324\n\022SkillLevelMapEntry\022\013\n\003key\030\001 \001(\r\022" +
+      "\r\n\005value\030\002 \001(\r:\0028\001\0323\n\021FightPropMapEntry\022" +
+      "\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\002:\0028\001B\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

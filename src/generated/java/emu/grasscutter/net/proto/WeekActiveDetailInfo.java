@@ -82,7 +82,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     int getJOHCCPGDECJ(int index);
 
     /**
-     * <code>uint32 ILEHAFHFMJN = 20003;</code>
+     * <code>uint32 ILEHAFHFMJN = 14;</code>
      * @return The iLEHAFHFMJN.
      */
     int getILEHAFHFMJN();
@@ -240,10 +240,10 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     }
     private int jOHCCPGDECJMemoizedSerializedSize = -1;
 
-    public static final int ILEHAFHFMJN_FIELD_NUMBER = 20003;
+    public static final int ILEHAFHFMJN_FIELD_NUMBER = 14;
     private int iLEHAFHFMJN_ = 0;
     /**
-     * <code>uint32 ILEHAFHFMJN = 20003;</code>
+     * <code>uint32 ILEHAFHFMJN = 14;</code>
      * @return The iLEHAFHFMJN.
      */
     @java.lang.Override
@@ -305,6 +305,9 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       if (IsWeekActiveViewed_ != false) {
         output.writeBool(12, IsWeekActiveViewed_);
       }
+      if (iLEHAFHFMJN_ != 0) {
+        output.writeUInt32(14, iLEHAFHFMJN_);
+      }
       if (progress_ != 0) {
         output.writeUInt32(15, progress_);
       }
@@ -329,9 +332,6 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       for (int i = 0; i < jOHCCPGDECJ_.size(); i++) {
         output.writeUInt32NoTag(jOHCCPGDECJ_.getInt(i));
       }
-      if (iLEHAFHFMJN_ != 0) {
-        output.writeUInt32(20003, iLEHAFHFMJN_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -343,6 +343,10 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       if (IsWeekActiveViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, IsWeekActiveViewed_);
+      }
+      if (iLEHAFHFMJN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, iLEHAFHFMJN_);
       }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -389,10 +393,6 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
               .computeInt32SizeNoTag(dataSize);
         }
         jOHCCPGDECJMemoizedSerializedSize = dataSize;
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, iLEHAFHFMJN_);
       }
       return size;
     }
@@ -752,6 +752,11 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000020;
                 break;
               } // case 96
+              case 112: {
+                iLEHAFHFMJN_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               case 120: {
                 progress_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -805,11 +810,6 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
                 input.popLimit(limit);
                 break;
               } // case 160018
-              case 160024: {
-                iLEHAFHFMJN_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1081,7 +1081,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
 
       private int iLEHAFHFMJN_ ;
       /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
+       * <code>uint32 ILEHAFHFMJN = 14;</code>
        * @return The iLEHAFHFMJN.
        */
       @java.lang.Override
@@ -1089,7 +1089,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return iLEHAFHFMJN_;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
+       * <code>uint32 ILEHAFHFMJN = 14;</code>
        * @param value The iLEHAFHFMJN to set.
        * @return This builder for chaining.
        */
@@ -1101,7 +1101,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
+       * <code>uint32 ILEHAFHFMJN = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearILEHAFHFMJN() {
@@ -1272,13 +1272,13 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_WeekActiveDetailInfo.proto\"\312\001\n\025_WeekA" +
+      "\n\033_WeekActiveDetailInfo.proto\"\310\001\n\025_WeekA" +
       "ctiveDetailInfo\022\033\n\021_reward_week_list\030\240\234\001" +
       " \003(\r\022!\n\027_claimed_avatar_id_list\030\241\234\001 \003(\r\022" +
-      "\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\025\n\013ILEHAFHFMJN\030\243\234" +
-      "\001 \001(\r\022\020\n\010progress\030\017 \001(\r\022\036\n\026_is_week_acti" +
-      "ve_viewed\030\014 \001(\010\022\021\n\tavatar_id\030\002 \001(\rB\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\023\n\013ILEHAFHFMJN\030\016 " +
+      "\001(\r\022\020\n\010progress\030\017 \001(\r\022\036\n\026_is_week_active" +
+      "_viewed\030\014 \001(\010\022\021\n\tavatar_id\030\002 \001(\rB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

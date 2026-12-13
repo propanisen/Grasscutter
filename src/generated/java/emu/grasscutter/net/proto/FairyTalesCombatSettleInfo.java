@@ -31,17 +31,17 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      * @return Whether the iEAJFKDOABH field is set.
      */
     boolean hasIEAJFKDOABH();
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      * @return The iEAJFKDOABH.
      */
     emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB getIEAJFKDOABH();
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      */
     emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder();
 
@@ -112,10 +112,10 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int IEAJFKDOABH_FIELD_NUMBER = 20000;
+    public static final int IEAJFKDOABH_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB iEAJFKDOABH_;
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      * @return Whether the iEAJFKDOABH field is set.
      */
     @java.lang.Override
@@ -123,7 +123,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      * @return The iEAJFKDOABH.
      */
     @java.lang.Override
@@ -131,7 +131,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       return iEAJFKDOABH_ == null ? emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance() : iEAJFKDOABH_;
     }
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+     * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder() {
@@ -209,7 +209,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         output.writeUInt32(4, totalScore_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getIEAJFKDOABH());
+        output.writeMessage(5, getIEAJFKDOABH());
       }
       getUnknownFields().writeTo(output);
     }
@@ -233,7 +233,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getIEAJFKDOABH());
+          .computeMessageSize(5, getIEAJFKDOABH());
       }
       return size;
     }
@@ -568,13 +568,13 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 160002: {
+              case 42: {
                 input.readMessage(
                     internalGetIEAJFKDOABHFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -596,14 +596,14 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder> iEAJFKDOABHBuilder_;
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        * @return Whether the iEAJFKDOABH field is set.
        */
       public boolean hasIEAJFKDOABH() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        * @return The iEAJFKDOABH.
        */
       public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB getIEAJFKDOABH() {
@@ -614,7 +614,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public Builder setIEAJFKDOABH(emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB value) {
         if (iEAJFKDOABHBuilder_ == null) {
@@ -628,7 +628,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public Builder setIEAJFKDOABH(
           emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public Builder mergeIEAJFKDOABH(emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB value) {
         if (iEAJFKDOABHBuilder_ == null) {
@@ -663,7 +663,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public Builder clearIEAJFKDOABH() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -676,7 +676,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder getIEAJFKDOABHBuilder() {
         bitField0_ |= 0x00000001;
@@ -684,7 +684,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return internalGetIEAJFKDOABHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder() {
         if (iEAJFKDOABHBuilder_ != null) {
@@ -695,7 +695,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
+       * <code>.NMBMNBEAFOB IEAJFKDOABH = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder> 
@@ -905,12 +905,11 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_FairyTalesCombatSettleInfo.proto\032\021NMB" +
-      "MNBEAFOB.proto\"\224\001\n\033_FairyTalesCombatSett" +
-      "leInfo\022#\n\013IEAJFKDOABH\030\240\234\001 \001(\0132\014.NMBMNBEA" +
-      "FOB\022\023\n\013total_score\030\004 \001(\r\022\022\n\ndifficulty\030\003" +
-      " \001(\r\022\025\n\ris_new_record\030\002 \001(\010\022\020\n\010level_id\030" +
-      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "MNBEAFOB.proto\"\222\001\n\033_FairyTalesCombatSett" +
+      "leInfo\022!\n\013IEAJFKDOABH\030\005 \001(\0132\014.NMBMNBEAFO" +
+      "B\022\023\n\013total_score\030\004 \001(\r\022\022\n\ndifficulty\030\003 \001" +
+      "(\r\022\025\n\ris_new_record\030\002 \001(\010\022\020\n\010level_id\030\001 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

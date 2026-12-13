@@ -31,7 +31,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 GPOGMDICIBO = 20000;</code>
+     * <code>uint32 GPOGMDICIBO = 13;</code>
      * @return The gPOGMDICIBO.
      */
     int getGPOGMDICIBO();
@@ -84,10 +84,10 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.class, emu.grasscutter.net.proto.RankedMatchTrainLevelInfo._RankedMatchTrainLevelInfo.Builder.class);
     }
 
-    public static final int GPOGMDICIBO_FIELD_NUMBER = 20000;
+    public static final int GPOGMDICIBO_FIELD_NUMBER = 13;
     private int gPOGMDICIBO_ = 0;
     /**
-     * <code>uint32 GPOGMDICIBO = 20000;</code>
+     * <code>uint32 GPOGMDICIBO = 13;</code>
      * @return The gPOGMDICIBO.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
         output.writeUInt32(4, fDNLFLGDJBJ_);
       }
       if (gPOGMDICIBO_ != 0) {
-        output.writeUInt32(20000, gPOGMDICIBO_);
+        output.writeUInt32(13, gPOGMDICIBO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,7 +136,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
       }
       if (gPOGMDICIBO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, gPOGMDICIBO_);
+          .computeUInt32Size(13, gPOGMDICIBO_);
       }
       return size;
     }
@@ -402,11 +402,11 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 160000: {
+              case 104: {
                 gPOGMDICIBO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
 
       private int gPOGMDICIBO_ ;
       /**
-       * <code>uint32 GPOGMDICIBO = 20000;</code>
+       * <code>uint32 GPOGMDICIBO = 13;</code>
        * @return The gPOGMDICIBO.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
         return gPOGMDICIBO_;
       }
       /**
-       * <code>uint32 GPOGMDICIBO = 20000;</code>
+       * <code>uint32 GPOGMDICIBO = 13;</code>
        * @param value The gPOGMDICIBO to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 GPOGMDICIBO = 20000;</code>
+       * <code>uint32 GPOGMDICIBO = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGPOGMDICIBO() {
@@ -553,10 +553,10 @@ public final class RankedMatchTrainLevelInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _RankedMatchTrainLevelInfo.proto\"H\n\032_R" +
-      "ankedMatchTrainLevelInfo\022\025\n\013GPOGMDICIBO\030" +
-      "\240\234\001 \001(\r\022\023\n\013FDNLFLGDJBJ\030\004 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n _RankedMatchTrainLevelInfo.proto\"F\n\032_R" +
+      "ankedMatchTrainLevelInfo\022\023\n\013GPOGMDICIBO\030" +
+      "\r \001(\r\022\023\n\013FDNLFLGDJBJ\030\004 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -31,17 +31,17 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @return A list containing the dCGOIJMIJMG.
      */
     java.util.List<java.lang.Integer> getDCGOIJMIJMGList();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @return The count of dCGOIJMIJMG.
      */
     int getDCGOIJMIJMGCount();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @param index The index of the element to return.
      * @return The dCGOIJMIJMG at the given index.
      */
@@ -96,12 +96,12 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.class, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder.class);
     }
 
-    public static final int DCGOIJMIJMG_FIELD_NUMBER = 20000;
+    public static final int DCGOIJMIJMG_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList dCGOIJMIJMG_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @return A list containing the dCGOIJMIJMG.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       return dCGOIJMIJMG_;
     }
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @return The count of dCGOIJMIJMG.
      */
     public int getDCGOIJMIJMGCount() {
       return dCGOIJMIJMG_.size();
     }
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
      * @param index The index of the element to return.
      * @return The dCGOIJMIJMG at the given index.
      */
@@ -156,7 +156,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         output.writeBool(6, gJFFLCIHPIN_);
       }
       if (getDCGOIJMIJMGList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(dCGOIJMIJMGMemoizedSerializedSize);
       }
       for (int i = 0; i < dCGOIJMIJMG_.size(); i++) {
@@ -178,7 +178,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         }
         size += dataSize;
         if (!getDCGOIJMIJMGList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
@@ -460,13 +460,13 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
                 bitField0_ |= 0x00000002;
                 break;
               } // case 48
-              case 160000: {
+              case 64: {
                 int v = input.readUInt32();
                 ensureDCGOIJMIJMGIsMutable();
                 dCGOIJMIJMG_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDCGOIJMIJMGIsMutable();
@@ -475,7 +475,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +501,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @return A list containing the dCGOIJMIJMG.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +510,14 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         return dCGOIJMIJMG_;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @return The count of dCGOIJMIJMG.
        */
       public int getDCGOIJMIJMGCount() {
         return dCGOIJMIJMG_.size();
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @param index The index of the element to return.
        * @return The dCGOIJMIJMG at the given index.
        */
@@ -525,7 +525,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         return dCGOIJMIJMG_.getInt(index);
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @param index The index to set the value at.
        * @param value The dCGOIJMIJMG to set.
        * @return This builder for chaining.
@@ -540,7 +540,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @param value The dCGOIJMIJMG to add.
        * @return This builder for chaining.
        */
@@ -553,7 +553,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @param values The dCGOIJMIJMG to add.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 DCGOIJMIJMG = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDCGOIJMIJMG() {
@@ -674,10 +674,10 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_ClientDetectorResult.proto\"C\n\025_Client" +
-      "DetectorResult\022\025\n\013DCGOIJMIJMG\030\240\234\001 \003(\r\022\023\n" +
-      "\013GJFFLCIHPIN\030\006 \001(\010B\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\033_ClientDetectorResult.proto\"A\n\025_Client" +
+      "DetectorResult\022\023\n\013DCGOIJMIJMG\030\010 \003(\r\022\023\n\013G" +
+      "JFFLCIHPIN\030\006 \001(\010B\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

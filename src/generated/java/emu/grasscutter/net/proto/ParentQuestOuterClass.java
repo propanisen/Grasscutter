@@ -126,25 +126,25 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> 
         getGFFBOKNBJLCList();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index);
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     int getGFFBOKNBJLCCount();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
         getGFFBOKNBJLCOrBuilderList();
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
         int index);
@@ -500,18 +500,18 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return inferencePageList_.get(index);
     }
 
-    public static final int GFFBOKNBJLC_FIELD_NUMBER = 20000;
+    public static final int GFFBOKNBJLC_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> gFFBOKNBJLC_;
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> getGFFBOKNBJLCList() {
       return gFFBOKNBJLC_;
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
@@ -519,21 +519,21 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       return gFFBOKNBJLC_;
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     @java.lang.Override
     public int getGFFBOKNBJLCCount() {
       return gFFBOKNBJLC_.size();
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index) {
       return gFFBOKNBJLC_.get(index);
     }
     /**
-     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+     * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
@@ -790,6 +790,9 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       for (int i = 0; i < questVar_.size(); i++) {
         output.writeInt32NoTag(questVar_.getInt(i));
       }
+      for (int i = 0; i < gFFBOKNBJLC_.size(); i++) {
+        output.writeMessage(7, gFFBOKNBJLC_.get(i));
+      }
       if (acceptTime_ != 0) {
         output.writeUInt32(8, acceptTime_);
       }
@@ -819,9 +822,6 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 773, videoKey2_);
-      }
-      for (int i = 0; i < gFFBOKNBJLC_.size(); i++) {
-        output.writeMessage(20000, gFFBOKNBJLC_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -863,6 +863,15 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
         questVarMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = gFFBOKNBJLC_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(gFFBOKNBJLC_.get(i));
+            }
+            size += 1 * count;
+          }
       if (acceptTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, acceptTime_);
@@ -911,15 +920,6 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(videoKey2_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(773, videoKey2_);
       }
-
-          {
-            final int count = gFFBOKNBJLC_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(gFFBOKNBJLC_.get(i));
-            }
-            size += 3 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -1555,6 +1555,19 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
                 input.popLimit(limit);
                 break;
               } // case 50
+              case 58: {
+                emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.parser(),
+                        extensionRegistry);
+                if (gFFBOKNBJLCBuilder_ == null) {
+                  ensureGFFBOKNBJLCIsMutable();
+                  gFFBOKNBJLC_.add(m);
+                } else {
+                  gFFBOKNBJLCBuilder_.addMessage(m);
+                }
+                break;
+              } // case 58
               case 64: {
                 acceptTime_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
@@ -1623,19 +1636,6 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
                 bitField0_ |= 0x00000080;
                 break;
               } // case 6186
-              case 160002: {
-                emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.parser(),
-                        extensionRegistry);
-                if (gFFBOKNBJLCBuilder_ == null) {
-                  ensureGFFBOKNBJLCIsMutable();
-                  gFFBOKNBJLC_.add(m);
-                } else {
-                  gFFBOKNBJLCBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160002
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2378,7 +2378,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> gFFBOKNBJLCBuilder_;
 
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> getGFFBOKNBJLCList() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2388,7 +2388,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public int getGFFBOKNBJLCCount() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2398,7 +2398,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ getGFFBOKNBJLC(int index) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2408,7 +2408,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder setGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
@@ -2423,7 +2423,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder setGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2437,7 +2437,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder addGFFBOKNBJLC(emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2451,7 +2451,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder addGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ value) {
@@ -2466,7 +2466,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder addGFFBOKNBJLC(
           emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2480,7 +2480,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder addGFFBOKNBJLC(
           int index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder builderForValue) {
@@ -2494,7 +2494,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder addAllGFFBOKNBJLC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ> values) {
@@ -2509,7 +2509,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder clearGFFBOKNBJLC() {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2522,7 +2522,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public Builder removeGFFBOKNBJLC(int index) {
         if (gFFBOKNBJLCBuilder_ == null) {
@@ -2535,14 +2535,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder getGFFBOKNBJLCBuilder(
           int index) {
         return internalGetGFFBOKNBJLCFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder getGFFBOKNBJLCOrBuilder(
           int index) {
@@ -2552,7 +2552,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJOrBuilder> 
            getGFFBOKNBJLCOrBuilderList() {
@@ -2563,14 +2563,14 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder addGFFBOKNBJLCBuilder() {
         return internalGetGFFBOKNBJLCFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder addGFFBOKNBJLCBuilder(
           int index) {
@@ -2578,7 +2578,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.getDefaultInstance());
       }
       /**
-       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 20000;</code>
+       * <code>repeated .CAHLGJBEIIJ GFFBOKNBJLC = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CAHLGJBEIIJOuterClass.CAHLGJBEIIJ.Builder> 
            getGFFBOKNBJLCBuilderList() {
@@ -3195,22 +3195,21 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021ParentQuest.proto\032\021CAHLGJBEIIJ.proto\032\020" +
       "ChildQuest.proto\032\027InferencePageInfo.prot" +
-      "o\032\033ParentQuestRandomInfo.proto\"\223\004\n\013Paren" +
+      "o\032\033ParentQuestRandomInfo.proto\"\221\004\n\013Paren" +
       "tQuest\0222\n\014time_var_map\030\003 \003(\0132\034.ParentQue" +
       "st.TimeVarMapEntry\022%\n\020child_quest_list\030\014" +
       " \003(\0132\013.ChildQuest\022+\n\013random_info\030\017 \001(\0132\026" +
       ".ParentQuestRandomInfo\022/\n\023inference_page" +
-      "_list\030\013 \003(\0132\022.InferencePageInfo\022#\n\013GFFBO" +
-      "KNBJLC\030\240\234\001 \003(\0132\014.CAHLGJBEIIJ\022\024\n\013video_ke" +
-      "y_1\030\213\003 \001(\t\022\021\n\tquest_var\030\006 \003(\005\022\024\n\013video_k" +
-      "ey_2\030\205\006 \001(\t\022\032\n\022parent_quest_state\030\001 \001(\r\022" +
-      "\023\n\013accept_time\030\010 \001(\r\022\021\n\tis_random\030\r \001(\010\022" +
-      "\023\n\013is_finished\030\n \001(\010\022\026\n\016_is_focus_mode\030\t" +
-      " \001(\010\022\023\n\013DDHKDIOKFIF\030\004 \001(\010\022\025\n\rquest_var_s" +
-      "eq\030\016 \001(\r\022\027\n\017parent_quest_id\030\005 \001(\r\0321\n\017Tim" +
-      "eVarMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r" +
-      ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "_list\030\013 \003(\0132\022.InferencePageInfo\022!\n\013GFFBO" +
+      "KNBJLC\030\007 \003(\0132\014.CAHLGJBEIIJ\022\024\n\013video_key_" +
+      "1\030\213\003 \001(\t\022\021\n\tquest_var\030\006 \003(\005\022\024\n\013video_key" +
+      "_2\030\205\006 \001(\t\022\032\n\022parent_quest_state\030\001 \001(\r\022\023\n" +
+      "\013accept_time\030\010 \001(\r\022\021\n\tis_random\030\r \001(\010\022\023\n" +
+      "\013is_finished\030\n \001(\010\022\026\n\016_is_focus_mode\030\t \001" +
+      "(\010\022\023\n\013DDHKDIOKFIF\030\004 \001(\010\022\025\n\rquest_var_seq" +
+      "\030\016 \001(\r\022\027\n\017parent_quest_id\030\005 \001(\r\0321\n\017TimeV" +
+      "arMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\002" +
+      "8\001B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

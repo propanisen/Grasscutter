@@ -31,22 +31,22 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      * @return Whether the nFFJFIEHDLH field is set.
      */
     boolean hasNFFJFIEHDLH();
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      * @return The nFFJFIEHDLH.
      */
     emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK getNFFJFIEHDLH();
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      */
     emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder();
 
     /**
-     * <code>uint32 EHDNIFLECDH = 20001;</code>
+     * <code>uint32 EHDNIFLECDH = 3;</code>
      * @return The eHDNIFLECDH.
      */
     int getEHDNIFLECDH();
@@ -94,10 +94,10 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int NFFJFIEHDLH_FIELD_NUMBER = 20000;
+    public static final int NFFJFIEHDLH_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK nFFJFIEHDLH_;
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      * @return Whether the nFFJFIEHDLH field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      * @return The nFFJFIEHDLH.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       return nFFJFIEHDLH_ == null ? emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
     }
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder() {
       return nFFJFIEHDLH_ == null ? emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
     }
 
-    public static final int EHDNIFLECDH_FIELD_NUMBER = 20001;
+    public static final int EHDNIFLECDH_FIELD_NUMBER = 3;
     private int eHDNIFLECDH_ = 0;
     /**
-     * <code>uint32 EHDNIFLECDH = 20001;</code>
+     * <code>uint32 EHDNIFLECDH = 3;</code>
      * @return The eHDNIFLECDH.
      */
     @java.lang.Override
@@ -145,23 +145,23 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getNFFJFIEHDLH());
-      }
       if (eHDNIFLECDH_ != 0) {
-        output.writeUInt32(20001, eHDNIFLECDH_);
+        output.writeUInt32(3, eHDNIFLECDH_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(13, getNFFJFIEHDLH());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getNFFJFIEHDLH());
-      }
       if (eHDNIFLECDH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, eHDNIFLECDH_);
+          .computeUInt32Size(3, eHDNIFLECDH_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, getNFFJFIEHDLH());
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 24: {
+                eHDNIFLECDH_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 106: {
                 input.readMessage(
                     internalGetNFFJFIEHDLHFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160008: {
-                eHDNIFLECDH_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder> nFFJFIEHDLHBuilder_;
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        * @return Whether the nFFJFIEHDLH field is set.
        */
       public boolean hasNFFJFIEHDLH() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        * @return The nFFJFIEHDLH.
        */
       public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK getNFFJFIEHDLH() {
@@ -493,7 +493,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public Builder setNFFJFIEHDLH(emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK value) {
         if (nFFJFIEHDLHBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public Builder setNFFJFIEHDLH(
           emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public Builder mergeNFFJFIEHDLH(emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK value) {
         if (nFFJFIEHDLHBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public Builder clearNFFJFIEHDLH() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder getNFFJFIEHDLHBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return internalGetNFFJFIEHDLHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder() {
         if (nFFJFIEHDLHBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder> 
@@ -592,7 +592,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private int eHDNIFLECDH_ ;
       /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
+       * <code>uint32 EHDNIFLECDH = 3;</code>
        * @return The eHDNIFLECDH.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return eHDNIFLECDH_;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
+       * <code>uint32 EHDNIFLECDH = 3;</code>
        * @param value The eHDNIFLECDH to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
+       * <code>uint32 EHDNIFLECDH = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearEHDNIFLECDH() {
@@ -688,10 +688,10 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\031_SnowRaceDetailInfo.proto\032\021LKEKPAMJHDK" +
-      ".proto\"Q\n\023_SnowRaceDetailInfo\022#\n\013NFFJFIE" +
-      "HDLH\030\240\234\001 \001(\0132\014.LKEKPAMJHDK\022\025\n\013EHDNIFLECD" +
-      "H\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      ".proto\"M\n\023_SnowRaceDetailInfo\022!\n\013NFFJFIE" +
+      "HDLH\030\r \001(\0132\014.LKEKPAMJHDK\022\023\n\013EHDNIFLECDH\030" +
+      "\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

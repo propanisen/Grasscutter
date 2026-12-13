@@ -121,7 +121,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     boolean getIsViewed();
 
     /**
-     * <code>bool JIPEKMKKHOI = 20000;</code>
+     * <code>bool JIPEKMKKHOI = 8;</code>
      * @return The jIPEKMKKHOI.
      */
     boolean getJIPEKMKKHOI();
@@ -133,7 +133,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     boolean getIsExtraPaidRewardTaken();
 
     /**
-     * <code>uint32 cur_cycle_points = 20001;</code>
+     * <code>uint32 cur_cycle_points = 14;</code>
      * @return The curCyclePoints.
      */
     int getCurCyclePoints();
@@ -162,7 +162,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus getUnlockStatus();
 
     /**
-     * <code>uint32 paid_platform_flags = 20002;</code>
+     * <code>uint32 paid_platform_flags = 7;</code>
      * @return The paidPlatformFlags.
      */
     int getPaidPlatformFlags();
@@ -381,10 +381,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return isViewed_;
     }
 
-    public static final int JIPEKMKKHOI_FIELD_NUMBER = 20000;
+    public static final int JIPEKMKKHOI_FIELD_NUMBER = 8;
     private boolean jIPEKMKKHOI_ = false;
     /**
-     * <code>bool JIPEKMKKHOI = 20000;</code>
+     * <code>bool JIPEKMKKHOI = 8;</code>
      * @return The jIPEKMKKHOI.
      */
     @java.lang.Override
@@ -403,10 +403,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return isExtraPaidRewardTaken_;
     }
 
-    public static final int CUR_CYCLE_POINTS_FIELD_NUMBER = 20001;
+    public static final int CUR_CYCLE_POINTS_FIELD_NUMBER = 14;
     private int curCyclePoints_ = 0;
     /**
-     * <code>uint32 cur_cycle_points = 20001;</code>
+     * <code>uint32 cur_cycle_points = 14;</code>
      * @return The curCyclePoints.
      */
     @java.lang.Override
@@ -454,10 +454,10 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.UNRECOGNIZED : result;
     }
 
-    public static final int PAID_PLATFORM_FLAGS_FIELD_NUMBER = 20002;
+    public static final int PAID_PLATFORM_FLAGS_FIELD_NUMBER = 7;
     private int paidPlatformFlags_ = 0;
     /**
-     * <code>uint32 paid_platform_flags = 20002;</code>
+     * <code>uint32 paid_platform_flags = 7;</code>
      * @return The paidPlatformFlags.
      */
     @java.lang.Override
@@ -519,6 +519,12 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(6, getCurCycle());
       }
+      if (paidPlatformFlags_ != 0) {
+        output.writeUInt32(7, paidPlatformFlags_);
+      }
+      if (jIPEKMKKHOI_ != false) {
+        output.writeBool(8, jIPEKMKKHOI_);
+      }
       if (beginTime_ != 0) {
         output.writeUInt32(9, beginTime_);
       }
@@ -534,17 +540,11 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       if (unlockStatus_ != emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID.getNumber()) {
         output.writeEnum(13, unlockStatus_);
       }
+      if (curCyclePoints_ != 0) {
+        output.writeUInt32(14, curCyclePoints_);
+      }
       if (scheduleId_ != 0) {
         output.writeUInt32(15, scheduleId_);
-      }
-      if (jIPEKMKKHOI_ != false) {
-        output.writeBool(20000, jIPEKMKKHOI_);
-      }
-      if (curCyclePoints_ != 0) {
-        output.writeUInt32(20001, curCyclePoints_);
-      }
-      if (paidPlatformFlags_ != 0) {
-        output.writeUInt32(20002, paidPlatformFlags_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -584,6 +584,14 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getCurCycle());
       }
+      if (paidPlatformFlags_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, paidPlatformFlags_);
+      }
+      if (jIPEKMKKHOI_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, jIPEKMKKHOI_);
+      }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, beginTime_);
@@ -604,21 +612,13 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(13, unlockStatus_);
       }
+      if (curCyclePoints_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, curCyclePoints_);
+      }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, scheduleId_);
-      }
-      if (jIPEKMKKHOI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, jIPEKMKKHOI_);
-      }
-      if (curCyclePoints_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, curCyclePoints_);
-      }
-      if (paidPlatformFlags_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, paidPlatformFlags_);
       }
       return size;
     }
@@ -1187,6 +1187,16 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000001;
                 break;
               } // case 50
+              case 56: {
+                paidPlatformFlags_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 56
+              case 64: {
+                jIPEKMKKHOI_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 64
               case 72: {
                 beginTime_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -1212,26 +1222,16 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
                 bitField0_ |= 0x00000800;
                 break;
               } // case 104
+              case 112: {
+                curCyclePoints_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 112
               case 120: {
                 scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 120
-              case 160000: {
-                jIPEKMKKHOI_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160000
-              case 160008: {
-                curCyclePoints_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 160008
-              case 160016: {
-                paidPlatformFlags_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2021,7 +2021,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private boolean jIPEKMKKHOI_ ;
       /**
-       * <code>bool JIPEKMKKHOI = 20000;</code>
+       * <code>bool JIPEKMKKHOI = 8;</code>
        * @return The jIPEKMKKHOI.
        */
       @java.lang.Override
@@ -2029,7 +2029,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return jIPEKMKKHOI_;
       }
       /**
-       * <code>bool JIPEKMKKHOI = 20000;</code>
+       * <code>bool JIPEKMKKHOI = 8;</code>
        * @param value The jIPEKMKKHOI to set.
        * @return This builder for chaining.
        */
@@ -2041,7 +2041,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool JIPEKMKKHOI = 20000;</code>
+       * <code>bool JIPEKMKKHOI = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearJIPEKMKKHOI() {
@@ -2085,7 +2085,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int curCyclePoints_ ;
       /**
-       * <code>uint32 cur_cycle_points = 20001;</code>
+       * <code>uint32 cur_cycle_points = 14;</code>
        * @return The curCyclePoints.
        */
       @java.lang.Override
@@ -2093,7 +2093,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return curCyclePoints_;
       }
       /**
-       * <code>uint32 cur_cycle_points = 20001;</code>
+       * <code>uint32 cur_cycle_points = 14;</code>
        * @param value The curCyclePoints to set.
        * @return This builder for chaining.
        */
@@ -2105,7 +2105,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 cur_cycle_points = 20001;</code>
+       * <code>uint32 cur_cycle_points = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurCyclePoints() {
@@ -2233,7 +2233,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
 
       private int paidPlatformFlags_ ;
       /**
-       * <code>uint32 paid_platform_flags = 20002;</code>
+       * <code>uint32 paid_platform_flags = 7;</code>
        * @return The paidPlatformFlags.
        */
       @java.lang.Override
@@ -2241,7 +2241,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return paidPlatformFlags_;
       }
       /**
-       * <code>uint32 paid_platform_flags = 20002;</code>
+       * <code>uint32 paid_platform_flags = 7;</code>
        * @param value The paidPlatformFlags to set.
        * @return This builder for chaining.
        */
@@ -2253,7 +2253,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 paid_platform_flags = 20002;</code>
+       * <code>uint32 paid_platform_flags = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPaidPlatformFlags() {
@@ -2396,20 +2396,20 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       "cle.proto\032\027BattlePassProduct.proto\032\031Batt" +
       "lePassRewardTag.proto\032\034BattlePassUnlockS" +
       "tatus.proto\032!_BattlePassRewardPlanOption" +
-      ".proto\"\346\003\n\022BattlePassSchedule\022#\n\tcur_cyc" +
+      ".proto\"\340\003\n\022BattlePassSchedule\022#\n\tcur_cyc" +
       "le\030\006 \001(\0132\020.BattlePassCycle\022>\n\030_reward_pl" +
       "an_option_list\030\002 \003(\0132\034._BattlePassReward" +
       "PlanOption\022(\n\014product_info\030\004 \001(\0132\022.Battl" +
       "ePassProduct\022/\n\021reward_taken_list\030\001 \003(\0132" +
       "\024.BattlePassRewardTag\022\022\n\nbegin_time\030\t \001(" +
-      "\r\022\021\n\tis_viewed\030\014 \001(\010\022\025\n\013JIPEKMKKHOI\030\240\234\001 " +
-      "\001(\010\022\"\n\032is_extra_paid_reward_taken\030\013 \001(\010\022" +
-      "\032\n\020cur_cycle_points\030\241\234\001 \001(\r\022\023\n\013schedule_" +
-      "id\030\017 \001(\r\022\r\n\005point\030\003 \001(\r\022.\n\runlock_status" +
-      "\030\r \001(\0162\027.BattlePassUnlockStatus\022\035\n\023paid_" +
-      "platform_flags\030\242\234\001 \001(\r\022\r\n\005level\030\005 \001(\r\022\020\n" +
-      "\010end_time\030\n \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\r\022\021\n\tis_viewed\030\014 \001(\010\022\023\n\013JIPEKMKKHOI\030\010 \001(" +
+      "\010\022\"\n\032is_extra_paid_reward_taken\030\013 \001(\010\022\030\n" +
+      "\020cur_cycle_points\030\016 \001(\r\022\023\n\013schedule_id\030\017" +
+      " \001(\r\022\r\n\005point\030\003 \001(\r\022.\n\runlock_status\030\r \001" +
+      "(\0162\027.BattlePassUnlockStatus\022\033\n\023paid_plat" +
+      "form_flags\030\007 \001(\r\022\r\n\005level\030\005 \001(\r\022\020\n\010end_t" +
+      "ime\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

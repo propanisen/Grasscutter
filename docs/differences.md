@@ -42,7 +42,7 @@ because they do not work yet are listed in [status.md](status.md) instead.
 
 | What | Official game | Here | Setting |
 | --- | --- | --- | --- |
-| Enemies at a quest place | The quest replaces or empties the open-world enemy groups there. | Many of those quest groups are missing from the resource packs. Instead, while a step with a map marker runs, open-world enemies that do not belong to a quest are not spawned within 200 m of the groups the step works with. The exact marker position is client data, so steps that only talk to someone or point at a client-side place are not covered. | `questing.monsterFreeRadius`, see [setup.md](setup.md#quests) |
+| Enemies at a quest place | The quest replaces or empties the open-world enemy groups there. | Many of those quest groups are missing from the resource packs. Instead, while a step with a map marker runs, open-world enemies that do not belong to a quest are not spawned within 100 m of the groups the step works with (enemies a group script adds itself, such as a seal battle, always spawn). The exact marker position is client data, so steps that only talk to someone or point at a client-side place are not covered. | `questing.monsterFreeRadius`, see [setup.md](setup.md#quests) |
 
 ## Player commands
 

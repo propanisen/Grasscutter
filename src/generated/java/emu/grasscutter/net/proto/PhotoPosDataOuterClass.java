@@ -46,17 +46,17 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
 
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @return A list containing the mNLKHICGNNH.
      */
     java.util.List<java.lang.Integer> getMNLKHICGNNHList();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @return The count of mNLKHICGNNH.
      */
     int getMNLKHICGNNHCount();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @param index The index of the element to return.
      * @return The mNLKHICGNNH at the given index.
      */
@@ -156,12 +156,12 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
 
-    public static final int MNLKHICGNNH_FIELD_NUMBER = 20000;
+    public static final int MNLKHICGNNH_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mNLKHICGNNH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @return A list containing the mNLKHICGNNH.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return mNLKHICGNNH_;
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @return The count of mNLKHICGNNH.
      */
     public int getMNLKHICGNNHCount() {
       return mNLKHICGNNH_.size();
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 MNLKHICGNNH = 14;</code>
      * @param index The index of the element to return.
      * @return The mNLKHICGNNH at the given index.
      */
@@ -257,15 +257,15 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       if (posId_ != 0) {
         output.writeUInt32(13, posId_);
       }
-      if (isView_ != false) {
-        output.writeBool(15, isView_);
-      }
       if (getMNLKHICGNNHList().size() > 0) {
-        output.writeUInt32NoTag(160002);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(mNLKHICGNNHMemoizedSerializedSize);
       }
       for (int i = 0; i < mNLKHICGNNH_.size(); i++) {
         output.writeUInt32NoTag(mNLKHICGNNH_.getInt(i));
+      }
+      if (isView_ != false) {
+        output.writeBool(15, isView_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -287,10 +287,6 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, posId_);
       }
-      if (isView_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isView_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < mNLKHICGNNH_.size(); i++) {
@@ -299,11 +295,15 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         }
         size += dataSize;
         if (!getMNLKHICGNNHList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
         mNLKHICGNNHMemoizedSerializedSize = dataSize;
+      }
+      if (isView_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isView_);
       }
       return size;
     }
@@ -663,18 +663,13 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
                 bitField0_ |= 0x00000004;
                 break;
               } // case 104
-              case 120: {
-                isView_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 120
-              case 160000: {
+              case 112: {
                 int v = input.readUInt32();
                 ensureMNLKHICGNNHIsMutable();
                 mNLKHICGNNH_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMNLKHICGNNHIsMutable();
@@ -683,7 +678,12 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 114
+              case 120: {
+                isView_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -828,7 +828,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @return A list containing the mNLKHICGNNH.
        */
       public java.util.List<java.lang.Integer>
@@ -837,14 +837,14 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return mNLKHICGNNH_;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @return The count of mNLKHICGNNH.
        */
       public int getMNLKHICGNNHCount() {
         return mNLKHICGNNH_.size();
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @param index The index of the element to return.
        * @return The mNLKHICGNNH at the given index.
        */
@@ -852,7 +852,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return mNLKHICGNNH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @param index The index to set the value at.
        * @param value The mNLKHICGNNH to set.
        * @return This builder for chaining.
@@ -867,7 +867,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @param value The mNLKHICGNNH to add.
        * @return This builder for chaining.
        */
@@ -880,7 +880,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @param values The mNLKHICGNNH to add.
        * @return This builder for chaining.
        */
@@ -894,7 +894,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 MNLKHICGNNH = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearMNLKHICGNNH() {
@@ -1097,12 +1097,12 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022PhotoPosData.proto\032\014Vector.proto\"\203\001\n\014P" +
-      "hotoPosData\022\027\n\006center\030\005 \001(\0132\007.Vector\022\025\n\013" +
-      "MNLKHICGNNH\030\240\234\001 \003(\r\022\016\n\006pos_id\030\r \001(\r\022\021\n\to" +
-      "pen_time\030\013 \001(\r\022\017\n\007is_open\030\004 \001(\010\022\017\n\007is_vi" +
-      "ew\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\022PhotoPosData.proto\032\014Vector.proto\"\201\001\n\014P" +
+      "hotoPosData\022\027\n\006center\030\005 \001(\0132\007.Vector\022\023\n\013" +
+      "MNLKHICGNNH\030\016 \003(\r\022\016\n\006pos_id\030\r \001(\r\022\021\n\tope" +
+      "n_time\030\013 \001(\r\022\017\n\007is_open\030\004 \001(\010\022\017\n\007is_view" +
+      "\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

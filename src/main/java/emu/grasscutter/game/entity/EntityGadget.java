@@ -83,6 +83,17 @@ public class EntityGadget extends EntityBaseGadget {
 
     @Getter private boolean interactEnabled = true;
 
+    /**
+     * Roadblocks and hilichurl camp objects (tents, totems, watchtowers, pots, piles, platforms,
+     * targets) of ConfigGadget_Scene_Event: all have 800 HP but are flagged invincible.
+     */
+    static boolean isBreakableCampObject(String jsonName) {
+        return jsonName != null
+                && (jsonName.startsWith("SceneObj_Event_RoadBlock")
+                        || jsonName.startsWith("SceneObj_Event_QQ")
+                        || jsonName.startsWith("SceneObj_Event_WatchTower"));
+    }
+
     public EntityGadget(Scene scene, int gadgetId, Position pos) {
         this(scene, gadgetId, pos, null, null);
     }
@@ -139,6 +150,18 @@ public class EntityGadget extends EntityBaseGadget {
         this.bornPos = this.getPosition().clone();
         this.bornRot = this.getRotation().clone();
         this.fillFightProps(configGadget);
+
+        // Quest roadblocks and camp objects ("clear the obstacles", "clear the monster camp") carry
+        // isInvincible in this data dump, like about 15000 of 15400 gadget configs, which left them
+        // with infinite HP. The client shows their HP bar and damage numbers, and the quest only
+        // goes on once they are destroyed, so give them their configured HP.
+        if (gadgetData != null
+                && isBreakableCampObject(gadgetData.getJsonName())
+                && Float.isInfinite(this.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP))) {
+            this.setFightProperty(
+                    FightProperty.FIGHT_PROP_CUR_HP,
+                    this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP));
+        }
 
         // Check if this gadget is the abyss defense objective's gadget.
         // That doesn't have a level and defaults to having 5000 hp, so it dies in like 2 hits on

@@ -37,12 +37,12 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
     int getEMBJNKGJLFN();
 
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
      * @return The enum numeric value on the wire for kKFBGJGDAJI.
      */
     int getKKFBGJGDAJIValue();
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
      * @return The kKFBGJGDAJI.
      */
     emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI();
@@ -101,17 +101,17 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       return eMBJNKGJLFN_;
     }
 
-    public static final int KKFBGJGDAJI_FIELD_NUMBER = 20001;
+    public static final int KKFBGJGDAJI_FIELD_NUMBER = 1;
     private int kKFBGJGDAJI_ = 0;
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
      * @return The enum numeric value on the wire for kKFBGJGDAJI.
      */
     @java.lang.Override public int getKKFBGJGDAJIValue() {
       return kKFBGJGDAJI_;
     }
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+     * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
      * @return The kKFBGJGDAJI.
      */
     @java.lang.Override public emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI() {
@@ -133,23 +133,23 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
+        output.writeEnum(1, kKFBGJGDAJI_);
+      }
       if (eMBJNKGJLFN_ != 0) {
         output.writeUInt32(2, eMBJNKGJLFN_);
-      }
-      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
-        output.writeEnum(20001, kKFBGJGDAJI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, kKFBGJGDAJI_);
+      }
       if (eMBJNKGJLFN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, eMBJNKGJLFN_);
-      }
-      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20001, kKFBGJGDAJI_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 8: {
+                kKFBGJGDAJI_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 8
               case 16: {
                 eMBJNKGJLFN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 16
-              case 160008: {
-                kKFBGJGDAJI_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -470,14 +470,14 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
 
       private int kKFBGJGDAJI_ = 0;
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
        * @return The enum numeric value on the wire for kKFBGJGDAJI.
        */
       @java.lang.Override public int getKKFBGJGDAJIValue() {
         return kKFBGJGDAJI_;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
        * @param value The enum numeric value on the wire for kKFBGJGDAJI to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
        * @return The kKFBGJGDAJI.
        */
       @java.lang.Override
@@ -497,7 +497,7 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
         return result == null ? emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.UNRECOGNIZED : result;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
        * @param value The kKFBGJGDAJI to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -510,7 +510,7 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>.DEGDFAOEICK KKFBGJGDAJI = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearKKFBGJGDAJI() {
@@ -586,9 +586,9 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\023_CurrentPhase.proto\032\021DEGDFAOEICK.proto" +
-      "\"I\n\r_CurrentPhase\022\023\n\013EMBJNKGJLFN\030\002 \001(\r\022#" +
-      "\n\013KKFBGJGDAJI\030\241\234\001 \001(\0162\014.DEGDFAOEICKB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\"G\n\r_CurrentPhase\022\023\n\013EMBJNKGJLFN\030\002 \001(\r\022!" +
+      "\n\013KKFBGJGDAJI\030\001 \001(\0162\014.DEGDFAOEICKB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -3,6 +3,37 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+## v7.2.0-30 (2026-12-13)
+
+### Changed
+- Quest areas keep open-world enemies away within 100 m instead of 200 m
+  (`questing.monsterFreeRadius`).
+- The four-commission bonus is claimed at Katheryne again, as on the live game. The server
+  used to hand it out by itself the moment the fourth commission was done, so Katheryne only
+  ever said it had already been claimed. The claim request (7.2 command 20001) matches the 7.2
+  protocol dump. Not yet tested in the game.
+
+### Fixed
+- Quest roadblocks and hilichurl camp objects ("clear the obstacles", "clear the monster camp",
+  e.g. *In the Aftermath*) could not be destroyed: the data flags them invincible like almost
+  every gadget, which gave them infinite HP. Roadblocks, tents, totems, watchtowers, pots, piles,
+  platforms and targets get their configured HP now. Tested in the game: *In the Aftermath*
+  (roadblocks and totems) can be finished; tents and watchtowers are not yet tested.
+- Dvalin's ruins, third seal: the seal battle spawned only one of its three enemies, so it always
+  ended as failed. The quest-area rule took the battle's enemies for open-world ones; enemies a
+  group script adds itself (AddExtraGroupSuite) now always spawn. Tested in the game.
+- Electro Hypostasis: the rebirth prisms appear again. The server skipped them as gadgets the
+  client creates on its own, but a recorded fight showed the client never creates them, so the
+  boss healed back up with nothing to destroy. The server now spawns them (also the Elite
+  variant's three prism sizes). Tested in the game on the open-world Electro Hypostasis; the
+  Elite variant is not yet tested.
+- 140 protocol classes are regenerated from their `.proto` files. The 166 field numbers that
+  v7.2.0-17 took from the 7.2 protocol dump ("166 placeholder fields get their 7.2 numbers")
+  were only in the `.proto` files; the checked-in Java classes the server is built from still
+  had the old placeholder numbers, so none of them reached the game. Not yet tested in the game.
+
 ## v7.2.0-29 (2026-12-13)
 
 ### Changed

@@ -56,4 +56,23 @@ class QuestAreaMonsterFilterTest {
         var unknown = QuestAreaMonsterFilter.of(Set.of(133302744), id -> null, 150);
         assertFalse(unknown.blocks(group(133302001, 0, 0), new Position(0, 0, 0)));
     }
+
+    @Test
+    void groupsAStepStillToComeUnregistersAreQuestGroups() {
+        // Snezhnaya Act I, step 701109: removes the photo bears when it finishes.
+        var step =
+                emu.grasscutter.utils.JsonUtils.decode(
+                        "{\"subId\":701109,\"finishExec\":[{\"type\":\"QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP\",\"param\":[\"133700004\"]}],"
+                                + "\"failExec\":[{\"type\":\"QUEST_EXEC_ROLLBACK_QUEST\",\"param\":[\"701108\"]}]}",
+                        emu.grasscutter.data.excels.quest.QuestData.class);
+        assertEquals(Set.of(133700004), QuestAreaMonsterFilter.unregisteredGroups(step));
+
+        var photoBears = group(133700004, 7269, 8565);
+        var filter =
+                QuestAreaMonsterFilter.of(
+                        QuestAreaMonsterFilter.unregisteredGroups(step), id -> photoBears, 200);
+        var wildBears = group(133700017, 7264, 8567);
+        assertTrue(filter.blocks(wildBears, new Position(7264, 211, 8567)));
+        assertFalse(filter.blocks(photoBears, new Position(7269, 211, 8565)));
+    }
 }

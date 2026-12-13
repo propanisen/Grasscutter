@@ -6,12 +6,33 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 ## Unreleased
 
 ### Changed
+- Spiral Abyss: a new period starts every month on the 16th at 04:00 (server time), as on the
+  live game, and floors 9-12 start over then; floors 1-8 stay. Before, the shipped
+  `TowerSchedule.json` window ran from 2022 to 2030, so nothing ever reset and the client showed
+  "reset in 0 d 0 h". A configured window of up to 45 days is still used as it is; the daily
+  rotation (`game.tower.rotate`) is unchanged. The countdown to the 16th shows in the game
+  (2026-12-13); the reset itself has not happened yet.
 - Spiral Abyss: floors 1-8 are no longer handed over as cleared. `game.tower.skipEntranceFloors`
   now defaults to `false`, so the corridor is played once, as on the live game; an account
   without any record for floors 1-8 gets floor 1 opened. Servers that keep `true` in their
-  `config.json` keep the old behaviour. Not yet tested in the game.
+  `config.json` keep the old behaviour. Tested in the game on 2026-12-13: after resetting,
+  floor 1 is open and floors 2 to 8 are locked.
 
 ### Fixed
+- Spiral Abyss showed "Floor 0 - Chamber 0", "Stage conditions to be met" instead of the star
+  conditions, and "reset in 0 d 0 h": several 7.2 field numbers of the Abyss packets were
+  placeholders or swapped (the period's start and end time among them). They now follow
+  LunaGC 7.2 (by the author of the 7.2 protocol dump): `TowerAllDataRsp`, `TowerCurLevelRecord`,
+  `TowerLevelEndNotify`, `TowerLevelStarCondData` and `TowerMonthlyBrief`, with their Java
+  classes regenerated. Tested in the game on 2026-12-13: the countdown shows the days left, and
+  floor 1, chamber 1 shows its number and star conditions and can be cleared. Later chambers and
+  floors are not yet tested.
+- Snezhnaya Act I, "Take a picture for Paimon": four wild, fighting bears stood on the spot of
+  the two peaceful bears meant for the photo, and the photo bears could be hurt in the fight
+  (found on 2026-12-13). On the live game the quest group replaces the wild one there. The rule
+  that keeps open-world enemies away from a running quest now also counts groups that a later
+  step of the quest removes (here 133700004, removed by step 701109) as the quest's own, so the
+  wild bears of 133700017 are not spawned while the quest runs. Not yet tested in the game.
 - The teleport fix of v7.2.0-28 was described wrongly: scene 3, point 25 is the portal at
   Stormterror's Lair in Mondstadt, not the Spiral Abyss portal, and it worked only because the
   Abyss happened to be open on the tested account. The rule is now what the game data says:
@@ -25,7 +46,9 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   on 2026-12-12). Open-world forces are now saved for the world's owner and sent when the scene
   loads. For players who solved the puzzle before, `scene/force_unlock_by_variable.json` restores
   the force from the group's saved variable. Tested in the game on 2026-12-12: the wind current
-  was back after the restart without solving the puzzle again.
+  was back after the restart without solving the puzzle again. Tested again on 2026-12-13 with
+  an account that had not solved it: the wind current appears after the third Seelie and is still
+  there after logging out, a server restart and logging in; the Seelie courts stay lit.
 
 ## v7.2.0-28 (2026-12-12)
 

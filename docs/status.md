@@ -91,7 +91,8 @@ Last updated: 2026-12-12 (v7.2.0-28).
 | Ley Line Outcrops | ❔ | Claiming with Condensed Resin was fixed in AstaPS (v7.2.0-15). |
 | Stygian Onslaught | ❔ | Taken over from AstaPS in v7.2.0-15. |
 | Serenitea Pot | ❔ | Leaving, saving furniture and the first layout were fixed in AstaPS (v7.2.0-15). |
-| Spiral Abyss, Imaginarium Theater | ❔ | |
+| Spiral Abyss | 🟡 | Floors 1-8 are played once, floors 9-12 reset on the 16th of each month. Tested on 2026-12-13: floor 1 open, floors 2-8 locked, countdown shown, floor 1 chamber 1 cleared. Later chambers, floors 9-12 and the monthly reset are not yet tested. |
+| Imaginarium Theater | ❔ | |
 | Fishing, cooking, crafting, forging | ❔ | |
 
 ## Multiplayer

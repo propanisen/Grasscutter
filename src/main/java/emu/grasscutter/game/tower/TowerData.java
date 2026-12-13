@@ -23,6 +23,12 @@ public class TowerData {
     int lastScheduleId;
 
     /**
+     * Start (unix seconds) of the period whose floor 9-12 progress is held. A new period wipes it
+     * like a new schedule does; 0 in saves from before periods were tracked.
+     */
+    long lastPeriodStart;
+
+    /**
      * This period's skip start floor index (9 / 10 / 11). From 5.1+: full-star floor 12 last period
      * → 11; full-star floor 11 → 10; else 9.
      */

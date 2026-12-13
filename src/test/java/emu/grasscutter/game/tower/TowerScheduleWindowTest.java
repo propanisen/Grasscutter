@@ -62,61 +62,64 @@ class TowerScheduleWindowTest {
     }
 
     @Test
-    void missingEitherOrBothEndpointsUsesTheCurrentDailyWindow() {
+    void missingEitherOrBothEndpointsUsesTheCurrentMonthlyWindow() {
         Date now = date(2026, 10, 7, 12, 0);
         Date start = date(2026, 10, 1, 0, 0);
         Date end = date(2026, 11, 1, 0, 0);
 
         configureWindow(null, end);
-        assertWindow(now, date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(now, date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
         configureWindow(start, null);
-        assertWindow(now, date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(now, date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
         configureWindow(null, null);
-        assertWindow(now, date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(now, date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
     }
 
     @Test
-    void anExpiredWindowUsesTheCurrentDailyWindow() {
+    void anExpiredWindowUsesTheCurrentMonthlyWindow() {
         configureWindow(date(2022, 6, 1, 0, 0), date(2022, 6, 30, 0, 0));
 
-        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
     }
 
     @Test
-    void aWindowEndingAtNowUsesTheCurrentDailyWindow() {
+    void aWindowEndingAtNowUsesTheCurrentMonthlyWindow() {
         Date now = date(2026, 10, 7, 12, 0);
         configureWindow(date(2026, 10, 1, 0, 0), now);
 
-        assertWindow(now, date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(now, date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
     }
 
     @Test
-    void equalEndpointsUseTheCurrentDailyWindow() {
+    void equalEndpointsUseTheCurrentMonthlyWindow() {
         Date endpoint = date(2026, 10, 15, 0, 0);
         configureWindow(endpoint, endpoint);
 
-        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
     }
 
     @Test
-    void reversedEndpointsUseTheCurrentDailyWindow() {
+    void reversedEndpointsUseTheCurrentMonthlyWindow() {
         configureWindow(date(2026, 11, 1, 0, 0), date(2026, 10, 15, 0, 0));
 
-        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
+        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
     }
 
     @Test
     void theMinuteBeforeRolloverBelongsToThePreviousDay() {
+        GAME_OPTIONS.tower.rotate = true;
         assertWindow(date(2026, 10, 7, 3, 59), date(2026, 10, 6, 4, 0), date(2026, 10, 7, 4, 0));
     }
 
     @Test
     void rolloverStartsTheNewDailyWindow() {
+        GAME_OPTIONS.tower.rotate = true;
         assertWindow(date(2026, 10, 7, 4, 0), date(2026, 10, 7, 4, 0), date(2026, 10, 8, 4, 0));
     }
 
     @Test
     void aDailyWindowCanCrossTheYearBoundary() {
+        GAME_OPTIONS.tower.rotate = true;
         assertWindow(date(2027, 1, 1, 3, 59), date(2026, 12, 31, 4, 0), date(2027, 1, 1, 4, 0));
         assertWindow(date(2027, 1, 1, 4, 0), date(2027, 1, 1, 4, 0), date(2027, 1, 2, 4, 0));
     }
@@ -130,18 +133,23 @@ class TowerScheduleWindowTest {
     }
 
     @Test
-    void aPinnedScheduleKeepsItsConfiguredWindowWhenRotationIsEnabled() {
+    void aPinnedScheduleResetsMonthlyEvenWhenRotationIsEnabled() {
         GAME_OPTIONS.tower.scheduleId = 45;
         GAME_OPTIONS.tower.rotate = true;
-        Date start = date(2022, 6, 1, 0, 0);
-        Date end = date(2030, 6, 30, 0, 0);
-        configureWindow(start, end);
+        configureWindow(date(2022, 6, 1, 0, 0), date(2030, 6, 30, 0, 0));
 
-        var window = tower.getScheduleWindow(date(2026, 10, 7, 12, 0));
-
-        assertEquals(start, window.startTime());
-        assertEquals(end, window.endTime());
+        assertWindow(date(2026, 10, 7, 12, 0), date(2026, 9, 16, 4, 0), date(2026, 10, 16, 4, 0));
         assertEquals(45, GAME_OPTIONS.tower.scheduleId);
+    }
+
+    @Test
+    void theShippedWindowOfYearsResetsMonthlyOnTheSixteenth() {
+        configureWindow(date(2022, 6, 1, 0, 0), date(2030, 6, 30, 0, 0));
+
+        assertWindow(date(2026, 12, 13, 10, 0), date(2026, 11, 16, 4, 0), date(2026, 12, 16, 4, 0));
+        assertWindow(date(2026, 12, 16, 3, 59), date(2026, 11, 16, 4, 0), date(2026, 12, 16, 4, 0));
+        assertWindow(date(2026, 12, 16, 4, 0), date(2026, 12, 16, 4, 0), date(2027, 1, 16, 4, 0));
+        assertWindow(date(2027, 1, 2, 0, 0), date(2026, 12, 16, 4, 0), date(2027, 1, 16, 4, 0));
     }
 
     private void configureWindow(Date start, Date end) {

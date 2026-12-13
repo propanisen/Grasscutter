@@ -26,8 +26,9 @@ fix where possible.
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones and 12 Artifact, Talent and Weapon domains cannot be entered. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |
+| 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
 | ❌ | Battle Pass, announcements board | |
-| ❔ | Ley Lines, Serenitea Pot, Spiral Abyss, co-op | |
+| ❔ | Ley Lines, Serenitea Pot, co-op | |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).

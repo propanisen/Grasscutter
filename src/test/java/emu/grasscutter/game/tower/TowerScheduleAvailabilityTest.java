@@ -232,6 +232,34 @@ public final class TowerScheduleAvailabilityTest {
     }
 
     @Test
+    void aNewMonthlyPeriodWipesMoonFloorProgressButKeepsTheCorridor() throws Exception {
+        var system = system(schedule("schedules"));
+        var player = player(system);
+        var data = player.getTowerData();
+        data.lastScheduleId = SCHEDULE_ID;
+        long current = system.getScheduleWindow().startTime().getTime() / 1000;
+        data.lastPeriodStart = current - 31L * 24 * 60 * 60;
+        data.recordMap = new HashMap<>();
+        var corridor = new TowerLevelRecord(1008);
+        for (int level = 801; level <= 803; level++) corridor.setLevelStars(level, 3);
+        data.recordMap.put(1008, corridor);
+        data.recordMap.put(2009, new TowerLevelRecord(2009).setLevelStars(901, 3));
+        var manager = new TowerManager(player);
+
+        var records = manager.getRecordMap();
+
+        assertEquals(current, data.lastPeriodStart);
+        assertEquals(9, records.get(1008).getStarCount());
+        assertEquals(0, records.get(2009).getStarCount());
+        assertEquals(1, player.saves);
+
+        // Same period again: nothing is wiped a second time.
+        records.get(2009).setLevelStars(901, 2);
+        manager.getRecordMap();
+        assertEquals(2, records.get(2009).getStarCount());
+    }
+
+    @Test
     void anAccountWithoutEntranceRecordsStartsOnFloorOne() throws Exception {
         GAME_OPTIONS.tower.skipEntranceFloors = false;
         var system = system(schedule("schedules"));

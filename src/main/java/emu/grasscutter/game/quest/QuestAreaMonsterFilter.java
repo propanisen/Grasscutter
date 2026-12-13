@@ -4,6 +4,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.scripts.data.SceneGroup;
@@ -94,9 +95,33 @@ public final class QuestAreaMonsterFilter {
             guided = true;
             groups.addAll(groupIds(data, sceneId));
         }
-        if (!guided || main.getQuestGroupSuites() == null) return;
+        if (!guided) return;
+        // A group that a step still to come unregisters is the quest's right now, even when no
+        // running step names it (e.g. the photo bears of Snezhnaya Act I, 133700004, removed by
+        // step 701109 while the wild bears of 133700017 stand on the same spot).
+        for (var quest : main.getChildQuests().values()) {
+            var state = quest.getState();
+            if (state != QuestState.QUEST_STATE_UNSTARTED
+                    && state != QuestState.QUEST_STATE_UNFINISHED) continue;
+            var data = quest.getQuestData();
+            if (data != null) groups.addAll(unregisteredGroups(data));
+        }
+        if (main.getQuestGroupSuites() == null) return;
         for (var suite : main.getQuestGroupSuites())
             if (suite.getScene() == sceneId) groups.add(suite.getGroup());
+    }
+
+    /** Groups a step unregisters when it finishes or fails. */
+    static Set<Integer> unregisteredGroups(QuestData data) {
+        var ids = new HashSet<Integer>();
+        for (var list : Arrays.asList(data.getFinishExec(), data.getFailExec()))
+            if (list != null)
+                for (var exec : list)
+                    if (exec != null
+                            && exec.getType() == QuestExec.QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP
+                            && exec.getParam() != null)
+                        for (var param : exec.getParam()) numbers(param, ids);
+        return ids;
     }
 
     /** Whether the step shows a marker. Hidden helper steps have no guide and are left out. */

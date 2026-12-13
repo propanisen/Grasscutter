@@ -379,7 +379,14 @@ public class TowerManager extends BasePlayerManager {
 
         int currentId = schedule.getScheduleId();
         int lastId = getTowerData().lastScheduleId;
-        if (lastId == currentId) return;
+        long periodStart = towerSystem.getScheduleWindow().startTime().getTime() / 1000;
+        long lastPeriod = getTowerData().lastPeriodStart;
+        if (lastId == currentId && lastPeriod == periodStart) return;
+        if (lastId == currentId && lastPeriod == 0) {
+            // A save from before periods were tracked: start tracking, keep its progress.
+            getTowerData().lastPeriodStart = periodStart;
+            return;
+        }
 
         var scheduleFloorList = towerSystem.getScheduleFloors();
         var scheduleFloors = new HashSet<>(scheduleFloorList);
@@ -401,6 +408,7 @@ public class TowerManager extends BasePlayerManager {
                         floorId -> scheduleFloors.contains(floorId) || !allowed.contains(floorId));
 
         getTowerData().lastScheduleId = currentId;
+        getTowerData().lastPeriodStart = periodStart;
         getTowerData().currentFloorId = 0;
         getTowerData().currentLevel = 0;
         getTowerData().currentLevelId = 0;

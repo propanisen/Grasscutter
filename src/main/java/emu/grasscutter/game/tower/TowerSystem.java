@@ -211,14 +211,49 @@ public class TowerSystem extends BaseGameSystem {
         if (!isRotating() && towerScheduleConfig != null) {
             var start = towerScheduleConfig.getScheduleStartTime();
             var end = towerScheduleConfig.getNextScheduleChangeTime();
-            if (start != null && end != null && start.before(end) && end.after(now)) {
+            if (start != null
+                    && end != null
+                    && start.before(end)
+                    && end.after(now)
+                    && end.getTime() - start.getTime() <= MAX_CONFIGURED_WINDOW_MS) {
                 return new ScheduleWindow(start, end);
             }
         }
+        if (!isRotating() || GAME_OPTIONS.tower.scheduleId > 0) {
+            // The live game resets the Spiral Abyss once a month, on the 16th. A configured window
+            // of years (the shipped 2022-2030 one) never resets and the client counts down nothing.
+            var start = monthStart(now);
+            return new ScheduleWindow(start.getTime(), monthEnd(start).getTime());
+        }
 
-        // Older deployments may still hold an expired TowerSchedule.json after a jar update.
         var start = periodStart(now);
         return new ScheduleWindow(start.getTime(), periodEnd(start).getTime());
+    }
+
+    /** Longest TowerSchedule.json window still taken as one period (a bit over a month). */
+    static final long MAX_CONFIGURED_WINDOW_MS = 45L * 24 * 60 * 60 * 1000;
+
+    /** Day of the month the monthly period starts on, at {@link #ROTATION_HOUR}. */
+    static final int MONTHLY_RESET_DAY = 16;
+
+    /** Start of the monthly period holding {@code now}: the last 16th at 04:00. */
+    private static Calendar monthStart(Date now) {
+        var calendar = Calendar.getInstance();
+        calendar.setTime(now);
+        var start = (Calendar) calendar.clone();
+        start.set(Calendar.DAY_OF_MONTH, MONTHLY_RESET_DAY);
+        start.set(Calendar.HOUR_OF_DAY, ROTATION_HOUR);
+        start.set(Calendar.MINUTE, 0);
+        start.set(Calendar.SECOND, 0);
+        start.set(Calendar.MILLISECOND, 0);
+        if (start.after(calendar)) start.add(Calendar.MONTH, -1);
+        return start;
+    }
+
+    private static Calendar monthEnd(Calendar start) {
+        var calendar = (Calendar) start.clone();
+        calendar.add(Calendar.MONTH, 1);
+        return calendar;
     }
 
     /** When the rotation on offer began. */

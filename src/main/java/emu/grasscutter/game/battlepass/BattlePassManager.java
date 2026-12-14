@@ -37,6 +37,9 @@ public class BattlePassManager extends BasePlayerDataManager {
     /** The chosen reward plan, 1 to 4; 0 before one was chosen. */
     private int selectedPlan;
 
+    /** The player ticked "use this plan for later passes and do not ask again". */
+    @Getter @lombok.Setter private boolean planNoRemind;
+
     private Map<Integer, BattlePassMission> missions;
     private Map<Integer, BattlePassReward> takenRewards;
 
@@ -122,6 +125,11 @@ public class BattlePassManager extends BasePlayerDataManager {
 
     public int getSelectedPlan() {
         return this.selectedPlan > 0 ? this.selectedPlan : 1;
+    }
+
+    /** Whether a reward plan was chosen for this season. */
+    public boolean hasSelectedPlan() {
+        return this.selectedPlan > 0;
     }
 
     /** Changes the reward plan of the levels not claimed yet. Returns whether the plan exists. */
@@ -380,7 +388,7 @@ public class BattlePassManager extends BasePlayerDataManager {
             this.cyclePoints = 0;
             this.paid = false;
             this.viewed = false;
-            this.selectedPlan = 0;
+            if (!this.planNoRemind) this.selectedPlan = 0;
             this.getTakenRewards().clear();
             this.getMissions().clear();
         }

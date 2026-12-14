@@ -45,8 +45,13 @@ public class HandlerBattlePassSetRewardPlanReq70 extends PacketHandler {
         }
         if (player != null && player.getBattlePassManager() != null) {
             var pass = player.getBattlePassManager();
-            if (pass.setSelectedPlan(plan)) pass.save();
-            else plan = pass.getSelectedPlan();
+            if (pass.setSelectedPlan(plan)) {
+                pass.setPlanNoRemind(noRemind);
+                pass.save();
+            } else {
+                plan = pass.getSelectedPlan();
+                noRemind = pass.isPlanNoRemind();
+            }
             Grasscutter.getLogger()
                     .debug(
                             "SetRewardPlan uid={} plan={} noRemind={}",
@@ -54,7 +59,7 @@ public class HandlerBattlePassSetRewardPlanReq70 extends PacketHandler {
                             plan,
                             noRemind);
         }
-        var rsp = _BattlePassSetRewardPlanRsp.newBuilder().setBattlePassPlan(plan);
+        var rsp = _BattlePassSetRewardPlanRsp.newBuilder().setBattlePassPlan(plan).setHBHFBAGFADF(noRemind);
         for (int tier = 1; tier <= 5; ++tier) rsp.addAffectedTierIdList(tier);
         var packet = new BasePacket(PacketOpcodes._BattlePassSetRewardPlanRsp);
         packet.setData(rsp.build());

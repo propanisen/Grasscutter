@@ -1,5 +1,6 @@
 package emu.grasscutter.server.packet.send;
 
+import emu.grasscutter.game.battlepass.SafeBattlePassSchedule;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify;
@@ -17,7 +18,8 @@ public class PacketBattlePassCurScheduleUpdateNotify extends BasePacket {
         proto.setHaveCurSchedule(true)
                 .setIsViewed(player.getBattlePassManager().isViewed())
                 .setCurSchedule(schedule)
-                .build();
+                .setBattlePassPlan(SafeBattlePassSchedule.notifyPlan(player))
+                .setHBHFBAGFADF(player.getBattlePassManager().isPlanNoRemind());
 
         setData(proto.build());
     }

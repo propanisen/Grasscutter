@@ -40,6 +40,7 @@ public final class SafeBattlePassSchedule {
 
     private SafeBattlePassSchedule() {}
 
+
     public static int getScheduleId() {
         return scheduleId;
     }
@@ -137,7 +138,11 @@ public final class SafeBattlePassSchedule {
 
         // With this flag, and without products to buy, the client lets the player choose a reward
         // plan (tested in the game 2026-12-14 with both together).
-        if (paid) builder.setJIPEKMKKHOI(true).clearProductInfo();
+        // Sent after a plan was chosen, it opened the plan window every time.
+        if (paid) {
+            builder.setJIPEKMKKHOI(battlePassManager == null || !battlePassManager.hasSelectedPlan())
+                    .clearProductInfo();
+        }
 
         // Offer every reward plan; only the selected one carries the flag, as the 7.1 code did
         // with false for the plans that are not chosen.

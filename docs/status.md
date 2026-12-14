@@ -94,7 +94,7 @@ the map follows is not tested yet.
 - Free and paid rewards can be claimed. Levels can be bought by command.
 - The daily login mission counts and gives its points.
 - A season lasts six weeks, then the pass starts over by itself (not yet seen in the game).
-- A reward plan can be chosen when the pass is unlocked.
+- A reward plan can be chosen when the pass is unlocked. The game asks once per season.
 - Known bug: the "unlock" button stays visible although the pass is unlocked.
 - No progress yet for missions about weekly bosses, Ley Line blossoms, furniture, Realm
   Currency, reputation, bounties and most season events.

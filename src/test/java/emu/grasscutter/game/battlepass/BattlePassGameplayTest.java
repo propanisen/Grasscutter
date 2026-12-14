@@ -201,6 +201,7 @@ class BattlePassGameplayTest {
         assertFalse(pass.startSeason(now));
         pass.addPointsDirectly(GameConstants.BATTLE_PASS_POINT_PER_LEVEL * 3, false);
         pass.setPaid(true);
+        pass.updateViewed();
 
         assertFalse(pass.startSeason(now + 3600));
         assertEquals(3, pass.getLevel());
@@ -208,6 +209,7 @@ class BattlePassGameplayTest {
         assertTrue(pass.startSeason(now + SafeBattlePassSchedule.SEASON_SECONDS));
         assertEquals(0, pass.getLevel());
         assertFalse(pass.isPaid());
+        assertFalse(pass.isViewed(), "the season video plays again");
     }
 
     @Test
@@ -337,5 +339,27 @@ class BattlePassGameplayTest {
 
         @Override
         public void sendPacket(BasePacket packet) {}
+    }
+
+    @Test
+    void rewardPlanIsAskedOncePerSeasonUnlessThePlayerKeepsIt() {
+        var pass = new BattlePassManager();
+        long now = SafeBattlePassSchedule.FIRST_BEGIN_TIME + 100;
+        pass.setPaid(true);
+        pass.startSeason(now);
+        assertTrue(SafeBattlePassSchedule.build(pass, now).getJIPEKMKKHOI());
+
+        assertTrue(pass.setSelectedPlan(3));
+        assertFalse(SafeBattlePassSchedule.build(pass, now).getJIPEKMKKHOI());
+
+        now += SafeBattlePassSchedule.SEASON_SECONDS;
+        assertTrue(pass.startSeason(now));
+        assertFalse(pass.hasSelectedPlan());
+
+        pass.setSelectedPlan(3);
+        pass.setPlanNoRemind(true);
+        assertTrue(pass.startSeason(now + SafeBattlePassSchedule.SEASON_SECONDS));
+        assertEquals(3, pass.getSelectedPlan());
+        assertTrue(pass.hasSelectedPlan());
     }
 }

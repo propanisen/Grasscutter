@@ -5,6 +5,23 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
 
 ## Unreleased
 
+## v7.2.0-31.1 (2026-12-14)
+
+> [!WARNING]
+> **Coming from v7.2.0-30 or older? Update the resource pack too.** The jar alone is not enough.
+> Stop the server, run `git -C resources pull` in the server folder (or download the pack again if
+> you got it as a ZIP), then replace the jar. Without
+> the new game data in [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource),
+> Battle Pass missions and about 2,400 other entries of 7.2 are missing. If you already updated the
+> pack for v7.2.0-31, there is nothing new to download.
+
+### Fixed
+- Battle Pass: the window for choosing the basic rewards opened every time the pass was opened. The
+  server now asks only until a plan was chosen for the season. The tick "do not show again" is
+  saved too and keeps the plan for later seasons. Tested in the game: the window and the season
+  video no longer come back. A new season starts every six weeks for every player: level, points,
+  claimed rewards and the video start over. This has a test.
+
 ### Changed
 - Documentation: there is a [wiki](https://github.com/propanisen/Grasscutter/wiki) with easy guides.
   The four long quest lists moved there from `docs/`.

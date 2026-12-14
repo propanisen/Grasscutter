@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the story walk lists: docs/storywalk-archon.md, -story.md and -world.md.
+"""Writes the story walk lists: storywalk-archon.md, -story.md and -world.md for the wiki.
 
 Every main quest of the type with every step id, in the order the story walk finished them, and a
 mark for how each step went. Inputs:
@@ -13,7 +13,8 @@ Run after a walk that started from the prologue or from a snapshot made that way
     GRASSCUTTER_STORY_FROM=snapshot:story GRASSCUTTER_STORY_SAVE=story ./gradlew test ...
     GRASSCUTTER_UNPLAYABLE_EXPORT=1 ./gradlew test --tests '*UnplayableQuestsExportTest'
     python3 tools/storywalk-md.py <resources dir> [build/story-walk-from.json]
-        [build/unplayable-quests.json] [docs]
+        [build/unplayable-quests.json] [build/lists]
+    python3 tools/wiki-build.py <checkout of Grasscutter.wiki> build/lists
 """
 import json
 import os
@@ -22,7 +23,7 @@ import sys
 RES = sys.argv[1]
 WALK = sys.argv[2] if len(sys.argv) > 2 else "build/story-walk-from.json"
 UNPLAYABLE = sys.argv[3] if len(sys.argv) > 3 else "build/unplayable-quests.json"
-OUT = sys.argv[4] if len(sys.argv) > 4 else "docs"
+OUT = sys.argv[4] if len(sys.argv) > 4 else "build/lists"
 FIXES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src/main/resources/quests")
 
 
@@ -31,6 +32,7 @@ def load(path):
         return json.load(f)
 
 
+os.makedirs(OUT, exist_ok=True)
 walk = load(WALK)
 unplayable = load(UNPLAYABLE)
 text = load(os.path.join(RES, "TextMap/TextMapEN.json"))

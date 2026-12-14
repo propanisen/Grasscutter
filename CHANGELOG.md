@@ -3,6 +3,12 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## Unreleased
+
+### Changed
+- Documentation: there is a [wiki](https://github.com/propanisen/Grasscutter/wiki) with easy guides.
+  The four long quest lists moved there from `docs/`.
+
 ## v7.2.0-31 (2026-12-14)
 
 > [!IMPORTANT]
@@ -268,7 +274,7 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   scene scripts cannot be entered (1220 of 2050 domain scenes; the 60 Artifact, Talent and
   Weapon domains with a built-in stand-in stay open). Rules and numbers in
   [story.md](docs/dev/quest-data-gaps.md#missing-scene-scripts); every step, world quest and domain with id
-  and reason in [unplayable-quests.md](docs/unplayable-quests.md), made by
+  and reason in [unplayable-quests.md](https://github.com/propanisen/Grasscutter/wiki/Unplayable-quests), made by
   `UnplayableQuestsExportTest` and `tools/unplayable-quests-md.py`. Tested in the game through
   *Caribert* and with an Artifact domain.
 

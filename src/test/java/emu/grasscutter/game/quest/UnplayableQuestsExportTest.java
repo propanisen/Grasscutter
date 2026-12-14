@@ -19,7 +19,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
  * Writes what {@link UnplayableQuests} decides for the loaded resources to {@code
  * build/unplayable-quests.json}: every main quest with its type and steps, the steps that are
  * skipped and why, the world quests that are not offered or kept, and every domain with whether it
- * can be entered. {@code docs/unplayable-quests.md} is made from this file.
+ * can be entered. The wiki list {@code Unplayable-quests} is made from this file.
  */
 @Tag("integration")
 @EnabledIfEnvironmentVariable(named = "GRASSCUTTER_UNPLAYABLE_EXPORT", matches = "1")

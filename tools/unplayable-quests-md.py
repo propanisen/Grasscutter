@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes docs/unplayable-quests.md from build/unplayable-quests.json.
+"""Writes the wiki list unplayable-quests.md from build/unplayable-quests.json.
 
 The JSON comes from UnplayableQuestsExportTest, so the lists match what the server does:
 
@@ -17,7 +17,7 @@ import sys
 
 RES = sys.argv[1]
 SRC = sys.argv[2] if len(sys.argv) > 2 else "build/unplayable-quests.json"
-OUT = sys.argv[3] if len(sys.argv) > 3 else "docs/unplayable-quests.md"
+OUT = sys.argv[3] if len(sys.argv) > 3 else "build/lists/unplayable-quests.md"
 
 data = json.load(open(SRC, encoding="utf-8"))
 text = json.load(open(os.path.join(RES, "TextMap/TextMapEN.json"), encoding="utf-8"))

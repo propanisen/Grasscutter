@@ -97,11 +97,11 @@ service and updating are in [docs/setup.md](docs/setup.md).
 
 ## Documentation
 
+Easy guides for playing and for your own server are in the
+[**wiki**](https://github.com/propanisen/Grasscutter/wiki), together with the long quest lists.
+
 - [docs/status.md](docs/status.md): what works and what does not, in detail.
 - [docs/story.md](docs/story.md): how far the story gets, and known problems.
-- [docs/storywalk-archon.md](docs/storywalk-archon.md), [storywalk-story.md](docs/storywalk-story.md),
-  [storywalk-world.md](docs/storywalk-world.md): every quest with every step id as the story walk
-  played it, and where it stops.
 - [docs/differences.md](docs/differences.md): what is different from the official game on purpose.
 - [docs/setup.md](docs/setup.md): installation, settings, commands.
 - [docs/dev/](docs/dev/README.md): technical notes for developers.

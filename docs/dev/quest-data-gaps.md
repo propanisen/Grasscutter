@@ -91,7 +91,7 @@ Archon Quests by act (main quests with unplayable steps, unplayable steps of all
 | Chapter 1004 (Mondstadt, from AR 40): *Crimes One and Two*, *The Hunger of Many*, *The Gardener* | 8 of 9 | 64 of 97 |
 
 Every skipped step, every world quest that is not offered and every domain that cannot be
-entered, with ids, names and reasons: [unplayable-quests.md](../unplayable-quests.md).
+entered, with ids, names and reasons: [unplayable-quests.md](https://github.com/propanisen/Grasscutter/wiki/Unplayable-quests).
 
 What the server does with them (`UnplayableQuests`):
 

@@ -1,5 +1,8 @@
 # Documentation
 
+Easy guides and the long quest lists are in the
+[wiki](https://github.com/propanisen/Grasscutter/wiki).
+
 | Page | What it covers |
 | --- | --- |
 | [status.md](status.md) | What works and what does not, part by part. |

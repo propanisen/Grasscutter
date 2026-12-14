@@ -1,22 +1,26 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.game.avatar.AvatarExtraLevelHelper;
-import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.avatar.AvatarGuidCodec;
 import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
+import emu.grasscutter.net.packet.PacketOpcodes;
+import emu.grasscutter.net.proto.AvatarExtraLevelUpgradeReq._AvatarExtraLevelUpgradeReq;
+import emu.grasscutter.net.proto.ParsedExtraLevelUpgradeReq;
 import emu.grasscutter.server.game.GameSession;
 
-@Opcodes(value = 25098)
+/** Raises a character above level 90 (to 95, then 100). */
+@Opcodes(PacketOpcodes._AvatarExtraLevelUpgradeReq)
 public class HandlerAvatarExtraLevelUpgradeReq extends PacketHandler {
     @Override
-    public void handle(GameSession gameSession, byte[] byArray, byte[] byArray2) throws Exception {
-        Player player = gameSession.getPlayer();
-        if (player == null || byArray2 == null || byArray2.length == 0) {
-            return;
-        }
-        AvatarExtraLevelHelper.tryHandleUnregisteredPacket(player, 25098, byArray2);
+    public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
+        var player = session.getPlayer();
+        var req = _AvatarExtraLevelUpgradeReq.parseFrom(payload);
+        long guid = AvatarGuidCodec.resolve(player, req.getAvatarGuid());
+        AvatarExtraLevelHelper.handleExtraLevelRequest(
+                player,
+                PacketOpcodes._AvatarExtraLevelUpgradeReq,
+                new ParsedExtraLevelUpgradeReq(guid, 0, "_AvatarExtraLevelUpgradeReq"),
+                payload.length);
     }
 }

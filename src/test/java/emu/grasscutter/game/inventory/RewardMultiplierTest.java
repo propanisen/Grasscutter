@@ -38,6 +38,19 @@ class RewardMultiplierTest {
                     "{\"id\":107001,\"itemType\":\"ITEM_MATERIAL\","
                             + "\"materialType\":\"MATERIAL_ELEM_CRYSTAL\",\"stackLimit\":9999}");
 
+    private static final ItemData RECIPE =
+            item(
+                    "{\"id\":104137,\"itemType\":\"ITEM_MATERIAL\",\"materialType\":\"MATERIAL_CONSUME\","
+                            + "\"stackLimit\":2000,\"itemUse\":[{\"useOp\":\"ITEM_USE_UNLOCK_COOK_RECIPE\","
+                            + "\"useParam\":[\"1\"]}]}");
+
+    @Test
+    void recipesFromChestsStaySingle() {
+        assertEquals(
+                1,
+                RewardMultiplier.scale(new GameItem(RECIPE, 1), ActionReason.OpenChest).getCount());
+    }
+
     @BeforeEach
     void setUp() {
         saved = GAME_OPTIONS.rates.rewards;

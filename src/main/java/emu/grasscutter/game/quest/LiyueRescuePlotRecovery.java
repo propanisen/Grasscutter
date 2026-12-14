@@ -5,6 +5,7 @@ import emu.grasscutter.game.quest.enums.ParentQuestState;
 import emu.grasscutter.game.quest.enums.QuestCond;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.quest.enums.QuestState;
+import emu.grasscutter.game.world.Position;
 import java.util.Objects;
 
 /** Retain completion evidence only for MQ1000's escape-success rescue cutscene. */
@@ -12,6 +13,9 @@ final class LiyueRescuePlotRecovery {
     private static final int ESCAPE = 100010;
     private static final int PLOT = 100012;
     private static final int TALK = 100013;
+
+    /** Q100013Player in scene3_dummy_points.lua: where the film leaves the player. */
+    private static final Position FILM_END = new Position(-541.132f, 226.39f, 379.04f);
 
     private LiyueRescuePlotRecovery() {}
 
@@ -66,6 +70,24 @@ final class LiyueRescuePlotRecovery {
             plot.start();
         }
         return true;
+    }
+
+    /** Finishes the film step once the film has put the player next to the stranger. */
+    static void checkFilmEnd(QuestManager manager, LiyueRescueFilmWatch watch, long now) {
+        var player = manager.getPlayer();
+        var main = manager.getMainQuestById(1000);
+        boolean waiting =
+                player.getSceneId() == 3
+                        && eligible(main)
+                        && main.getChildQuestById(ESCAPE).getState()
+                                == QuestState.QUEST_STATE_FINISHED
+                        && main.getChildQuestById(PLOT).getState()
+                                == QuestState.QUEST_STATE_UNFINISHED;
+        double distance = waiting ? player.getPosition().computeDistance(FILM_END) : 0;
+        if (!watch.ended(waiting, distance, now)) return;
+        Grasscutter.getLogger()
+                .info("Liyue rescue film ended without a report: uid={}", player.getUid());
+        manager.queueEvent(QuestContent.QUEST_CONTENT_FINISH_PLOT, PLOT);
     }
 
     static void clearReportForRollback(GameQuest quest) {

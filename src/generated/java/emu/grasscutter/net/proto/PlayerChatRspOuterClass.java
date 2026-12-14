@@ -31,13 +31,13 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 chat_forbidden_endtime = 7;</code>
+     * <code>uint32 chat_forbidden_endtime = 13;</code>
      * @return The chatForbiddenEndtime.
      */
     int getChatForbiddenEndtime();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp.class, emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp.Builder.class);
     }
 
-    public static final int CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER = 7;
+    public static final int CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER = 13;
     private int chatForbiddenEndtime_ = 0;
     /**
-     * <code>uint32 chat_forbidden_endtime = 7;</code>
+     * <code>uint32 chat_forbidden_endtime = 13;</code>
      * @return The chatForbiddenEndtime.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       return chatForbiddenEndtime_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 3;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(3, retcode_);
       }
       if (chatForbiddenEndtime_ != 0) {
-        output.writeUInt32(7, chatForbiddenEndtime_);
+        output.writeUInt32(13, chatForbiddenEndtime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(3, retcode_);
       }
       if (chatForbiddenEndtime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, chatForbiddenEndtime_);
+          .computeUInt32Size(13, chatForbiddenEndtime_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 56: {
+              } // case 24
+              case 104: {
                 chatForbiddenEndtime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
 
       private int chatForbiddenEndtime_ ;
       /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
        * @return The chatForbiddenEndtime.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
         return chatForbiddenEndtime_;
       }
       /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
        * @param value The chatForbiddenEndtime to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearChatForbiddenEndtime() {
@@ -458,7 +458,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 3;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 3;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -555,7 +555,7 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
     java.lang.String[] descriptorData = {
       "\n\023PlayerChatRsp.proto\032\rRetcode.proto\"@\n\r" +
       "PlayerChatRsp\022\036\n\026chat_forbidden_endtime\030" +
-      "\007 \001(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.grasscutte" +
+      "\r \001(\r\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

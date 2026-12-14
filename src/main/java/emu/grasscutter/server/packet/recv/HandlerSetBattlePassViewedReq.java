@@ -5,6 +5,7 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.SetBattlePassViewedReqOuterClass.SetBattlePassViewedReq;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSetBattlePassViewedRsp;
 
 @Opcodes(PacketOpcodes.SetBattlePassViewedReq)
@@ -36,7 +37,12 @@ public class HandlerSetBattlePassViewedReq extends PacketHandler {
         }
         if (session.getPlayer() != null && session.getPlayer().getBattlePassManager() != null) {
             session.getPlayer().getBattlePassManager().updateViewed();
+            session.getPlayer().getBattlePassManager().save();
         }
         session.send(new PacketSetBattlePassViewedRsp(scheduleId));
+        // The client keeps the flag of the last notify, so without this it stays unviewed.
+        if (session.getPlayer() != null && session.getPlayer().getBattlePassManager() != null) {
+            session.send(new PacketBattlePassCurScheduleUpdateNotify(session.getPlayer()));
+        }
     }
 }

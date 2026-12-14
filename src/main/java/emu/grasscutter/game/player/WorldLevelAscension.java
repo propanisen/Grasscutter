@@ -54,4 +54,14 @@ final class WorldLevelAscension {
         int before = unlockedBefore < 0 ? current : unlockedBefore;
         return allowed > before ? allowed : current;
     }
+
+    /**
+     * Whether the World Level menu may go from {@code current} to {@code expected}: one level below
+     * the highest unlocked one, or back up to it.
+     */
+    static boolean mayAdjust(int current, int expected, int allowed) {
+        return expected != current
+                && expected >= 0
+                && (expected == allowed || expected == allowed - 1);
+    }
 }

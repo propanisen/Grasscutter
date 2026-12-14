@@ -6,12 +6,12 @@ import emu.grasscutter.GameConstants;
 import emu.grasscutter.config.ConfigContainer.ConsoleAccount;
 import emu.grasscutter.game.friends.Friendship;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.ProfilePictureHelper;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.*;
 import emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief;
 import emu.grasscutter.net.proto.FriendOnlineStateOuterClass.FriendOnlineState;
 import emu.grasscutter.net.proto.GetPlayerFriendListRspOuterClass.GetPlayerFriendListRsp;
-import emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture;
 
 public class PacketGetPlayerFriendListRsp extends BasePacket {
 
@@ -59,7 +59,7 @@ public class PacketGetPlayerFriendListRsp extends BasePacket {
                 .setUid(uid)
                 .setNickname(account.nickName)
                 .setLevel(account.adventureRank)
-                .setProfilePicture(ProfilePicture.newBuilder().setAvatarId(account.avatarId))
+                .setProfilePicture(ProfilePictureHelper.toProto(account.avatarId))
                 .setWorldLevel(account.worldLevel)
                 .setSignature(account.signature != null ? account.signature : "")
                 .setLastActiveTime((int) (System.currentTimeMillis() / 1000f))

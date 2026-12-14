@@ -1000,9 +1000,6 @@ public final class DatabaseHelper {
         } else {
             manager.setPlayer(player);
         }
-        // The 7.0 client expects the current BattlePass schedule to be viewed as soon as it is
-        // loaded.
-        manager.updateViewed();
         return manager;
     }
 

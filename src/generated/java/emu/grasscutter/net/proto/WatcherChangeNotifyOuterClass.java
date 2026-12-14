@@ -31,17 +31,17 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @return A list containing the newWatcherList.
      */
     java.util.List<java.lang.Integer> getNewWatcherListList();
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @return The count of newWatcherList.
      */
     int getNewWatcherListCount();
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @param index The index of the element to return.
      * @return The newWatcherList at the given index.
      */
@@ -108,12 +108,12 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.WatcherChangeNotifyOuterClass.WatcherChangeNotify.class, emu.grasscutter.net.proto.WatcherChangeNotifyOuterClass.WatcherChangeNotify.Builder.class);
     }
 
-    public static final int NEW_WATCHER_LIST_FIELD_NUMBER = 3;
+    public static final int NEW_WATCHER_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList newWatcherList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @return A list containing the newWatcherList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
       return newWatcherList_;
     }
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @return The count of newWatcherList.
      */
     public int getNewWatcherListCount() {
       return newWatcherList_.size();
     }
     /**
-     * <code>repeated uint32 new_watcher_list = 3;</code>
+     * <code>repeated uint32 new_watcher_list = 4;</code>
      * @param index The index of the element to return.
      * @return The newWatcherList at the given index.
      */
@@ -184,7 +184,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
                         throws java.io.IOException {
       getSerializedSize();
       if (getNewWatcherListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(newWatcherListMemoizedSerializedSize);
       }
       for (int i = 0; i < newWatcherList_.size(); i++) {
@@ -510,13 +510,13 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 32: {
                 int v = input.readUInt32();
                 ensureNewWatcherListIsMutable();
                 newWatcherList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureNewWatcherListIsMutable();
@@ -525,7 +525,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 34
               case 96: {
                 int v = input.readUInt32();
                 ensureRemovedWatcherListIsMutable();
@@ -567,7 +567,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @return A list containing the newWatcherList.
        */
       public java.util.List<java.lang.Integer>
@@ -576,14 +576,14 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         return newWatcherList_;
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @return The count of newWatcherList.
        */
       public int getNewWatcherListCount() {
         return newWatcherList_.size();
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @param index The index of the element to return.
        * @return The newWatcherList at the given index.
        */
@@ -591,7 +591,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         return newWatcherList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The newWatcherList to set.
        * @return This builder for chaining.
@@ -606,7 +606,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @param value The newWatcherList to add.
        * @return This builder for chaining.
        */
@@ -619,7 +619,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @param values The newWatcherList to add.
        * @return This builder for chaining.
        */
@@ -633,7 +633,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated uint32 new_watcher_list = 3;</code>
+       * <code>repeated uint32 new_watcher_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearNewWatcherList() {
@@ -793,7 +793,7 @@ public final class WatcherChangeNotifyOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031WatcherChangeNotify.proto\"M\n\023WatcherCh" +
-      "angeNotify\022\030\n\020new_watcher_list\030\003 \003(\r\022\034\n\024" +
+      "angeNotify\022\030\n\020new_watcher_list\030\004 \003(\r\022\034\n\024" +
       "removed_watcher_list\030\014 \003(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };

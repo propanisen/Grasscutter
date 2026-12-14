@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message SceneEntityDrownRsp {
-  uint32 entity_id = 3;
+  uint32 entity_id = 10;
   int32 retcode = 4;
 }

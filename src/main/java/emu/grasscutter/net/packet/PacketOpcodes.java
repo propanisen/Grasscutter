@@ -18,12 +18,12 @@ public final class PacketOpcodes {
     public static final int CancelCoopTaskReq = 26546; // 7.1: 27925
     public static final int CheckUgcStateReq = 0; // 7.2 CmdId unknown (7.1: 3955)
     public static final int CheckUgcUpdateReq = 0;
-    public static final int DeleteFriendReq = 0; // 7.2 CmdId unknown (7.1: 3037)
+    public static final int DeleteFriendReq = 29990; // 7.1: 3037
     public static final int EntityAiKillSelfNotify = 0; // 7.2 CmdId unknown (7.1: 29500)
     public static final int ForgeGetQueueDataReq = 1147; // 7.2 CmdId unknown (7.1: 26968)
     public static final int GetAllH5ActivityInfoReq = 0;
     public static final int GetCompoundDataReq = 29739; // 7.1: 8732
-    public static final int GetFriendShowAvatarInfoReq = 0; // 7.2 CmdId unknown (7.1: 24487)
+    public static final int GetFriendShowAvatarInfoReq = 5651; // 7.1: 24487
     public static final int GetFriendShowNameCardInfoReq = 0; // 7.2 CmdId unknown (7.1: 29743)
     public static final int GetHomeLevelUpRewardReq = 4857; // 7.1: 2113
     public static final int GetProfilePictureDataReq = 21907; // 7.1: 27037
@@ -34,7 +34,7 @@ public final class PacketOpcodes {
     public static final int HomeEnterEditModeFinishReq = 7167;
     public static final int HomeGetBasicInfoReq =
             0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
-    public static final int HomeGetOnlineStatusReq = 0; // 7.2 CmdId unknown (7.1: 6555)
+    public static final int HomeGetOnlineStatusReq = 3385; // 7.1: 6555
     public static final int HomeSceneInitFinishReq = 28172; // 7.2 native request
     public static final int MusicGameCreateBeatmapReq = 0;
     public static final int MusicGameGetBeatmapReq = 0;
@@ -42,7 +42,7 @@ public final class PacketOpcodes {
     public static final int MusicGameSettleReq = 0; // 7.2 CmdId unknown (7.1: 24309)
     public static final int MusicGameStartReq = 25106; // 7.1: 2690
     public static final int MusicGameStartToPlayOthersBeatmapReq = 0;
-    public static final int PlayerApplyEnterHomeResultReq = 0; // 7.2 CmdId unknown (7.1: 20101)
+    public static final int PlayerApplyEnterHomeResultReq = 7623; // 7.1: 20101
     public static final int PlayerEnterChildMapLayerNotify = 0;
     public static final int PlayerEnterMapLayerNotify = 0;
     public static final int PlayerGetForceQuitBanInfoReq = 6686;
@@ -96,7 +96,7 @@ public final class PacketOpcodes {
     public static final int ChessPickCardRsp = 0; // 7.2 CmdId unknown (7.1: 28802)
     // public static final int NCKJGDKCFMA = 9726;
     public static final int FishingGallerySettleNotify = 0; // 7.2 CmdId unknown (7.1: 26138)
-    public static final int PlayerApplyEnterMpResultRsp = 0; // 7.2 CmdId unknown (7.1: 24522)
+    public static final int PlayerApplyEnterMpResultRsp = 9447; // 7.1: 24522
     public static final int _GetBeyondPlayerInfoReq = 25656; // 7.1: 5960
     // public static final int KDNBHKFPJLE = 329;
     public static final int GetAllUnlockNameCardReq = 812; // 7.1: 107
@@ -271,7 +271,7 @@ public final class PacketOpcodes {
     // public static final int ClientPauseNotify = 8996;
     public static final int GadgetPlayDataNotify = 21288; // 7.1: 20094
     public static final int HomeSceneJumpReq = 25477; // 7.1: 27673
-    public static final int SetPlayerPropRsp = 0; // 7.2 CmdId unknown (7.1: 8223)
+    public static final int SetPlayerPropRsp = 8100; // 7.1: 8223
     // public static final int PHJADDJILFG = 25697;
     public static final int _TakeWorldWatcherRewardReq = 0; // 7.1 CmdId unknown (7.0: 1342)
     public static final int SelectWorktopOptionReq = 23200; // 7.1: 22443
@@ -409,7 +409,7 @@ public final class PacketOpcodes {
     // public static final int ECJPMCMAOJG = 5511;
     public static final int PushTipsAllDataNotify = 26129; // 7.1: 21552
     public static final int PotionResetChallengeRsp = 0; // 7.2 CmdId unknown (7.1: 21358)
-    public static final int PlayerChatRsp = 0; // 7.2 CmdId unknown (7.1: 637)
+    public static final int PlayerChatRsp = 996; // 7.1: 637
     public static final int SetOpenStateReq = 20353; // 7.1: 7645
     public static final int ChangeMailStarNotify = 4479; // 7.1: 8766
     public static final int _BeyondPlayerReportReq = 4068; // 7.1: 2673
@@ -615,7 +615,7 @@ public final class PacketOpcodes {
     public static final int ChessSelectedCardsNotify = 0; // 7.2 CmdId unknown (7.1: 5009)
     // public static final int IMLIHFDNFFD = 23603;
     public static final int TakeMaterialDeleteReturnReq = 5678; // 7.1: 4228
-    public static final int HomeSceneJumpRsp = 0; // 7.2 CmdId unknown (7.1: 6912)
+    public static final int HomeSceneJumpRsp = 6728; // 7.1: 6912
     public static final int QuestCreateEntityRsp = 3512; // 7.1: 6602
     public static final int AsterMidCampInfoNotify = 0; // 7.2 CmdId unknown (7.1: 9033)
     // public static final int GBAELOEHJDK = 22788;
@@ -652,7 +652,7 @@ public final class PacketOpcodes {
     // public static final int PBFOBPBHHNN = 22487;
     // public static final int NAOJMDABLEA = 3963;
     // public static final int DGMLEFGNFCJ = 23762;
-    public static final int SetChatEmojiCollectionRsp = 0; // 7.2 CmdId unknown (7.1: 25173)
+    public static final int SetChatEmojiCollectionRsp = 9390; // 7.1: 25173
     // public static final int PCIJFBPHGKJ = 27210;
     // public static final int BJONOELAKLI = 8267;
     // public static final int PEAHGHEKKLA = 9435;
@@ -695,8 +695,8 @@ public final class PacketOpcodes {
     // public static final int UgcDungeonStarredDungeonAndRoomNotify = 21365;
     // public static final int HLAALBHEELB = 6949;
     public static final int DungeonWayPointActivateRsp = 21633; // 7.1: 25574
-    public static final int AvatarDelNotify = 0; // 7.2 CmdId unknown (7.1: 28768)
-    public static final int WidgetDoBagRsp = 0; // 7.2 CmdId unknown (7.1: 21894)
+    public static final int AvatarDelNotify = 7646; // 7.1: 28768
+    public static final int WidgetDoBagRsp = 5379; // 7.1: 21894
     public static final int DailyTaskScoreRewardNotify = 26619; // 7.1: 1358
     public static final int HomePlantWeedReq = 25383; // 7.1: 21538
     public static final int GetPlayerHomeCompInfoReq = 9546; // 7.1: 6450
@@ -745,7 +745,7 @@ public final class PacketOpcodes {
     // public static final int NLOOJNFFNDB = 7332;
     public static final int HitTreeNotify = 27250; // 7.1: 2874
     // public static final int BCPGHPPJDFE = 503;
-    public static final int PlayerForceExitReq = 0; // 7.1 CmdId unknown (7.0: 4382)
+    public static final int PlayerForceExitReq = 22134; // 7.0: 4382
     public static final int CoinCollectChooseSkillReq = 0; // 7.2 CmdId unknown (7.1: 1141)
     // public static final int KKCIPDMNLJK = 28322;
     public static final int TakeHuntingOfferReq = 0; // 7.1 CmdId unknown (7.0: 4403)
@@ -842,7 +842,7 @@ public final class PacketOpcodes {
     public static final int AvatarExpeditionGetRewardReq = 20594; // 7.1: 5726
     public static final int VintageMarketStoreChooseStrategyReq =
             0; // 7.2 CmdId unknown (7.1: 24913)
-    public static final int PlayerApplyEnterHomeResultRsp = 0; // 7.2 CmdId unknown (7.1: 7815)
+    public static final int PlayerApplyEnterHomeResultRsp = 20697; // 7.1: 7815
     public static final int WorldPlayerLocationNotify = 486; // 7.1: 7988
     public static final int GetAllMailResultNotify = 1293; // 7.1: 8750
     public static final int _WeekActiveGetRewardRsp = 21971; // 7.1: 26395
@@ -871,7 +871,7 @@ public final class PacketOpcodes {
     // public static final int HAEAGNKJEJN = 22794;
     public static final int WindFieldGalleryInfoNotify = 0; // 7.2 CmdId unknown (7.1: 4948)
     // public static final int OFCAEIEAGFB = 8469;
-    public static final int HomeTransferRsp = 0; // 7.2 CmdId unknown (7.1: 1789)
+    public static final int HomeTransferRsp = 860; // 7.1: 1789
     // public static final int BHNGIHMHPPE = 21183;
     public static final int PotionSaveDungeonResultReq = 0; // 7.2 CmdId unknown (7.1: 4461)
     public static final int TakeCityReputationExploreRewardReq = 5894; // 7.1: 4973
@@ -1070,7 +1070,7 @@ public final class PacketOpcodes {
     public static final int _GetBeyondPlayerSocialInfoReq = 6368; // 7.1: 4086
     public static final int DeathZoneObserveNotify = 6828; // 7.1: 26031
     public static final int AvatarPromoteGetRewardReq = 28280; // 7.1: 8532
-    public static final int WatcherChangeNotify = 0; // 7.2 CmdId unknown (7.1: 3917)
+    public static final int WatcherChangeNotify = 682; // 7.1: 3917
     public static final int DelMailRsp = 21184; // 7.1: 28591
     // public static final int HPODPOOMBPB = 1929;
     // public static final int CHLFLNMHFIE = 20032;
@@ -1098,7 +1098,7 @@ public final class PacketOpcodes {
     // (see ARTIFACTS.md 50). Without it the handler is never registered - registerPacketHandler
     // skips opcodes <= 0 - so the request landed on nobody and the client retried for a few
     // seconds and gave up, which is why "add team" only ever produced a click response.
-    public static final int AddBackupAvatarTeamReq = 0; // 7.2 CmdId unknown (7.1: 2419)
+    public static final int AddBackupAvatarTeamReq = 29601; // 7.1: 2419
     // public static final int JLGHHJBDLMD = 8258;
     public static final int LunaRiteSacrificeRsp = 0; // 7.2 CmdId unknown (7.1: 25613)
     public static final int CanUseSkillNotify = 3222; // 7.1: 918
@@ -1264,7 +1264,7 @@ public final class PacketOpcodes {
     public static final int WeaponPromoteReq = 2437; // 7.1: 26071
     public static final int ChangeTeamNameRsp = 27798; // 7.1: 6702
     // public static final int HODGMKGPIPM = 2288;
-    public static final int DungeonPlayerDieRsp = 0; // 7.2 CmdId unknown (7.1: 2666)
+    public static final int DungeonPlayerDieRsp = 5880; // 7.1: 2666
     public static final int BartenderCancelOrderRsp = 0; // 7.2 CmdId unknown (7.1: 21974)
     // public static final int EFECJBHJAPB = 26388;
     public static final int EchoNotify = 1582; // 7.1: 25629
@@ -1888,7 +1888,7 @@ public final class PacketOpcodes {
     // public static final int OENBEMLOFIO = 5496;
     // public static final int LPBCDLOKJGC = 20702;
     // public static final int NGEIIPFKCOG = 23010;
-    public static final int GetPlayerBlacklistRsp = 0; // 7.2 CmdId unknown (7.1: 25748)
+    public static final int GetPlayerBlacklistRsp = 23647; // 7.1: 25748
     // public static final int CLGONEOMHJK = 9648;
     public static final int EntityForceSyncRsp = 20971; // 7.1: 1476
     public static final int GroupLinkDeleteNotify = 24562; // 7.1: 3503
@@ -1950,7 +1950,7 @@ public final class PacketOpcodes {
     public static final int BuoyantCombatSettleNotify = 0; // 7.2 CmdId unknown (7.1: 7758)
     public static final int QuestUpdateQuestVarReq = 27263; // 7.1: 25747
     public static final int GetInvestigationMonsterRsp = 22631; // 7.1: 29068
-    public static final int ShowClientGuideNotify = 0; // 7.2 CmdId unknown (7.1: 4811)
+    public static final int ShowClientGuideNotify = 23660; // 7.1: 4811
     public static final int _TakeFurnitureMakeAllRsp = 23934; // 7.1: 27862
     // public static final int AkaFesPotionDungeonSettleNotify = 3929;
     public static final int MpPlayOwnerStartInviteRsp = 3688; // 7.1: 8056
@@ -2091,7 +2091,7 @@ public final class PacketOpcodes {
     // public static final int EKLGBPEJBII = 8286;
     public static final int WorldAllRoutineTypeNotify = 8889; // 7.1: 29599
     // public static final int EffigyChallengeV4SelectDifficultyReq = 25323;
-    public static final int MarkNewNotify = 0; // 7.2 CmdId unknown (7.1: 23431)
+    public static final int MarkNewNotify = 21109; // 7.1: 23431
     public static final int ClientAbilityInitFinishNotify = 20121; // 7.1: 6889
     // public static final int HLKEHCIJBJO = 7502;
     public static final int TakeHuntingOfferRsp = 0; // 7.1 CmdId unknown (7.0: 23960)
@@ -2212,7 +2212,7 @@ public final class PacketOpcodes {
     public static final int TakeCompoundOutputReq = 1715; // 7.1: 8446
     public static final int ClearRoguelikeCurseNotify = 0; // 7.2 CmdId unknown (7.1: 21804)
     // public static final int ANENBCAMLIG = 8516;
-    public static final int WorldPlayerReviveRsp = 0; // 7.2 CmdId unknown (7.1: 9129)
+    public static final int WorldPlayerReviveRsp = 22826; // 7.1: 9129
     public static final int GetWorldMpInfoReq = 3966;
     public static final int LanternRiteStartFireworksReformRsp =
             0; // 7.2 CmdId unknown (7.1: 24748)
@@ -2334,7 +2334,7 @@ public final class PacketOpcodes {
     public static final int GetPlayerTokenReq = 24604; // 7.1: 23252
     // public static final int NFMPOMNOLAI = 8033;
     // public static final int BBEDFEHNINH = 3980;
-    public static final int QuestDelNotify = 0; // 7.2 CmdId unknown (7.1: 3530)
+    public static final int QuestDelNotify = 21564; // 7.1: 3530
     public static final int OpenStateChangeNotify = 22263; // 7.1: 7670
     // public static final int KJBHHAMONNC = 793;
     public static final int TeamChainDungeonInfoNotify = 0; // 7.2 CmdId unknown (7.1: 5693)
@@ -2382,7 +2382,7 @@ public final class PacketOpcodes {
     // public static final int DDEHNBPLDIP = 4215;
     public static final int _DungeonQuickOpenRsp = 0; // 7.2 CmdId unknown (7.1: 20791)
     // public static final int IFIMCGFEDCI = 3060;
-    public static final int ReadPrivateChatRsp = 0; // 7.2 CmdId unknown (7.1: 21003)
+    public static final int ReadPrivateChatRsp = 23267; // 7.1: 21003
     // public static final int KCGJCLKNIHN = 22518;
     // public static final int PJFEBILHHJJ = 21312;
     // public static final int GCGReplayBriefDataNotify = 3831;
@@ -2455,7 +2455,7 @@ public final class PacketOpcodes {
     // public static final int ILEONMGKJOO = 25362;
     // public static final int FBNHJOMHHEC = 22294;
     // public static final int LOOGLBBKMHG = 25414;
-    public static final int ExecuteGroupTriggerRsp = 0; // 7.2 CmdId unknown (7.1: 1192)
+    public static final int ExecuteGroupTriggerRsp = 1665; // 7.1: 1192
     public static final int _TeamMoonPhaseChangeNotify = 29960; // 7.1: 29844
     public static final int _WispCageDeliverItemReq = 4260; // 7.1: 28195
     public static final int PlayerLoginReq = 23172; // 7.1: 9282
@@ -2475,7 +2475,7 @@ public final class PacketOpcodes {
     // public static final int PNOLOFBODAM = 2142;
     // public static final int MGNLKMNMCGE = 25244;
     public static final int CookGradeDataNotify = 21419; // 7.1: 9564
-    public static final int SceneEntityDrownRsp = 0; // 7.2 CmdId unknown (7.1: 28813)
+    public static final int SceneEntityDrownRsp = 21549; // 7.1: 28813
     // public static final int JEJHGBFAEKA = 6241;
     // public static final int JMBJECONMHO = 4721;
     public static final int _QuestRenameMiscReq = 9338; // 7.1: 2429
@@ -2532,7 +2532,7 @@ public final class PacketOpcodes {
     // public static final int AMFBHINMIIE = 9597;
     // public static final int FMPLLOHEFKN = 5250;
     public static final int MpPlayOwnerCheckRsp = 7359; // 7.1: 8829
-    public static final int AdjustWorldLevelReq = 0; // 7.1 CmdId unknown (7.0: 27117)
+    public static final int AdjustWorldLevelReq = 4101; // 7.0: 27117
     // public static final int KIJJBDPOILC = 2799;
     // public static final int UgcGetShopGadgetInfoReq = 8344;
     public static final int UseMiracleRingRsp = 1851; // 7.1: 9044
@@ -2593,7 +2593,8 @@ public final class PacketOpcodes {
     // public static final int UgcDungeonSwitchRoomInviteReplyNotify = 25523;
     public static final int HomeResourceTakeFetterExpRsp = 3653; // 7.1: 27825
     // public static final int OPGNOFMAAGF = 23786;
-    public static final int _AvatarExtraLevelUpgradeRsp = 0; // 7.2 CmdId unknown (7.1: 5633)
+    public static final int _AvatarExtraLevelUpgradeReq = 3595; // 7.2
+    public static final int _AvatarExtraLevelUpgradeRsp = 5936; // 7.1: 5633
     // public static final int JAPMAEHMHPG = 25902;
     public static final int ActivityScheduleInfoNotify = 23766; // 7.1: 2516
     public static final int TakeOfferingLevelRewardReq = 26724; // 7.1: 5745
@@ -2928,7 +2929,7 @@ public final class PacketOpcodes {
     public static final int QueryCodexMonsterBeKilledNumReq = 2690; // 7.1: 3755
     // public static final int IBOGKPJEMOE = 7945;
     public static final int TakeInvestigationRewardRsp = 21327; // 7.1: 27528
-    public static final int HomeResourceTakeHomeCoinRsp = 0; // 7.2 CmdId unknown (7.1: 28033)
+    public static final int HomeResourceTakeHomeCoinRsp = 1322; // 7.1: 28033
     // public static final int JIMLHKAACLJ = 26176;
     public static final int _DungeonLowerDifficultyRsp = 3121; // 7.1: 23963
     // public static final int DMDPHFEFKIE = 29520;
@@ -3030,14 +3031,14 @@ public final class PacketOpcodes {
     public static final int DeleteFriendRsp = 22275; // 7.1: 7913
     public static final int DoSetPlayerBornDataNotify = 5008; // 7.1: 22899
     public static final int EndCameraSceneLookNotify = 29293;
-    public static final int ExecuteGadgetLuaRsp = 0; // 7.2 CmdId unknown (7.1: 1263)
+    public static final int ExecuteGadgetLuaRsp = 26984; // 7.1: 1263
     public static final int ForgeStartRsp = 1759; // 7.1: 24460
-    public static final int GetHomeLevelUpRewardRsp = 0; // 7.2 CmdId unknown (7.1: 21591)
+    public static final int GetHomeLevelUpRewardRsp = 2562; // 7.1: 21591
     public static final int GetProfilePictureDataRsp = 27386; // 7.1: 7323
     public static final int GetHeadFrameDataReq = 0; // 7.2 CmdId unknown (7.1: 4179)
     public static final int GmTalkReq = 0; // 7.1 CmdId unknown (7.0: 1)
-    public static final int HomeAvatarSummonEventRsp = 0; // 7.2 CmdId unknown (7.1: 27614)
-    public static final int HomeAvatarSummonFinishRsp = 0; // 7.2 CmdId unknown (7.1: 8835)
+    public static final int HomeAvatarSummonEventRsp = 449; // 7.1: 27614
+    public static final int HomeAvatarSummonFinishRsp = 8997; // 7.1: 8835
     public static final int HomeChangeEditModeRsp = 27429; // 7.1: 26048
     public static final int HomeChangeModuleRsp = 6805; // 7.1: 22143
     public static final int HomeEnterEditModeFinishRsp = 7570;
@@ -3047,24 +3048,24 @@ public final class PacketOpcodes {
     public static final int HomeSceneInitFinishRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int HomeUpdateArrangementInfoRsp = 4591; // 7.1: 20044
     public static final int java = 0; // 7.1 CmdId unknown (7.0: 1)
-    public static final int LaunchFireworksRsp = 0; // 7.2 CmdId unknown (7.1: 3595)
+    public static final int LaunchFireworksRsp = 2109; // 7.1: 3595
     public static final int MusicGameCreateBeatmapRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int MusicGameGetBeatmapRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int MusicGameSearchBeatmapRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int MusicGameStartRsp = 0; // 7.2 CmdId unknown (7.1: 6458)
     public static final int MusicGameStartToPlayOthersBeatmapRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int PlayerApplyEnterHomeNotify = 24164;
-    public static final int PlayerForceExitRsp = 0; // 7.1 CmdId unknown (7.0: 1)
-    public static final int ReformFireworksRsp = 0; // 7.2 CmdId unknown (7.1: 8112)
+    public static final int PlayerForceExitRsp = 6417; // 7.0: 1
+    public static final int ReformFireworksRsp = 22328; // 7.1: 8112
     public static final int RemoveCustomTeamRsp = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int SceneEntityUpdateNotify = 0; // 7.2 CmdId unknown (7.1: 1936)
     public static final int SceneKickPlayerRsp = 7699; // 7.1: 24358
-    public static final int SetFriendEnterHomeOptionRsp = 0; // 7.2 CmdId unknown (7.1: 28346)
+    public static final int SetFriendEnterHomeOptionRsp = 4710; // 7.1: 28346
     public static final int SetPlayerBornDataRsp = 414; // 7.1: 4385
     public static final int SkipPlayerGameTimeRsp = 0; // 7.2 CmdId unknown (7.1: 338)
     public static final int TheaterLobbySceneJumpRsp = 0; // 7.1 CmdId unknown (7.0: 1)
-    public static final int TowerMiddleLevelChangeTeamNotify = 0; // 7.1 CmdId unknown (7.0: 1)
-    public static final int UnfreezeGroupLimitNotify = 0; // 7.2 CmdId unknown (7.1: 7819)
+    public static final int TowerMiddleLevelChangeTeamNotify = 23124; // 7.0: 1
+    public static final int UnfreezeGroupLimitNotify = 23381; // 7.1: 7819
     public static final int Unk1 = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int Unk2700_ACILPONNGGK_ClientReq = 0; // 7.1 CmdId unknown (7.0: 1)
     public static final int Unk2700_BEDLIGJANCJ_ClientReq = 0; // 7.1 CmdId unknown (7.0: 1)

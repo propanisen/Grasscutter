@@ -11,24 +11,30 @@ import emu.grasscutter.server.packet.send.PacketBeyondBattlePassMissionUpdateNot
 import java.util.*;
 
 public class BattlePassSystem extends BaseGameSystem {
-    private final Map<WatcherTriggerType, List<BattlePassMissionData>> cachedTriggers;
+    private volatile Map<WatcherTriggerType, List<BattlePassMissionData>> cachedTriggers = Map.of();
 
     // BP Mission manager for the server, contains cached triggers so we dont have to load it for
     // each
     // player
     public BattlePassSystem(GameServer server) {
         super(server);
+        this.loadTriggers();
+    }
 
-        this.cachedTriggers = new HashMap<>();
+    /**
+     * Lists the missions by what counts towards them. The game server is built before the resources
+     * are loaded, so this has to run again afterwards; until then no mission can make progress.
+     */
+    public void loadTriggers() {
+        var triggers = new HashMap<WatcherTriggerType, List<BattlePassMissionData>>();
 
         for (BattlePassMissionData missionData : GameData.getBattlePassMissionDataMap().values()) {
             var trigger = missionData.getTriggerType();
             if (missionData.isValidRefreshType() && trigger != WatcherTriggerType.TRIGGER_NONE) {
-                List<BattlePassMissionData> triggerList =
-                        getTriggers().computeIfAbsent(trigger, e -> new ArrayList<>());
-                triggerList.add(missionData);
+                triggers.computeIfAbsent(trigger, e -> new ArrayList<>()).add(missionData);
             }
         }
+        this.cachedTriggers = triggers;
     }
 
     public GameServer getServer() {

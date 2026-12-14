@@ -32,6 +32,7 @@ public final class QuestManager extends BasePlayerManager {
     @Getter private final Int2ObjectMap<GameMainQuest> mainQuests;
     @Getter private Int2ObjectMap<int[]> acceptProgressLists;
     @Getter private final List<Integer> loggedQuests;
+    private final LiyueRescueFilmWatch rescueFilm = new LiyueRescueFilmWatch();
 
     private long lastTimeVarCheck = -1;
     private long lastGameTimeWindowHour = Long.MIN_VALUE;
@@ -501,6 +502,7 @@ public final class QuestManager extends BasePlayerManager {
         if (scene != null && now >= nextRangeCheckTime) {
             nextRangeCheckTime = now + 1000;
             this.queueEvent(QuestContent.QUEST_CONTENT_LEAVE_SCENE_RANGE, scene.getId());
+            if (isQuestingActive()) LiyueRescuePlotRecovery.checkFilmEnd(this, rescueFilm, now);
         }
     }
 

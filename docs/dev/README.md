@@ -52,6 +52,9 @@ code. For 7.2 packet and field numbers, the full client protocol dump in
 | [blossom-lua-encounters.md](blossom-lua-encounters.md) | Ley Line Outcrop encounters. | 2026-12-03 |
 | [daily-commission-encounters.md](daily-commission-encounters.md) | Commission encounters near the player. | 2026-10-16 |
 | [daily-commission-login-board.md](daily-commission-login-board.md) | The commission board at login. | 2026-10-16 |
+| [story-playtest.md](story-playtest.md) | What broke while playing the story. | 2026-12-14 |
+| [story-walk.md](story-walk.md) | The automatic story walk and its results. | 2026-12-14 |
+| [quest-data-gaps.md](quest-data-gaps.md) | Lost start conditions, missing scene scripts, and the repairs. | 2026-12-14 |
 | [quest/dungeon-login-rollback.md](quest/dungeon-login-rollback.md) | Logging in again from inside a domain. | 2026-10-11 |
 | [parent-quest-video-keys-7.2.md](parent-quest-video-keys-7.2.md) | Video keys of quest cutscenes. | 2026-11-28 |
 | [dive-stamina.md](dive-stamina.md) | Diving stamina in Fontaine. | 2026-11-29 |

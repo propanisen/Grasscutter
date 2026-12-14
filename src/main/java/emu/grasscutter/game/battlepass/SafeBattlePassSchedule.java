@@ -10,11 +10,11 @@ import java.time.Instant;
 
 /** Builds the compatibility schedule with generated protobuf classes only. */
 public final class SafeBattlePassSchedule {
-    /**
-     * The newest schedule in the 7.2 data. The client draws the reward track from its own data for
-     * this schedule.
-     */
-    public static final int SCHEDULE_ID = 7100;
+    /** The season of game version 7.2. The client draws the pass from its own data for it. */
+    public static final int SCHEDULE_ID = 7200;
+
+    /** Level bands of ten levels each; the client wants one plan option per band. */
+    public static final int LEVEL_BANDS = 5;
 
     /** Reward plans 1 to 4 of BattlePassRewardPlanExcelConfigData. */
     public static final int REWARD_PLANS = 4;
@@ -30,12 +30,29 @@ public final class SafeBattlePassSchedule {
 
     /**
      * Test switch for the plan options' FBHFDJJIDBD number, set with {@code battlepass planmode}: 0
-     * sends 0, 1 sends the option's own plan (1 to 4), 2 sends the 7.1 layout (five options, each
-     * with the selected plan, FBHFDJJIDBD 1 to 5 and the flag off).
+     * sends 0, 1 sends the option's own plan (1 to 4), 2 sends one option per level band (five
+     * options, each with the selected plan, FBHFDJJIDBD 1 to 5 and the flag off).
      */
-    private static volatile int planMode = 0;
+    private static volatile int planMode = 2;
+
+    /** Season sent to the client, see the test switch {@code battlepass schedule}. */
+    private static volatile int scheduleId = SCHEDULE_ID;
 
     private SafeBattlePassSchedule() {}
+
+    public static int getScheduleId() {
+        return scheduleId;
+    }
+
+    public static void setScheduleId(int value) {
+        if (value <= 0) throw new IllegalArgumentException("schedule must be above 0");
+        scheduleId = value;
+    }
+
+    /** The plan beside the schedule: left out when the level bands name the plans. */
+    public static int notifyPlan(emu.grasscutter.game.player.Player player) {
+        return planMode == 2 ? 0 : Math.max(1, BattlePassCompatHelper.getSelectedPlan(player));
+    }
 
     public static int getPlanMode() {
         return planMode;
@@ -94,7 +111,7 @@ public final class SafeBattlePassSchedule {
         BattlePassSchedule.Builder builder =
                 BattlePassSchedule.newBuilder()
                         .setProductInfo(product)
-                        .setIsViewed(true)
+                        .setIsViewed(battlePassManager == null || battlePassManager.isViewed())
                         .setUnlockStatus(
                                 paid
                                         ? BattlePassUnlockStatus
@@ -108,22 +125,27 @@ public final class SafeBattlePassSchedule {
                                         .setEndTime(cycleEnd)
                                         .setCycleIdx(1)
                                         .build())
-                        .setScheduleId(SCHEDULE_ID)
+                        .setScheduleId(scheduleId)
                         .setBeginTime(beginTime)
                         .setLevel(level)
                         .setPoint(point)
                         .setCurCyclePoints(cyclePoints)
-                        .setPaidPlatformFlags(paid ? 3 : 0);
+                        .setPaidPlatformFlags(paid ? 3 : 0)
+                        // The paid pass counts as the bigger purchase too, so that the client has
+                        // no upgrade left to offer.
+                        .setIsExtraPaidRewardTaken(paid);
+
+        // With this flag, and without products to buy, the client lets the player choose a reward
+        // plan (tested in the game 2026-12-14 with both together).
+        if (paid) builder.setJIPEKMKKHOI(true).clearProductInfo();
 
         // Offer every reward plan; only the selected one carries the flag, as the 7.1 code did
         // with false for the plans that are not chosen.
         int selected =
-                battlePassManager != null
-                        ? BattlePassCompatHelper.getSelectedPlan(battlePassManager.getPlayer())
-                        : 1;
+                battlePassManager != null ? battlePassManager.getSelectedPlan() : 1;
         int mode = planMode;
         if (mode == 2) {
-            for (int i = 1; i <= 5; i++) {
+            for (int i = 1; i <= LEVEL_BANDS; i++) {
                 builder.addRewardPlanOptionList(
                         _BattlePassRewardPlanOption.newBuilder()
                                 .setBattlePassPlan(selected)
@@ -145,7 +167,14 @@ public final class SafeBattlePassSchedule {
         if (battlePassManager != null && battlePassManager.getTakenRewards() != null) {
             for (BattlePassReward reward : battlePassManager.getTakenRewards().values()) {
                 if (reward == null || !paid && reward.isPaid()) continue;
-                builder.addRewardTakenList(reward.toProto());
+                // The client looks for the ids of the plan it shows.
+                builder.addRewardTakenList(
+                        reward.toProto().toBuilder()
+                                .setRewardId(
+                                        BattlePassCompatHelper.rewardInPlan(
+                                                reward.getLevel(),
+                                                reward.getRewardId(),
+                                                selected)));
             }
         }
         return builder.build();

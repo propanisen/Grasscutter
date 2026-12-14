@@ -81,8 +81,6 @@ public final class BattlePassCompatHelper {
                 28081, 28082, 28083, 28084, 28085, 28533, 28534, 28535, 28536, 28537, 6301, 7121,
                 7122, 7123, 25703, 25704
             };
-    private static final ConcurrentHashMap<Integer, Integer> SELECTED_PLAN =
-            new ConcurrentHashMap();
     private static final ConcurrentHashMap<Integer, Boolean> CLAIMED_THIS_SESSION =
             new ConcurrentHashMap();
     private static final ConcurrentHashMap<Integer, Boolean> PROBED_THIS_SESSION =
@@ -95,13 +93,45 @@ public final class BattlePassCompatHelper {
     private BattlePassCompatHelper() {}
 
     public static int getSelectedPlan(Player player) {
-        return player == null ? 1 : SELECTED_PLAN.getOrDefault(player.getUid(), 1);
+        return player == null || player.getBattlePassManager() == null
+                ? 1
+                : player.getBattlePassManager().getSelectedPlan();
     }
 
-    public static void setSelectedPlan(Player player, int n) {
-        if (player != null) {
-            SELECTED_PLAN.put(player.getUid(), n > 0 ? n : 1);
+    /**
+     * The reward that stands in the same place of another plan. Every plan has its own reward ids,
+     * so one place on the track has up to four. Returns {@code rewardId} when there is none.
+     */
+    static int rewardInPlan(int level, int rewardId, int plan) {
+        var target = GameData.getBattlePassRewardDataMap().get(plan * 100 + level);
+        if (target == null) return rewardId;
+        for (int other = 1; other <= SafeBattlePassSchedule.REWARD_PLANS; other++) {
+            var data = GameData.getBattlePassRewardDataMap().get(other * 100 + level);
+            if (data == null) continue;
+            int free = indexOf(data.getFreeRewardIdList(), rewardId);
+            if (free >= 0) return at(target.getFreeRewardIdList(), free, rewardId);
+            int paid = indexOf(data.getPaidRewardIdList(), rewardId);
+            if (paid >= 0) return at(target.getPaidRewardIdList(), paid, rewardId);
         }
+        return rewardId;
+    }
+
+    /** Whether this place on the track was claimed, under any plan. */
+    static boolean isTaken(BattlePassManager manager, int level, int rewardId) {
+        var taken = manager.getTakenRewards();
+        if (taken.containsKey(rewardId)) return true;
+        for (int plan = 1; plan <= SafeBattlePassSchedule.REWARD_PLANS; plan++) {
+            if (taken.containsKey(rewardInPlan(level, rewardId, plan))) return true;
+        }
+        return false;
+    }
+
+    private static int indexOf(java.util.List<Integer> ids, int rewardId) {
+        return ids == null ? -1 : ids.indexOf(rewardId);
+    }
+
+    private static int at(java.util.List<Integer> ids, int index, int fallback) {
+        return ids != null && index < ids.size() ? ids.get(index) : fallback;
     }
 
     public static int rewardDataKey(int n) {
@@ -150,7 +180,6 @@ public final class BattlePassCompatHelper {
 
     public static void clearPlayerState(int uid) {
         clearSession(uid);
-        SELECTED_PLAN.remove(uid);
         CLEARED_TAKEN_ONCE.remove(uid);
     }
 

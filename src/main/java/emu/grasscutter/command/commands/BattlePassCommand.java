@@ -29,6 +29,7 @@ public final class BattlePassCommand implements CommandHandler {
         commandLine.addSubcommand("paid", new Paid(sender, targetPlayer));
         commandLine.addSubcommand("planflags", new PlanFlags(sender, targetPlayer));
         commandLine.addSubcommand("planmode", new PlanMode(sender, targetPlayer));
+        commandLine.addSubcommand("schedule", new Schedule(sender, targetPlayer));
         // Converters only reach the subcommands that exist when they are registered.
         CommandHandler.registerConverterTree(
                 commandLine, PaidFlag.class, BattlePassCommand::parsePaidFlag);
@@ -114,6 +115,32 @@ public final class BattlePassCommand implements CommandHandler {
                             + SafeBattlePassSchedule.getPlanMode()
                             + ", plan flags "
                             + (SafeBattlePassSchedule.isFlagAllPlans() ? "all" : "selected"));
+        }
+    }
+
+    /** Test switch: the season sent to the client, see SafeBattlePassSchedule. */
+    @CommandLine.Command(name = "schedule")
+    private static final class Schedule extends PlayerCommand {
+        @Parameters(index = "0", arity = "0..1", paramLabel = "[id]")
+        private Integer value;
+
+        private Schedule(Player sender, Player targetPlayer) {
+            super(sender, targetPlayer);
+        }
+
+        @Override
+        public void run() {
+            if (value != null) {
+                try {
+                    SafeBattlePassSchedule.setScheduleId(value);
+                } catch (IllegalArgumentException e) {
+                    CommandOutput.sendMessage(sender, e.getMessage());
+                    return;
+                }
+                resend(targetPlayer != null ? targetPlayer : sender);
+            }
+            CommandOutput.sendMessage(
+                    sender, "BP schedule " + SafeBattlePassSchedule.getScheduleId());
         }
     }
 

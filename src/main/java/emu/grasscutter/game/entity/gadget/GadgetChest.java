@@ -154,7 +154,10 @@ public class GadgetChest extends GadgetContent {
             finishBossClaim(player, bossMeta);
             return false;
         }
-        if (Grasscutter.getConfig().server.game.enableScriptInBigWorld) {
+        // A domain boss flower (boss_chest in a dungeon) is no ordinary chest: it has no chest
+        // drop, so the ordinary route below would grant nothing. It goes to its handler.
+        boolean dungeonBossFlower = bossMeta != null && bossMeta.boss_chest != null;
+        if (Grasscutter.getConfig().server.game.enableScriptInBigWorld && !dungeonBossFlower) {
             SceneGadget meta = resolveChestMeta();
             DropSystem dropSystem = player.getServer().getDropSystem();
             if (!canOpenOrdinary(player)) {

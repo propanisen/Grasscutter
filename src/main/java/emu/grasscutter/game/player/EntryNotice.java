@@ -8,7 +8,8 @@ import java.util.Objects;
 
 /**
  * What a player is told once in the world: a chat message from the server when the server has been
- * rebuilt since the player was last in, and the live announcements once, 30 seconds later.
+ * rebuilt since the player was last in. A new player also gets the welcome banner, 30 seconds after
+ * the first entry; later logins stay quiet.
  *
  * <p>The update notice used to be an AntiAddictNotify message box. The client draws that box with a
  * Chinese title and button, which the server cannot change, so it is a chat message now.
@@ -27,10 +28,11 @@ public final class EntryNotice {
         if (player == null || player.isEntryNoticeChecked()) return;
         player.setEntryNoticeChecked(true);
 
-        if (player.isPendingWelcomeNotice()) {
+        boolean firstEntry = player.isPendingWelcomeNotice();
+        if (firstEntry) {
             // The first world entry includes the 7.1 birth cinematic. A modal
             // AntiAddictNotify here interrupts the client-controlled intro.
-            // Keep update notices and non-modal announcements on later logins.
+            // Keep update notices on later logins.
             player.setPendingWelcomeNotice(false);
         } else if (!Objects.equals(player.getLastSeenBuildHash(), BuildConfig.GIT_HASH)) {
             var server = player.getServer();
@@ -44,7 +46,8 @@ public final class EntryNotice {
         // One mail per release with its notes; the announcements board does not load in 7.2.
         ReleaseNews.sendIfNew(player);
 
-        // The welcome banner goes out once per login, half a minute after the player is in.
+        // The welcome banner is for new players only: on every login it just gets in the way.
+        if (!firstEntry) return;
         var server = player.getServer();
         if (server != null && server.getAnnouncementSystem() != null) {
             int ticks =

@@ -62,6 +62,21 @@ class LegacyCommandSyntaxTest {
         return out;
     }
 
+    @Test
+    void currentOptionsKeepTheirValuesAndTargets() {
+        assertEquals(List.of("give", "104300", "-n", "10"), route("give 104300 -n 10"));
+        assertEquals(List.of("give", "-n", "10", "104300"), route("give -n 10 104300"));
+        assertEquals(
+                List.of("spawn", "21010101", "--pos", "1", "2", "3"),
+                route("spawn 21010101 --pos 1 2 3"));
+        assertEquals(
+                List.of("104300", "--amount=10", "@4"),
+                LegacyCommandSyntax.rewriteArguments("give", List.of("104300", "x10", "@4")));
+        assertEquals(
+                List.of("104300", "--amount=10", "-l", "5"),
+                LegacyCommandSyntax.rewriteArguments("give", List.of("104300", "x10", "-l", "5")));
+    }
+
     private static void assertParses(String line) {
         var routed = route(line);
         var cli = map.getHandler(routed.get(0)).createCompletionCommandLine();

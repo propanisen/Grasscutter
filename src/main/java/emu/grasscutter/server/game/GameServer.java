@@ -23,6 +23,7 @@ import emu.grasscutter.game.managers.cooking.CookingManager;
 import emu.grasscutter.game.managers.energy.EnergyManager;
 import emu.grasscutter.game.managers.stamina.StaminaManager;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.ProfilePictureHelper;
 import emu.grasscutter.game.quest.QuestSystem;
 import emu.grasscutter.game.shop.ShopSystem;
 import emu.grasscutter.game.systems.AnnouncementSystem;
@@ -33,7 +34,6 @@ import emu.grasscutter.game.tower.TowerSystem;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.game.world.WorldDataSystem;
 import emu.grasscutter.net.packet.PacketHandler;
-import emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture;
 import emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail;
 import emu.grasscutter.server.ServerWatchdog;
 import emu.grasscutter.server.dispatch.DispatchClient;
@@ -283,8 +283,7 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
                             : GAME_INFO.serverAccount;
             return SocialDetail.newBuilder()
                     .setUid(id)
-                    .setProfilePicture(
-                            ProfilePicture.newBuilder().setAvatarId(serverAccount.avatarId))
+                    .setProfilePicture(ProfilePictureHelper.toProto(serverAccount.avatarId))
                     .setNickname(serverAccount.nickName)
                     .setSignature(serverAccount.signature)
                     .setLevel(serverAccount.adventureRank)

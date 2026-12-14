@@ -36,4 +36,14 @@ class WorldLevelAscensionTest {
         // Nothing new: the current level stays.
         assertEquals(3, WorldLevelAscension.next(3, 3, 3));
     }
+
+    @Test
+    void theMenuLowersByOneAndBringsItBack() {
+        assertTrue(WorldLevelAscension.mayAdjust(6, 5, 6));
+        assertTrue(WorldLevelAscension.mayAdjust(5, 6, 6));
+        assertFalse(WorldLevelAscension.mayAdjust(5, 4, 6));
+        assertFalse(WorldLevelAscension.mayAdjust(6, 7, 6));
+        assertFalse(WorldLevelAscension.mayAdjust(6, 6, 6));
+        assertFalse(WorldLevelAscension.mayAdjust(0, -1, 0));
+    }
 }

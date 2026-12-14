@@ -14,9 +14,9 @@ final class KitkatMappedProtocolTest {
     @Test
     void opcodesAreMapped() {
         assertEquals(1724, PacketOpcodes.SceneEntityDrownReq);
-        assertEquals(0, PacketOpcodes.SceneEntityDrownRsp);
+        assertEquals(21549, PacketOpcodes.SceneEntityDrownRsp);
         assertEquals(21369, PacketOpcodes.WorldPlayerReviveReq);
-        assertEquals(0, PacketOpcodes.WorldPlayerReviveRsp);
+        assertEquals(22826, PacketOpcodes.WorldPlayerReviveRsp);
         assertEquals(27218, PacketOpcodes.DungeonWayPointActivateReq);
         assertEquals(25477, PacketOpcodes.HomeSceneJumpReq);
         // Verified 7.2 portrait/frame Use-button requests; keep these enabled on migration.

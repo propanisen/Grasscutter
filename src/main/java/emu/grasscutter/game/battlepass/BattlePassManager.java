@@ -34,6 +34,9 @@ public class BattlePassManager extends BasePlayerDataManager {
     /** Start of the season the progress belongs to; 0 before seasons were tracked. */
     @Getter private int seasonBegin;
 
+    /** The chosen reward plan, 1 to 4; 0 before one was chosen. */
+    private int selectedPlan;
+
     private Map<Integer, BattlePassMission> missions;
     private Map<Integer, BattlePassReward> takenRewards;
 
@@ -117,6 +120,17 @@ public class BattlePassManager extends BasePlayerDataManager {
         this.paid = paid;
     }
 
+    public int getSelectedPlan() {
+        return this.selectedPlan > 0 ? this.selectedPlan : 1;
+    }
+
+    /** Changes the reward plan of the levels not claimed yet. Returns whether the plan exists. */
+    public boolean setSelectedPlan(int plan) {
+        if (plan < 1 || plan > SafeBattlePassSchedule.REWARD_PLANS) return false;
+        this.selectedPlan = plan;
+        return true;
+    }
+
     public Map<Integer, BattlePassReward> getTakenRewards() {
         if (this.takenRewards == null) this.takenRewards = new HashMap<>();
         return this.takenRewards;
@@ -187,7 +201,7 @@ public class BattlePassManager extends BasePlayerDataManager {
             if (option == null || !option.hasTag()) continue;
             var tag = option.getTag();
             int rewardId = tag.getRewardId();
-            if (getTakenRewards().containsKey(rewardId)) continue;
+            if (BattlePassCompatHelper.isTaken(this, tag.getLevel(), rewardId)) continue;
             var status = BattlePassCompatHelper.rewardStatus(this, tag.getLevel(), rewardId);
             if (status == BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID)
                 continue;
@@ -290,9 +304,19 @@ public class BattlePassManager extends BasePlayerDataManager {
     }
 
     public void resetDailyMissions() {
+        this.resetDailyMissions(java.time.Instant.now().getEpochSecond());
+    }
+
+    void resetDailyMissions(long now) {
+        // A season ends at a daily reset. A player who is online then needs the whole pass again;
+        // the updates below would leave the old weekly and season missions on the screen.
+        if (this.startSeason(now)) {
+            this.getPlayer().sendPacket(new PacketBattlePassAllDataNotify(this.getPlayer()));
+        }
+
         var resetMissions = new ArrayList<BattlePassMission>();
 
-        for (var mission : this.missions.values()) {
+        for (var mission : this.getMissions().values()) {
             if (mission.getData().getRefreshType() == null
                     || mission.getData().getRefreshType()
                             == BattlePassMissionRefreshType.BATTLE_PASS_MISSION_REFRESH_DAILY) {
@@ -319,7 +343,7 @@ public class BattlePassManager extends BasePlayerDataManager {
         this.cyclePoints = 0;
         var resetMissions = new ArrayList<BattlePassMission>();
 
-        for (var mission : this.missions.values()) {
+        for (var mission : this.getMissions().values()) {
             if (mission.getData().getRefreshType()
                     == BattlePassMissionRefreshType
                             .BATTLE_PASS_MISSION_REFRESH_CYCLE_CROSS_SCHEDULE) {
@@ -355,6 +379,8 @@ public class BattlePassManager extends BasePlayerDataManager {
             this.point = 0;
             this.cyclePoints = 0;
             this.paid = false;
+            this.viewed = false;
+            this.selectedPlan = 0;
             this.getTakenRewards().clear();
             this.getMissions().clear();
         }

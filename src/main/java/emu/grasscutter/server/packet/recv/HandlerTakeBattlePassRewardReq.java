@@ -138,7 +138,7 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
         for (int level = 1; level <= maxLevel; level++) {
             BattlePassRewardData data =
                     GameData.getBattlePassRewardDataMap()
-                            .get(BattlePassCompatHelper.rewardDataKey(level));
+                            .get(manager.getSelectedPlan() * 100 + level);
             if (data == null) {
                 for (int plan = 1; plan <= 4 && data == null; plan++)
                     data = GameData.getBattlePassRewardDataMap().get(plan * 100 + level);

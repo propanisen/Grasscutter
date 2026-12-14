@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message UnfreezeGroupLimitNotify {
-  uint32 point_id = 3;
-  uint32 scene_id = 15;
+  uint32 point_id = 1;
+  uint32 scene_id = 4;
 }

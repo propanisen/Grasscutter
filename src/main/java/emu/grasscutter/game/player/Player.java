@@ -1019,7 +1019,28 @@ public class Player implements PlayerHook, FieldFetch {
                         });
         int next = WorldLevelAscension.next(current, this.unlockedWorldLevel, allowed);
         this.unlockedWorldLevel = allowed;
+        // The client offers to lower the World Level only when it knows the highest unlocked one.
+        if (this.getProperty(PlayerProperty.PROP_PLAYER_WORLD_LEVEL_LIMIT) != allowed) {
+            // At login the player data that follows carries it.
+            this.setProperty(
+                    PlayerProperty.PROP_PLAYER_WORLD_LEVEL_LIMIT,
+                    allowed,
+                    this.hasSentLoginPackets);
+        }
         if (next != current) this.setWorldLevel(next);
+    }
+
+    /**
+     * Lower the World Level by one, or bring it back up, as the menu asks.
+     *
+     * @return whether the World Level changed
+     */
+    public boolean adjustWorldLevel(int expected) {
+        this.updateWorldLevel();
+        if (this.getWorld() == null || this.getWorld().isMultiplayer()) return false;
+        return WorldLevelAscension.mayAdjust(
+                        this.getWorldLevel(), expected, this.unlockedWorldLevel)
+                && this.setWorldLevel(expected);
     }
 
     /** Whether this sub quest finishes an Ascension Quest, which may unlock a World Level. */
@@ -2230,14 +2251,18 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void unfreezeUnlockedScenePoints(int sceneId) {
+        var unlocked = unlockedScenePoints.get(sceneId);
+        if (unlocked == null || unlocked.isEmpty()) return;
 
+        // Only this scene's entries: point ids repeat across scenes.
         GameData.getScenePointEntryMap().values().stream()
                 .filter(scenePointEntry ->
-                        "DungeonEntry".equals(scenePointEntry.getPointData().getType())
+                        scenePointEntry.getSceneId() == sceneId
+                                && "DungeonEntry".equals(scenePointEntry.getPointData().getType())
                                 && scenePointEntry.getPointData().isGroupLimit())
                 .forEach(scenePointEntry -> {
                     val pointId = scenePointEntry.getPointData().getId();
-                    if (unlockedScenePoints.get(sceneId).contains(pointId)) {
+                    if (unlocked.contains(pointId)) {
                         this.sendPacket(new PacketUnfreezeGroupLimitNotify(pointId, sceneId));
                     }
                 });

@@ -16,7 +16,6 @@
 package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.game.battlepass.BattlePassCompatHelper;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.Opcodes;
@@ -44,8 +43,10 @@ public class HandlerBattlePassSetRewardPlanReq70 extends PacketHandler {
         } catch (Throwable throwable) {
             Grasscutter.getLogger().warn("SetRewardPlan parse failed", throwable);
         }
-        if (player != null) {
-            BattlePassCompatHelper.setSelectedPlan(player, plan);
+        if (player != null && player.getBattlePassManager() != null) {
+            var pass = player.getBattlePassManager();
+            if (pass.setSelectedPlan(plan)) pass.save();
+            else plan = pass.getSelectedPlan();
             Grasscutter.getLogger()
                     .debug(
                             "SetRewardPlan uid={} plan={} noRemind={}",

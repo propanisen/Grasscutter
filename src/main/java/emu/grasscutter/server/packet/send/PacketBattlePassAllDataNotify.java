@@ -1,6 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.game.battlepass.SafeBattlePassSchedule;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.BattlePassAllDataNotifyOuterClass.BattlePassAllDataNotify;
@@ -9,15 +10,15 @@ public class PacketBattlePassAllDataNotify extends BasePacket {
     public PacketBattlePassAllDataNotify(Player player) {
         super(PacketOpcodes.BattlePassAllDataNotify);
 
+        // Built first: it may start a new season, which makes the pass unviewed again.
+        var schedule = player.getBattlePassManager().getScheduleProto();
         var proto = BattlePassAllDataNotify.newBuilder();
 
+        // The client plays the season video on every open while this outer flag is false.
         proto.setHaveCurSchedule(true)
-                .setCurSchedule(player.getBattlePassManager().getScheduleProto())
-                .setBattlePassPlan(
-                        Math.max(
-                                1,
-                                emu.grasscutter.game.battlepass.BattlePassCompatHelper
-                                        .getSelectedPlan(player)));
+                .setIsViewed(player.getBattlePassManager().isViewed())
+                .setCurSchedule(schedule)
+                .setBattlePassPlan(SafeBattlePassSchedule.notifyPlan(player));
 
         for (var missionData : GameData.getBattlePassMissionDataMap().values()) {
             // Dont send invalid refresh types

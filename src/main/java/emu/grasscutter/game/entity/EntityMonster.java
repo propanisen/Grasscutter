@@ -125,6 +125,16 @@ public class EntityMonster extends GameEntity {
         }
     }
 
+    // TODO: Research if any monster is non humanoid
+    private void addNonHumanoidMoveAbilities() {
+        for (var ability :
+                GameData.getConfigGlobalCombat()
+                        .getDefaultAbilities()
+                        .getNonHumanoidMoveAbilities()) {
+            this.addConfigAbility(ability);
+        }
+    }
+
     @Override
     public void initAbilities() {
         // Affix abilities
@@ -164,17 +174,17 @@ public class EntityMonster extends GameEntity {
             }
         }
 
-        // TODO: Research if any monster is non humanoid
-        for (var ability :
-                GameData.getConfigGlobalCombat()
-                        .getDefaultAbilities()
-                        .getNonHumanoidMoveAbilities()) {
-            this.addConfigAbility(ability);
-        }
+        this.addNonHumanoidMoveAbilities();
 
         if (this.configEntityMonster != null && this.configEntityMonster.getAbilities() != null) {
+            // The client numbers a monster's abilities by name, so a name its config lists twice
+            // (Dvalin_S04_SetEdge, Regisvine's FlowerLockableOff and some 40 more) takes one id.
+            // Adding it twice shifted every later id by one: for Dvalin the LockHP of
+            // Dvalin_S04_Roar landed elsewhere and the server killed him while he still lived.
+            var addedNames = new java.util.HashSet<String>();
             for (var configAbilityData : this.configEntityMonster.getAbilities()) {
                 String abilityName = configAbilityData.abilityName;
+                if (abilityName != null && !addedNames.add(abilityName)) continue;
                 try {
                     if (emu.grasscutter.game.world.AzhdahaCombatStartHelper.isAzhdahaScene(
                                     this.getScene().getId())

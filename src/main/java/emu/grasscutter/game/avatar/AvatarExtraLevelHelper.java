@@ -36,6 +36,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AvatarExtraLevelUpgradeReqParser;
 import emu.grasscutter.net.proto.AvatarInfoOuterClass;
 import emu.grasscutter.net.proto.ParsedExtraLevelUpgradeReq;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.PacketAvatarDataNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarExtraLevelUpgradeRsp;
 import emu.grasscutter.server.packet.send.PacketAvatarPromoteRsp;
@@ -311,14 +312,28 @@ public final class AvatarExtraLevelHelper {
         AvatarExtraLevelOpcodes.noteDiscoveredRequest((int) n);
         Avatar avatar =
                 player.getAvatars().getAvatarByGuid(parsedExtraLevelUpgradeReq.getAvatarGuid());
-        if (avatar == null || !AvatarExtraLevelHelper.isEligibleForUpgrade(avatar)) {
+        if (!AvatarExtraLevelHelper.isEligibleForUpgrade(avatar)) {
+            // Without an answer the button in the character menu would just do nothing.
+            Grasscutter.getLogger()
+                    .warn(
+                            "AvatarExtraLevel request refused: uid={} guid={} reason={}",
+                            player.getUid(),
+                            parsedExtraLevelUpgradeReq.getAvatarGuid(),
+                            AvatarExtraLevelHelper.describeEligibility(avatar));
+            int level = avatar == null ? 0 : avatar.getLevel();
+            player.sendPacket(
+                    new PacketAvatarExtraLevelUpgradeRsp(
+                            parsedExtraLevelUpgradeReq.getAvatarGuid(),
+                            level,
+                            level,
+                            avatar == null
+                                    ? Retcode.RET_CAN_NOT_FIND_AVATAR_VALUE
+                                    : Retcode
+                                            .RET_AVATAR_EXTRA_LEVEL_UPGRADE_LEVEL_NOT_MATCH_VALUE));
             return false;
         }
         AvatarExtraLevelConfig avatarExtraLevelConfig =
                 AvatarExtraLevelHelper.findUpgradeRow(avatar.getLevel());
-        if (avatarExtraLevelConfig == null) {
-            return false;
-        }
         Grasscutter.getLogger()
                 .info(
                         "AvatarExtraLevel request opcode={} proto={} avatar={} level={}->{} target={} payloadLen={}",
@@ -414,7 +429,7 @@ public final class AvatarExtraLevelHelper {
 
     private static void sendFailure(Player player, Avatar avatar, int n, int n2) {
         PacketAvatarExtraLevelUpgradeRsp packetAvatarExtraLevelUpgradeRsp =
-                new PacketAvatarExtraLevelUpgradeRsp(avatar.getGuid(), n, n, 1);
+                new PacketAvatarExtraLevelUpgradeRsp(avatar.getGuid(), n, n, Retcode.RET_ITEM_COUNT_NOT_ENOUGH_VALUE);
         packetAvatarExtraLevelUpgradeRsp.setOpcode(
                 AvatarExtraLevelOpcodes.resolveResponseOpcode((int) n2));
         if (packetAvatarExtraLevelUpgradeRsp.getOpcode() > 0) {
@@ -437,7 +452,9 @@ public final class AvatarExtraLevelHelper {
                         .toArray(ItemParamData[]::new);
     }
 
-    private static AvatarExtraLevelConfig findUpgradeRow(int n) {
+    /** Loads the rows on first use, so that no caller depends on another one having done it. */
+    static AvatarExtraLevelConfig findUpgradeRow(int n) {
+        ensureConfigsLoaded();
         for (AvatarExtraLevelConfig avatarExtraLevelConfig : configs) {
             if (avatarExtraLevelConfig.getFromLevel() != n) continue;
             return avatarExtraLevelConfig;

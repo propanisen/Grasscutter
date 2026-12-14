@@ -9,9 +9,9 @@ import java.util.*;
 /**
  * Multiplies rewards by {@code gameOptions.rates.rewards}: quest, chest, drop, achievement and
  * other reward grants. Only plain stackable resources are scaled (Mora, Primogems, experience,
- * materials); quest items, keys, unlocks, characters and equipment keep their count, so quest
- * conditions that count items and one-time unlocks still work. Purchases, crafting, mail, wishes
- * and GM grants are never scaled.
+ * materials); quest items, keys, unlocks (also recipes and blueprints), characters and equipment
+ * keep their count, so quest conditions that count items and one-time unlocks still work.
+ * Purchases, crafting, mail, wishes and GM grants are never scaled.
  */
 public final class RewardMultiplier {
     private static final Set<ActionReason> REWARD_REASONS =
@@ -106,13 +106,26 @@ public final class RewardMultiplier {
     }
 
     static boolean isScalable(ItemData data) {
-        if (data == null || data.isUseOnGain()) return false;
+        if (data == null || data.isUseOnGain() || unlocksSomething(data)) return false;
         return switch (data.getItemType()) {
             case ITEM_VIRTUAL -> VIRTUAL_IDS.contains(data.getId());
             case ITEM_MATERIAL ->
                     data.getStackLimit() > 1 && !KEEP_MATERIALS.contains(data.getMaterialType());
             default -> false;
         };
+    }
+
+    /**
+     * Recipes, forging blueprints and other unlock items: one is all the player can use. Many of
+     * them are plain consumables with a stack limit of 2000, so the material type does not tell.
+     */
+    static boolean unlocksSomething(ItemData data) {
+        var uses = data.getItemUse();
+        if (uses == null) return false;
+        for (var use : uses) {
+            if (use != null && use.getUseOp().name().contains("UNLOCK")) return true;
+        }
+        return false;
     }
 
     /** The count a reward grant of {@code count} becomes, capped at the item's stack limit. */

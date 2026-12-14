@@ -31,13 +31,13 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 material_id = 12;</code>
+     * <code>uint32 material_id = 7;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -84,10 +84,10 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.WidgetDoBagRspOuterClass.WidgetDoBagRsp.class, emu.grasscutter.net.proto.WidgetDoBagRspOuterClass.WidgetDoBagRsp.Builder.class);
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 12;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 7;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 12;</code>
+     * <code>uint32 material_id = 7;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
       return materialId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (materialId_ != 0) {
-        output.writeUInt32(12, materialId_);
+        output.writeUInt32(7, materialId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       if (materialId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, materialId_);
+          .computeUInt32Size(7, materialId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 96: {
+              case 56: {
                 materialId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 56
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 12;</code>
+       * <code>uint32 material_id = 7;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 12;</code>
+       * <code>uint32 material_id = 7;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 material_id = 12;</code>
+       * <code>uint32 material_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -458,7 +458,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -554,8 +554,8 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024WidgetDoBagRsp.proto\032\rRetcode.proto\"6\n" +
-      "\016WidgetDoBagRsp\022\023\n\013material_id\030\014 \001(\r\022\017\n\007" +
-      "retcode\030\001 \001(\005B\033\n\031emu.grasscutter.net.pro" +
+      "\016WidgetDoBagRsp\022\023\n\013material_id\030\007 \001(\r\022\017\n\007" +
+      "retcode\030\010 \001(\005B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

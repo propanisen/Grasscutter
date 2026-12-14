@@ -25,7 +25,12 @@ it as a service and updating it. The short version is in the [README](../README.
 | Java | **Java 21** to run, **JDK 21** to build. |
 | MongoDB | Community Server, running before the server starts. |
 | Resources | The 7.2.0 resource pack from [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource), in `resources/` next to the jar. |
-| Game client | The anime game, version 7.2.0 (`GenshinImpact.exe`), with a client patch that points it at your server, such as [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal). [GCLauncher](https://github.com/propanisen/GCLauncher) applies the patch and starts the game: through Proton on Linux, directly on Windows (Windows exe since 0.8.0, tested on a real Windows PC with a server on another machine). |
+| Game client | The anime game, version 7.2.0 (`GenshinImpact.exe`), with a client patch (see below). |
+
+**Client patch:** it points the game at your server, for example
+[hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal).
+[GCLauncher](https://github.com/propanisen/GCLauncher) applies it and starts the game, through
+Proton on Linux and directly on Windows.
 
 The server runs anywhere Java 21 does. These instructions use Debian/Ubuntu; it is developed and
 played on a Debian 13 container.
@@ -159,10 +164,9 @@ standard banner is always there. With `enabled: false` (the default) the Chronic
 
 ### Battle Pass
 
-The Battle Pass window does not work with the 7.2 client yet (see
-[status.md](status.md#shop-and-wishes)). Set `server.game.gameOptions.battlePassEnabled` to
-`false` to remove it from the Paimon menu; it takes effect at each player's next login. Hiding its
-icon (ID 3, below) also works.
+The Battle Pass works in part, see [status.md](status.md#shop-and-wishes). To remove it from the
+Paimon menu, set `server.game.gameOptions.battlePassEnabled` to `false`; it takes effect at each
+player's next login. Hiding its icon (ID 3, below) also works.
 
 This server has no shop to buy the paid Battle Pass track in. Set
 `server.game.gameOptions.battlePassPaidForAll` to `true` to give it to every player, or unlock it
@@ -257,8 +261,15 @@ tmux attach -t grasscutter   # console; leave it with Ctrl+B, then D
 ## Updating
 
 Stop the server, replace `grasscutter-7.2.0.jar` with the one from the new release, and start it
-again. `config.json`, `data/`, `resources/` and the database are kept. Update the resource pack with
-`git -C resources pull`.
+again. `config.json`, `data/` and the database are kept.
+
+**Update the resource pack as well**, while the server is stopped:
+
+```sh
+git -C resources pull
+```
+
+The release notes say when a version needs new game data.
 
 ## Commands
 
@@ -275,8 +286,12 @@ Players without permissions can use `/gm`. The server's chat message at every lo
 | --- | --- |
 | `/gm help` | Lists what a player can do on this server: the `/gm` commands and every other command their account may use. |
 | `/gm oculus status` | Oculi collected and left, per region. |
-| `/gm oculus offer` | Offers the oculi in the bag to the Statue of The Seven of the region you stand in, as the statue's menu does: the statue levels up, with its rewards, quest step and achievements. For when the statue's menu shows no offering. |
-| `/gm oculus collect <region\|all>` | Collects every oculus of a region, or of all regions: they disappear from the map, do not come back, and go into the bag. Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`, `nodkrai`, `snezhnaya`, `other`. |
+| `/gm oculus offer` | Offers your oculi to the statue of this region, if its menu shows no offering. |
+| `/gm oculus collect <region\|all>` | Collects every oculus of a region into the bag (regions below). |
+
+Regions: `mondstadt`, `liyue`, `dragonspine`, `inazuma`, `chasm`, `sumeru`, `fontaine`, `natlan`,
+`nodkrai`, `snezhnaya`, `other` and `all`. Collected oculi do not come back. Offering them gives the
+statue's level, rewards, quest step and achievements, as its menu does.
 
 The oculi come from the scene scripts in the resource pack; regions whose oculi are missing there
 (Sumeru has only 2) cannot be collected in full. An admin can run it for another player with the

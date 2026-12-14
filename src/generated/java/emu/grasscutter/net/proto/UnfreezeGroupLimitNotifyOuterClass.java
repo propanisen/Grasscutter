@@ -31,13 +31,13 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 3;</code>
+     * <code>uint32 point_id = 1;</code>
      * @return The pointId.
      */
     int getPointId();
 
     /**
-     * <code>uint32 scene_id = 15;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -84,10 +84,10 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.UnfreezeGroupLimitNotifyOuterClass.UnfreezeGroupLimitNotify.class, emu.grasscutter.net.proto.UnfreezeGroupLimitNotifyOuterClass.UnfreezeGroupLimitNotify.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 3;
+    public static final int POINT_ID_FIELD_NUMBER = 1;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 3;</code>
+     * <code>uint32 point_id = 1;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
       return pointId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 15;
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 15;</code>
+     * <code>uint32 scene_id = 4;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (pointId_ != 0) {
-        output.writeUInt32(3, pointId_);
+        output.writeUInt32(1, pointId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(15, sceneId_);
+        output.writeUInt32(4, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
       int size = 0;
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, pointId_);
+          .computeUInt32Size(1, pointId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, sceneId_);
+          .computeUInt32Size(4, sceneId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 120: {
+              } // case 8
+              case 32: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 point_id = 3;</code>
+       * <code>uint32 point_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -458,7 +458,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>uint32 scene_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -554,8 +554,8 @@ public final class UnfreezeGroupLimitNotifyOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036UnfreezeGroupLimitNotify.proto\">\n\030Unfr" +
-      "eezeGroupLimitNotify\022\020\n\010point_id\030\003 \001(\r\022\020" +
-      "\n\010scene_id\030\017 \001(\rB\033\n\031emu.grasscutter.net." +
+      "eezeGroupLimitNotify\022\020\n\010point_id\030\001 \001(\r\022\020" +
+      "\n\010scene_id\030\004 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -121,6 +121,43 @@ class BattlePassRewardClaimTest {
     }
 
     @Test
+    void anotherPlanCannotClaimTheSamePlaceOnTheTrackAgain() throws Exception {
+        var player = new RecordingPlayer();
+        player.inventory.accepts = true;
+        withRewardData(() -> {
+            int other = 888016;
+            var rewards = GameData.getRewardDataMap();
+            var schedule = GameData.getBattlePassRewardDataMap();
+            var plan =
+                    new Gson()
+                            .fromJson(
+                                    """
+                                    {"indexId":2,"level":%d,"freeRewardIdList":[%d],"paidRewardIdList":[]}
+                                    """
+                                            .formatted(LEVEL, other),
+                                    BattlePassRewardData.class);
+            var oldPlan = schedule.put(plan.getId(), plan);
+            var oldReward = rewards.put(other, reward(new Gson(), other, MATERIAL));
+            try {
+                assertEquals(1, request(player, option(NORMAL_REWARD, 0)).getItemListCount());
+                assertFalse(player.pass.setSelectedPlan(5));
+                assertTrue(player.pass.setSelectedPlan(2));
+                assertEquals(0, request(player, option(other, 0)).getItemListCount());
+                assertEquals(1, player.inventory.attempts.size());
+
+                // The client looks for the claimed place under the plan it shows.
+                var taken = SafeBattlePassSchedule.build(player.pass).getRewardTakenListList();
+                assertEquals(
+                        List.of(other),
+                        taken.stream().map(BattlePassRewardTag::getRewardId).toList());
+            } finally {
+                restore(schedule, plan.getId(), oldPlan);
+                restore(rewards, other, oldReward);
+            }
+        });
+    }
+
+    @Test
     void missionPointsStopAtMaximumLevelAndKeepRemainderBelowIt() {
         var pass = new RecordingPlayer().pass;
         int perLevel = GameConstants.BATTLE_PASS_POINT_PER_LEVEL;

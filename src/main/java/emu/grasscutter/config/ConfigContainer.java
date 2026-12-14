@@ -815,8 +815,8 @@ public class ConfigContainer {
                     """
                     Hi Traveler!
 
-                    Welcome to Grasscutter 7.2.0, a free and open-source server for Genshin Impact \
-                    7.2, made by propani. It is built for playing the story: Archon and Story Quests \
+                    Welcome to Grasscutter 7.2.0, a free and open-source server for the anime game \
+                    with the emergency food, made by propani. It is built for playing the story: Archon and Story Quests \
                     get fixed one at a time.
 
                     Found something broken? Open an issue on GitHub, a screenshot helps a lot. Every \
@@ -839,8 +839,9 @@ public class ConfigContainer {
     }
 
     public static class ConsoleAccount {
-        public int avatarId = 10000007;
-        public int nameCardId = 210001;
+        // Keqing and her name card.
+        public int avatarId = 10000042;
+        public int nameCardId = 210020;
         public int adventureRank = 1;
         public int worldLevel = 0;
 
@@ -850,6 +851,8 @@ public class ConfigContainer {
 
     private static ConsoleAccount defaultDpsAccount() {
         ConsoleAccount account = new ConsoleAccount();
+        account.avatarId = 10000007;
+        account.nameCardId = 210001;
         account.nickName = "DPS";
         account.signature = "Send dps30 to start, dpsstop to end early";
         account.adventureRank = 60;

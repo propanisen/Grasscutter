@@ -346,7 +346,10 @@ final class LegacyCommandSyntax {
         List<String> out = null;
         for (int i = 0; i < args.size(); i++) {
             String token = args.get(i);
-            if (isPassThrough(token)) continue;
+            if (isPassThrough(token)) {
+                if (out != null) out.add(token);
+                continue;
+            }
             for (Packed form : forms) {
                 Matcher match = form.pattern().matcher(token);
                 if (!match.matches()) continue;
@@ -364,9 +367,23 @@ final class LegacyCommandSyntax {
     private static List<Integer> positionalIndexes(List<String> args) {
         var indexes = new ArrayList<Integer>();
         for (int i = 0; i < args.size(); i++) {
-            if (!isPassThrough(args.get(i))) indexes.add(i);
+            String token = args.get(i);
+            if (!isPassThrough(token)) indexes.add(i);
+            else i += separateValues(token);
         }
         return indexes;
+    }
+
+    /**
+     * How many of the next tokens are the option's own values, as in {@code -n 10}. Every option of
+     * the commands that ask for positionals here takes a value, {@code --pos} and {@code --rot}
+     * three; {@code --amount=10} and {@code -n10} carry it themselves.
+     */
+    private static int separateValues(String token) {
+        if (CommandMap.isTargetSelector(token) || token.contains("=")) return 0;
+        if (token.equals("-h") || token.equals("--help")) return 0;
+        if (!token.startsWith("--") && token.length() > 2) return 0;
+        return token.equals("--pos") || token.equals("--rot") ? 3 : 1;
     }
 
     /** Options and target selectors are never packed values or positionals. */

@@ -27,6 +27,28 @@ public final class ActionKillSelf extends AbilityActionHandler {
             return true;
         }
 
+        // otherTargets names what to kill instead of the caster: Dvalin's Climbable modifier ends
+        // with "KillSelf, SelectTargetsByChildren 42901069" to clear his climbing gadgets. Killing
+        // the caster there ended the weekly fight the moment Dvalin flew off after his weak phase.
+        if (action.otherTargets != null) {
+            var selected =
+                    emu.grasscutter.game.ability.AbilityTargetSelector.select(
+                            action.otherTargets, ability, target);
+            if (selected != null) {
+                for (var other : selected) {
+                    if (other == null || other == target || other instanceof EntityAvatar)
+                        continue;
+                    if (other.getScene() == null) continue;
+                    if (isDisappearKillSelf(action)) {
+                        other.getScene().removeEntity(other, VisionType.VisionType_VISION_REMOVE);
+                    } else {
+                        other.getScene().killEntity(other);
+                    }
+                }
+            }
+            return true;
+        }
+
         if (action.configIdArray != null && action.configIdArray.length > 0) {
             if (!(target instanceof EntityBaseGadget gadget)
                     || Arrays.stream(action.configIdArray)

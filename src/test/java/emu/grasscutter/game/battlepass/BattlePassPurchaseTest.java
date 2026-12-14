@@ -39,6 +39,7 @@ class BattlePassPurchaseTest {
         assertEquals(
                 BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE, freeSchedule.getUnlockStatus());
         assertEquals(0, freeSchedule.getPaidPlatformFlags());
+        assertEquals(false, freeSchedule.getIsExtraPaidRewardTaken());
 
         bp.setPaid(true);
         assertTrue(bp.isPaid());
@@ -46,6 +47,9 @@ class BattlePassPurchaseTest {
         assertEquals(
                 BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID, paidSchedule.getUnlockStatus());
         assertEquals(3, paidSchedule.getPaidPlatformFlags());
+        assertEquals(true, paidSchedule.getIsExtraPaidRewardTaken());
+        assertTrue(paidSchedule.getJIPEKMKKHOI());
+        assertFalse(paidSchedule.hasProductInfo());
 
         assertTrue(BattlePassCompatHelper.setPaidFlag(bp, false));
         assertFalse(bp.isPaid());

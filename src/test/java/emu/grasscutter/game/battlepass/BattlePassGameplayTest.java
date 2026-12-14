@@ -64,6 +64,42 @@ class BattlePassGameplayTest {
     }
 
     @Test
+    void seasonVideoIsMarkedViewedInTheNotifyItself() throws Exception {
+        var player = new RecordingPlayer();
+        var pass = player.getBattlePassManager();
+        for (boolean viewed : new boolean[] {false, true}) {
+            if (viewed) pass.updateViewed();
+            var data =
+                    BattlePassAllDataNotify.parseFrom(
+                            new PacketBattlePassAllDataNotify(player).getData());
+            assertEquals(viewed, data.getIsViewed());
+            assertEquals(viewed, data.getCurSchedule().getIsViewed());
+        }
+    }
+
+    @Test
+    void missionsLoadedAfterTheSystemWasBuiltStillCount() {
+        var definitions = GameData.getBattlePassMissionDataMap();
+        var system = new BattlePassSystem(null);
+        var mission = seasonMission(40012, SafeBattlePassSchedule.SCHEDULE_ID);
+        var original = definitions.put(mission.getId(), mission);
+        try {
+            var player = new RecordingPlayer();
+            system.triggerMission(player, TRIGGER_GACHA_NUM, 0, 50);
+            assertFalse(player.getBattlePassManager().hasMission(40012));
+
+            system.loadTriggers();
+            system.triggerMission(player, TRIGGER_GACHA_NUM, 0, 50);
+            assertEquals(
+                    MISSION_STATUS_FINISHED,
+                    player.getBattlePassManager().loadMissionById(40012).getStatus());
+        } finally {
+            if (original == null) definitions.remove(mission.getId());
+            else definitions.put(mission.getId(), original);
+        }
+    }
+
+    @Test
     void seasonPointsLeaveTheWeeklyAllowanceAvailable() {
         var pass = new BattlePassManager();
         int cap = GameConstants.BATTLE_PASS_POINT_PER_WEEK;
@@ -106,12 +142,17 @@ class BattlePassGameplayTest {
     }
 
     @Test
-    void onlyTheSelectedRewardPlanIsFlagged() {
-        var options = SafeBattlePassSchedule.build(null, 0L).getRewardPlanOptionListList();
+    void everyLevelBandNamesItsRewardPlan() {
+        var schedule = SafeBattlePassSchedule.build(null, 0L);
+        var options = schedule.getRewardPlanOptionListList();
 
-        assertEquals(SafeBattlePassSchedule.REWARD_PLANS, options.size());
-        for (var option : options) {
-            assertEquals(option.getBattlePassPlan() == 1, option.getENGHPDCKACD());
+        assertEquals(SafeBattlePassSchedule.SCHEDULE_ID, schedule.getScheduleId());
+        assertEquals(SafeBattlePassSchedule.LEVEL_BANDS, options.size());
+        for (int band = 1; band <= options.size(); band++) {
+            var option = options.get(band - 1);
+            assertEquals(band, option.getFBHFDJJIDBD());
+            assertEquals(1, option.getBattlePassPlan());
+            assertFalse(option.getENGHPDCKACD());
         }
     }
 
@@ -130,7 +171,7 @@ class BattlePassGameplayTest {
             assertThrows(
                     IllegalArgumentException.class, () -> SafeBattlePassSchedule.setPlanMode(3));
         } finally {
-            SafeBattlePassSchedule.setPlanMode(0);
+            SafeBattlePassSchedule.setPlanMode(2);
         }
     }
 
@@ -167,6 +208,28 @@ class BattlePassGameplayTest {
         assertTrue(pass.startSeason(now + SafeBattlePassSchedule.SEASON_SECONDS));
         assertEquals(0, pass.getLevel());
         assertFalse(pass.isPaid());
+    }
+
+    @Test
+    void theDailyResetAfterTheLastSeasonDayStartsThePassOver() {
+        var player = new RecordingPlayer();
+        var pass = player.getBattlePassManager();
+        long now = java.time.Instant.now().getEpochSecond();
+        pass.startSeason(now - SafeBattlePassSchedule.SEASON_SECONDS);
+        pass.addPointsDirectly(GameConstants.BATTLE_PASS_POINT_PER_LEVEL * 3, false);
+        pass.updateViewed();
+
+        pass.resetDailyMissions();
+        assertEquals(0, pass.getLevel());
+        // The season video plays once for the new season.
+        assertFalse(pass.isViewed());
+        assertEquals(SafeBattlePassSchedule.seasonBegin(now), pass.getSeasonBegin());
+
+        // The season changes exactly at a daily reset, so that reset always sees it.
+        long next = SafeBattlePassSchedule.seasonEnd(now) + 1L;
+        assertTrue(
+                emu.grasscutter.utils.GameDay.date(next)
+                        .isAfter(emu.grasscutter.utils.GameDay.date(next - 1)));
     }
 
     @Test

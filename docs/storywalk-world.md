@@ -19,7 +19,7 @@ Marks after a step id:
 | (none) | played: the walk did what the step asks, as the client reports it |
 | `*` | skipped: its scene scripts are missing on this server, so it is skipped in the game too ([list](unplayable-quests.md)) |
 | `!` | forced: the walk finished it like the `quest finish` command, because it needs a fight or a scene the walk cannot play; in the game the player does it |
-| `#` | the server repairs its start condition (from older game data or derived, see [story.md](story.md#known-gaps-in-the-game-data)) |
+| `#` | the server repairs its start condition (from older game data or derived, see [details](dev/quest-data-gaps.md)) |
 | `^` | marked finished by the chapter seed, not played |
 | `⏸` | the walk stopped here: the step runs, but nothing the walk can do finishes it |
 | `…` | runs, waits for something else |

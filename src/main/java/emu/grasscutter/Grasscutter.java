@@ -212,6 +212,9 @@ public final class Grasscutter {
             // the shops that come out of the game data are listed now.
             if (gameServer != null) gameServer.getShopSystem().loadArtifactShop();
 
+            // The same goes for the Battle Pass: its missions are known only now.
+            if (gameServer != null) gameServer.getBattlePassSystem().loadTriggers();
+
             // Generate handbooks.
             Tools.createGmHandbooks(false);
             // Generate gacha mappings.

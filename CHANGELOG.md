@@ -3,7 +3,86 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-31 (2026-12-14)
+
+> [!IMPORTANT]
+> **Update the resource pack too.** This version goes with new game data in
+> [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource). Stop the server, then
+> run `git -C resources pull` in the server folder and replace the jar. Without it, the Battle Pass
+> missions of 7.2 and the new entries below are missing.
+
+### Added
+- Battle Pass: a reward plan can be chosen when the pass is unlocked (choosing one worked in the
+  game). The choice is saved. A level that was claimed cannot be claimed again under another plan;
+  this has a test. Neither that nor the saving is tried in the game yet.
+- Resource pack: about 2,400 more entries of the 7.2 game data, among them achievements, recipes,
+  furniture, people, gadgets and Battle Pass missions. Existing entries stay as they were; one
+  quest got two more steps and one city two more areas.
+
+### Fixed
+- 33 messages the server already had code for were never sent or never understood, because their
+  7.2 numbers were unknown: among them deleting a friend, viewing a friend's characters, adding a
+  party slot, the answer to a co-op or Serenitea Pot visit request and the "new" marks. Each number
+  was checked against the 7.2 protocol dump. Not yet tested in the game.
+- World Level: the button in the menu that lowers it by one, or brings it back up, now has an
+  answer. There is no waiting time between changes. Tested in the game (5 to 4 and back).
+- Raising a character above level 90 in the character menu: the request was unknown in 7.2, and the
+  table with its costs was only loaded after using the command. If the server refuses, the game now
+  gets an error instead of no answer. Tested in the game: 90 to 95 to 100.
+- Battle Pass: the reward track needs one reward plan per block of ten levels and the season of
+  7.2 (7200). The server sent four plans and season 7100. Tested in the game: the track shows and
+  rewards of both rows can be claimed.
+- *Rite of Descension* (Liyue, Act I): after the escape from the guards and the film with the
+  stranger, the quest stopped until the next login. In that moment the 7.2 client never reports
+  the film as finished. The server now sees that the film has ended when it puts the player next to
+  the stranger. Tested in the game.
+- Domains that a puzzle opens (for example after guiding Seelies) stayed locked after
+  the puzzle was solved: the 7.2 number of the message that opens them was unknown, so it was
+  never sent. It is CmdId 23381 with point field 1 and scene field 4 (from the 7.2 protocol dump).
+  The opened entry is also saved, so it stays open after a relog. Tested in the game: after the
+  Seelie puzzle near Wolvendom the domain can be entered, on a fresh account and after a relog.
+- Weekly boss domains: the reward flower after the boss (e.g. Dvalin) could not be claimed. With
+  scripts in the open world turned on, the server treated it as an ordinary chest, which has no
+  drop there, so nothing happened; it now goes to the domain reward route. Tested in the game with
+  Dvalin (level 40).
+- Dvalin, weekly boss domain: he died right after flying away. A monster ability that its data lists
+  twice was counted twice, which shifted the numbers of all later ones. Tested in the game: he comes
+  back for the second phase.
+- Adventurer Handbook, Domains: the list stayed empty. Two flags of each domain entry still had
+  placeholder field numbers (20001, 20002); in the 7.2 protocol dump they are 12 and 13. Both are
+  always sent as true, so which is which does not matter. Tested in the game: the domains are
+  listed again. With these flags the client also offers to enter a domain a puzzle opened.
+- Three more server messages get their 7.2 numbers, checked against the 7.2 protocol dump:
+  removing a character, removing a quest and the reply to a character's extra level. They were
+  never sent before. Not yet tested in the game.
+- Recipes, forging blueprints and other unlock items from chests and rewards no longer come
+  several times with the reward multiplier (`rates.rewards`). In the data they are plain
+  consumables with a stack of 2000, so they were scaled like materials. Not yet tested in the
+  game.
+- Battle Pass missions make progress. The list of what counts towards them was built before the
+  game data was loaded and stayed empty, so no mission ever counted. Tested in the game with the
+  daily login mission.
+- World Level: the menu shows the button that lowers it. The client was never told the highest
+  unlocked level (`PROP_PLAYER_WORLD_LEVEL_LIMIT`). Lowering and raising it worked in the game
+  and the button now comes without a command.
+- Battle Pass: the season video played every time the pass was opened. The message around the season
+  has a "viewed" flag of its own that was never set. It now plays once per season. Tested in the
+  game.
+- Battle Pass: a player who is online when a season ends (every six weeks, at the daily reset) gets
+  the new season at once instead of old missions until the next login. Not yet tested in the game.
+- `give` and `spawn` understand options with a space again: `give 104300 -n 10` was taken for an
+  old form and turned into a main stat. A target such as `@10001` after a short form (`x10`) is no
+  longer dropped.
+
+### Changed
+- Documentation: `docs/story.md` and `docs/status.md` are short again. The technical parts moved to
+  `docs/dev/` (`story-walk.md`, `story-playtest.md`, `quest-data-gaps.md`).
+- The welcome banner ("This server is free and open source") is shown to a new player once instead
+  of 30 seconds after every login, and in the game's own text colour instead of a pink gradient.
+  Tested in the game.
+- The server's chat contact is Keqing with her name card instead of Lumine (`serverAccount` in
+  `config.json`; an existing config keeps its values). Its picture now also carries the profile
+  picture id. Tested in the game.
 
 ## v7.2.0-30 (2026-12-13)
 
@@ -188,7 +267,7 @@ for game version 7.2.0. Changes waiting for the next release are listed under **
   main quests). 345 world quests that matter to nothing else are not offered. Domains without
   scene scripts cannot be entered (1220 of 2050 domain scenes; the 60 Artifact, Talent and
   Weapon domains with a built-in stand-in stay open). Rules and numbers in
-  [story.md](docs/story.md#missing-scene-scripts); every step, world quest and domain with id
+  [story.md](docs/dev/quest-data-gaps.md#missing-scene-scripts); every step, world quest and domain with id
   and reason in [unplayable-quests.md](docs/unplayable-quests.md), made by
   `UnplayableQuestsExportTest` and `tools/unplayable-quests-md.py`. Tested in the game through
   *Caribert* and with an Artifact domain.

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeResource.proto";
 
 message HomeResourceTakeHomeCoinRsp {
-  HomeResource home_coin = 12;
-  int32 retcode = 8;
+  HomeResource home_coin = 9;
+  int32 retcode = 11;
 }

@@ -31,13 +31,13 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 event_id = 4;</code>
+     * <code>uint32 event_id = 1;</code>
      * @return The eventId.
      */
     int getEventId();
@@ -84,10 +84,10 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.HomeAvatarSummonFinishRspOuterClass.HomeAvatarSummonFinishRsp.class, emu.grasscutter.net.proto.HomeAvatarSummonFinishRspOuterClass.HomeAvatarSummonFinishRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
       return retcode_;
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 4;
+    public static final int EVENT_ID_FIELD_NUMBER = 1;
     private int eventId_ = 0;
     /**
-     * <code>uint32 event_id = 4;</code>
+     * <code>uint32 event_id = 1;</code>
      * @return The eventId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (eventId_ != 0) {
-        output.writeUInt32(4, eventId_);
+        output.writeUInt32(1, eventId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(4, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, eventId_);
+          .computeUInt32Size(1, eventId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
       }
       return size;
     }
@@ -398,13 +398,13 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
                 done = true;
                 break;
               case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
+                eventId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 8
               case 32: {
-                eventId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 32
               default: {
@@ -426,7 +426,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -458,7 +458,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 4;</code>
+       * <code>uint32 event_id = 1;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 4;</code>
+       * <code>uint32 event_id = 1;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 event_id = 4;</code>
+       * <code>uint32 event_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -554,8 +554,8 @@ public final class HomeAvatarSummonFinishRspOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037HomeAvatarSummonFinishRsp.proto\">\n\031Hom" +
-      "eAvatarSummonFinishRsp\022\017\n\007retcode\030\001 \001(\005\022" +
-      "\020\n\010event_id\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
+      "eAvatarSummonFinishRsp\022\017\n\007retcode\030\004 \001(\005\022" +
+      "\020\n\010event_id\030\001 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

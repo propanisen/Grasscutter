@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ExecuteGroupTriggerRsp {
-  string source_name = 10;
-  repeated int32 param_list = 8;
-  int32 retcode = 4;
+  string source_name = 14;
+  repeated int32 param_list = 4;
+  int32 retcode = 12;
 }

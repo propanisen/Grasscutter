@@ -75,13 +75,13 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     boolean getIsQuickOpen();
 
     /**
-     * <code>bool EDEOIILGGJC = 20001;</code>
+     * <code>bool EDEOIILGGJC = 12;</code>
      * @return The eDEOIILGGJC.
      */
     boolean getEDEOIILGGJC();
 
     /**
-     * <code>bool AKNPDDFHEKO = 20002;</code>
+     * <code>bool AKNPDDFHEKO = 13;</code>
      * @return The aKNPDDFHEKO.
      */
     boolean getAKNPDDFHEKO();
@@ -220,10 +220,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return isQuickOpen_;
     }
 
-    public static final int EDEOIILGGJC_FIELD_NUMBER = 20001;
+    public static final int EDEOIILGGJC_FIELD_NUMBER = 12;
     private boolean eDEOIILGGJC_ = false;
     /**
-     * <code>bool EDEOIILGGJC = 20001;</code>
+     * <code>bool EDEOIILGGJC = 12;</code>
      * @return The eDEOIILGGJC.
      */
     @java.lang.Override
@@ -231,10 +231,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       return eDEOIILGGJC_;
     }
 
-    public static final int AKNPDDFHEKO_FIELD_NUMBER = 20002;
+    public static final int AKNPDDFHEKO_FIELD_NUMBER = 13;
     private boolean aKNPDDFHEKO_ = false;
     /**
-     * <code>bool AKNPDDFHEKO = 20002;</code>
+     * <code>bool AKNPDDFHEKO = 13;</code>
      * @return The aKNPDDFHEKO.
      */
     @java.lang.Override
@@ -295,17 +295,17 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       if (isQuickOpen_ != false) {
         output.writeBool(7, isQuickOpen_);
       }
+      if (eDEOIILGGJC_ != false) {
+        output.writeBool(12, eDEOIILGGJC_);
+      }
+      if (aKNPDDFHEKO_ != false) {
+        output.writeBool(13, aKNPDDFHEKO_);
+      }
       if (dungeonEntryConfigId_ != 0) {
         output.writeUInt32(14, dungeonEntryConfigId_);
       }
       if (dungeonEntryId_ != 0) {
         output.writeUInt32(15, dungeonEntryId_);
-      }
-      if (eDEOIILGGJC_ != false) {
-        output.writeBool(20001, eDEOIILGGJC_);
-      }
-      if (aKNPDDFHEKO_ != false) {
-        output.writeBool(20002, aKNPDDFHEKO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -337,6 +337,14 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isQuickOpen_);
       }
+      if (eDEOIILGGJC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, eDEOIILGGJC_);
+      }
+      if (aKNPDDFHEKO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, aKNPDDFHEKO_);
+      }
       if (dungeonEntryConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, dungeonEntryConfigId_);
@@ -344,14 +352,6 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       if (dungeonEntryId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(15, dungeonEntryId_);
-      }
-      if (eDEOIILGGJC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, eDEOIILGGJC_);
-      }
-      if (aKNPDDFHEKO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, aKNPDDFHEKO_);
       }
       return size;
     }
@@ -745,6 +745,16 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000008;
                 break;
               } // case 56
+              case 96: {
+                eDEOIILGGJC_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 104: {
+                aKNPDDFHEKO_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 104
               case 112: {
                 dungeonEntryConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
@@ -755,16 +765,6 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000004;
                 break;
               } // case 120
-              case 160008: {
-                eDEOIILGGJC_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
-              case 160016: {
-                aKNPDDFHEKO_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1051,7 +1051,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private boolean eDEOIILGGJC_ ;
       /**
-       * <code>bool EDEOIILGGJC = 20001;</code>
+       * <code>bool EDEOIILGGJC = 12;</code>
        * @return The eDEOIILGGJC.
        */
       @java.lang.Override
@@ -1059,7 +1059,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return eDEOIILGGJC_;
       }
       /**
-       * <code>bool EDEOIILGGJC = 20001;</code>
+       * <code>bool EDEOIILGGJC = 12;</code>
        * @param value The eDEOIILGGJC to set.
        * @return This builder for chaining.
        */
@@ -1071,7 +1071,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool EDEOIILGGJC = 20001;</code>
+       * <code>bool EDEOIILGGJC = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEDEOIILGGJC() {
@@ -1083,7 +1083,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
 
       private boolean aKNPDDFHEKO_ ;
       /**
-       * <code>bool AKNPDDFHEKO = 20002;</code>
+       * <code>bool AKNPDDFHEKO = 13;</code>
        * @return The aKNPDDFHEKO.
        */
       @java.lang.Override
@@ -1091,7 +1091,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return aKNPDDFHEKO_;
       }
       /**
-       * <code>bool AKNPDDFHEKO = 20002;</code>
+       * <code>bool AKNPDDFHEKO = 13;</code>
        * @param value The aKNPDDFHEKO to set.
        * @return This builder for chaining.
        */
@@ -1103,7 +1103,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool AKNPDDFHEKO = 20002;</code>
+       * <code>bool AKNPDDFHEKO = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAKNPDDFHEKO() {
@@ -1243,14 +1243,14 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033DailyDungeonEntryInfo.proto\032\026DungeonEn" +
-      "tryInfo.proto\"\203\002\n\025DailyDungeonEntryInfo\022" +
+      "tryInfo.proto\"\377\001\n\025DailyDungeonEntryInfo\022" +
       "\023\n\013ODDLACNLJOF\030\001 \003(\r\0227\n\034recommend_dungeo" +
       "n_entry_info\030\003 \001(\0132\021.DungeonEntryInfo\022\030\n" +
       "\020dungeon_entry_id\030\017 \001(\r\022\025\n\ris_quick_open" +
-      "\030\007 \001(\010\022\025\n\013EDEOIILGGJC\030\241\234\001 \001(\010\022\025\n\013AKNPDDF" +
-      "HEKO\030\242\234\001 \001(\010\022\034\n\024recommend_dungeon_id\030\005 \001" +
-      "(\r\022\037\n\027dungeon_entry_config_id\030\016 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\030\007 \001(\010\022\023\n\013EDEOIILGGJC\030\014 \001(\010\022\023\n\013AKNPDDFHE" +
+      "KO\030\r \001(\010\022\034\n\024recommend_dungeon_id\030\005 \001(\r\022\037" +
+      "\n\027dungeon_entry_config_id\030\016 \001(\rB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

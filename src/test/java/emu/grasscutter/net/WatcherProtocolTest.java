@@ -29,9 +29,9 @@ final class WatcherProtocolTest {
     }
 
     @Test
-    void legacyChangeRetainsItsDescriptorButHasNoCurrentRoute() {
+    void aRemovedWatcherIsSentOnTheCurrentRoute() {
         var packet = new PacketWatcherChangeNotify(List.of(), List.of(81005));
-        assertEquals(0, packet.getOpcode());
+        assertEquals(682, packet.getOpcode());
         assertEquals("6203edf804", hex(packet.getData()));
     }
 

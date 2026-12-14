@@ -2,10 +2,6 @@
 
 A private server for the anime game with the emergency food (**7.2.0**), made for playing the story.
 
-> This is a research and preservation project. It is not affiliated with, endorsed by, or
-> connected to HoYoverse / miHoYo in any way, and it is not for commercial use. Never use the
-> credentials of an official account with a private server.
-
 The focus is **the story**: quests, cutscenes and the world should work from the prologue on, and
 progress is kept across sessions. Bugs found while playing are fixed here, with a test for each
 fix where possible.
@@ -20,15 +16,17 @@ fix where possible.
 | ✅ | Login, mail, Paimon menu, reviving | |
 | ✅ | Exploring: waypoints, chests, viewpoints, gliding challenges | |
 | ✅ | Wishes, shops | |
-| ✅ | Adventure Rank, World Level, reward multiplier | Lowering the World Level does not work. |
+| ✅ | Adventure Rank, World Level, reward multiplier | |
 | ✅ | Android 7.2 | Including the game download from the server. |
-| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game parts of Mondstadt and *Caribert*. [Story](docs/story.md) |
+| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game the Mondstadt Prologue. [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
-| 🟡 | Domains | Many newer ones and 12 Artifact, Talent and Weapon domains cannot be entered. |
+| 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 played; the rest not yet tested. |
-| ❌ | Battle Pass, announcements board | |
-| ❔ | Ley Lines, Serenitea Pot, co-op | |
+| 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
+| ❌ | Announcements board | |
+| 🟡 | Serenitea Pot | It can be entered; furniture is not tested yet. |
+| ❔ | Ley Lines, co-op | |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).
@@ -100,7 +98,7 @@ service and updating are in [docs/setup.md](docs/setup.md).
 ## Documentation
 
 - [docs/status.md](docs/status.md): what works and what does not, in detail.
-- [docs/story.md](docs/story.md): story progress, the automatic story walk, known data gaps.
+- [docs/story.md](docs/story.md): how far the story gets, and known problems.
 - [docs/storywalk-archon.md](docs/storywalk-archon.md), [storywalk-story.md](docs/storywalk-story.md),
   [storywalk-world.md](docs/storywalk-world.md): every quest with every step id as the story walk
   played it, and where it stops.
@@ -166,3 +164,7 @@ continues work by [capyb2222](https://github.com/capyb2222/animegamepatch),
 
 The import commit at the root of this repository credits by name the authors whose work it carries.
 
+---
+
+Unofficial fan project, not affiliated with HoYoverse. Never use the login of your official account
+on a private server.

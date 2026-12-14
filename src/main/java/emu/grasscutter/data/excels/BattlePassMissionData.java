@@ -39,7 +39,7 @@ public class BattlePassMissionData extends GameResource {
     }
 
     public boolean isValidRefreshType() {
-        return isCycleRefresh() || getScheduleId() == SafeBattlePassSchedule.SCHEDULE_ID;
+        return isCycleRefresh() || getScheduleId() == SafeBattlePassSchedule.getScheduleId();
     }
 
     @Override

@@ -31,36 +31,36 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 14;</code>
      * @return The sourceName.
      */
     java.lang.String getSourceName();
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 14;</code>
      * @return The bytes for sourceName.
      */
     com.google.protobuf.ByteString
         getSourceNameBytes();
 
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @return A list containing the paramList.
      */
     java.util.List<java.lang.Integer> getParamListList();
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @return The count of paramList.
      */
     int getParamListCount();
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
     int getParamList(int index);
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -109,11 +109,11 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ExecuteGroupTriggerRspOuterClass.ExecuteGroupTriggerRsp.class, emu.grasscutter.net.proto.ExecuteGroupTriggerRspOuterClass.ExecuteGroupTriggerRsp.Builder.class);
     }
 
-    public static final int SOURCE_NAME_FIELD_NUMBER = 10;
+    public static final int SOURCE_NAME_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sourceName_ = "";
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 14;</code>
      * @return The sourceName.
      */
     @java.lang.Override
@@ -130,7 +130,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 14;</code>
      * @return The bytes for sourceName.
      */
     @java.lang.Override
@@ -148,12 +148,12 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 8;
+    public static final int PARAM_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList paramList_ =
         emptyIntList();
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @return A list containing the paramList.
      */
     @java.lang.Override
@@ -162,14 +162,14 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
       return paramList_;
     }
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @return The count of paramList.
      */
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated int32 param_list = 8;</code>
+     * <code>repeated int32 param_list = 4;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -178,10 +178,10 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
     }
     private int paramListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -204,27 +204,23 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
       if (getParamListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(paramListMemoizedSerializedSize);
       }
       for (int i = 0; i < paramList_.size(); i++) {
         output.writeInt32NoTag(paramList_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sourceName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 10, sourceName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 14, sourceName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < paramList_.size(); i++) {
@@ -239,8 +235,12 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         }
         paramListMemoizedSerializedSize = dataSize;
       }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sourceName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, sourceName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, sourceName_);
       }
       return size;
     }
@@ -526,17 +526,12 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 64: {
                 int v = input.readInt32();
                 ensureParamListIsMutable();
                 paramList_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureParamListIsMutable();
@@ -545,12 +540,17 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
-              case 82: {
+              } // case 34
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 114: {
                 sourceName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -570,7 +570,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
 
       private java.lang.Object sourceName_ = "";
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 14;</code>
        * @return The sourceName.
        */
       public java.lang.String getSourceName() {
@@ -586,7 +586,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 14;</code>
        * @return The bytes for sourceName.
        */
       public com.google.protobuf.ByteString
@@ -603,7 +603,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 14;</code>
        * @param value The sourceName to set.
        * @return This builder for chaining.
        */
@@ -616,7 +616,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceName() {
@@ -626,7 +626,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 14;</code>
        * @param value The bytes for sourceName to set.
        * @return This builder for chaining.
        */
@@ -648,7 +648,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @return A list containing the paramList.
        */
       public java.util.List<java.lang.Integer>
@@ -657,14 +657,14 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return paramList_;
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @return The count of paramList.
        */
       public int getParamListCount() {
         return paramList_.size();
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @param index The index of the element to return.
        * @return The paramList at the given index.
        */
@@ -672,7 +672,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return paramList_.getInt(index);
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The paramList to set.
        * @return This builder for chaining.
@@ -687,7 +687,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @param value The paramList to add.
        * @return This builder for chaining.
        */
@@ -700,7 +700,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @param values The paramList to add.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 param_list = 8;</code>
+       * <code>repeated int32 param_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
@@ -726,7 +726,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -734,7 +734,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -746,7 +746,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -822,8 +822,8 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ExecuteGroupTriggerRsp.proto\"R\n\026Execut" +
-      "eGroupTriggerRsp\022\023\n\013source_name\030\n \001(\t\022\022\n" +
-      "\nparam_list\030\010 \003(\005\022\017\n\007retcode\030\004 \001(\005B\033\n\031em" +
+      "eGroupTriggerRsp\022\023\n\013source_name\030\016 \001(\t\022\022\n" +
+      "\nparam_list\030\004 \003(\005\022\017\n\007retcode\030\014 \001(\005B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

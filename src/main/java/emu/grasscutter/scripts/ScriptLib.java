@@ -2275,10 +2275,13 @@ public class ScriptLib {
 
         logger.debug("[LUA] Call UnfreezeGroupLimit with {}", dungeonEntryId);
 
+        // A puzzle opened a domain entry ("groupLimit" in the scene points). Record the entry as
+        // unlocked, so the login sends the notify again, and tell the client to open it now.
         var scene = sceneScriptManager.get().getScene();
-        scene.getPlayers()
-                .get(0)
-                .sendPacket(new PacketUnfreezeGroupLimitNotify(dungeonEntryId, scene.getId()));
+        for (var player : scene.getPlayers()) {
+            player.getProgressManager().unlockTransPoint(scene.getId(), dungeonEntryId, false);
+            player.sendPacket(new PacketUnfreezeGroupLimitNotify(dungeonEntryId, scene.getId()));
+        }
 
         return 0;
     }

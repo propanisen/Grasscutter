@@ -543,10 +543,29 @@ public final class DomainStatueDropService {
     private static int resolveWeeklyBossRoot(
             Player player, DungeonData dungeonData, RewardPreviewData preview) {
         if (preview == null) return 0;
-        var roots =
-                player.getServer()
-                        .getDropSystem()
-                        .weeklyBossRewardRoots(dungeonData.getShowLevel());
+        var drops = player.getServer().getDropSystem();
+        var roots = drops.weeklyBossRewardRoots(dungeonData.getShowLevel());
+        int root = matchWeeklyRoot(roots, preview.getAdvertisedItemIds());
+        if (root <= 0) {
+            // The lowest difficulties (Dvalin 2020 to 2022, level 40 to 60) advertise only the
+            // shared Dream Solvent, which every boss's root at that level also holds. A sibling
+            // row of the same domain advertises the boss's own materials: match that one, and
+            // take the same boss's root at this level.
+            String tag = siblingWeeklyBossTag(drops, dungeonData);
+            if (tag != null && roots.containsKey(tag)) root = roots.get(tag);
+        }
+        if (root <= 0) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "StatueDrop: no uniquely verified weekly boss root dungeon={} level={}",
+                            dungeonData.getId(),
+                            dungeonData.getShowLevel());
+        }
+        return root;
+    }
+
+    private static int matchWeeklyRoot(
+            java.util.Map<String, Integer> roots, java.util.Set<Integer> advertised) {
         var graph = GameData.getDropTableDataMap();
         var candidateLeaves = new java.util.HashMap<Integer, java.util.Set<Integer>>();
         for (int root : roots.values()) {
@@ -567,17 +586,36 @@ public final class DomainStatueDropService {
                                         .toList();
                             }));
         }
-        int root =
-                WeeklyBossDropResolver.matchRoot(
-                        roots, candidateLeaves, preview.getAdvertisedItemIds());
-        if (root <= 0) {
-            Grasscutter.getLogger()
-                    .warn(
-                            "StatueDrop: no uniquely verified weekly boss root dungeon={} level={}",
-                            dungeonData.getId(),
-                            dungeonData.getShowLevel());
+        return WeeklyBossDropResolver.matchRoot(roots, candidateLeaves, advertised);
+    }
+
+    /** The ChestDrop tag of the boss, matched through a sibling row of the same domain. */
+    private static String siblingWeeklyBossTag(
+            emu.grasscutter.game.drop.DropSystem drops, DungeonData dungeonData) {
+        var all = GameData.getDungeonDataMap();
+        if (all == null) return null;
+        String found = null;
+        for (var sibling : all.values()) {
+            if (sibling == null
+                    || sibling.getId() == dungeonData.getId()
+                    || sibling.getSceneId() != dungeonData.getSceneId()
+                    || sibling.getType() != dungeonData.getType()
+                    || sibling.getSubType() != dungeonData.getSubType()) continue;
+            var preview = sibling.getRewardPreviewData();
+            if (preview == null && sibling.getPassRewardPreviewID() > 0) {
+                preview = GameData.getRewardPreviewDataMap().get(sibling.getPassRewardPreviewID());
+            }
+            if (preview == null) continue;
+            var roots = drops.weeklyBossRewardRoots(sibling.getShowLevel());
+            int root = matchWeeklyRoot(roots, preview.getAdvertisedItemIds());
+            if (root <= 0) continue;
+            for (var entry : roots.entrySet()) {
+                if (entry.getValue() != root) continue;
+                if (found != null && !found.equals(entry.getKey())) return null;
+                found = entry.getKey();
+            }
         }
-        return root;
+        return found;
     }
 
     private static List<GameItem> rollStatueDropTable(

@@ -31,25 +31,25 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 apply_uid = 4;</code>
+     * <code>uint32 apply_uid = 9;</code>
      * @return The applyUid.
      */
     int getApplyUid();
 
     /**
-     * <code>bool is_agreed = 12;</code>
+     * <code>bool is_agreed = 2;</code>
      * @return The isAgreed.
      */
     boolean getIsAgreed();
 
     /**
-     * <code>uint32 param = 15;</code>
+     * <code>uint32 param = 12;</code>
      * @return The param.
      */
     int getParam();
@@ -96,10 +96,10 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
               emu.grasscutter.net.proto.PlayerApplyEnterHomeResultRspOuterClass.PlayerApplyEnterHomeResultRsp.class, emu.grasscutter.net.proto.PlayerApplyEnterHomeResultRspOuterClass.PlayerApplyEnterHomeResultRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -107,10 +107,10 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
       return retcode_;
     }
 
-    public static final int APPLY_UID_FIELD_NUMBER = 4;
+    public static final int APPLY_UID_FIELD_NUMBER = 9;
     private int applyUid_ = 0;
     /**
-     * <code>uint32 apply_uid = 4;</code>
+     * <code>uint32 apply_uid = 9;</code>
      * @return The applyUid.
      */
     @java.lang.Override
@@ -118,10 +118,10 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
       return applyUid_;
     }
 
-    public static final int IS_AGREED_FIELD_NUMBER = 12;
+    public static final int IS_AGREED_FIELD_NUMBER = 2;
     private boolean isAgreed_ = false;
     /**
-     * <code>bool is_agreed = 12;</code>
+     * <code>bool is_agreed = 2;</code>
      * @return The isAgreed.
      */
     @java.lang.Override
@@ -129,10 +129,10 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
       return isAgreed_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 15;
+    public static final int PARAM_FIELD_NUMBER = 12;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 15;</code>
+     * <code>uint32 param = 12;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -154,37 +154,37 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (isAgreed_ != false) {
+        output.writeBool(2, isAgreed_);
+      }
       if (applyUid_ != 0) {
-        output.writeUInt32(4, applyUid_);
+        output.writeUInt32(9, applyUid_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
-      }
-      if (isAgreed_ != false) {
-        output.writeBool(12, isAgreed_);
+        output.writeInt32(11, retcode_);
       }
       if (param_ != 0) {
-        output.writeUInt32(15, param_);
+        output.writeUInt32(12, param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isAgreed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, isAgreed_);
+      }
       if (applyUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, applyUid_);
+          .computeUInt32Size(9, applyUid_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
-      }
-      if (isAgreed_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isAgreed_);
+          .computeInt32Size(11, retcode_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, param_);
+          .computeUInt32Size(12, param_);
       }
       return size;
     }
@@ -468,26 +468,26 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 32: {
-                applyUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 40: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 96: {
+              case 16: {
                 isAgreed_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
-              case 120: {
+              } // case 16
+              case 72: {
+                applyUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
+              case 96: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +507,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -515,7 +515,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -527,7 +527,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -539,7 +539,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
 
       private int applyUid_ ;
       /**
-       * <code>uint32 apply_uid = 4;</code>
+       * <code>uint32 apply_uid = 9;</code>
        * @return The applyUid.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return applyUid_;
       }
       /**
-       * <code>uint32 apply_uid = 4;</code>
+       * <code>uint32 apply_uid = 9;</code>
        * @param value The applyUid to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 apply_uid = 4;</code>
+       * <code>uint32 apply_uid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyUid() {
@@ -571,7 +571,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
 
       private boolean isAgreed_ ;
       /**
-       * <code>bool is_agreed = 12;</code>
+       * <code>bool is_agreed = 2;</code>
        * @return The isAgreed.
        */
       @java.lang.Override
@@ -579,7 +579,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return isAgreed_;
       }
       /**
-       * <code>bool is_agreed = 12;</code>
+       * <code>bool is_agreed = 2;</code>
        * @param value The isAgreed to set.
        * @return This builder for chaining.
        */
@@ -591,7 +591,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>bool is_agreed = 12;</code>
+       * <code>bool is_agreed = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAgreed() {
@@ -603,7 +603,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
 
       private int param_ ;
       /**
-       * <code>uint32 param = 15;</code>
+       * <code>uint32 param = 12;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -611,7 +611,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return param_;
       }
       /**
-       * <code>uint32 param = 15;</code>
+       * <code>uint32 param = 12;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -623,7 +623,7 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 param = 15;</code>
+       * <code>uint32 param = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -700,8 +700,8 @@ public final class PlayerApplyEnterHomeResultRspOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#PlayerApplyEnterHomeResultRsp.proto\"e\n" +
       "\035PlayerApplyEnterHomeResultRsp\022\017\n\007retcod" +
-      "e\030\005 \001(\005\022\021\n\tapply_uid\030\004 \001(\r\022\021\n\tis_agreed\030" +
-      "\014 \001(\010\022\r\n\005param\030\017 \001(\rB\033\n\031emu.grasscutter." +
+      "e\030\013 \001(\005\022\021\n\tapply_uid\030\t \001(\r\022\021\n\tis_agreed\030" +
+      "\002 \001(\010\022\r\n\005param\030\014 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

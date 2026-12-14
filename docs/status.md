@@ -46,7 +46,7 @@ Last updated: 2026-12-14.
 
 | | Part | Notes |
 | --- | --- | --- |
-| 🟡 | Archon Quests | The Mondstadt Prologue is played to the end. |
+| 🟡 | Archon Quests | The Mondstadt Prologue and the first Liyue quest are played to the end. |
 | 🟡 | Story Quests | Several finished, see [story.md](story.md#played-in-the-game). |
 | 🟡 | World quests | Some finished; 345 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |

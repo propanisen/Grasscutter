@@ -18,7 +18,7 @@ fix where possible.
 | ✅ | Wishes, shops | |
 | ✅ | Adventure Rank, World Level, reward multiplier | |
 | ✅ | Android 7.2 | Including the game download from the server. |
-| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game the Mondstadt Prologue. [Story](docs/story.md) |
+| 🟡 | Story | Server-side through Natlan, Nod-Krai Act V and Snezhnaya; in the game up to *Rite of Descension* (Liyue). [Story](docs/story.md) |
 | 🟡 | Achievements | Only some kinds are granted. |
 | 🟡 | Domains | Many newer ones are not playable, among them 124 of the 300 Artifact, Talent and Weapon levels. Dvalin works. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels. |

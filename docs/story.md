@@ -6,13 +6,14 @@ automatic story walk on the server. The overview of all other parts of the game 
 
 ## Played in the game
 
-Last updated: 2026-12-13.
+Last updated: 2026-12-14.
 
-The game is being played from a new account. Progress so far: **Adventure Rank 46, the Prologue
+The game is being played from a new account. Progress so far: **Adventure Rank 50, the Prologue
 (Mondstadt) finished.** Logging out and back in continues where it stopped.
 
-Main story played up to: **When the Wind Dies Down**, the end of Prologue Act III (read from
-the server's database on 2026-12-13), including the seals in Stormterror's Lair and the fight
+<!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
+Main story works up to: **When the Wind Dies Down**, the end of Prologue Act III (read from
+the server's database on 2026-12-14), including the seals in Stormterror's Lair and the fight
 against Dvalin (see "Still open" for the known bugs there). "Chasing Shadows" was played to the end, including the chest
 with the key. Story Quests and side quests finished on the same account: Kaeya's Troubles,
 Mystery of the Arcadian Ruins, Kaeya's Gain, License to Glide, Glide With the Wind, They Call Him
@@ -52,7 +53,9 @@ Still open:
   weak spot does not work (seen 2026-12-13). The client reports the climb modifier, but the
   server numbers Dvalin's abilities differently from the client, does not find the modifier and
   never places the climb collider (gadget 42901069). Workaround: hit the weak spot with an aimed
-  shot from a bow, for example with the trial Venti of this fight (tested 2026-12-13).
+  shot from a bow, for example with the trial Venti of this fight (tested 2026-12-13). In the weekly
+  boss domain of Dvalin, climbing onto him works (tested 2026-12-13); whether the story fight is
+  meant to allow climbing at all is not checked.
 
 - *Caribert*, *Destined Encounter* (tested 2026-12-11 on a test account set up with
   `quest chapters`): the act shows up in the quest log after Sumeru Act V and its first steps

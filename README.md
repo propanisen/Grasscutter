@@ -1,6 +1,6 @@
 # Grasscutter 7.2.0
 
-A private server for Genshin Impact **7.2.0**, made for playing the story.
+A private server for a certain open-world anime game (**7.2.0**), made for playing the story.
 
 > This is a research and preservation project. It is not affiliated with, endorsed by, or
 > connected to HoYoverse / miHoYo in any way, and it is not for commercial use. Never use the
@@ -58,8 +58,8 @@ button: through Proton on Linux, directly on Windows.
 
 On Windows there are two ways:
 
-- **GCLauncher** (installer `GCLauncher-Setup-x64.exe` or the portable exe, new in 0.8.0, not
-  yet tested on a real Windows PC). If the game is in a folder like `C:\Program Files`, it offers to copy the game to a folder
+- **GCLauncher** (installer `GCLauncher-Setup-x64.exe` or the portable exe, new in 0.8.0, tested on a real
+  Windows PC with a server on another machine). If the game is in a folder like `C:\Program Files`, it offers to copy the game to a folder
   of your own, or asks for admin rights at every game start.
 - **The client patch alone:** put
   [hk4e-patch-universal](https://github.com/propanisen/hk4e-patch-universal) into the game

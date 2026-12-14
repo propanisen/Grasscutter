@@ -1,6 +1,6 @@
 # Grasscutter 7.2.0
 
-A private server for a certain open-world anime game (**7.2.0**), made for playing the story.
+A private server for the anime game with the emergency food (**7.2.0**), made for playing the story.
 
 > This is a research and preservation project. It is not affiliated with, endorsed by, or
 > connected to HoYoverse / miHoYo in any way, and it is not for commercial use. Never use the

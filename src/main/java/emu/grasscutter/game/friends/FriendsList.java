@@ -240,11 +240,15 @@ public class FriendsList extends BasePlayerManager {
     void loadFriendships(List<Friendship> friendships) {
         friendships.forEach(this::loadFriendFromDatabase);
         this.loaded = true;
-        this.pendingFriends.values().stream()
+        // Requests that came in while offline go out with the friend list, which the client asks
+        // for once it is ready. Pushed here, during login, the request crashed the Android client.
+    }
+
+    /** Requests other players sent to this one, still waiting for an answer. */
+    public synchronized List<Friendship> getIncomingRequests() {
+        return this.pendingFriends.values().stream()
                 .filter(friendship -> friendship.getAskerId() != player.getUid())
-                .findFirst()
-                .ifPresent(
-                        friendship -> player.sendPacket(new PacketAskAddFriendNotify(friendship)));
+                .toList();
     }
 
     private void loadFriendFromDatabase(Friendship friendship) {

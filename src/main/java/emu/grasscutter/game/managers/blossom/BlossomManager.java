@@ -1134,6 +1134,8 @@ public class BlossomManager {
                             player.getProperty(
                                     emu.grasscutter.game.props.PlayerProperty.PROP_PLAYER_RESIN),
                             rolled);
+            emu.grasscutter.game.achievement.AchievementStateSync.onBlossomClaimed(
+                    player, type.refreshTypeId());
             return items;
         }
     }

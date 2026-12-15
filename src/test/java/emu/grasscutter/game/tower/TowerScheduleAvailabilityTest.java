@@ -301,6 +301,31 @@ public final class TowerScheduleAvailabilityTest {
         assertEquals(false, isPlayable.invoke(system, empty));
     }
 
+    @Test
+    void rotatingServesOnlyRotationsWithScripts() throws Exception {
+        var empty =
+                JsonUtils.decode(
+                        "{\"scheduleId\":46,\"entranceFloorId\":[1001,1002,1003,1004,1005,1006,1007,1008]}",
+                        TowerScheduleData.class);
+        empty.onLoad();
+        var system = system(schedule("schedules"));
+        GameData.getTowerScheduleDataMap().put(empty.getId(), empty);
+        @SuppressWarnings("unchecked")
+        var scenes = (Map<Integer, Boolean>) field(TowerSystem.class, "scriptedScenes").get(system);
+        for (int index = 1; index <= 12; index++) scenes.put(5000 + index, true);
+        GAME_OPTIONS.tower.scheduleId = 0;
+        GAME_OPTIONS.tower.rotate = true;
+        int originalPool = GAME_OPTIONS.tower.rotationPool;
+        try {
+            for (int pool : new int[] {0, 1, 12}) {
+                GAME_OPTIONS.tower.rotationPool = pool;
+                assertEquals(45, system.getCurrentTowerScheduleData().getScheduleId());
+            }
+        } finally {
+            GAME_OPTIONS.tower.rotationPool = originalPool;
+        }
+    }
+
     private static TowerScheduleData schedule(String key) {
         var data =
                 JsonUtils.decode(

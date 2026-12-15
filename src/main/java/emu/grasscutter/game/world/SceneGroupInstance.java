@@ -23,6 +23,9 @@ public final class SceneGroupInstance {
     // Explicit Lua gadget removal must survive later group loads. Ordinary
     // combat kills retain their pre-existing oneoff/persistent spawn policy.
     private Set<Integer> scriptDestroyedGadgets = new HashSet<>();
+    // Persistent gadgets Lua created on its own (CreateGadget), outside any suite: the beams over
+    // the solved crane statues in 133103010. They come back when the group loads again.
+    private Set<Integer> scriptCreatedGadgets = new HashSet<>();
     private boolean isCached;
 
     @Getter private Map<Integer, Integer> cachedGadgetStates;
@@ -102,6 +105,24 @@ public final class SceneGroupInstance {
         if (configId <= 0) return false;
         if (scriptDestroyedGadgets == null) scriptDestroyedGadgets = new HashSet<>();
         return scriptDestroyedGadgets.add(configId);
+    }
+
+    /** Remember a persistent gadget Lua created, so the next group load brings it back. */
+    public synchronized boolean markScriptGadgetCreated(int configId) {
+        if (configId <= 0) return false;
+        if (scriptCreatedGadgets == null) scriptCreatedGadgets = new HashSet<>();
+        return scriptCreatedGadgets.add(configId);
+    }
+
+    public synchronized Set<Integer> getScriptCreatedGadgets() {
+        return scriptCreatedGadgets == null ? Set.of() : Set.copyOf(scriptCreatedGadgets);
+    }
+
+    /** A refresh starts the group over, so gadgets created in the run before are not restored. */
+    public synchronized boolean forgetScriptCreatedGadgets() {
+        if (scriptCreatedGadgets == null || scriptCreatedGadgets.isEmpty()) return false;
+        scriptCreatedGadgets.clear();
+        return true;
     }
 
     /** Consumption is distinct from combat death: opened chests must never respawn. */

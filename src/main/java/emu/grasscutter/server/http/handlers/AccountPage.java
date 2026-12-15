@@ -20,8 +20,10 @@ final class AccountPage {
                 margin: 0; background: #ece5d8; color: #3b4255;
                 font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
               }
-              /* Room below the form, so a field can scroll up above the on-screen keyboard. */
-              main { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem 70vh; }
+              main { max-width: 34rem; margin: 0 auto; padding: 1rem; }
+              /* On a touch screen: room below the form, so a field can scroll up above the
+                 on-screen keyboard. */
+              @media (hover: none) and (pointer: coarse) { main { padding-bottom: 70vh; } }
               .tabs { display: flex; gap: 0.5rem; margin-bottom: 0.8rem; }
               .tabs button {
                 flex: 1; margin: 0; padding: 0.55rem; font-size: 1rem; font-weight: 600;
@@ -486,10 +488,9 @@ final class AccountPage {
                 NETWORK: "Server tidak dapat dijangkau."
               }
             };
-            // Language: the game's ?lang= first, then the browser's, then English.
+            // Language: ?lang= from the game or the launcher, else English. Not the browser's.
             function pickLanguage() {
-              const wanted = [new URLSearchParams(location.search).get("lang"), ...(navigator.languages || []),
-                              navigator.language];
+              const wanted = [new URLSearchParams(location.search).get("lang")];
               for (const raw of wanted) {
                 if (!raw) continue;
                 const l = raw.toLowerCase().replace("_", "-");
@@ -517,8 +518,11 @@ final class AccountPage {
             // The Android login window opens this page with #/...forgot... or #/...register...
             show(/forgot|password/i.test(location.hash) ? "password" : "register");
             // On a phone the keyboard covers the lower half: move the field to the top.
-            document.querySelectorAll("input").forEach(i => i.addEventListener("focus", () =>
-              setTimeout(() => i.scrollIntoView({ block: "start", behavior: "smooth" }), 300)));
+            // Only on touch screens; with a mouse the page jumped on every click.
+            if (matchMedia("(hover: none) and (pointer: coarse)").matches) {
+              document.querySelectorAll("input").forEach(i => i.addEventListener("focus", () =>
+                setTimeout(() => i.scrollIntoView({ block: "start", behavior: "smooth" }), 300)));
+            }
             for (const form of document.querySelectorAll("form")) {
               form.addEventListener("submit", async ev => {
                 ev.preventDefault();

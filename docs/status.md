@@ -13,7 +13,7 @@ quests, see [story.md](story.md). What changed when is in the [changelog](../CHA
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-14.
+Last updated: 2026-12-15.
 
 ## Account and menus
 
@@ -63,7 +63,8 @@ Last updated: 2026-12-14.
 | ✅ | Gliding challenges with rings | |
 | ✅ | Knights of Favonius headquarters | Can be entered; maybe not yet early in the story. |
 | 🟡 | Oculi | Collecting and offering work in Mondstadt. |
-| 🟡 | World puzzles | Liyue crane statues (Jueyun Karst) work; 44 more device kinds not yet tested. |
+| 🟡 | World puzzles | Liyue crane statues (Jueyun Karst) work, with their light beams; 44 more device kinds not yet tested. |
+| ❔ | Open-world groups from Open-Shen-Resources | About 6,900, see the [changelog](../CHANGELOG.md). |
 | ❔ | Map fog, the Chasm underground map | |
 | ❔ | Phlogiston in Natlan | |
 
@@ -76,8 +77,8 @@ the map follows is not tested yet.
 | --- | --- | --- |
 | ✅ | Lowering the World Level in the menu | There is no waiting time. |
 | ✅ | Reward multiplier | `rates.rewards`, see [setup.md](setup.md#rewards). |
-| 🟡 | Adventure Rank, World Level | The Ascension Quest domains are not tested yet. |
-| 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. |
+| 🟡 | Adventure Rank, World Level | The first Ascension Quest is finished; the later ones are not tested yet. |
+| 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. Ley Line blossoms and the Mondstadt/Liyue chest counts are fixed but not yet tested. |
 | ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. |
 | ❌ | City reputation | No levels, requests or bounties. The chat says so. |
 | ❔ | Adventurer Handbook | The domain list works, the rest is not tested. |
@@ -108,7 +109,7 @@ the map follows is not tested yet.
 | 🟡 | Domains | See below. |
 | 🟡 | Spiral Abyss | Floor 1, chamber 1 cleared. The rest is not tested yet. |
 | 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels, tasks or rewards. |
-| ❔ | Ley Line Outcrops | |
+| ✅ | Ley Line Outcrops | Both kinds give their rewards. Resin is only taken with `resinUsage` on. |
 | ❔ | Stygian Onslaught | |
 | 🟡 | Serenitea Pot | Choosing a realm and entering work; placing furniture is not tested yet. |
 | ❔ | Imaginarium Theater | |
@@ -120,6 +121,7 @@ the map follows is not tested yet.
 - Of the 300 Artifact, Talent and Weapon levels, 124 are not playable: 28 cannot be entered, 96
   open but have no starter key.
 - Domains opened by a puzzle work. Most others with scripts are not tested yet.
+- A domain in the Chasm scene 1024 gave its reward, but the exit portal did not appear.
 - The numbers are explained in
   [dev/quest-data-gaps.md](dev/quest-data-gaps.md#missing-scene-scripts).
 
@@ -127,5 +129,12 @@ the map follows is not tested yet.
 
 | | Part | Notes |
 | --- | --- | --- |
-| ❔ | Co-Op Mode, friends | |
+| 🟡 | Co-Op Mode, friends | See below. |
 | ❔ | Chat | Commands work (`/` or `!` in front). `/gm help` lists them. |
+
+**Co-Op Mode** (PC and Android together):
+- Joining a friend's world and walking around together works.
+- Domains together do not work: the co-op domain lobby is missing.
+- After the guest leaves, the host stays in co-op mode. "Disband" does nothing; log in again.
+- Friend requests to an offline player now come with the friend list (fixed, not yet tested).
+- Once, the first Android login right after a server restart dropped; the next one worked.

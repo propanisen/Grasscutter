@@ -35,4 +35,25 @@ final class SceneGroupScriptGadgetDeathTest {
         assertTrue(group.markScriptGadgetDestroyed(1));
         assertTrue(group.isScriptGadgetDestroyed(1));
     }
+
+    @Test
+    void scriptCreatedGadgetsAreRememberedUntilTheGroupRefreshes() throws Exception {
+        var group = new SceneGroupInstance();
+        // Documents saved before the field existed come back with it unset.
+        var field = SceneGroupInstance.class.getDeclaredField("scriptCreatedGadgets");
+        field.setAccessible(true);
+        field.set(group, null);
+        assertTrue(group.getScriptCreatedGadgets().isEmpty());
+        assertFalse(group.forgetScriptCreatedGadgets());
+
+        // The beams over two solved crane statues of 133103010.
+        assertTrue(group.markScriptGadgetCreated(10042));
+        assertTrue(group.markScriptGadgetCreated(10044));
+        assertFalse(group.markScriptGadgetCreated(10042));
+        assertFalse(group.markScriptGadgetCreated(0));
+        assertEquals(java.util.Set.of(10042, 10044), group.getScriptCreatedGadgets());
+
+        assertTrue(group.forgetScriptCreatedGadgets());
+        assertTrue(group.getScriptCreatedGadgets().isEmpty());
+    }
 }

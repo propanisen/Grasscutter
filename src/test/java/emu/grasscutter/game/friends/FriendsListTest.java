@@ -8,12 +8,13 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.systems.TestPlayers.TestPlayer;
-import emu.grasscutter.net.proto.AskAddFriendNotifyOuterClass.AskAddFriendNotify;
+import emu.grasscutter.net.proto.GetPlayerFriendListRspOuterClass.GetPlayerFriendListRsp;
 import emu.grasscutter.net.proto.AskAddFriendRspOuterClass.AskAddFriendRsp;
 import emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType;
 import emu.grasscutter.net.proto.DealAddFriendRspOuterClass.DealAddFriendRsp;
 import emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.server.packet.send.PacketGetPlayerFriendListRsp;
 import java.util.List;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -124,8 +125,7 @@ final class FriendsListTest {
     }
 
     @Test
-    void loadingPendingRequestsNotifiesAnIncomingRequestEvenIfAnOutgoingOneLoadsFirst()
-            throws Exception {
+    void anIncomingRequestWaitsForTheFriendListInsteadOfAPushAtLogin() throws Exception {
         var server = TestPlayers.server();
         var player = new TestPlayer(server, 710001);
         var outgoingTarget = new TestPlayer(server, 710002);
@@ -136,9 +136,14 @@ final class FriendsListTest {
         player.getFriendsList().loadFriendships(List.of(outgoing, incoming));
 
         assertEquals(2, player.getFriendsList().getPendingFriends().size());
-        assertEquals(1, player.sent.size());
-        var notify = AskAddFriendNotify.parseFrom(player.sent.getFirst().getData());
-        assertEquals(incomingSender.getUid(), notify.getTargetUid());
+        // A push during login crashed the Android client.
+        assertTrue(player.sent.isEmpty());
+        var list =
+                GetPlayerFriendListRsp.parseFrom(
+                        new PacketGetPlayerFriendListRsp(player).getData());
+        assertEquals(
+                List.of(incomingSender.getUid()),
+                list.getAskFriendListList().stream().map(FriendBrief::getUid).toList());
     }
 
     @Test

@@ -26,7 +26,8 @@ fix where possible.
 | 🟡 | Battle Pass | Rewards and the daily login mission work; many missions do not count yet. |
 | ❌ | Announcements board | |
 | 🟡 | Serenitea Pot | It can be entered; furniture is not tested yet. |
-| ❔ | Ley Lines, co-op | |
+| ✅ | Ley Line Outcrops | |
+| 🟡 | Co-op | Walking together works; domains together do not. |
 
 ✅ works, played in the game · 🟡 in part · ❌ does not work · ❔ not tested yet.
 Why, since when and what exactly: [docs/status.md](docs/status.md).

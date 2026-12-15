@@ -188,6 +188,47 @@ final class SceneScriptLifecycleTest {
         assertEquals("401", String.valueOf(bindings.get("state")));
     }
 
+    @Test
+    void aRefreshDropsTheTriggersOfSuitesAddedSinceTheLastOne() throws Exception {
+        // As the torch rows of 201052009: each lit torch adds a suite with a "wrong torch"
+        // trigger, and the next round starts with RefreshGroup to suite 1.
+        var group = group();
+        group.variables = List.of();
+        var start = suite(trigger(1, "START"));
+        var wrong = suite(trigger(2, "WRONG_TORCH"));
+        group.suites = new ArrayList<>(List.of(start, wrong));
+        var instance = new SceneGroupInstance(group, player);
+        var manager = new SceneScriptManager(scene);
+
+        manager.refreshGroup(instance, 1, false);
+        manager.addExtraGroupSuite(instance, wrong);
+        assertEquals(2, manager.getTriggersByEvent(EventType.EVENT_GADGET_STATE_CHANGE).size());
+
+        manager.refreshGroup(instance, 1, false);
+
+        var left = manager.getTriggersByEvent(EventType.EVENT_GADGET_STATE_CHANGE);
+        assertEquals(Set.of(start.sceneTriggers.get(0)), Set.copyOf(left));
+    }
+
+    private static SceneSuite suite(SceneTrigger trigger) {
+        var suite = new SceneSuite();
+        suite.sceneTriggers = List.of(trigger);
+        return suite;
+    }
+
+    private static SceneTrigger trigger(int configId, String name) {
+        var trigger = new SceneTrigger();
+        trigger.setName(name);
+        trigger.setConfig_id(configId);
+        trigger.setEvent(EventType.EVENT_GADGET_STATE_CHANGE);
+        trigger.setTrigger_count(0);
+        trigger.setSource("");
+        trigger.setCondition("");
+        trigger.setAction("");
+        trigger.currentGroup = group();
+        return trigger;
+    }
+
     private static SceneTrigger optionTrigger(
             SceneGroup group, int configId, String condition, String action) {
         var trigger = new SceneTrigger();

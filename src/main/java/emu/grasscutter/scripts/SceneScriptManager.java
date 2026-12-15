@@ -93,6 +93,9 @@ public class SceneScriptManager {
     /** blockid - loaded groupSet */
     private final Map<Integer, Set<SceneGroup>> loadedGroupSetPerBlock;
 
+    /** Suites AddExtraGroupSuite switched on per group, until the next refresh of the group. */
+    private final Map<Integer, Set<SceneSuite>> extraSuites = new ConcurrentHashMap<>();
+
     private static final Int2ObjectMap<List<Grid>> groupGridsCache =
             Int2ObjectMaps.synchronize(
                     new Int2ObjectOpenHashMap<>()); // scenes init on their own threads
@@ -300,10 +303,32 @@ public class SceneScriptManager {
             // without resetting variables or refresh timestamps. Keep the loader's
             // existing refresh notification so scripts can initialize their runtime hooks.
             addGroupSuite(instance, group.getSuiteByIndex(savedSuite));
+            restoreScriptCreatedGadgets(instance);
             callEvent(new ScriptArgs(instance.getGroupId(), EventType.EVENT_GROUP_REFRESH));
             return savedSuite;
         }
         return refreshGroup(instance, overrideSuite, false);
+    }
+
+    /** Bring back the persistent gadgets Lua created before the group was unloaded. */
+    void restoreScriptCreatedGadgets(SceneGroupInstance instance) {
+        var group = instance.getLuaGroup();
+        if (group == null || group.gadgets == null) return;
+        var restored = new ArrayList<GameEntity>();
+        for (int configId : instance.getScriptCreatedGadgets()) {
+            var g = group.gadgets.get(configId);
+            if (g == null) continue;
+            var entity = scene.getEntityByConfigId(configId, group.id);
+            if (!shouldSpawnGadget(
+                    entity != null && entity.getGroupId() == group.id,
+                    instance.isScriptGadgetDestroyed(configId),
+                    g.isOneoff,
+                    g.persistent,
+                    instance.getDeadEntities().contains(configId))) continue;
+            var gadget = createGadget(group.id, group.block_id, g, instance.getCachedGadgetState(g));
+            if (gadget != null) restored.add(gadget);
+        }
+        if (!restored.isEmpty()) addEntities(restored);
     }
 
     public void refreshGroup(SceneGroupInstance groupInstance) {
@@ -378,6 +403,8 @@ public class SceneScriptManager {
         if (prevSuiteData != null) {
             removeGroupSuite(group, prevSuiteData);
         } // Remove old group suite
+        dropExtraSuiteTriggers(group, suiteData);
+        if (groupInstance.forgetScriptCreatedGadgets()) groupInstance.save();
 
         this.addGroupSuite(groupInstance, suiteData, entitiesAdded);
 
@@ -1097,6 +1124,9 @@ public class SceneScriptManager {
 
     /** A suite a group script adds itself (AddExtraGroupSuite); see getMonstersInGroupSuite. */
     public void addExtraGroupSuite(SceneGroupInstance groupInstance, SceneSuite suite) {
+        this.extraSuites
+                .computeIfAbsent(groupInstance.getGroupId(), id -> ConcurrentHashMap.newKeySet())
+                .add(suite);
         this.addGroupSuite(groupInstance, suite, null, false);
     }
 
@@ -1129,6 +1159,23 @@ public class SceneScriptManager {
         addEntities(toCreate);
 
         registerRegionInGroupSuite(group, suite);
+    }
+
+    /**
+     * A refresh starts the group over from one suite. Suites that AddExtraGroupSuite switched on
+     * belong to the run before it: the torch rows of 201052009 add one suite per lit torch, and the
+     * "wrong torch" triggers of an earlier round then failed the next round at random.
+     */
+    void dropExtraSuiteTriggers(SceneGroup group, SceneSuite keep) {
+        var extras = this.extraSuites.remove(group.id);
+        if (extras == null) return;
+        var kept = new HashSet<>(keep.sceneTriggers);
+        for (var suite : extras) {
+            if (suite == keep) continue;
+            for (var trigger : suite.sceneTriggers) {
+                if (!kept.contains(trigger)) deregisterTrigger(trigger);
+            }
+        }
     }
 
     public void removeGroupSuite(SceneGroup group, SceneSuite suite) {

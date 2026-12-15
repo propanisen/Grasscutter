@@ -113,6 +113,38 @@ class AchievementStateSyncTest {
     }
 
     @Test
+    void mondstadtAndLiyueChestsCountToo() {
+        // 80037 to 80052 use TRIGGER_OPEN_CHEST_WITH_GADGET_ID, with the same params.
+        var liyue =
+                row(899301, 200, "TRIGGER_OPEN_CHEST_WITH_GADGET_ID", "70211101", "2", "5,6,7,8,9");
+        withRows(
+                Map.of(899301, liyue),
+                () -> {
+                    var achievements = new TestAchievements();
+                    assertEquals(
+                            Map.of(899301, 1),
+                            AchievementStateSync.chestTargets(achievements, 70211101, 6));
+                    assertTrue(
+                            AchievementStateSync.chestTargets(achievements, 70211101, 2).isEmpty());
+                });
+    }
+
+    @Test
+    void blossomClaimsCountForTheirKind() {
+        // 80023 to 80025: "1;3", wealth (1) and revelation (3) blossoms.
+        var blossoms = row(899401, 200, "TRIGGER_OPEN_BLOSSOM_CHEST", "1;3");
+        withRows(
+                Map.of(899401, blossoms),
+                () -> {
+                    var achievements = new TestAchievements();
+                    assertEquals(
+                            Map.of(899401, 1), AchievementStateSync.blossomTargets(achievements, 3));
+                    assertTrue(AchievementStateSync.blossomTargets(achievements, 2).isEmpty());
+                    assertTrue(AchievementStateSync.chestTargets(achievements, 1, 1).isEmpty());
+                });
+    }
+
+    @Test
     void paramsSplitOnCommasAndSemicolons() {
         assertEquals(Set.of(1, 2), AchievementStateSync.ids(new String[] {"1;2", "3"}, 0));
         assertEquals(Set.of(3, 4), AchievementStateSync.ids(new String[] {"", "", "3,4"}, 2));

@@ -3,6 +3,51 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
+## v7.2.0-31.3 (2026-12-15)
+
+### Added
+- Resource pack: about 6,900 open-world groups the pack lacked
+  (monsters, chests, gather points, viewpoints), taken from
+  [Open-Shen-Resources](https://gitlab.com/ys4e/open-shen-resources) (AGPL-3.0). They have few
+  or no triggers: puzzles in them do nothing, and missing quest steps stay missing. Spiral Abyss
+  scripts are left out on purpose. Not yet tested in the game.
+- Domain stand-ins now check that their group holds the monsters of every wave before they start.
+  The imported groups share some of their ids but not their layout. Such a domain does not start
+  its stand-in, as before, instead of waiting forever for monsters. This has a test.
+
+### Fixed
+- A friend request sent to an offline player crashed that player's Android client at the next
+  login: the server pushed it while the world was still loading. It now comes with the friend
+  list, which the client asks for itself. This has a test; not yet tested in the game.
+- The chest achievements of Mondstadt and Liyue ("open … chests in Mondstadt/Liyue") stayed at 0. They
+  use an older trigger than the other regions, which the chest count skipped. Chests opened before
+  this fix are not counted afterwards. This has a test; not yet tested in the game.
+- The achievements for ley line blossom rewards ("claim … blossom rewards") never counted. Each
+  claim now counts. This has a test; not yet tested in the game.
+- Chests in the separate map scenes 100 to 103 and 51195 never counted for their
+  region's chest achievement: the pack had their area outlines only under hashed file names. The
+  resource pack now has them under the names the server reads. Not yet tested in the game.
+- Puzzles that switch on extra parts while you solve them kept those parts after a restart of the
+  puzzle. In Cloud Retainer's domain (*Custodian of Clouds*) the second torch row then failed even
+  when lit in the right order. A restart now clears them. This has a test; tested in the game.
+- Spiral Abyss with `tower.rotate` on: the rotation also picked rotations whose floors have no
+  scripts and open onto empty rooms. It now cycles only through playable ones, as the config text
+  says. Off by default, so default servers are not affected. This has a test.
+- Things a puzzle script adds on its own, such as the light beam over a solved crane statue in
+  Jueyun Karst, were gone after a re-login or a teleport. The server now saves them and puts them
+  back when the area loads. A restart of the puzzle clears them. This has a test; tested in the
+  game.
+- Account page (`/account`): with a mouse, the page jumped on every click into a field. That move
+  is meant for phones, where the keyboard covers the form, and now happens only on touch screens.
+  Not yet tested.
+- Account page: opened without `?lang=`, it now shows English instead of the browser's language.
+  GCLauncher passes its own language.
+
+### Known issues
+- Co-op: domains together do not start (the co-op domain lobby is missing), and the host stays
+  in co-op mode after the guest leaves until they log in again. Walking around together works.
+- A domain in the Chasm scene 1024 gave its reward, but its exit portal did not appear.
+
 ## v7.2.0-31.2 (2026-12-15)
 
 > [!IMPORTANT]

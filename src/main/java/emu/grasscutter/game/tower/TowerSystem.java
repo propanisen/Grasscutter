@@ -144,22 +144,16 @@ public class TowerSystem extends BaseGameSystem {
         return playableSchedules;
     }
 
-    /** Every schedule id in the excel, ascending - the full daily cycle. */
-    private List<Integer> getAllScheduleIds() {
-        var all = GameData.getTowerScheduleDataMap();
-        if (all.isEmpty()) return List.of();
-        return all.values().stream().map(TowerScheduleData::getScheduleId).sorted().toList();
-    }
-
     /**
-     * The rotations actually cycled through. Default ({@code rotationPool <= 0}) is every schedule
-     * in the excel; a positive pool keeps only the newest N of those.
+     * The rotations actually cycled through: only playable ones, so rotating never opens a floor
+     * whose scenes have no scripts. {@code rotationPool <= 0} uses every playable rotation; a
+     * positive pool keeps only the newest N of those.
      */
     private List<Integer> getRotationPool() {
-        var all = getAllScheduleIds();
+        var playable = getPlayableSchedules();
         int pool = GAME_OPTIONS.tower.rotationPool;
-        if (pool <= 0 || pool >= all.size()) return all;
-        return all.subList(all.size() - pool, all.size());
+        if (pool <= 0 || pool >= playable.size()) return playable;
+        return playable.subList(playable.size() - pool, playable.size());
     }
 
     /** The newest rotation this server can actually build, or 0 if none can be. */

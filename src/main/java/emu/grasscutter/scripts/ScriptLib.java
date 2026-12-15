@@ -702,7 +702,13 @@ public class ScriptLib {
         if (existing instanceof EntityGadget live && live.getGadgetId() == definition.gadget_id) {
             return 0;
         }
-        if (createGadget(configId, group) != null) return 0;
+        if (createGadget(configId, group) != null) {
+            if (definition.persistent) {
+                var instance = getSceneScriptManager().getGroupInstanceById(group.id);
+                if (instance != null && instance.markScriptGadgetCreated(configId)) instance.save();
+            }
+            return 0;
+        }
         Grasscutter.getLogger()
                 .warn(
                         "Lua CreateGadget failed scene={} group={} config={}",

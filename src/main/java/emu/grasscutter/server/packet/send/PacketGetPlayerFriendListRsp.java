@@ -27,6 +27,9 @@ public class PacketGetPlayerFriendListRsp extends BasePacket {
         for (Friendship friendship : player.getFriendsList().getFriends().values()) {
             proto.addFriendList(friendship.toProto());
         }
+        for (Friendship request : player.getFriendsList().getIncomingRequests()) {
+            proto.addAskFriendList(request.toProto());
+        }
 
         this.setData(proto);
     }

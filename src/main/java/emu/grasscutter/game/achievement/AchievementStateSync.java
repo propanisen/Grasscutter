@@ -138,14 +138,56 @@ public final class AchievementStateSync {
 
     static Map<Integer, Integer> chestTargets(
             Achievements achievements, int gadgetId, int level1AreaId) {
+        return countTargets(
+                achievements,
+                config ->
+                        // Mondstadt and Liyue use the older trigger with the same params:
+                        // chests, city, areas.
+                        (config.getTriggerType() == WatcherTriggerType.TRIGGER_OPEN_WORLD_CHEST
+                                        || config.getTriggerType()
+                                                == WatcherTriggerType
+                                                        .TRIGGER_OPEN_CHEST_WITH_GADGET_ID)
+                                && ids(config.getParamList(), 0).contains(gadgetId)
+                                && ids(config.getParamList(), 2).contains(level1AreaId));
+    }
+
+    /** A ley line blossom reward was claimed: {@code refreshTypeId} 1 wealth, 3 revelation. */
+    public static void onBlossomClaimed(Player player, int refreshTypeId) {
+        try {
+            var achievements = player == null ? null : player.getAchievements();
+            if (achievements == null) return;
+            var targets = blossomTargets(achievements, refreshTypeId);
+            if (targets.isEmpty()) return;
+            achievements.progressBatch(targets);
+            AchievementWatchers.sendWatcherChanges(player, achievements, targets.keySet());
+        } catch (Throwable t) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "[Achievement] blossom count failed uid={}: {}",
+                            player == null ? 0 : player.getUid(),
+                            t.toString());
+        }
+    }
+
+    static Map<Integer, Integer> blossomTargets(Achievements achievements, int refreshTypeId) {
+        return countTargets(
+                achievements,
+                config ->
+                        config.getTriggerType() == WatcherTriggerType.TRIGGER_OPEN_BLOSSOM_CHEST
+                                && ids(config.getParamList(), 0).contains(refreshTypeId));
+    }
+
+    /** One more for every unfinished counting achievement the matcher accepts. */
+    private static Map<Integer, Integer> countTargets(
+            Achievements achievements,
+            java.util.function.Predicate<
+                            emu.grasscutter.data.excels.BattlePassMissionData.TriggerConfig>
+                    matches) {
         var targets = new LinkedHashMap<Integer, Integer>();
         var counted = new HashSet<Integer>();
         for (AchievementData data : GameData.getAchievementDataMap().values()) {
             if (data == null || !data.isUsed() || data.getTriggerConfig() == null) continue;
-            var config = data.getTriggerConfig();
-            if (config.getTriggerType() != WatcherTriggerType.TRIGGER_OPEN_WORLD_CHEST) continue;
-            if (!ids(config.getParamList(), 0).contains(gadgetId)) continue;
-            if (!ids(config.getParamList(), 2).contains(level1AreaId)) continue;
+            if (!matches.test(data.getTriggerConfig())) continue;
             // Stages share one counter: count once per group, on its lowest stage.
             int group =
                     data.getGroupAchievementIdList().stream()

@@ -1076,6 +1076,14 @@ public final class MissingDomainFallbackManager {
                             config.combatGroupId);
             return;
         }
+        if (!wavesFit(config.waves, combatGroup.monsters)) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "[MissingDomainFallback] Scene {} combat group {} lacks the wave monsters.",
+                            config.sceneId,
+                            config.combatGroupId);
+            return;
+        }
 
         int totalMonsterCount = config.totalMonsterCount();
 
@@ -1099,6 +1107,21 @@ public final class MissingDomainFallbackManager {
         challenge.start();
 
         spawnWave(scene, combatGroup, config, 0);
+    }
+
+    /**
+     * Whether the group holds every monster of the waves. A group of another resource pack can have
+     * the id the stand-in expects but a different layout; the stand-in would then wait forever for
+     * monsters that never spawn.
+     */
+    static boolean wavesFit(int[][] waves, Map<Integer, ?> monsters) {
+        if (monsters == null) return false;
+        for (int[] wave : waves) {
+            for (int configId : wave) {
+                if (!monsters.containsKey(configId)) return false;
+            }
+        }
+        return true;
     }
 
     private static void loadGroup(Scene scene, int groupId) {

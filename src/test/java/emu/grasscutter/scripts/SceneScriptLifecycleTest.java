@@ -152,6 +152,57 @@ final class SceneScriptLifecycleTest {
     }
 
     @Test
+    void everyButtonConditionSeesTheStateBeforeTheFirstAction() throws Exception {
+        // As in group 133103010: the first trigger has no state, the others one state each.
+        var bindings = ScriptLoader.getEngine().createBindings();
+        ScriptLoader.getEngine()
+                .eval(
+                        """
+                        state = 204
+                        ran = 0
+                        function any(context, evt) return true end
+                        function at204(context, evt) return state == 204 end
+                        function at901(context, evt) return state == 901 end
+                        function to901(context, evt) ran = ran * 10 + 1 state = 901 return 0 end
+                        function to401(context, evt) ran = ran * 10 + 2 state = 401 return 0 end
+                        function wrong(context, evt) ran = ran * 10 + 3 return 0 end
+                        """,
+                        bindings);
+        var group = group();
+        group.setBindings(bindings);
+        var triggers = new HashSet<SceneTrigger>();
+        triggers.add(optionTrigger(group, 63, "at204", "to401"));
+        triggers.add(optionTrigger(group, 64, "at901", "wrong"));
+        triggers.add(optionTrigger(group, 17, "any", "to901"));
+        var manager =
+                new SceneScriptManager(scene) {
+                    @Override
+                    public Set<SceneTrigger> getTriggersByEvent(int eventId) {
+                        return triggers;
+                    }
+                };
+
+        manager.callEvent(new ScriptArgs(7, EventType.EVENT_SELECT_OPTION, 124, 31)).get();
+
+        assertEquals("12", String.valueOf(bindings.get("ran")));
+        assertEquals("401", String.valueOf(bindings.get("state")));
+    }
+
+    private static SceneTrigger optionTrigger(
+            SceneGroup group, int configId, String condition, String action) {
+        var trigger = new SceneTrigger();
+        trigger.setName("SELECT_OPTION_" + configId);
+        trigger.setConfig_id(configId);
+        trigger.setEvent(EventType.EVENT_SELECT_OPTION);
+        trigger.setTrigger_count(0);
+        trigger.setSource("");
+        trigger.setCondition(condition);
+        trigger.setAction(action);
+        trigger.currentGroup = group;
+        return trigger;
+    }
+
+    @Test
     void groupTimerFiresOnceAfterItsSeconds() {
         var events = new ArrayList<ScriptArgs>();
         var manager = timerManager(events);

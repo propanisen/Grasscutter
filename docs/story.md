@@ -2,10 +2,10 @@
 
 How far the story gets on this server. Everything else is in [status.md](status.md).
 
-Last updated: 2026-12-14.
+Last updated: 2026-12-15.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **Rite of Descension**, the first quest of Chapter I, Act I (Liyue).
+Main story works up to: **An Impromptu Change of Plan**, Chapter I, Act I (Liyue).
 
 ## Played in the game
 
@@ -14,7 +14,7 @@ Played from a new account, now at Adventure Rank 50:
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
-| Chapter I, Act I (Liyue) | 🟡 *Rite of Descension* finished; *An Impromptu Change of Plan* is next. |
+| Chapter I, Act I (Liyue) | 🟡 Up to *An Impromptu Change of Plan* finished; *Wangshu*, *Moulder of Mountains* and *Custodian of Clouds* are open. |
 | Story Quests and side quests | ✅ Ten finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |

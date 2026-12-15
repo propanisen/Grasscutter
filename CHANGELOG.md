@@ -3,7 +3,23 @@
 Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
 for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
 
-## Unreleased
+## v7.2.0-31.2 (2026-12-15)
+
+> [!IMPORTANT]
+> **Update the resource pack too.** Most of the fixes below are in
+> [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource).
+
+### Fixed
+- The three crane statues on the peaks of Jueyun Karst (Liyue) did not turn to their next position.
+  The client reports the position after every turn, and the statue's script knew only two of five.
+  Tested in the game: the statue turns and its cutscene plays.
+- 44 kinds of devices in all regions (about 515 places) reported their new state and the server
+  ignored it, because they had no control script: fire basins and stoves in Sumeru, Natlan and the
+  north, cages, electric switches, lasers and others. They now keep the state they report. Not yet
+  tested in the game.
+- Devices with several triggers on one button (159 groups): the server ran each action before it
+  checked the next condition, and in no fixed order. It now checks all conditions first. This has a
+  test.
 
 ## v7.2.0-31.1 (2026-12-14)
 

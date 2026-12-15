@@ -63,6 +63,7 @@ Last updated: 2026-12-14.
 | ✅ | Gliding challenges with rings | |
 | ✅ | Knights of Favonius headquarters | Can be entered; maybe not yet early in the story. |
 | 🟡 | Oculi | Collecting and offering work in Mondstadt. |
+| 🟡 | World puzzles | Liyue crane statues (Jueyun Karst) work; 44 more device kinds not yet tested. |
 | ❔ | Map fog, the Chasm underground map | |
 | ❔ | Phlogiston in Natlan | |
 

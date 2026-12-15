@@ -1362,15 +1362,18 @@ public class SceneScriptManager {
                                         .collect(Collectors.toSet());
                     };
 
-            if (LiyueCloudDungeonSupport.isFireLinkGroup(getScene(), params.getGroupId())) {
+            if (eventType == EventType.EVENT_SELECT_OPTION
+                    || LiyueCloudDungeonSupport.isFireLinkGroup(getScene(), params.getGroupId())) {
                 // Select against the same state before any action can make its opposite condition
-                // true.
+                // true. Groups put several triggers on one button, one per device state; the crane
+                // statues of 133103010 also have one without a state that must not run last.
                 var selected =
                         relevantTriggers.stream()
-                                .filter(trigger -> selectLiyueFireTrigger(params, trigger))
+                                .sorted(Comparator.comparingInt(SceneTrigger::getConfig_id))
+                                .filter(trigger -> selectTrigger(params, trigger))
                                 .toList();
                 for (SceneTrigger trigger : selected) {
-                    runSelectedLiyueFireTrigger(params, trigger);
+                    runSelectedTrigger(params, trigger);
                 }
             } else {
                 for (SceneTrigger trigger : relevantTriggers) {
@@ -1390,7 +1393,7 @@ public class SceneScriptManager {
         }
     }
 
-    private boolean selectLiyueFireTrigger(ScriptArgs params, SceneTrigger trigger) {
+    private boolean selectTrigger(ScriptArgs params, SceneTrigger trigger) {
         try {
             ScriptLoader.getScriptLib().setCurrentGroup(trigger.currentGroup);
             ScriptLoader.getScriptLib().setCurrentCallParams(params);
@@ -1404,7 +1407,7 @@ public class SceneScriptManager {
         }
     }
 
-    private void runSelectedLiyueFireTrigger(ScriptArgs params, SceneTrigger trigger) {
+    private void runSelectedTrigger(ScriptArgs params, SceneTrigger trigger) {
         try {
             ScriptLoader.getScriptLib().setCurrentGroup(trigger.currentGroup);
             ScriptLoader.getScriptLib().setCurrentCallParams(params);

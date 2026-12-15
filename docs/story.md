@@ -1,0 +1,101 @@
+# Story progress
+
+> [!WARNING]
+> **Not all of the story can be played.** Up to Sumeru Act V nearly every step works. From
+> *Caribert* and Fontaine on, parts of the story cannot work on this server: the scene scripts
+> they need exist only on the official servers. See [why](#why-some-steps-are-skipped).
+
+How far the story gets on this server. Everything else is in [status.md](status.md).
+
+Last updated: 2026-12-15.
+
+<!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
+Main story works up to: **An Impromptu Change of Plan**, Chapter I, Act I (Liyue).
+
+## Played in the game
+
+Played from a new account, now at Adventure Rank 51:
+
+| Part | State |
+| --- | --- |
+| Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
+| Chapter I, Act I (Liyue) | 🟡 Up to *An Impromptu Change of Plan* finished, then *Moulder of Mountains* and *Custodian of Clouds*; *Wangshu* is open. |
+| Story Quests and side quests | ✅ Ten finished, see the list below. |
+| *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
+| Snezhnaya Act I | 🟡 The start was tried on a test account. |
+
+Finished Story Quests and side quests: *Kaeya's Troubles*, *Kaeya's Gain*,
+*Mystery of the Arcadian Ruins*, *License to Glide*, *Glide With the Wind*, *Outrider Style*,
+*Mondstadt Glider*, *They Call Him Raptor*, *Collector of Anemo Sigils* and *In the Aftermath*.
+
+Problems found on the way and fixed are in the [changelog](../CHANGELOG.md). The technical
+details are in [dev/story-playtest.md](dev/story-playtest.md).
+
+## Known problems
+
+**Seals in Stormterror's Lair** (Prologue Act III). Bring the lights straight to the seal.
+- If you walk far away first, the lights are lost. Teleport away and back, or log in again.
+- The lights keep flying around you for a while after the seal took them.
+- The seal battle shows no timer.
+
+**Defeat Dvalin** (Prologue Act III). Climbing onto him does not work in the story fight.
+- Shoot the weak spot with a bow instead, for example with the trial Venti.
+- In his weekly boss domain, climbing works.
+
+If a quest gets stuck for you, please open an issue with its name and the step it shows.
+
+## Chapter by chapter
+
+An automatic test, the *story walk*, plays every quest step on the server. It cannot see fights
+or what the client shows, so "complete" here does not mean "tested in the game". "Complete" also
+counts skipped steps: the walk reaches the end, but those parts are not played.
+
+| Chapter | Story walk |
+| --- | --- |
+| Prologue (Mondstadt) | complete |
+| Chapter I (Liyue) | complete |
+| Chapter II (Inazuma) | complete |
+| Interlude chapters | complete |
+| Chapter III (Sumeru), with *Caribert* and *Inversion of Genesis* | complete |
+| Chapter IV (Fontaine) | complete |
+| Chapter V (Natlan) | complete, many steps skipped |
+| Nod-Krai, Prelude to Act V | complete |
+| Nod-Krai Act VI | stops at step 602731 |
+| Nod-Krai Acts VII to X | not reached yet |
+| Snezhnaya, Acts I to IV | complete |
+| Story Quests of Amber, Razor, Yoimiya and Ayaka | complete |
+
+## Why some steps are skipped
+
+Newer quests need scene scripts that only exist on the official servers. Without them, people,
+enemies or whole rooms are missing. No resource pack has them, and newer game data does not
+bring them: the game itself never contains these scripts.
+
+Archon Quest steps that cannot work, by part (scan of the data, not checked one by one in game):
+
+| Part | Steps that cannot work |
+| --- | --- |
+| Prologue to Sumeru Act V | 1 hidden step |
+| *Inversion of Genesis* | 3 of 69 |
+| *Caribert* | 83 of 101 |
+| Fontaine | 137 of 458 |
+| Natlan | 234 of 531 |
+| Nod-Krai (*Where the Moon Rises* and after) | 304 of 863 |
+| Snezhnaya (*Into the Wind, Into the Frigid North* and after) | 198 of 365 |
+
+What this means when you play:
+
+- The server skips such a step and says so in the chat. The story goes on without that part.
+- Broken world quests that nothing else depends on are not offered.
+- Domains without scripts cannot be entered.
+
+## More detail
+
+| Page | Content |
+| --- | --- |
+| [Unplayable quests](https://github.com/propanisen/Grasscutter/wiki/Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
+| [Story walk Archon Quests](https://github.com/propanisen/Grasscutter/wiki/Story-walk-Archon-Quests) | Archon Quests, step by step. |
+| [Story walk Story Quests](https://github.com/propanisen/Grasscutter/wiki/Story-walk-Story-Quests) | Story Quests, step by step. |
+| [Story walk world quests](https://github.com/propanisen/Grasscutter/wiki/Story-walk-world-quests) | World quests, step by step. |
+| [dev/story-walk.md](dev/story-walk.md) | How the story walk works, results by act. |
+| [dev/quest-data-gaps.md](dev/quest-data-gaps.md) | What is missing in the game data and how the server repairs it. |

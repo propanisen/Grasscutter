@@ -1,0 +1,97 @@
+name: Release
+
+# Push a tag such as v7.2.0-1 to publish a release. The tag must point at a commit on main.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to (re)build the release for
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TAG: ${{ github.event.inputs.tag || github.ref_name }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make gradlew executable
+        run: chmod +x ./gradlew
+
+      - name: Test
+        run: ./gradlew test -PskipHandbook=1 -PexcludeTags=integration -Dorg.gradle.jvmargs=-Xmx4g
+
+      - name: Build jar
+        run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
+
+      # Everything needed to run the server except the resource pack and MongoDB.
+      - name: Package
+        run: |
+          set -eux
+          name="grasscutter-${TAG#v}"
+          mkdir -p "dist/$name"
+          cp grasscutter-7.2.0.jar start.sh ServerStart.cmd LICENSE LICENSE-ClassGraph.txt README.md "dist/$name/"
+          cp -r data "dist/$name/data"
+          chmod +x "dist/$name/start.sh"
+          cp grasscutter-7.2.0.jar dist/
+          ( cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" grasscutter-7.2.0.jar > SHA256SUMS && cat SHA256SUMS )
+          echo "PACKAGE=$name" >> "$GITHUB_ENV"
+
+      # The release notes are the changelog section for this tag, followed by download hints.
+      - name: Release notes
+        run: |
+          set -eu
+          awk -v tag="$TAG" '
+            /^## / { if (found) exit; if (index($0, "## " tag " ") == 1 || $0 == "## " tag) { found = 1; next } }
+            found { print }
+            END { if (!found) exit 1 }
+          ' CHANGELOG.md > notes.md || { echo "CHANGELOG.md has no section for $TAG" >&2; exit 1; }
+          cat >> notes.md <<EOF
+
+          ### Download
+
+          **\`${PACKAGE}.zip\`** contains \`grasscutter-7.2.0.jar\`, the \`data/\` folder, start scripts
+          (\`start.sh\`, \`ServerStart.cmd\`) and the licences. To update an existing install, replace only
+          \`grasscutter-7.2.0.jar\` and keep \`config.json\`, \`data/\` and \`resources/\`.
+
+          You also need Java 21, MongoDB and the resource pack from
+          [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource) in \`resources/\`.
+          See the [README](https://github.com/propanisen/Grasscutter#install) for setup.
+          EOF
+          cat notes.md
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.TAG }}
+          name: Grasscutter ${{ env.TAG }}
+          body_path: notes.md
+          files: |
+            dist/${{ env.PACKAGE }}.zip
+            dist/grasscutter-7.2.0.jar
+            dist/SHA256SUMS

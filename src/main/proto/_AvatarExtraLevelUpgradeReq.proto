@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3595
+message _AvatarExtraLevelUpgradeReq {
+  uint64 avatar_guid = 12;
+  uint32 from_level = 7;
+}

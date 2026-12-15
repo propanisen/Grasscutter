@@ -1,0 +1,49 @@
+name: Build
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          # Grasscutter uses Java 21 APIs and emits Java 21 bytecode.
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      # gradlew is committed without the execute bit.
+      - name: Make gradlew executable
+        run: chmod +x ./gradlew
+
+      # Tests tagged "integration" need MongoDB and the full resource pack, which CI does not have.
+      - name: Test
+        run: ./gradlew test -PskipHandbook=1 -PexcludeTags=integration -Dorg.gradle.jvmargs=-Xmx4g
+
+      - name: Build jar
+        run: ./gradlew jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
+
+      - name: Upload jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: grasscutter
+          path: grasscutter-7.2.0.jar
+          retention-days: 14

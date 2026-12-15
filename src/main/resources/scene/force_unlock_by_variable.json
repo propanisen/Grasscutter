@@ -1,0 +1,10 @@
+[
+  {
+    "sceneId": 3,
+    "groupId": 133001117,
+    "variable": "key",
+    "value": 3,
+    "force": 37,
+    "note": "Stormterror's Lair: the three Seelies reached their courts; the script's VARIABLE_CHANGE_158 then calls UnlockForce(37), the wind current up to the portal."
+  }
+]

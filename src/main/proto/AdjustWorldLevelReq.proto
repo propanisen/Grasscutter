@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4101
+message AdjustWorldLevelReq {
+  uint32 cur_world_level = 15;
+  uint32 expect_world_level = 1;
+}

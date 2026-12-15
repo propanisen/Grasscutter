@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DIGMMKNOMJH.proto";
+import "IGNEGGFGNHB.proto";
+import "NBMAFDLIACA.proto";
+
+message _RoleCombatSettleInfo {
+  repeated IGNEGGFGNHB HMINJJJIEBB = 5;
+  repeated uint64 HFDHOLOKLJK = 13;
+  repeated uint64 avatar_guid_list = 11;
+  repeated uint32 KNCAOGIMIJJ = 3;
+  DIGMMKNOMJH NAMEIDCGGIF = 2;
+  bool FBHFAMPKPPK = 4;
+  bool INIDHGHIOOO = 14;
+  uint32 difficulty_id = 6;
+  uint32 coin_num = 7;
+  NBMAFDLIACA PEENJAIFAEN = 9;
+  uint32 GBNCKPFLFIM = 15;
+  uint32 use_time = 12;
+}

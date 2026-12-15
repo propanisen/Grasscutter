@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EMCDNJLCAEB.proto";
+import "JEOKDCIGCFP.proto";
+
+message _AvatarBase {
+  repeated EMCDNJLCAEB IOFBONMICEB = 4;
+  JEOKDCIGCFP IDLLCHKCKLM = 3;
+  bool KAJLCAPNCFA = 2;
+  uint32 EAFGFOJNJMD = 1;
+}

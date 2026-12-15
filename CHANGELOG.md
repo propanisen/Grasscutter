@@ -1,0 +1,856 @@
+# Changelog
+
+Changes per release of Grasscutter 7.2.0. Release tags are `v7.2.0-N`, where `N` counts releases
+for game version 7.2.0. Changes waiting for the next release are listed under **Unreleased**.
+
+## v7.2.0-31.3 (2026-12-15)
+
+### Added
+- Resource pack: about 6,900 open-world groups the pack lacked
+  (monsters, chests, gather points, viewpoints), taken from
+  [Open-Shen-Resources](https://gitlab.com/ys4e/open-shen-resources) (AGPL-3.0). They have few
+  or no triggers: puzzles in them do nothing, and missing quest steps stay missing. Spiral Abyss
+  scripts are left out on purpose. Not yet tested in the game.
+- Domain stand-ins now check that their group holds the monsters of every wave before they start.
+  The imported groups share some of their ids but not their layout. Such a domain does not start
+  its stand-in, as before, instead of waiting forever for monsters. This has a test.
+
+### Fixed
+- A friend request sent to an offline player crashed that player's Android client at the next
+  login: the server pushed it while the world was still loading. It now comes with the friend
+  list, which the client asks for itself. This has a test; not yet tested in the game.
+- The chest achievements of Mondstadt and Liyue ("open … chests in Mondstadt/Liyue") stayed at 0. They
+  use an older trigger than the other regions, which the chest count skipped. Chests opened before
+  this fix are not counted afterwards. This has a test; not yet tested in the game.
+- The achievements for ley line blossom rewards ("claim … blossom rewards") never counted. Each
+  claim now counts. This has a test; not yet tested in the game.
+- Chests in the separate map scenes 100 to 103 and 51195 never counted for their
+  region's chest achievement: the pack had their area outlines only under hashed file names. The
+  resource pack now has them under the names the server reads. Not yet tested in the game.
+- Puzzles that switch on extra parts while you solve them kept those parts after a restart of the
+  puzzle. In Cloud Retainer's domain (*Custodian of Clouds*) the second torch row then failed even
+  when lit in the right order. A restart now clears them. This has a test; tested in the game.
+- Spiral Abyss with `tower.rotate` on: the rotation also picked rotations whose floors have no
+  scripts and open onto empty rooms. It now cycles only through playable ones, as the config text
+  says. Off by default, so default servers are not affected. This has a test.
+- Things a puzzle script adds on its own, such as the light beam over a solved crane statue in
+  Jueyun Karst, were gone after a re-login or a teleport. The server now saves them and puts them
+  back when the area loads. A restart of the puzzle clears them. This has a test; tested in the
+  game.
+- Account page (`/account`): with a mouse, the page jumped on every click into a field. That move
+  is meant for phones, where the keyboard covers the form, and now happens only on touch screens.
+  Not yet tested.
+- Account page: opened without `?lang=`, it now shows English instead of the browser's language.
+  GCLauncher passes its own language.
+
+### Known issues
+- Co-op: domains together do not start (the co-op domain lobby is missing), and the host stays
+  in co-op mode after the guest leaves until they log in again. Walking around together works.
+- A domain in the Chasm scene 1024 gave its reward, but its exit portal did not appear.
+
+## v7.2.0-31.2 (2026-12-15)
+
+> [!IMPORTANT]
+> **Update the resource pack too.** Most of the fixes below are in
+> [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource).
+
+### Fixed
+- The three crane statues on the peaks of Jueyun Karst (Liyue) did not turn to their next position.
+  The client reports the position after every turn, and the statue's script knew only two of five.
+  Tested in the game: the statue turns and its cutscene plays.
+- 44 kinds of devices in all regions (about 515 places) reported their new state and the server
+  ignored it, because they had no control script: fire basins and stoves in Sumeru, Natlan and the
+  north, cages, electric switches, lasers and others. They now keep the state they report. Not yet
+  tested in the game.
+- Devices with several triggers on one button (159 groups): the server ran each action before it
+  checked the next condition, and in no fixed order. It now checks all conditions first. This has a
+  test.
+
+## v7.2.0-31.1 (2026-12-14)
+
+> [!WARNING]
+> **Coming from v7.2.0-30 or older? Update the resource pack too.** The jar alone is not enough.
+> Stop the server, run `git -C resources pull` in the server folder (or download the pack again if
+> you got it as a ZIP), then replace the jar. Without
+> the new game data in [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource),
+> Battle Pass missions and about 2,400 other entries of 7.2 are missing. If you already updated the
+> pack for v7.2.0-31, there is nothing new to download.
+
+### Fixed
+- Battle Pass: the window for choosing the basic rewards opened every time the pass was opened. The
+  server now asks only until a plan was chosen for the season. The tick "do not show again" is
+  saved too and keeps the plan for later seasons. Tested in the game: the window and the season
+  video no longer come back. A new season starts every six weeks for every player: level, points,
+  claimed rewards and the video start over. This has a test.
+
+### Changed
+- Documentation: there is a [wiki](https://github.com/propanisen/Grasscutter/wiki) with easy guides.
+  The four long quest lists moved there from `docs/`.
+
+## v7.2.0-31 (2026-12-14)
+
+> [!IMPORTANT]
+> **Update the resource pack too.** This version goes with new game data in
+> [Grasscutter-Resource](https://github.com/propanisen/Grasscutter-Resource). Stop the server, then
+> run `git -C resources pull` in the server folder and replace the jar. Without it, the Battle Pass
+> missions of 7.2 and the new entries below are missing.
+
+### Added
+- Battle Pass: a reward plan can be chosen when the pass is unlocked (choosing one worked in the
+  game). The choice is saved. A level that was claimed cannot be claimed again under another plan;
+  this has a test. Neither that nor the saving is tried in the game yet.
+- Resource pack: about 2,400 more entries of the 7.2 game data, among them achievements, recipes,
+  furniture, people, gadgets and Battle Pass missions. Existing entries stay as they were; one
+  quest got two more steps and one city two more areas.
+
+### Fixed
+- 33 messages the server already had code for were never sent or never understood, because their
+  7.2 numbers were unknown: among them deleting a friend, viewing a friend's characters, adding a
+  party slot, the answer to a co-op or Serenitea Pot visit request and the "new" marks. Each number
+  was checked against the 7.2 protocol dump. Not yet tested in the game.
+- World Level: the button in the menu that lowers it by one, or brings it back up, now has an
+  answer. There is no waiting time between changes. Tested in the game (5 to 4 and back).
+- Raising a character above level 90 in the character menu: the request was unknown in 7.2, and the
+  table with its costs was only loaded after using the command. If the server refuses, the game now
+  gets an error instead of no answer. Tested in the game: 90 to 95 to 100.
+- Battle Pass: the reward track needs one reward plan per block of ten levels and the season of
+  7.2 (7200). The server sent four plans and season 7100. Tested in the game: the track shows and
+  rewards of both rows can be claimed.
+- *Rite of Descension* (Liyue, Act I): after the escape from the guards and the film with the
+  stranger, the quest stopped until the next login. In that moment the 7.2 client never reports
+  the film as finished. The server now sees that the film has ended when it puts the player next to
+  the stranger. Tested in the game.
+- Domains that a puzzle opens (for example after guiding Seelies) stayed locked after
+  the puzzle was solved: the 7.2 number of the message that opens them was unknown, so it was
+  never sent. It is CmdId 23381 with point field 1 and scene field 4 (from the 7.2 protocol dump).
+  The opened entry is also saved, so it stays open after a relog. Tested in the game: after the
+  Seelie puzzle near Wolvendom the domain can be entered, on a fresh account and after a relog.
+- Weekly boss domains: the reward flower after the boss (e.g. Dvalin) could not be claimed. With
+  scripts in the open world turned on, the server treated it as an ordinary chest, which has no
+  drop there, so nothing happened; it now goes to the domain reward route. Tested in the game with
+  Dvalin (level 40).
+- Dvalin, weekly boss domain: he died right after flying away. A monster ability that its data lists
+  twice was counted twice, which shifted the numbers of all later ones. Tested in the game: he comes
+  back for the second phase.
+- Adventurer Handbook, Domains: the list stayed empty. Two flags of each domain entry still had
+  placeholder field numbers (20001, 20002); in the 7.2 protocol dump they are 12 and 13. Both are
+  always sent as true, so which is which does not matter. Tested in the game: the domains are
+  listed again. With these flags the client also offers to enter a domain a puzzle opened.
+- Three more server messages get their 7.2 numbers, checked against the 7.2 protocol dump:
+  removing a character, removing a quest and the reply to a character's extra level. They were
+  never sent before. Not yet tested in the game.
+- Recipes, forging blueprints and other unlock items from chests and rewards no longer come
+  several times with the reward multiplier (`rates.rewards`). In the data they are plain
+  consumables with a stack of 2000, so they were scaled like materials. Not yet tested in the
+  game.
+- Battle Pass missions make progress. The list of what counts towards them was built before the
+  game data was loaded and stayed empty, so no mission ever counted. Tested in the game with the
+  daily login mission.
+- World Level: the menu shows the button that lowers it. The client was never told the highest
+  unlocked level (`PROP_PLAYER_WORLD_LEVEL_LIMIT`). Lowering and raising it worked in the game
+  and the button now comes without a command.
+- Battle Pass: the season video played every time the pass was opened. The message around the season
+  has a "viewed" flag of its own that was never set. It now plays once per season. Tested in the
+  game.
+- Battle Pass: a player who is online when a season ends (every six weeks, at the daily reset) gets
+  the new season at once instead of old missions until the next login. Not yet tested in the game.
+- `give` and `spawn` understand options with a space again: `give 104300 -n 10` was taken for an
+  old form and turned into a main stat. A target such as `@10001` after a short form (`x10`) is no
+  longer dropped.
+
+### Changed
+- Documentation: `docs/story.md` and `docs/status.md` are short again. The technical parts moved to
+  `docs/dev/` (`story-walk.md`, `story-playtest.md`, `quest-data-gaps.md`).
+- The welcome banner ("This server is free and open source") is shown to a new player once instead
+  of 30 seconds after every login, and in the game's own text colour instead of a pink gradient.
+  Tested in the game.
+- The server's chat contact is Keqing with her name card instead of Lumine (`serverAccount` in
+  `config.json`; an existing config keeps its values). Its picture now also carries the profile
+  picture id. Tested in the game.
+
+## v7.2.0-30 (2026-12-13)
+
+### Changed
+- Quest areas keep open-world enemies away within 100 m instead of 200 m
+  (`questing.monsterFreeRadius`).
+- The four-commission bonus is claimed at Katheryne again, as on the live game. The server
+  used to hand it out by itself the moment the fourth commission was done, so Katheryne only
+  ever said it had already been claimed. The claim request (7.2 command 20001) matches the 7.2
+  protocol dump. Not yet tested in the game.
+
+### Fixed
+- Quest roadblocks and hilichurl camp objects ("clear the obstacles", "clear the monster camp",
+  e.g. *In the Aftermath*) could not be destroyed: the data flags them invincible like almost
+  every gadget, which gave them infinite HP. Roadblocks, tents, totems, watchtowers, pots, piles,
+  platforms and targets get their configured HP now. Tested in the game: *In the Aftermath*
+  (roadblocks and totems) can be finished; tents and watchtowers are not yet tested.
+- Dvalin's ruins, third seal: the seal battle spawned only one of its three enemies, so it always
+  ended as failed. The quest-area rule took the battle's enemies for open-world ones; enemies a
+  group script adds itself (AddExtraGroupSuite) now always spawn. Tested in the game.
+- Electro Hypostasis: the rebirth prisms appear again. The server skipped them as gadgets the
+  client creates on its own, but a recorded fight showed the client never creates them, so the
+  boss healed back up with nothing to destroy. The server now spawns them (also the Elite
+  variant's three prism sizes). Tested in the game on the open-world Electro Hypostasis; the
+  Elite variant is not yet tested.
+- 140 protocol classes are regenerated from their `.proto` files. The 166 field numbers that
+  v7.2.0-17 took from the 7.2 protocol dump ("166 placeholder fields get their 7.2 numbers")
+  were only in the `.proto` files; the checked-in Java classes the server is built from still
+  had the old placeholder numbers, so none of them reached the game. Not yet tested in the game.
+
+## v7.2.0-29 (2026-12-13)
+
+### Changed
+- Spiral Abyss: a new period starts every month on the 16th at 04:00 (server time), as on the
+  live game, and floors 9-12 start over then; floors 1-8 stay. Before, the shipped
+  `TowerSchedule.json` window ran from 2022 to 2030, so nothing ever reset and the client showed
+  "reset in 0 d 0 h". A configured window of up to 45 days is still used as it is; the daily
+  rotation (`game.tower.rotate`) is unchanged. The countdown to the 16th shows in the game
+  (2026-12-13); the reset itself has not happened yet.
+- Spiral Abyss: floors 1-8 are no longer handed over as cleared. `game.tower.skipEntranceFloors`
+  now defaults to `false`, so the corridor is played once, as on the live game; an account
+  without any record for floors 1-8 gets floor 1 opened. Servers that keep `true` in their
+  `config.json` keep the old behaviour. Tested in the game on 2026-12-13: after resetting,
+  floor 1 is open and floors 2 to 8 are locked.
+
+### Fixed
+- Spiral Abyss showed "Floor 0 - Chamber 0", "Stage conditions to be met" instead of the star
+  conditions, and "reset in 0 d 0 h": several 7.2 field numbers of the Abyss packets were
+  placeholders or swapped (the period's start and end time among them). They now follow
+  LunaGC 7.2 (by the author of the 7.2 protocol dump): `TowerAllDataRsp`, `TowerCurLevelRecord`,
+  `TowerLevelEndNotify`, `TowerLevelStarCondData` and `TowerMonthlyBrief`, with their Java
+  classes regenerated. Tested in the game on 2026-12-13: the countdown shows the days left, and
+  floor 1, chamber 1 shows its number and star conditions and can be cleared. Later chambers and
+  floors are not yet tested.
+- Snezhnaya Act I, "Take a picture for Paimon": four wild, fighting bears stood on the spot of
+  the two peaceful bears meant for the photo, and the photo bears could be hurt in the fight
+  (found on 2026-12-13). On the live game the quest group replaces the wild one there. The rule
+  that keeps open-world enemies away from a running quest now also counts groups that a later
+  step of the quest removes (here 133700004, removed by step 701109) as the quest's own, so the
+  wild bears of 133700017 are not spawned while the quest runs. Not yet tested in the game.
+- The teleport fix of v7.2.0-28 was described wrongly: scene 3, point 25 is the portal at
+  Stormterror's Lair in Mondstadt, not the Spiral Abyss portal, and it worked only because the
+  Abyss happened to be open on the tested account. The rule is now what the game data says:
+  portals marked as open from the start (`"type": "PORTAL"`, `"unlocked": true`, four in
+  scene 3) can always be used. Teleporting to the Stormterror's Lair portal was tested in the game
+  on 2026-12-12 (with the old rule).
+- Stormterror's Lair: the wind current up to the portal never came back. When the three Seelies
+  reach their courts, the script unlocks it as a scene "force" (`UnlockForce(37)`). The server
+  kept forces only in the scene's memory and sent nothing but force 1 at login, so after logging
+  out the wind current was gone, and the solved puzzle never unlocks it again (found on Android
+  on 2026-12-12). Open-world forces are now saved for the world's owner and sent when the scene
+  loads. For players who solved the puzzle before, `scene/force_unlock_by_variable.json` restores
+  the force from the group's saved variable. Tested in the game on 2026-12-12: the wind current
+  was back after the restart without solving the puzzle again. Tested again on 2026-12-13 with
+  an account that had not solved it: the wind current appears after the third Seelie and is still
+  there after logging out, a server restart and logging in; the Seelie courts stay lit.
+
+## v7.2.0-28 (2026-12-12)
+
+### Changed
+- Open-world enemies no longer stand around quest places: while a quest step with a map marker
+  runs, enemies of groups that do not belong to a quest are not spawned within 200 m of the
+  groups the step works with (`questing.monsterFreeRadius`, `0` turns it off). The marker
+  position itself is client data, so this covers about 2000 steps in Teyvat with a known place;
+  steps that only talk to someone are not covered. Not yet tested in the game.
+- The README is shorter: the status table only says what works in a few words, details stay in
+  `docs/status.md`. The account page details moved to `docs/setup.md` (Player accounts).
+
+### Fixed
+- Steps that roll their quest back when they finish (retry branches, 288 in the 7.2 data) sat in
+  the main chain: the next step waited for them, so the quest went back each time it got there.
+  Snezhnaya Act I looped at 701139 this way (tested in the game on 2026-12-12). In the 3.7 data
+  the next step never waits for such a branch, and the branch usually starts when the step
+  before it fails. `quests/rollback_branch_derived.json` (made by
+  `tools/rollback-branch-derive.py`, 255 steps) now does the same, with the 3.7 conditions where
+  they exist. Server-side, the story walk now gets through all of Snezhnaya (Acts I to IV). Not
+  yet tested in the game.
+- *Collector of Anemo Sigils*: when a step waits for the player to enter an area, the player
+  already stands inside it, and nothing happened until they walked out and back in: after
+  talking to Marjorie the quest did not go on. Players already inside now count as entering.
+  Not yet tested in the game.
+- *Collector of Anemo Sigils*: the quest started at once, before Paimon pointed out Marjorie's
+  stall. In 7.2 step 2050402 waits only for the step before it; the 3.7 data also waits for
+  Paimon's remark (quest 31101). `quests/order_chain_3_7.json` restores that condition for this
+  step only. Not yet tested in the game.
+- Teleporting to the Spiral Abyss portal gave a server error: the portal point is not in the
+  player's list of unlocked points, but the client offers it once the Abyss is open (open state
+  1301). The server now allows that point when the Abyss is open. Not yet tested in the game.
+- Snezhnaya Act I, 701104 "Help Paimon out of trouble": the step waits for a notify that no scene script
+  sends, because the groups it uses are only generated spawn stubs. Such steps are now skipped
+  with a chat message, like steps with missing scene scripts. Not yet tested in the game.
+- Nod-Krai Act V stopped in *Ripples That Will Never Reach*: a derived rule started step 602633
+  together with 602637, whose closing talk makes 602633 fail at once. The rule is gone, and the
+  step starts after 602632 again, as in the 7.2 data.
+- Talking to Hertha about the city reputation asked the server for the city's reputation with a
+  request it did not know (26100 in 7.2), and the client waited for an answer. An empty
+  reputation opened a blank page that could not be closed (tested 2026-12-12). The server now
+  answers that the reputation is not open yet (retcode 7109): the page no longer opens and
+  nothing freezes (tested 2026-12-12). The client shows no message for it, so the server writes
+  "City reputation is not available on this server yet." in the chat. City reputation itself is
+  still not implemented.
+- Fontaine Act II stopped at 400223 "Find a way to get underwater": the hidden quest that
+  unlocks diving (74668) never started, its start condition is lost in every data source. It now
+  starts once the player has unlocked any Statue of The Seven in Fontaine, as public guides
+  describe (`FontaineDivingSupport`). Server-side, the story walk now gets through all of
+  Fontaine up to *Finale*. Not yet tested in the game.
+- *The Kabukimono's Finale*: going from one quest domain straight into the next (dungeon 1170
+  into 1171 at step 303113) failed with an unknown error, because the server refused to enter a
+  domain from inside another. It is now allowed for the domain and entry point a running quest
+  step waits for. Not yet tested in the game.
+- *The Kabukimono's Finale* (*Inversion of Genesis*) stopped at step 303125, Fontaine Act I at
+  400518 and 400618: a step waiting in the background for a later step, which only started once
+  the waiting step was finished. The first step behind such a waiting step now starts as soon
+  as it runs (`state_deadlock_derived.json`, 160 more steps). Existing saves pick it up at the
+  next login. Server-side, the story walk now gets through *Inversion of Genesis* and Fontaine
+  Act I. Tested in the game (2026-12-11): after the fix, *The Kabukimono's Finale* goes on with
+  "Take a walk around the Grand Bazaar" and its talk.
+
+### Added
+- Nod-Krai (*Song of the Welkin Moon*): start rules for the Prelude and Acts I, III, V, VII and
+  IX from public unlock requirements (`archon_act_starts.json`), and *Smoldering* now starts after
+  *Flamelets* (`main_quest_handoffs.json`; the data names no next quest there). The other acts
+  start on their own. Server-side, the story walk now gets through Act V and stops in Act VI at
+  step 602731, which waits for a quest variable the client sets. Not yet tested in the game.
+- Snezhnaya: start rules for Act I (Adventure Rank 18 and Prologue Act III) and Act III (after
+  *Mistilteinn*), from public unlock requirements. The other acts start on their own.
+  Not yet tested in the game.
+- Start rules for Chapter IV Act VI (*Cold Case Commission*), Chapter V Act I (*Natlan! A New
+  Adventure*) and chapter 1506 (*The Key That Unlocks Fate*), from public unlock requirements
+  (`archon_act_starts.json`). The Natlan acts in between start on their own. Server-side, the
+  story walk now gets through all of Natlan. Not yet tested in the game.
+- The story walk can save its player and go on from there later (`GRASSCUTTER_STORY_SAVE`,
+  `GRASSCUTTER_STORY_FROM=snapshot:<name>` and `prologue`; `StoryWalkSnapshot`). It keeps a
+  journal of every finished step, in order and with how it finished.
+- `docs/storywalk-archon.md`, `docs/storywalk-story.md`, `docs/storywalk-world.md`: every main
+  quest with every step id in the order the walk played them, each marked as played, skipped
+  (missing scene scripts), forced, repaired start condition or where the walk stops. Generated
+  by `tools/storywalk-md.py`.
+
+## v7.2.0-27 (2026-12-11)
+
+### Added
+- `logs/unhandled-packets.log`: requests from the client that the server has no handler for,
+  each opcode once per login, with player, scene and the first bytes. When the game hangs
+  waiting for an answer, the missing request is listed there.
+- `logs/quest-trace.log`: every quest step that starts, finishes or fails, with player, main
+  quest and step, in the order it happened. Leaving a dungeon rewinds steps in the database;
+  this file keeps them.
+- Archon Quest acts after Sumeru Act V start by the public unlock rules: the act before them
+  finished and the Adventure Rank reached (`quests/archon_act_starts.json`). Their first step
+  only waited for a lost condition, so the story stopped after Act V. Not yet tested in the game.
+- `StoryWalkFromChapterTest`: the story walk from a later point. `GRASSCUTTER_STORY_FROM` names
+  chapters whose main quests are marked finished first (`StoryChapterSeed`).
+- `quest chapters <list>` (e.g. `quest chapters 1001-1306,2031 @4`) does the same for a test
+  account: every main quest of the chapters is marked finished, without rewards, items or map
+  unlocks. Not for a player's own account. It also opens Paimon, quest navigation and the
+  tutorial hints, which the client opens itself during the prologue, and turns on gliding.
+- Quests and domains whose server scene scripts are missing (`UnplayableQuests`,
+  `SceneScriptIndex`). The scripts of newer scenes and groups are in no resource pack, so their
+  people, gadgets and monsters never appear. Archon Quests, Story Quests and world quests that
+  matter skip such a step as if it was done, with a chat message (1114 Archon Quest steps in 106
+  main quests). 345 world quests that matter to nothing else are not offered. Domains without
+  scene scripts cannot be entered (1220 of 2050 domain scenes; the 60 Artifact, Talent and
+  Weapon domains with a built-in stand-in stay open). Rules and numbers in
+  [story.md](docs/dev/quest-data-gaps.md#missing-scene-scripts); every step, world quest and domain with id
+  and reason in [unplayable-quests.md](https://github.com/propanisen/Grasscutter/wiki/Unplayable-quests), made by
+  `UnplayableQuestsExportTest` and `tools/unplayable-quests-md.py`. Tested in the game through
+  *Caribert* and with an Artifact domain.
+
+### Fixed
+- *Caribert*, "Check out the situation outside" (800921): the step waits for the two Hilichurls
+  of group 133302728, but nothing loaded that group; the step loads it now
+  (`quests/restored_execs_manual.json`). Tested in the game.
+- `prop … @uid` named the account id instead of the player's UID in its answer.
+- Start conditions from the 5.0 and 6.5 data that are only a filler (`QUEST_COND_UNKNOWN [0, 0]`)
+  are no longer put in. Nothing fulfils them, so *Caribert* stopped after its first step; the
+  steps keep their 7.2 condition now.
+- Steps that finish when a later step runs, while that later step waits for them to finish, start
+  together (`quests/state_deadlock_derived.json`, 15 steps). *Inversion of Genesis* stopped at its
+  first step this way. Derived from the data, not yet tested in the game.
+- Where the 7.2 data leaves out steps in the middle of a quest, the step after the gap waits for
+  the step before it (`quests/order_gap_derived.json`, 589 steps in 302 main quests). Fontaine
+  Act I stopped after step 400428 this way. Derived from the order of the steps, not yet tested
+  in the game.
+- Scripts can remove monsters and gadgets of another group with `KillGroupEntity` again. In
+  the Fatui hideout ("Chasing Shadows") the waypoint markers of finished rooms stayed and kept
+  pointing at them.
+
+## v7.2.0-26 (2026-12-10)
+
+### Added
+- On PC, "Register now" and "Forgot password" open the account page when the game is started
+  with [GCLauncher](https://github.com/propanisen/GCLauncher) 0.5.1 or newer. The launcher routes
+  the game's built-in browser to the server; the server answers `/login-platform/index.html`
+  with the account page.
+
+### Changed
+- "Register now" is shown on PC again.
+- The account page scales up its text in wide windows such as the PC game's browser.
+
+## v7.2.0-25 (2026-12-10)
+
+### Added
+- On Android, "Register now" and "Forgot password" in the login window open the account page
+  instead of an empty answer.
+- The account page is in 15 languages. It follows the device language, `?lang=` in the address
+  picks one, other languages fall back to English.
+
+### Changed
+- The PC login window no longer shows "Register now": it opened HoYoverse's own page, which
+  cannot create an account here. Android keeps the button, it opens the account page.
+  "Forgot password" on PC cannot be turned off for now: the game asks HoYoverse directly
+  whether to show it. It still opens the official page.
+- The log names each login-config request once with its query and client.
+
+## v7.2.0-24 (2026-12-09)
+
+### Added
+- Account page at `http://<server>:8088/account`: players create their account and change its
+  password in the browser, on PC or phone, without the server console. In English and German.
+  An address can create at most three accounts per hour. `account.webRegistration` turns it off.
+- The log names every unknown web request path once, so new client requests are easy to find.
+
+### Changed
+- The Android download mirror guide and scripts work with any server, Linux or Windows, not only
+  a Proxmox container. `mirror_res.py` takes the mirror folder as second argument.
+- The login window no longer offers Facebook and Twitter sign-in on PC and Android: they cannot
+  work on a private server.
+
+### Fixed
+- Android login window showing raw text keys such as `combo_account_ensure_logout`: its newer SDK
+  asks for language files like `de-de.json`, which now fall back to the bundled `de.json`.
+
+## v7.2.0-23 (2026-12-08)
+
+### Added
+- Android 7.2 support: the `OSRELAndroid7.2.0` region file with the client's real resource and data
+  versions. Login, the game download and playing were tested on a phone with an app built by
+  [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
+- `tools/android-mirror-7.2.0`: a guide and scripts for a local download mirror of the Android 7.2
+  client. Graphics, voices and videos (76.3 GB) are downloaded from the official server and
+  checked file by file; the game data is copied from a Waydroid client. The guide shows which
+  file goes into which folder when setting up a new container.
+- `http.mirrorPath` in config.json serves that mirror at `/mirror`, and the Android 7.2 region
+  file points the client's downloads there.
+
+### Fixed
+- Login from the Android 7.2 client: the password it encrypts with the public half of
+  `SigningKey.der` is now decrypted instead of failing with "RSA decryption failed".
+- Android download stopping with error -9011: the region file now names the mirror's silence data
+  list, which lists the silence file the APK ships instead of a newer one the mirror does not have.
+
+## v7.2.0-22 (2026-12-06)
+
+### Added
+- The oculus achievements of each region: they come with the Statue of The Seven's level 10, and
+  the server now grants them on the level-up and catches up on the next login for statues
+  levelled before.
+
+- `/gm oculus offer` offers the oculi in the bag to the Statue of The Seven of the current region,
+  as the statue's menu does. The 7.2 statue menu shows only the healing, without the offering.
+
+### Fixed
+- The World Level rose with the Adventure Rank alone. As the game's guide says, at Adventure Rank
+  25, 35, 45, 50 and 58 it now waits for that rank's Ascension Quest (25001, 25005, 25009, 25011,
+  25015). Saves above what their quests allow go down at the next login. A World Level lowered
+  with `setprop wl` stays until a higher one is unlocked.
+- A defeated quest boss came back when its group loaded again, such as the Eye of the Storm next
+  to the Statue of The Seven near Mondstadt after quest 373. Monsters of a suite marked
+  `ban_refresh` now stay defeated.
+- A level-up showed a huge Adventure EXP gain such as +4294963571 once; the real EXP was right.
+  The notice now shows the EXP actually gained.
+
+### Changed
+- The Chronicle banner costs Intertwined Fates, bought with Primogems, as event banners do in the
+  game, instead of 1 Mora per wish.
+
+## v7.2.0-21 (2026-12-06)
+
+### Added
+- `/gm` for every player, no permission needed: `/gm help` lists what a player can do on the
+  server, `/gm oculus status` shows the oculi collected per region, and
+  `/gm oculus collect <region|all>` collects every oculus of a region at once. They disappear from
+  the map, do not come back, and go into the bag. The server's chat message at login and the
+  first welcome mail point to `/gm help`.
+- Banner rotation: with `server.game.gameOptions.bannerRotation.enabled`, the event banners of
+  every version from 1.0 on (`Banners.rotation.json`) replace the Chronicle banner and run one
+  after another, a new one every `weeks` weeks from `start`, starting with Venti, the same for
+  every player, and start over after the last. The standard and beginner banners stay. The
+  Chronicle banner remains the default. With `start` left empty it begins on the day
+  the server first runs with it, so a server set up later still starts with the first banner. See
+  [docs/setup.md](docs/setup.md#wish-banners).
+
+### Fixed
+- Collected oculi of the later regions (Natlan, Nod-Krai and others, whose oculus is the gadget
+  itself and not a gather point) could come back when their group loaded again.
+- Oculi are no longer multiplied by `rates.rewards`: one oculus on the map is one oculus in the
+  bag.
+
+### Changed
+- The docs say what the reward multiplier does to experience: Adventure EXP, Companionship EXP and
+  the character and weapon EXP materials are multiplied too.
+
+## v7.2.0-20 (2026-12-06)
+
+### Added
+- A second welcome mail with 100,000 Genesis Crystals, so new players can buy outfits in the
+  shop, which has no other way to get them. More welcome mails can be added, or this one removed,
+  with `server.game.joinOptions.extraWelcomeMails` in `config.json`.
+- [docs/differences.md](docs/differences.md): everything this server does differently from the
+  official game on purpose, such as the reward multiplier, the welcome mails and the wish banner,
+  with the setting for each.
+
+## v7.2.0-19 (2026-12-06)
+
+### Fixed
+- Viewpoints work: looking at one answers the client, adds the view to the archive and removes
+  the viewpoint, which does not come back once seen. The archive lists the viewpoints seen so far
+  after a login. Before, the server ignored viewpoints,
+  so nothing happened when looking at one.
+- The server now grants the achievements the client never reports: finished quests and quest
+  lines, revealed map regions, unlocked waypoints and opened world chests. Quest, region and
+  waypoint achievements also catch up on the next login for progress made earlier. Chests count
+  from now on, as the server has no record of which region past chests were in.
+
+### Changed
+- The README is short now: what works and what does not as a table, a quick start, and links.
+  The details moved to `docs/`: [status.md](docs/status.md) lists every part of the game as works,
+  in part, broken or not tested yet; [story.md](docs/story.md) has the story progress, both played
+  and from the story walk; [setup.md](docs/setup.md) has the full install guide and all settings.
+  Technical notes moved to [docs/dev/](docs/dev/README.md) with an index. The empty feature
+  tracker taken over from the original project (`docs/features/`) is removed.
+
+## v7.2.0-18 (2026-12-06)
+
+### Fixed
+- Regions now also count a player who flew through them between two position updates. A fast
+  glide through wind rings crossed the 5 m checkpoints of Amber's flight exam ("Der Flugschein")
+  between updates, so only the first checkpoint registered and the exam timed out. Jumps over
+  80 m, such as teleports, are not counted.
+
+## v7.2.0-17 (2026-12-06)
+
+### Fixed
+- Battle Pass field numbers checked against a full dump of the 7.2 client protocol
+  ([capyb2222/genshin-protocol](https://github.com/capyb2222/genshin-protocol), OSRELWin7.2.0).
+  The "viewed" response carried the schedule on field 10 instead of 15, the level purchase
+  response had its retcode on 4 instead of 12, and the paid flags, one schedule flag, the reward
+  plan response and two product fields were on placeholder numbers. All other Battle Pass
+  packets already matched.
+- 166 more fields that sat on placeholder numbers (20000 and up, never read by the client) now
+  use their 7.2 numbers from the same dump, where exactly one free field of the same type was
+  left in the message. Among them: the Epitomized Path flag of wishes, the finish time of
+  processing queues, avatar weapon lists in scene and team updates, the weapon skin timestamp,
+  daily domain entries, offering details and many event and domain settlement fields.
+
+### Added
+- Test switch `battlepass planmode 0|1|2` for the reward plan options of the 7.2 Battle Pass:
+  0 sends 0 in their second number, 1 sends each option's plan, 2 sends the five-option layout
+  of the 7.1 code.
+
+### Removed
+- The `battlepass variant` test switch; the 7.2 dump settles the field numbers it tried.
+
+### Added
+- `gameOptions.battlePassEnabled`: `false` keeps the Battle Pass locked, so it disappears from
+  the Paimon menu at the next login. The 7.2 Battle Pass window cannot be closed again once open.
+- The README lists the Paimon menu icon IDs for `server.dispatch.hiddenMenuIcons` in the 7.2
+  client, e.g. 3 for the Battle Pass and 7, 8, 9 and 38 for the community, highlights, feedback
+  and survey buttons.
+
+## v7.2.0-16 (2026-12-06)
+
+### Fixed
+
+- Interlude Chapter Act III, *The Unexpected Guest*, no longer stops before its first scene.
+  Step 101907 checks the requirements of the act and has no finish condition of its own, so the
+  next step waited for it forever. Such a step now counts as done as soon as it starts.
+- The Battle Pass no longer runs out. Its season was fixed to end on 2026-11-29, after which the
+  game showed an empty pass. Seasons of six weeks now follow each other, and each new season
+  starts the pass over from level 0, as in the game.
+- The Battle Pass window no longer freezes. The server could not answer the client's "viewed"
+  request because the 7.2 number of the answer was unknown; it is taken from LunaGC 7.2, as is
+  the answer to buying levels.
+- The Battle Pass sends the newest schedule of the 7.2 data (7100) and its reward plans with the
+  field numbers that LunaGC 7.2 uses. Only the selected reward plan is flagged, and the weekly
+  Battle Pass points use field 14, which the 7.2 client shows as "EP limit this week".
+- Test switches for the 7.2 Battle Pass window: `battlepass variant <0-2>` places the two
+  schedule fields with unknown numbers on 7 and 8 in either order, and
+  `battlepass planflags all|selected` flags every reward plan or only the chosen one. They reset
+  when the server restarts.
+- Web pages in the game, such as the feedback page, no longer show "internal server error". The
+  server refused every request for a web page key.
+
+### Added
+
+- `rates.battlePassFree` and `rates.battlePassPaid` in `config.json`: their own reward
+  multiplier for the free and the paid Battle Pass track, e.g. 4 and 8. 0 uses `rates.rewards`.
+- `gameOptions.battlePassPaidForAll`: every player has the paid Battle Pass track without buying
+  it, since this server has no shop to buy it in.
+- A feedback page at `/feedback`, which the game opens from its feedback button instead of the
+  official support page. The community button opens this project on GitHub in the browser
+  instead of HoYoLAB (`server.dispatch.communityUrl`). It thanks the player and gives the GitHub address to open in a browser.
+  `server.dispatch.feedbackUrl` in `config.json` can point the button elsewhere.
+
+## v7.2.0-15 (2026-12-06)
+
+### Added
+
+- Changes from [AstaPS](https://github.com/MeChen618/AstaPS) up to 2026-12-06:
+  - The 7.2 Stygian Onslaught challenge with its bosses and matchmaking.
+  - Quests that change the weather of an area and quests that count with daily-task values.
+  - Phlogiston in Natlan refills at unlocked Teleport Waypoints and Statues of The Seven.
+  - A larger inventory, and `give all` gives every item.
+
+### Fixed
+
+- Changes from AstaPS:
+  - Missing Teleport Waypoint icons are back, and the underground map of the Chasm is no
+    longer covered by fog.
+  - Leaving the Serenitea Pot, saving furniture and showing the first layout work again.
+  - Claiming Ley Line Blossoms with Condensed Resin uses the right multiplier.
+  - The ingredient processing queue works again.
+  - New characters no longer get a starting weapon they cannot use.
+  - Scene groups that reload themselves no longer loop.
+
+### Changed
+
+- The reward multiplier also covers offering levels (Frostbearing Tree, Sacred Sakura and the
+  like), event rewards, tutorial rewards and Battle Pass rewards. It is no longer capped at the
+  stack limit of the game data, only at the inventory limit in `config.json`.
+
+## v7.2.0-14 (2026-12-06)
+
+### Added
+
+- A reward multiplier, `server.game.gameOptions.rates.rewards` in `config.json` (default 1). With
+  4 or 8, quest, chest, drop, gathering, achievement, Adventure Rank, commission and expedition
+  rewards give 4 or 8 times as much: Mora, Primogems, experience (including Adventure EXP from
+  chests) and materials. Quest items, keys, Resin, characters, weapons and artifacts keep their
+  count, so quests that count items still work. Purchases, crafting, mail and `give` are not
+  multiplied.
+
+## v7.2.0-13 (2026-12-05)
+
+### Fixed
+
+- **Quests no longer wait for a talk the game never offers.** Some steps finish on a talk that the
+  client only offers while a later step runs, but in the 7.2 data that later step only started
+  once the first one was finished. "Kaeya's Problem" stopped at "Go to the Adventurers' Guild"
+  this way: Cyrus had nothing to say. For the 241 main quests with such a stop, steps that wait
+  for the step before them get their start condition from the 6.5 data back (1752 steps).
+- **Quest steps spawn their chests, monsters and NPCs again.** In the 7.2 data 4478 quest steps
+  lost the actions they run when they start, finish or fail, while the 6.5 data still has them.
+  These actions put out what a step needs: in "Secret Pirate Treasure" (Kaeya's Story Quest) the
+  chest with the riddle never appeared. Empty action lists get their 6.5 actions back; lists the
+  7.2 data fills are kept, and a list is only taken whole when the server runs every action in it.
+- **The same talk stop in quests the 6.5 data cannot fix.** In 131 more main quests, mostly newer
+  world quests and commissions, the step whose talk is needed now starts as soon as the step that
+  needs it runs. This rule is derived, not game data; where the 6.5 data has such steps, they
+  start the same way.
+- **Corrected start conditions also reach existing saves.** A step was only checked when a step it
+  waits for changed state, so a step whose condition was corrected stayed unstarted where that
+  change lay in the past. Logging in now checks the waiting steps of running quests again.
+- Building doors that the game data opens from the start are sent to the client as unlocked.
+  The door of the Knights of Favonius headquarters still shows no way in; that is not solved
+  yet.
+- v7.2.0-12 named the step it fixed as Kaeya's Story Quest; it was a step of Lisa's Story Quest
+  inside the Knights of Favonius headquarters.
+
+### Removed
+
+- Old audit notes and issue lists in `docs/` that described fixed problems or older game
+  versions.
+
+## v7.2.0-12 (2026-12-05)
+
+### Fixed
+
+- **Quest chains no longer stop behind steps the game does not use any more.** The 7.2 data
+  starts most steps when the step listed before them is finished. Where that step is one the game
+  dropped (in the 5.0 data it waits for quest 99902, which never starts, and nothing finishes
+  it), the chain stopped for good. 30 steps after such dropped steps, and the branches right
+  behind them, get their 5.0 start condition back, and 212 dropped steps no longer start, as in the
+  5.0 data. Among them are Kokomi's Story
+  Quest and the Chasm quests, which Interlude Act III waits for.
+
+- **Start conditions on quest variables are read from the current value.** A step that needs a
+  variable to still be at its default, such as the Chasm step 7104430, never started, because only
+  a change of the variable was checked.
+
+- **Kaeya's Story Quest no longer stops at "Go to the Adventurers' Guild".** A step that waits
+  for the player to enter a region lost that region when the server restarted or when its scene
+  emptied, so entering it did nothing. Such regions are now put back whenever a player enters the
+  scene.
+- **Interlude Act III can start.** Its start also waits for an old event to be over; that was only
+  checked when the event ended, which never happens again. It is now read from the current state.
+
+### Added
+
+- **Quests that start when you walk into an area.** The start condition "player enters a region"
+  now works; 78 quest steps that need it, mostly Sumeru world quests, get it back from the 5.0
+  data.
+- The story walk unlocks Story Quests with a Story Key once the quests they ask for are done, and
+  talks to NPCs that start quests, as a player would.
+
+## v7.2.0-11 (2026-12-05)
+
+### Fixed
+
+- **Sumeru no longer loops back in "Further Observation".** After step 300107 the next step
+  300105 started and failed at once on the very change that started it, so the quest went back to
+  300104 every time. Running steps now see a quest's state change before the steps it starts
+  begin.
+- **"Jnagarbha Day" no longer fails in the Sumeru Archon Quest.** Step 302231 fails when the scene
+  script sends "220162002" again, but the notice that finished the step before still counted, so
+  the next notice failed it. Script notices now fail a step only when they arrive while it runs.
+  In the story walk, the whole Sumeru Archon Quest (chapters 3000 to 3028) now runs through.
+
+## v7.2.0-10 (2026-12-05)
+
+### Fixed
+
+- **434 more quest steps that could never start now start**, from the quest table of a newer
+  community resource pack ("6.5.0 GC"), where the 3.7 and 5.0 data did not have them.
+
+## v7.2.0-9 (2026-12-05)
+
+### Fixed
+
+- **About 2250 quest steps that could never start now start.** The 7.2 data lost their start
+  conditions; the game 5.0 data still has them, and the server now puts them back where the 3.7
+  data did not. Among them are the Serenitea Pot quest, many world quests, and most Archon Quests
+  from Sumeru on: Sumeru now begins after Interlude Act II.
+
+## v7.2.0-8 (2026-12-05)
+
+### Changed
+
+- **Birthday letters of the characters after 3.4 carry their real gifts**, e.g. Furina's
+  "Pour la Justice" or Neuvillette's Pluie Lotus, for the 33 characters whose gift lists are known.
+  The original letter texts of these characters are not available, so Paimon still writes these
+  letters.
+
+## v7.2.0-7 (2026-12-04)
+
+### Fixed
+
+- **Handing items to an NPC where you pick what to give did nothing**, e.g. the gift in
+  *In the Name of the Resistance* (Chapter II Act III). The server only knew hand-ins of fixed
+  items; 255 hand-ins in the game let the player pick one item of a group, and the story goes on
+  depending on the pick. The automatic story walk now gets through all of Chapter II Act III.
+
+## v7.2.0-6 (2026-12-04)
+
+### Added
+
+- **Character birthday letters.** On a character's birthday every player gets their letter with
+  a small gift: the original letters of the characters up to 3.4, and a short letter from Paimon
+  for every character released after that, up to 7.2. They are in `data/BirthdayLetters.json`;
+  `birthdayMail.characterLetters` in `config.json` turns them off.
+- **A welcome gift.** The welcome mail now comes with 1,000,000 Primogems and 10,000,000 Mora.
+  Servers that keep the welcome mail in `config.json` need to add the items there.
+
+## v7.2.0-5 (2026-12-04)
+
+### Changed
+
+- New welcome mail from propani about the server, how to report bugs and the release-notes mail.
+  Servers that keep the welcome mail in `config.json` need to change it there.
+
+## v7.2.0-4 (2026-12-03)
+
+### Fixed
+
+- **The mailbox never finished loading** ("receiving mail"). The 7.2 numbers of the two page fields
+  of the mail list are not known, so the client never saw "page 1 of 1". The server now sends 1
+  under every number those fields can have.
+
+### Added
+
+- **Release notes in the mailbox.** The in-game announcements board does not load with 7.2
+  clients, so every player gets one mail per release with its notes from this changelog, which the
+  build puts into the jar, and a link to the release on GitHub.
+
+### Changed
+
+- The watermark in the bottom right corner now reads `Grasscutter 7.2.0 | UID: 2` in the client's
+  own white style, instead of a pink `Grasscutter_7.2.0 | 2`.
+- The welcome mail links to this repository instead of the original Grasscutter.
+
+## v7.2.0-3 (2026-12-03)
+
+### Fixed
+
+- **After dying, pressing OK on the revive notice did nothing** and the player stayed at 0 HP. The
+  7.2 number of the revive request was not known, so the server never saw it. It is 21369: the
+  client sends it once, right after the notice is confirmed.
+- The in-game welcome banner still said "Welcome to AstaPS"; it now says Grasscutter 7.2.0. The
+  rename missed it because every letter carries its own colour tag.
+
+### Changed
+
+- The Paimon menu icons the client hides are now set in `config.json`
+  (`server.dispatch.hiddenMenuIcons`, default `[40, 41, 42]`) and read on every login, so
+  `reload config` applies a change without a restart.
+- The notice that the server was updated since your last visit is now a chat message from the
+  server. It was a message box whose title and button the client always shows in Chinese.
+
+## v7.2.0-2 (2026-12-03)
+
+### Fixed
+
+- **The story stopped after Inazuma Act I.** Act II waits for the first chapters of Ayaka's and
+  Yoimiya's Story Quests, which the game hands out for free once Act I is done. In the 7.2 data
+  their first quest waits for "quest 0", so nothing started them. When a step waits for the end of
+  such a free Story Quest chapter, the server now starts that chapter
+  (`RequiredStoryChapterSupport`). Chapters that need a Story Key are left to the player.
+- **Quest steps failed the moment they started.** A fail condition "quest X reached state Y" was
+  read as a live state, so a step failed at once when X had reached that state before the step
+  began. The 7.2 data has 285 such steps, 69 of them in Archon Quests; in Ayaka's Story Quest this
+  stopped the chapter. These conditions now fail a step only when X changes while the step runs.
+
+- **Quests stopped at steps whose start condition was lost.** In the 7.2 data, 657 steps in the
+  middle of a quest start when "quest 0" is finished, which never happens. For 188 of them the
+  server now uses the condition from the game 3.7 data, where it was still intact
+  (`RestoredAcceptConditions`). A step is only changed while it still waits for quest 0, and only
+  where the old condition fits the 7.2 quest: same main quest, the steps it names still exist and
+  come earlier. Ayaka's Story Quest *Woven Wishes* now goes on after "Go to the scene of the
+  incident", and Inazuma Act II starts after it.
+
+### Added
+
+- **Automatic story walk.** `StoryWalkTest` creates a new player with the real resource pack and
+  plays every quest step the way the client reports it, then writes how far the story got to
+  `build/story-walk.txt`. It needs MongoDB and the resources, so it only runs with
+  `GRASSCUTTER_STORY_TEST=1`. It now gets through the Prologue, Chapter I, Amber's, Razor's,
+  Yoimiya's and Ayaka's Story Quests and Inazuma Acts I and II (about 860 steps in 101 main quests),
+  and stops in Act III where items are handed to an NPC, which it cannot do.
+- README sections on [GCLauncher](https://github.com/propanisen/GCLauncher) and on story progress.
+
+## v7.2.0-1 (2026-12-03)
+
+First release of this project, based on [AstaPS](https://github.com/MeChen618/AstaPS) at
+`fd21ff86`.
+
+### Fixed
+
+- **Logging in again after playing failed.** The client showed an error and returned to the login
+  screen; the server logged `Loading quests for uid … failed` with `No suitable constructor found`.
+  Saved data of `QuestGroupSuite`, `BargainRecord`, `ItemGiveRecord`, `CityInfoData` and
+  `MusicGameBeatmap` could not be loaded because these types had no no-args constructor. All
+  persisted types have one now, and `MorphiaEntityScanTest` checks every `@Entity` class so this
+  cannot come back unnoticed.
+
+### Changed
+
+- Renamed to Grasscutter 7.2.0: welcome message, welcome mail, server account, console prompt
+  (`grasscutter>`), web console and the in-game UID watermark. An existing `config.json` keeps its
+  own welcome texts; change them there if you want the new ones.
+- The internal loot namespace is now `grasscutter.loot`. Reward files that still use
+  `astaps.loot` keep working.
+- Releases are a zip with the jar, `data/`, start scripts and licences, plus the jar on its own.
+
+### Removed
+
+- Docker files and the Chinese READMEs.

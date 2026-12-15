@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Retcode.proto";
+
+message PlayerApplyEnterMpResultRsp {
+  uint32 apply_uid = 7;
+  bool is_agreed = 4;
+  uint32 param = 14;
+  int32 retcode = 13;
+}
